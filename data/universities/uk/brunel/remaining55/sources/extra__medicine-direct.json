@@ -1,0 +1,12 @@
+{
+  "application_code": "MEDICINEMBBSFTD",
+  "sequence": "0001",
+  "course_label": "MBBS (Honours) Medicine (Full-Time): Online Application Form",
+  "dated_intake_confirmed_by_portal": false,
+  "fee_or_award_confirmed_by_portal": false,
+  "application_submitted": false,
+  "source_url": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MEDICINEMBBSFTD&code2=0001",
+  "source_response_sha256": "c15552728ba61511c83988c0421cdc80563ad37f3abc5ce1fbc903fb35558484",
+  "captured_at": "2026-11-08T23:09:31.367844+00:00",
+  "projection_scope": "Public course label and application code only; no login, hidden fields, tokens or form submission retained."
+}

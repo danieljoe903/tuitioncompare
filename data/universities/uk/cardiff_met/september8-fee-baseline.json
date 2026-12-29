@@ -1,0 +1,134 @@
+{
+  "C_UK018_22": [
+    {
+      "id": 8259,
+      "course_id": "C_UK018_22",
+      "residency": "INTL",
+      "tuition_fee": "16500.0",
+      "scholarship": "1500.0",
+      "tuition_deposit": "3000",
+      "currency": "GBP",
+      "scholarship_source_id": null
+    },
+    {
+      "id": 8260,
+      "course_id": "C_UK018_22",
+      "residency": "EU",
+      "tuition_fee": "16500.0",
+      "scholarship": "1500.0",
+      "tuition_deposit": "0",
+      "currency": "GBP",
+      "scholarship_source_id": null
+    }
+  ],
+  "C_UK018_24": [
+    {
+      "id": 8263,
+      "course_id": "C_UK018_24",
+      "residency": "INTL",
+      "tuition_fee": "16500.0",
+      "scholarship": "1500.0",
+      "tuition_deposit": "3000",
+      "currency": "GBP",
+      "scholarship_source_id": null
+    },
+    {
+      "id": 8264,
+      "course_id": "C_UK018_24",
+      "residency": "EU",
+      "tuition_fee": "16500.0",
+      "scholarship": "1500.0",
+      "tuition_deposit": "0",
+      "currency": "GBP",
+      "scholarship_source_id": null
+    }
+  ],
+  "C_UK018_41": [
+    {
+      "id": 8297,
+      "course_id": "C_UK018_41",
+      "residency": "INTL",
+      "tuition_fee": "16500.0",
+      "scholarship": "1500.0",
+      "tuition_deposit": "3000",
+      "currency": "GBP",
+      "scholarship_source_id": null
+    },
+    {
+      "id": 8298,
+      "course_id": "C_UK018_41",
+      "residency": "EU",
+      "tuition_fee": "16500.0",
+      "scholarship": "1500.0",
+      "tuition_deposit": "0",
+      "currency": "GBP",
+      "scholarship_source_id": null
+    }
+  ],
+  "C_UK018_65": [
+    {
+      "id": 8345,
+      "course_id": "C_UK018_65",
+      "residency": "INTL",
+      "tuition_fee": "16500.0",
+      "scholarship": "1500.0",
+      "tuition_deposit": "3000",
+      "currency": "GBP",
+      "scholarship_source_id": null
+    },
+    {
+      "id": 8346,
+      "course_id": "C_UK018_65",
+      "residency": "EU",
+      "tuition_fee": "16500.0",
+      "scholarship": "1500.0",
+      "tuition_deposit": "0",
+      "currency": "GBP",
+      "scholarship_source_id": null
+    }
+  ],
+  "C_UK018_74": [
+    {
+      "id": 8363,
+      "course_id": "C_UK018_74",
+      "residency": "INTL",
+      "tuition_fee": "16500.0",
+      "scholarship": "1500.0",
+      "tuition_deposit": "3000",
+      "currency": "GBP",
+      "scholarship_source_id": null
+    },
+    {
+      "id": 8364,
+      "course_id": "C_UK018_74",
+      "residency": "EU",
+      "tuition_fee": "16500.0",
+      "scholarship": "1500.0",
+      "tuition_deposit": "0",
+      "currency": "GBP",
+      "scholarship_source_id": null
+    }
+  ],
+  "C_UK018_91": [
+    {
+      "id": 8397,
+      "course_id": "C_UK018_91",
+      "residency": "INTL",
+      "tuition_fee": "16500.0",
+      "scholarship": "1500.0",
+      "tuition_deposit": "3000",
+      "currency": "GBP",
+      "scholarship_source_id": null
+    },
+    {
+      "id": 8398,
+      "course_id": "C_UK018_91",
+      "residency": "EU",
+      "tuition_fee": "16500.0",
+      "scholarship": "1500.0",
+      "tuition_deposit": "0",
+      "currency": "GBP",
+      "scholarship_source_id": null
+    }
+  ]
+}

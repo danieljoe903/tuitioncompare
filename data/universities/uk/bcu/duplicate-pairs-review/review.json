@@ -1,0 +1,522 @@
+{
+  "assessment_date": "2026-11-03",
+  "evidence_max_age_days": 14,
+  "university_id": "UK012",
+  "pairs": [
+    {
+      "course_ids": [
+        "C_BCU012_RES_02",
+        "C_UK012_58"
+      ],
+      "subject": "Creative Arts",
+      "baseline_courses": [
+        {
+          "course_id": "C_BCU012_RES_02",
+          "university_id": "UK012",
+          "subject_id": 59,
+          "title": "Masters by Research (MRes) Creative Arts",
+          "level": "MRES",
+          "overview": "Practice-based research in art, fashion, jewellery, or media.",
+          "modules": "Creative Research Methodologies, Thesis",
+          "entry_requirements": "2.1 Honours degree; Portfolio; Research Proposal; IELTS 6.5",
+          "duration": "1 Year",
+          "location": "City Centre Campus",
+          "start_year": 2026,
+          "start_month": "September",
+          "is_active": true,
+          "ucas_cao_code": "",
+          "work_placement": false,
+          "intake_months": "September",
+          "course_url": "www.bcu.ac.uk",
+          "created_at": "2026-03-28T18:55:38.388717+00:00",
+          "updated_at": "2026-03-28T19:00:31.881899+00:00"
+        },
+        {
+          "course_id": "C_UK012_58",
+          "university_id": "UK012",
+          "subject_id": null,
+          "title": "MRes Creative Arts",
+          "level": "PG",
+          "overview": "A research-led masters providing a foundation for doctoral study or professional research in the arts.",
+          "modules": "Research Methodologies, Disciplinary Practice, Major Research Project",
+          "entry_requirements": "2.1 Honours; Research Proposal; IELTS 6.5",
+          "duration": "1 Year",
+          "location": "City Centre Campus",
+          "start_year": 2026,
+          "start_month": "September",
+          "is_active": true,
+          "ucas_cao_code": "",
+          "work_placement": false,
+          "intake_months": "September",
+          "course_url": "www.bcu.ac.uk",
+          "created_at": "2026-03-28T18:15:02.538721+00:00",
+          "updated_at": "2026-03-28T18:15:02.538767+00:00"
+        }
+      ],
+      "baseline_tuitions": [
+        {
+          "id": 6541,
+          "course_id": "C_UK012_58",
+          "residency": "INTL",
+          "tuition_fee": "18970.0",
+          "scholarship": "3000.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 6542,
+          "course_id": "C_UK012_58",
+          "residency": "EU",
+          "tuition_fee": "18970.0",
+          "scholarship": "5000.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 61374,
+          "course_id": "C_BCU012_RES_02",
+          "residency": "EU",
+          "tuition_fee": "6400.0",
+          "scholarship": "0.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 61375,
+          "course_id": "C_BCU012_RES_02",
+          "residency": "INTL",
+          "tuition_fee": "18970.0",
+          "scholarship": "0.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "source_keys": [
+        "04f1b0886ca0bb29",
+        "0581ea4a88d4fc22"
+      ],
+      "documentary_same_subject_award_candidate": true,
+      "canonical_id": null,
+      "retire_id": null,
+      "retirement_authorized": false,
+      "reason": "Same MRes subject/award is documented, but PG/MRES level classification, subject links, conflicting legacy financial values and operational references must be resolved before selecting a canonical row. No inheritance or transfer of fees/funding is permitted."
+    },
+    {
+      "course_ids": [
+        "C_BCU012_RES_03",
+        "C_UK012_151"
+      ],
+      "subject": "Built Environment",
+      "baseline_courses": [
+        {
+          "course_id": "C_BCU012_RES_03",
+          "university_id": "UK012",
+          "subject_id": 26,
+          "title": "Masters by Research (MRes) Built Environment",
+          "level": "MRES",
+          "overview": "Focused research in architecture, construction, and urban development.",
+          "modules": "Technical Writing, Research Integrity, Thesis",
+          "entry_requirements": "2.1 Honours degree; Research Proposal; IELTS 6.0",
+          "duration": "1 Year",
+          "location": "City Centre Campus",
+          "start_year": 2026,
+          "start_month": "September",
+          "is_active": true,
+          "ucas_cao_code": "",
+          "work_placement": false,
+          "intake_months": "September",
+          "course_url": "www.bcu.ac.uk",
+          "created_at": "2026-03-28T18:55:38.430013+00:00",
+          "updated_at": "2026-03-28T19:00:31.907320+00:00"
+        },
+        {
+          "course_id": "C_UK012_151",
+          "university_id": "UK012",
+          "subject_id": null,
+          "title": "MRes Built Environment",
+          "level": "PG",
+          "overview": "A research-led masters providing a foundation for doctoral study or professional research in the built environment sector.",
+          "modules": "Research Practice, MRes Thesis, Data Visualisation, Innovation in Construction",
+          "entry_requirements": "2.1 Honours; Research Proposal; IELTS 6.5",
+          "duration": "1 Year",
+          "location": "City Centre Campus",
+          "start_year": 2026,
+          "start_month": "September",
+          "is_active": true,
+          "ucas_cao_code": "",
+          "work_placement": false,
+          "intake_months": "September",
+          "course_url": "www.bcu.ac.uk",
+          "created_at": "2026-03-28T18:15:05.997098+00:00",
+          "updated_at": "2026-03-28T18:15:05.997140+00:00"
+        }
+      ],
+      "baseline_tuitions": [
+        {
+          "id": 6727,
+          "course_id": "C_UK012_151",
+          "residency": "INTL",
+          "tuition_fee": "18970.0",
+          "scholarship": "3000.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 6728,
+          "course_id": "C_UK012_151",
+          "residency": "EU",
+          "tuition_fee": "18970.0",
+          "scholarship": "5000.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 61376,
+          "course_id": "C_BCU012_RES_03",
+          "residency": "EU",
+          "tuition_fee": "6400.0",
+          "scholarship": "0.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 61377,
+          "course_id": "C_BCU012_RES_03",
+          "residency": "INTL",
+          "tuition_fee": "18970.0",
+          "scholarship": "0.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "source_keys": [
+        "1f742ad8367cb9db",
+        "6b36fc7e44636673"
+      ],
+      "documentary_same_subject_award_candidate": true,
+      "canonical_id": null,
+      "retire_id": null,
+      "retirement_authorized": false,
+      "reason": "Same MRes subject/award is documented, but PG/MRES level classification, subject links, conflicting legacy financial values and operational references must be resolved before selecting a canonical row. No inheritance or transfer of fees/funding is permitted."
+    },
+    {
+      "course_ids": [
+        "C_BCU012_RES_06",
+        "C_UK012_152"
+      ],
+      "subject": "Sustainable Engineering",
+      "baseline_courses": [
+        {
+          "course_id": "C_BCU012_RES_06",
+          "university_id": "UK012",
+          "subject_id": null,
+          "title": "Masters by Research (MRes) Sustainable Engineering",
+          "level": "MRES",
+          "overview": "Technical research focusing on sustainability, manufacturing, and innovation.",
+          "modules": "Advanced Dynamics, Research Methodology, Thesis",
+          "entry_requirements": "2.1 Honours degree; Research Proposal; IELTS 6.0",
+          "duration": "1 Year",
+          "location": "City Centre Campus",
+          "start_year": 2026,
+          "start_month": "September",
+          "is_active": true,
+          "ucas_cao_code": "",
+          "work_placement": false,
+          "intake_months": "September",
+          "course_url": "www.bcu.ac.uk",
+          "created_at": "2026-03-28T18:55:38.523501+00:00",
+          "updated_at": "2026-03-28T19:00:31.980948+00:00"
+        },
+        {
+          "course_id": "C_UK012_152",
+          "university_id": "UK012",
+          "subject_id": null,
+          "title": "MRes Sustainable Engineering",
+          "level": "PG",
+          "overview": "Developing skills for research careers in academia or industry, focusing on sustainable systems and engineering.",
+          "modules": "Research Methods, MRes Thesis, Sustainable Systems, Professional Practice",
+          "entry_requirements": "2.1 Honours; Research Proposal; IELTS 6.5",
+          "duration": "1 Year",
+          "location": "City Centre Campus",
+          "start_year": 2026,
+          "start_month": "September",
+          "is_active": true,
+          "ucas_cao_code": "",
+          "work_placement": false,
+          "intake_months": "September",
+          "course_url": "www.bcu.ac.uk",
+          "created_at": "2026-03-28T18:15:06.042642+00:00",
+          "updated_at": "2026-03-28T18:15:06.042684+00:00"
+        }
+      ],
+      "baseline_tuitions": [
+        {
+          "id": 6729,
+          "course_id": "C_UK012_152",
+          "residency": "INTL",
+          "tuition_fee": "18970.0",
+          "scholarship": "3000.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 6730,
+          "course_id": "C_UK012_152",
+          "residency": "EU",
+          "tuition_fee": "18970.0",
+          "scholarship": "5000.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 61382,
+          "course_id": "C_BCU012_RES_06",
+          "residency": "EU",
+          "tuition_fee": "6400.0",
+          "scholarship": "0.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 61383,
+          "course_id": "C_BCU012_RES_06",
+          "residency": "INTL",
+          "tuition_fee": "18970.0",
+          "scholarship": "0.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "source_keys": [
+        "cf9cb00651ebf27f",
+        "87a4adf99c5e8878"
+      ],
+      "documentary_same_subject_award_candidate": true,
+      "canonical_id": null,
+      "retire_id": null,
+      "retirement_authorized": false,
+      "reason": "Same MRes subject/award is documented, but PG/MRES level classification, subject links, conflicting legacy financial values and operational references must be resolved before selecting a canonical row. No inheritance or transfer of fees/funding is permitted."
+    }
+  ],
+  "sources": {
+    "04f1b0886ca0bb29": {
+      "url": "https://www.bcu.ac.uk/courses/mres-creative-arts-2026-27",
+      "checked_on": "2026-11-03",
+      "error": null,
+      "status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/mres-creative-arts-2026-27",
+      "file": "evidence/04f1b0886ca0bb29.html",
+      "text_file": "evidence/04f1b0886ca0bb29.txt",
+      "sha256": "377fb5bc6cb19a6655c8313ae5a17f28efd399d5bf9ec797330ed39e613a9aa4",
+      "text_sha256": "6cb1d1ab184bf12386f6f39af4652c3a7fc0515609fd085927ad317aeab26859",
+      "observation": {
+        "heading": "Masters by Research in Creative Arts - MRes",
+        "facts": {
+          "Level": "Postgraduate Research",
+          "Study mode": "Full Time",
+          "Award": "MRes",
+          "Start date": "January 2027",
+          "Fees": "View course fees",
+          "Location": "City Centre"
+        },
+        "international_label": false,
+        "international_restriction_explicit": true,
+        "key_info_extras": "This course is:",
+        "international_options": [],
+        "review_phrases": [
+          "The MRes Creative Arts allows integration with the wider community of arts and humanities research-orientated postgraduate students at Birmingham City University, ensuring a thriving culture of learning and investigation. The award explicitly prepares students for further doctoral study in their area of expertise, which is developed throughout their studies, culminating in an independent research project, either by dissertation or by practice and supported by expert supervision from leading researchers. Students are encouraged to organise and extend their learning in a way that suits their individual ambitions and needs.",
+          "Your final project may be a written dissertation or a practical outcome accompanied by critical and contextual reflection. While you're expected to work independently, you’ll receive one-to-one support from a supervisor familiar with your topic.",
+          "Sorry, this course is not available to International students."
+        ]
+      }
+    },
+    "0581ea4a88d4fc22": {
+      "url": "https://www.bcu.ac.uk/courses/mres-creative-arts-2027-28",
+      "checked_on": "2026-11-03",
+      "error": null,
+      "status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/mres-creative-arts-2027-28",
+      "file": "evidence/0581ea4a88d4fc22.html",
+      "text_file": "evidence/0581ea4a88d4fc22.txt",
+      "sha256": "5de13e64749130290911bd62f05f30caf85d4d3d4b92f34a519a167cb4b33750",
+      "text_sha256": "2bb8b8d080c96c5173f98da402c134dd591fa13650537734a46d7f8f0674c22c",
+      "observation": {
+        "heading": "Masters by Research in Creative Arts - MRes",
+        "facts": {
+          "Level": "Postgraduate Research",
+          "Study mode": "Full Time",
+          "Award": "MRes",
+          "Start date": "September 2027, January 2028",
+          "Location": "City Centre"
+        },
+        "international_label": false,
+        "international_restriction_explicit": true,
+        "key_info_extras": "This course is:",
+        "international_options": [],
+        "review_phrases": [
+          "The MRes Creative Arts allows integration with the wider community of arts and humanities research-orientated postgraduate students at Birmingham City University, ensuring a thriving culture of learning and investigation. The award explicitly prepares students for further doctoral study in their area of expertise, which is developed throughout their studies, culminating in an independent research project, either by dissertation or by practice and supported by expert supervision from leading researchers. Students are encouraged to organise and extend their learning in a way that suits their individual ambitions and needs.",
+          "Your final project may be a written dissertation or a practical outcome accompanied by critical and contextual reflection. While you're expected to work independently, you’ll receive one-to-one support from a supervisor familiar with your topic.",
+          "Sorry, this course is not available to International students."
+        ]
+      }
+    },
+    "1f742ad8367cb9db": {
+      "url": "https://www.bcu.ac.uk/courses/mres-built-environment-2026-27",
+      "checked_on": "2026-11-03",
+      "error": null,
+      "status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/mres-built-environment-2026-27",
+      "file": "evidence/1f742ad8367cb9db.html",
+      "text_file": "evidence/1f742ad8367cb9db.txt",
+      "sha256": "c664e57d723d8e8aab0c46f9034b7d5d181a0905d350a3965c23eb7417110b19",
+      "text_sha256": "67b490036a27fe308c3b6a680e478f6a100ac2502408e796c218dd82f9e54e15",
+      "observation": {
+        "heading": "Masters by Research in Built Environment - MRes",
+        "facts": {
+          "Level": "Postgraduate Research",
+          "Study mode": "Full Time/Part Time",
+          "Award": "MRes",
+          "Start date": "January 2027",
+          "Fees": "View course fees",
+          "Location": "City Centre"
+        },
+        "international_label": false,
+        "international_restriction_explicit": true,
+        "key_info_extras": "This course is:",
+        "international_options": [],
+        "review_phrases": [
+          "Key areas of focus include advanced research methodology, data analysis and the development of independent research skills within a specific area of the built environment. Most of the course is dedicated to conducting original research under the guidance of experienced supervisors, allowing you to focus deeply on a specialised topic. While some structured learning on research methods is included, the emphasis is on autonomous research, enabling you to engage critically with your chosen field. You will also develop essential skills in presenting your findings through professional outputs such as conference papers, grant proposals, and peer-reviewed journal articles. This approach ensures that you gain expertise in both your subject area and the research process, preparing you for successful careers in academia, research, or industry.",
+          "These are selected for the MRes student from 4 streams of study in the School ( BIM and Digital Construction , Construction Project Management , Quantity Surveying and Real Estate Management ) allowing students to be matched with one of the School's existing research groups, and with a view to assigning Thesis supervision at the earlies possible stage in the journey and benefit from the world leading expertise of those groups.",
+          "In the Thesis Development and Writing stage, tutors will typically transition into thesis supervisors, offering regular meetings and ongoing guidance. Supervision includes research methodology advice, formative feedback, and constructive critique to ensure academic rigour.",
+          "The MRes in Built Environment provides an excellent foundation for progression to doctoral-level study. With its strong emphasis on independent research, critical analysis, and advanced methodology, the course is specifically designed to prepare students for the academic rigour of a PhD. Students develop a substantial research thesis, gain experience in scholarly communication, and build the confidence and capability needed to pursue original contributions to knowledge. Graduates are well-positioned to continue their academic journey, whether through funded PhD opportunities or self-directed research, and are supported by experienced supervisors and access to the University’s active research community and resources.",
+          "MRes students are typically embedded within the active research groups and have access to Specialist materials labs, visualisation and simulation tools, and expert supervision. Example areas of current interest include:",
+          "Prospective MRes applicants are encouraged to explore potential research directions through discussion with academic staff or Professor David Edwards. We work closely with each applicant to shape a focused research proposal aligned with their interests and our supervisory capacity.",
+          "Sorry, this course is not available to International students."
+        ]
+      }
+    },
+    "6b36fc7e44636673": {
+      "url": "https://www.bcu.ac.uk/courses/mres-built-environment-2027-28",
+      "checked_on": "2026-11-03",
+      "error": null,
+      "status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/mres-built-environment-2027-28",
+      "file": "evidence/6b36fc7e44636673.html",
+      "text_file": "evidence/6b36fc7e44636673.txt",
+      "sha256": "ad7390e098ce63cbee9a32a228909c0b30145bcb7a80cd782548523d7d8bf44a",
+      "text_sha256": "1cc53f882e767de2fd662022d4b42f7676a56e9d8ef0a63a222281fd4808ff21",
+      "observation": {
+        "heading": "Masters by Research in Built Environment - MRes",
+        "facts": {
+          "Level": "Postgraduate Research",
+          "Study mode": "Full Time/Part Time",
+          "Award": "MRes",
+          "Start date": "September 2027, January 2028",
+          "Location": "City Centre"
+        },
+        "international_label": false,
+        "international_restriction_explicit": true,
+        "key_info_extras": "This course is:",
+        "international_options": [],
+        "review_phrases": [
+          "Key areas of focus include advanced research methodology, data analysis and the development of independent research skills within a specific area of the built environment. Most of the course is dedicated to conducting original research under the guidance of experienced supervisors, allowing you to focus deeply on a specialised topic. While some structured learning on research methods is included, the emphasis is on autonomous research, enabling you to engage critically with your chosen field. You will also develop essential skills in presenting your findings through professional outputs such as conference papers, grant proposals, and peer-reviewed journal articles. This approach ensures that you gain expertise in both your subject area and the research process, preparing you for successful careers in academia, research, or industry.",
+          "These are selected for the MRes student from 4 streams of study in the School ( BIM and Digital Construction , Construction Project Management , Quantity Surveying and Real Estate Management ) allowing students to be matched with one of the School's existing research groups, and with a view to assigning Thesis supervision at the earlies possible stage in the journey and benefit from the world leading expertise of those groups.",
+          "In the Thesis Development and Writing stage, tutors will typically transition into thesis supervisors, offering regular meetings and ongoing guidance. Supervision includes research methodology advice, formative feedback, and constructive critique to ensure academic rigour.",
+          "The MRes in Built Environment provides an excellent foundation for progression to doctoral-level study. With its strong emphasis on independent research, critical analysis, and advanced methodology, the course is specifically designed to prepare students for the academic rigour of a PhD. Students develop a substantial research thesis, gain experience in scholarly communication, and build the confidence and capability needed to pursue original contributions to knowledge. Graduates are well-positioned to continue their academic journey, whether through funded PhD opportunities or self-directed research, and are supported by experienced supervisors and access to the University’s active research community and resources.",
+          "MRes students are typically embedded within the active research groups and have access to Specialist materials labs, visualisation and simulation tools, and expert supervision. Example areas of current interest include:",
+          "Prospective MRes applicants are encouraged to explore potential research directions through discussion with academic staff or Professor David Edwards. We work closely with each applicant to shape a focused research proposal aligned with their interests and our supervisory capacity.",
+          "Sorry, this course is not available to International students."
+        ]
+      }
+    },
+    "cf9cb00651ebf27f": {
+      "url": "https://www.bcu.ac.uk/courses/mres-sustainable-engineering-2026-27",
+      "checked_on": "2026-11-03",
+      "error": null,
+      "status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/mres-sustainable-engineering-2026-27",
+      "file": "evidence/cf9cb00651ebf27f.html",
+      "text_file": "evidence/cf9cb00651ebf27f.txt",
+      "sha256": "80c8aefebafd5f1786a629358295c47d7c609bb94e9a75b30db9769e410e94ea",
+      "text_sha256": "37e566b74ab2f9ceefb0b7b082f9d8ff908c3cafd0745c0c9675d193398ce694",
+      "observation": {
+        "heading": "Masters by Research in Sustainable Engineering - MRes",
+        "facts": {
+          "Level": "Postgraduate Research",
+          "Study mode": "Full Time/Part Time",
+          "Award": "MRes",
+          "Start date": "January 2027",
+          "Fees": "View course fees",
+          "Location": "City Centre"
+        },
+        "international_label": false,
+        "international_restriction_explicit": true,
+        "key_info_extras": "This course is:",
+        "international_options": [],
+        "review_phrases": [
+          "The MRes thesis is a 120-credit substantial independent research project based on the candidate’s proposed theme within sustainable engineering. It focuses on rigorous methodology, data-driven analysis, and critical evaluation, supported by expert supervision. Candidates are encouraged to publish and present their findings to academic and industry audiences, developing advanced research skills for doctoral study or applied research careers.",
+          "The research component (120 credits) focuses on a dissertation project, supervised by academic staff aligned with the student’s chosen topic. Students are encouraged to engage in critical thinking, interdisciplinary dialogue, and research dissemination.",
+          "MRes students are typically embedded within active research groups and have access to specialist labs, simulation tools, and expert supervision. Example areas of current interest include:",
+          "Prospective MRes applicants are encouraged to explore potential research directions through discussion with academic staff or the MRes Course Leader, Dr Fawaz Annaz. We work closely with each applicant to shape a focused research proposal aligned with their interests and our supervisory capacity.",
+          "Sorry, this course is not available to International students.",
+          "Your tuition fees not only cover your access to teaching and supervision but also provide essential resources that support your research journey from start to finish. These include the facilities, software, and training needed to produce high-quality, industry-aligned research. Specifically, the fees cover:",
+          "Supervision",
+          "Supervision of counselling placement costs are included (normally £50 x 25 hours)."
+        ]
+      }
+    },
+    "87a4adf99c5e8878": {
+      "url": "https://www.bcu.ac.uk/courses/mres-sustainable-engineering-2027-28",
+      "checked_on": "2026-11-03",
+      "error": null,
+      "status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/mres-sustainable-engineering-2027-28",
+      "file": "evidence/87a4adf99c5e8878.html",
+      "text_file": "evidence/87a4adf99c5e8878.txt",
+      "sha256": "decf0dd38896874e14cd112955f8b225440f0d2eea70aaa64716d29da7775492",
+      "text_sha256": "37de1a48f6a8832fd3e956da06fe5f05245b43e69e049b3cccb286248b08918b",
+      "observation": {
+        "heading": "Masters by Research in Sustainable Engineering - MRes",
+        "facts": {
+          "Level": "Postgraduate Research",
+          "Study mode": "Full Time/Part Time",
+          "Award": "MRes",
+          "Start date": "September 2027, January 2028",
+          "Location": "City Centre"
+        },
+        "international_label": false,
+        "international_restriction_explicit": true,
+        "key_info_extras": "This course is:",
+        "international_options": [],
+        "review_phrases": [
+          "The MRes thesis is a 120-credit substantial independent research project based on the candidate’s proposed theme within sustainable engineering. It focuses on rigorous methodology, data-driven analysis, and critical evaluation, supported by expert supervision. Candidates are encouraged to publish and present their findings to academic and industry audiences, developing advanced research skills for doctoral study or applied research careers.",
+          "The research component (120 credits) focuses on a dissertation project, supervised by academic staff aligned with the student’s chosen topic. Students are encouraged to engage in critical thinking, interdisciplinary dialogue, and research dissemination.",
+          "MRes students are typically embedded within active research groups and have access to specialist labs, simulation tools, and expert supervision. Example areas of current interest include:",
+          "Prospective MRes applicants are encouraged to explore potential research directions through discussion with academic staff or the MRes Course Leader, Dr Fawaz Annaz. We work closely with each applicant to shape a focused research proposal aligned with their interests and our supervisory capacity.",
+          "Sorry, this course is not available to International students.",
+          "Your tuition fees not only cover your access to teaching and supervision but also provide essential resources that support your research journey from start to finish. These include the facilities, software, and training needed to produce high-quality, industry-aligned research. Specifically, the fees cover:",
+          "Supervision",
+          "Supervision of counselling placement costs are included (normally £50 x 25 hours)."
+        ]
+      }
+    }
+  },
+  "records_assessed": 6,
+  "pairs_assessed": 3,
+  "canonical_selection_approved": false,
+  "retirements": 0,
+  "database_changes": false,
+  "combined_register_changed": false
+}

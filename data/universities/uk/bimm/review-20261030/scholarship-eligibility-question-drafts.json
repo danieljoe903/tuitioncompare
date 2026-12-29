@@ -1,0 +1,75 @@
+{
+  "status": "reviewed_question_drafts_not_imported",
+  "questions_location": "scholarship_page",
+  "compare_tuition_asks_questions": false,
+  "questions": [
+    {
+      "key": "bimm_exact_offer",
+      "question": "Has the university confirmed your exact school, course, campus, mode and intake?",
+      "answer_effect": "Required before any scoped benefit.",
+      "unanswered": "Keep corresponding eligibility or deposit amount unconfirmed."
+    },
+    {
+      "key": "bimm_fee_status",
+      "question": "What fee status has the university confirmed?",
+      "answer_effect": "Use official fee status, not a generic nationality assumption.",
+      "unanswered": "Keep corresponding eligibility or deposit amount unconfirmed."
+    },
+    {
+      "key": "bimm_passport_region",
+      "question": "Which passport/ID country group has the university confirmed for this award?",
+      "answer_effect": "Select the correct published regional rule; unknown blocks regional deduction.",
+      "unanswered": "Keep corresponding eligibility or deposit amount unconfirmed."
+    },
+    {
+      "key": "bimm_award_confirmed",
+      "question": "Has the university confirmed this specific tuition award?",
+      "answer_effect": "No confirmation means no deduction; does not mean no scholarship exists.",
+      "unanswered": "Keep corresponding eligibility or deposit amount unconfirmed."
+    },
+    {
+      "key": "bimm_award_period",
+      "question": "Which academic year or whole-course period does the award cover?",
+      "answer_effect": "Must match the comparison period.",
+      "unanswered": "Keep corresponding eligibility or deposit amount unconfirmed."
+    },
+    {
+      "key": "bimm_early_acceptance_dates",
+      "question": "Were offer acceptance and required deposit completed by the published award deadline?",
+      "answer_effect": "For 2026 EAD, evidence must establish timely completion by 6 August 2026; not renewed for later intake.",
+      "unanswered": "Keep corresponding eligibility or deposit amount unconfirmed."
+    },
+    {
+      "key": "bimm_alumni_completed",
+      "question": "Have you completed a qualifying BIMM/MetFilm award under this exact policy?",
+      "answer_effect": "Required for Creative Futures; eligible provider and award must match.",
+      "unanswered": "Keep corresponding eligibility or deposit amount unconfirmed."
+    },
+    {
+      "key": "bimm_other_awards",
+      "question": "Has the university approved another discount or scholarship?",
+      "answer_effect": "Published exclusive benefits do not stack; retain confirmed alternative separately.",
+      "unanswered": "Keep corresponding eligibility or deposit amount unconfirmed."
+    },
+    {
+      "key": "bimm_berlin_launch",
+      "question": "Does your confirmed 2026 full-time Berlin MA Music for Film, Media and Games award qualify for the graduate launch scholarship?",
+      "answer_effect": "Requires exact 50% tuition award and base confirmation; no automatic deduction.",
+      "unanswered": "Keep corresponding eligibility or deposit amount unconfirmed."
+    },
+    {
+      "key": "bimm_funding_type",
+      "question": "Has the university confirmed self-funding or an eligible government loan/grant?",
+      "answer_effect": "UK deposit branches require exact funded status; a personal loan is not a government grant/loan.",
+      "unanswered": "Keep corresponding eligibility or deposit amount unconfirmed."
+    },
+    {
+      "key": "bimm_deposit_offer",
+      "question": "What exact deposit amount, currency and deadline does your university offer confirm?",
+      "answer_effect": "Unknown remains null. Deposit is credited toward tuition, not a second deduction.",
+      "unanswered": "Keep corresponding eligibility or deposit amount unconfirmed."
+    }
+  ],
+  "no_real_applicant_answers_saved": true,
+  "compare_tuition_note": "Show verified gross, confirmed matching tuition reduction, net and verified deposit amount or guidance. No legacy amount or guessed zero."
+}

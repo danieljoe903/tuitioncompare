@@ -1,11 +1,40 @@
 import csv
-from django.core.management.base import BaseCommand
+from django.core.management.base import BaseCommand, CommandError
 from app.models import University, Subject, Course, Tuition, Scholarship, UniversityRanking
 
 class Command(BaseCommand):
     help = "Import data from CSV files"
 
+    def check_inactive_csv_courses(self):
+        # Run before ALL writes, including universities and subjects. Keep the
+        # retained datasets intact; reactivation requires its own reviewed action.
+        for filename in ('data/courses.csv', 'data/tuition_fees.csv'):
+            with open(filename, newline='', encoding='utf-8-sig') as source:
+                reader = csv.DictReader(source)
+                if not reader.fieldnames or 'course_id' not in reader.fieldnames:
+                    raise CommandError('Missing course_id column: ' + filename)
+                batch = set()
+                for row in reader:
+                    cid = (row.get('course_id') or '').strip()
+                    if not cid:
+                        raise CommandError('Missing course_id value: ' + filename)
+                    batch.add(cid)
+                    if len(batch) >= 500:
+                        self.reject_inactive_courses(batch, filename)
+                        batch.clear()
+                self.reject_inactive_courses(batch, filename)
+
+    def reject_inactive_courses(self, course_ids, filename):
+        blocked = list(Course.objects.filter(pk__in=course_ids, is_active=False)
+                       .order_by('pk').values_list('pk', flat=True))
+        if blocked:
+            raise CommandError(
+                'CSV import blocked before any writes: inactive course(s) in '
+                + filename + ': ' + ', '.join(blocked)
+                + '. Retained records must not be overwritten by bulk reimport.')
+
     def handle(self, *args, **kwargs):
+        self.check_inactive_csv_courses()
         # Import Universities
         with open('data/universities.csv', newline='', encoding='utf-8') as f:
             reader = csv.DictReader(f)

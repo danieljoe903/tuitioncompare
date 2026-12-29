@@ -1,0 +1,3055 @@
+{
+  "owner": "bcu_corrections16_preparation_v1",
+  "assessment_date": "2026-11-03",
+  "evidence_max_age_days": 14,
+  "assessed": 16,
+  "records": [
+    {
+      "course_id": "C_UK012_107",
+      "before_course": {
+        "course_id": "C_UK012_107",
+        "university_id": "UK012",
+        "subject_id": 23,
+        "title": "BA (Hons) Event, Venue and Experience Management",
+        "level": "UG",
+        "overview": "Preparing for leadership roles in the global live events, festivals, and venue management industries.",
+        "modules": "Event Planning, Venue Strategy, Marketing, Stakeholder Management",
+        "entry_requirements": "UCAS 112 (BBC); IELTS 6.0",
+        "duration": "3 Years",
+        "location": "City Centre Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bcu.ac.uk",
+        "created_at": "2026-03-28T18:15:04.359770+00:00",
+        "updated_at": "2026-03-28T18:15:04.359815+00:00"
+      },
+      "after_course": {
+        "course_id": "C_UK012_107",
+        "university_id": "UK012",
+        "subject_id": 23,
+        "title": "BA (Hons) Events Management",
+        "level": "UG",
+        "overview": "Preparing for leadership roles in the global live events, festivals, and venue management industries.",
+        "modules": "Event Planning, Venue Strategy, Marketing, Stakeholder Management",
+        "entry_requirements": "UCAS 112 (BBC); IELTS 6.0",
+        "duration": "3 Years",
+        "location": "City Centre Campus",
+        "start_year": 2027,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "https://www.bcu.ac.uk/courses/events-management-ba-hons-2027-28",
+        "created_at": "2026-03-28T18:15:04.359770+00:00",
+        "updated_at": "2026-03-28T18:15:04.359815+00:00"
+      },
+      "proposed_course_changes": {
+        "title": "BA (Hons) Events Management",
+        "start_year": 2027,
+        "course_url": "https://www.bcu.ac.uk/courses/events-management-ba-hons-2027-28"
+      },
+      "course_source_key": "6f092069b3be4d9e",
+      "source_url": "https://www.bcu.ac.uk/courses/events-management-ba-hons-2027-28",
+      "final_url": "https://www.bcu.ac.uk/courses/events-management-ba-hons-2027-28",
+      "course_observation": {
+        "heading": "Events Management - BA (Hons)",
+        "facts": {
+          "Level": "Undergraduate",
+          "Study mode": "Full Time/Part Time",
+          "Award": "BA (Hons)",
+          "Start date": "September 2027",
+          "Fees": "View course fees",
+          "Location": "City Centre"
+        },
+        "international_label": true,
+        "international_restriction_explicit": false,
+        "key_info_extras": "This course is: Available with Professional Placement year Open to International Students",
+        "international_options": [
+          {
+            "award": "BA (Hons)",
+            "starting": "Sep 2027",
+            "mode": "Full Time",
+            "duration": "3 Years",
+            "application_form": {
+              "action": "/IppGateway/Apply",
+              "method": "post",
+              "hidden_fields": {
+                "mcr": "US1458SEP-01I",
+                "seq": "0005"
+              }
+            },
+            "application_links": []
+          }
+        ],
+        "review_phrases": []
+      },
+      "selected_option": {
+        "award": "BA (Hons)",
+        "starting": "Sep 2027",
+        "mode": "Full Time",
+        "duration": "3 Years",
+        "amount": "19220.00",
+        "currency": "GBP",
+        "academic_year": "2027/28",
+        "fee_text": "£19,220 in 2027/28",
+        "application_form": {
+          "action": "/IppGateway/Apply",
+          "method": "post",
+          "hidden_fields": {
+            "mcr": "US1458SEP-01I",
+            "seq": "0005"
+          }
+        },
+        "application_links": []
+      },
+      "intake_month": "September",
+      "intake_year": 2027,
+      "duration_months": 36,
+      "qualification": "BA (Hons)",
+      "identity_preparation_status": "stored_record_mapping_confirmation_required",
+      "identity_basis": [
+        "The current target is documented, but the source export has no course-specific official URL or UCAS code binding the legacy record to it. Similar titles/revalidation context alone are not conclusive identity proof."
+      ],
+      "required_redirects": {},
+      "fee_observation": {
+        "amount": "19220.00",
+        "currency": "GBP",
+        "academic_year": "2027/28",
+        "basis": "published_entry_year_option_fee_only",
+        "annualized_amount": null,
+        "whole_programme_total_verified": false,
+        "applicant_quote_approved": false
+      },
+      "application_mechanism": "direct_application_form_advertised",
+      "holds": [
+        "Confirm the stored-record-to-current-course mapping before a database correction.",
+        "BCU says international September2027 dates will be published inFebruary2027; applicant-specific window is not confirmed."
+      ],
+      "required_acceptance_for_future_apply": [
+        "accept-title-change",
+        "accept-intake-change",
+        "explicit-reviewed-mapping-confirmation"
+      ],
+      "protected_fields": [
+        "course_id",
+        "university_id",
+        "level",
+        "subject_id",
+        "location",
+        "work_placement",
+        "overview",
+        "modules",
+        "entry_requirements",
+        "ucas_cao_code",
+        "is_active"
+      ],
+      "funding": {
+        "applicant_award_confirmed": false,
+        "deposit_quote_confirmed": false,
+        "international_scheme_status": "September2027_international_scheme_not_established;no_legacy_deduction",
+        "graduate_status": "exact_intake_and_award_eligibility_confirmation_required",
+        "deposit_status": "offer_region_gross_basis_actual_credits_and_deadline_confirmation_required"
+      },
+      "approved_for_import": false,
+      "eligible_for_current_comparison": false,
+      "scholarship_deduction_approved": false,
+      "numeric_deposit_approved": false,
+      "proposal_sha256": "540fae17a9440b7bd0240e973752f6eface3a79f5f6c16b929bde4e2d5a23b9f"
+    },
+    {
+      "course_id": "C_UK012_108",
+      "before_course": {
+        "course_id": "C_UK012_108",
+        "university_id": "UK012",
+        "subject_id": 23,
+        "title": "BA (Hons) Sport Management",
+        "level": "UG",
+        "overview": "Focused on the commercial, financial, and strategic management of sports clubs and organizations.",
+        "modules": "Sports Marketing, Governance, Finance in Sport, Operations",
+        "entry_requirements": "UCAS 112 (BBC); IELTS 6.0",
+        "duration": "3 Years",
+        "location": "City Centre Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bcu.ac.uk",
+        "created_at": "2026-03-28T18:15:04.399031+00:00",
+        "updated_at": "2026-03-28T18:15:04.399076+00:00"
+      },
+      "after_course": {
+        "course_id": "C_UK012_108",
+        "university_id": "UK012",
+        "subject_id": 23,
+        "title": "BA (Hons) Sport Business Management",
+        "level": "UG",
+        "overview": "Focused on the commercial, financial, and strategic management of sports clubs and organizations.",
+        "modules": "Sports Marketing, Governance, Finance in Sport, Operations",
+        "entry_requirements": "UCAS 112 (BBC); IELTS 6.0",
+        "duration": "3 Years",
+        "location": "City Centre Campus",
+        "start_year": 2027,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "https://www.bcu.ac.uk/courses/sports-business-management-ba-hons-2027-28",
+        "created_at": "2026-03-28T18:15:04.399031+00:00",
+        "updated_at": "2026-03-28T18:15:04.399076+00:00"
+      },
+      "proposed_course_changes": {
+        "title": "BA (Hons) Sport Business Management",
+        "start_year": 2027,
+        "course_url": "https://www.bcu.ac.uk/courses/sports-business-management-ba-hons-2027-28"
+      },
+      "course_source_key": "919b2bcc2d5776ca",
+      "source_url": "https://www.bcu.ac.uk/courses/sports-business-management-ba-hons-2027-28",
+      "final_url": "https://www.bcu.ac.uk/courses/sports-business-management-ba-hons-2027-28",
+      "course_observation": {
+        "heading": "Sport Business Management - BA (Hons)",
+        "facts": {
+          "Level": "Undergraduate",
+          "Study mode": "Full Time/Part Time",
+          "Award": "BA (Hons)",
+          "Start date": "September 2027",
+          "Fees": "View course fees",
+          "Location": "City Centre"
+        },
+        "international_label": true,
+        "international_restriction_explicit": false,
+        "key_info_extras": "This course is: Available with Professional Placement year Open to International Students",
+        "international_options": [
+          {
+            "award": "BA (Hons)",
+            "starting": "Sep 2027",
+            "mode": "Full Time",
+            "duration": "3 Years",
+            "application_form": {
+              "action": "/IppGateway/Apply",
+              "method": "post",
+              "hidden_fields": {
+                "mcr": "US1454SEP-01I",
+                "seq": "0005"
+              }
+            },
+            "application_links": []
+          }
+        ],
+        "review_phrases": []
+      },
+      "selected_option": {
+        "award": "BA (Hons)",
+        "starting": "Sep 2027",
+        "mode": "Full Time",
+        "duration": "3 Years",
+        "amount": "19220.00",
+        "currency": "GBP",
+        "academic_year": "2027/28",
+        "fee_text": "£19,220 in 2027/28",
+        "application_form": {
+          "action": "/IppGateway/Apply",
+          "method": "post",
+          "hidden_fields": {
+            "mcr": "US1454SEP-01I",
+            "seq": "0005"
+          }
+        },
+        "application_links": []
+      },
+      "intake_month": "September",
+      "intake_year": 2027,
+      "duration_months": 36,
+      "qualification": "BA (Hons)",
+      "identity_preparation_status": "stored_record_mapping_confirmation_required",
+      "identity_basis": [
+        "The current target is documented, but the source export has no course-specific official URL or UCAS code binding the legacy record to it. Similar titles/revalidation context alone are not conclusive identity proof."
+      ],
+      "required_redirects": {},
+      "fee_observation": {
+        "amount": "19220.00",
+        "currency": "GBP",
+        "academic_year": "2027/28",
+        "basis": "published_entry_year_option_fee_only",
+        "annualized_amount": null,
+        "whole_programme_total_verified": false,
+        "applicant_quote_approved": false
+      },
+      "application_mechanism": "direct_application_form_advertised",
+      "holds": [
+        "Confirm the stored-record-to-current-course mapping before a database correction.",
+        "BCU says international September2027 dates will be published inFebruary2027; applicant-specific window is not confirmed."
+      ],
+      "required_acceptance_for_future_apply": [
+        "accept-title-change",
+        "accept-intake-change",
+        "explicit-reviewed-mapping-confirmation"
+      ],
+      "protected_fields": [
+        "course_id",
+        "university_id",
+        "level",
+        "subject_id",
+        "location",
+        "work_placement",
+        "overview",
+        "modules",
+        "entry_requirements",
+        "ucas_cao_code",
+        "is_active"
+      ],
+      "funding": {
+        "applicant_award_confirmed": false,
+        "deposit_quote_confirmed": false,
+        "international_scheme_status": "September2027_international_scheme_not_established;no_legacy_deduction",
+        "graduate_status": "exact_intake_and_award_eligibility_confirmation_required",
+        "deposit_status": "offer_region_gross_basis_actual_credits_and_deadline_confirmation_required"
+      },
+      "approved_for_import": false,
+      "eligible_for_current_comparison": false,
+      "scholarship_deduction_approved": false,
+      "numeric_deposit_approved": false,
+      "proposal_sha256": "f4ad177ec927a8b6e30e5ed0171fef4d9ff750e7e11e4be858ec83dec51cfac3"
+    },
+    {
+      "course_id": "C_UK012_115",
+      "before_course": {
+        "course_id": "C_UK012_115",
+        "university_id": "UK012",
+        "subject_id": 43,
+        "title": "BA (Hons) Applied Theatre",
+        "level": "UG",
+        "overview": "Focusing on theatre as a tool for social change in community, education, and health settings.",
+        "modules": "Facilitation Skills, Theatre in Education, Community Arts, Performance",
+        "entry_requirements": "Audition; IELTS 6.0",
+        "duration": "3 Years",
+        "location": "Royal Birmingham Conservatoire",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bcu.ac.uk",
+        "created_at": "2026-03-28T18:15:04.667998+00:00",
+        "updated_at": "2026-03-28T18:15:04.668044+00:00"
+      },
+      "after_course": {
+        "course_id": "C_UK012_115",
+        "university_id": "UK012",
+        "subject_id": 43,
+        "title": "BA (Hons) Applied Theatre (Community and Education)",
+        "level": "UG",
+        "overview": "Focusing on theatre as a tool for social change in community, education, and health settings.",
+        "modules": "Facilitation Skills, Theatre in Education, Community Arts, Performance",
+        "entry_requirements": "Audition; IELTS 6.0",
+        "duration": "3 Years",
+        "location": "Royal Birmingham Conservatoire",
+        "start_year": 2027,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "https://www.bcu.ac.uk/courses/applied-theatre-ba-hons-2027-28",
+        "created_at": "2026-03-28T18:15:04.667998+00:00",
+        "updated_at": "2026-03-28T18:15:04.668044+00:00"
+      },
+      "proposed_course_changes": {
+        "title": "BA (Hons) Applied Theatre (Community and Education)",
+        "start_year": 2027,
+        "course_url": "https://www.bcu.ac.uk/courses/applied-theatre-ba-hons-2027-28"
+      },
+      "course_source_key": "369260df52a3309e",
+      "source_url": "https://www.bcu.ac.uk/courses/applied-theatre-ba-hons-2027-28",
+      "final_url": "https://www.bcu.ac.uk/courses/applied-theatre-ba-hons-2027-28",
+      "course_observation": {
+        "heading": "Applied Theatre (Community and Education) - BA (Hons)",
+        "facts": {
+          "Level": "Undergraduate",
+          "Study mode": "Full Time",
+          "Award": "BA (Hons)",
+          "Start date": "September 2027",
+          "Fees": "View course fees",
+          "Location": "RBC Digbeth / Bournville / City Centre"
+        },
+        "international_label": true,
+        "international_restriction_explicit": false,
+        "key_info_extras": "This course is: Open to International Students",
+        "international_options": [
+          {
+            "award": "BA (Hons)",
+            "starting": "Sep 2027",
+            "mode": "Full Time",
+            "duration": "3 years",
+            "application_form": null,
+            "application_links": [
+              {
+                "label": "Apply via UCAS",
+                "url": "https://www.ucas.com/explore/courses/749b543f-941c-36d6-e1b8-9d531dc06eaa/course?studyYear=2027"
+              }
+            ]
+          }
+        ],
+        "review_phrases": []
+      },
+      "selected_option": {
+        "award": "BA (Hons)",
+        "starting": "Sep 2027",
+        "mode": "Full Time",
+        "duration": "3 years",
+        "amount": "21690.00",
+        "currency": "GBP",
+        "academic_year": "2027/28",
+        "fee_text": "£21,690 in 2027/28",
+        "application_form": null,
+        "application_links": [
+          {
+            "label": "Apply via UCAS",
+            "url": "https://www.ucas.com/explore/courses/749b543f-941c-36d6-e1b8-9d531dc06eaa/course?studyYear=2027"
+          }
+        ]
+      },
+      "intake_month": "September",
+      "intake_year": 2027,
+      "duration_months": 36,
+      "qualification": "BA (Hons)",
+      "identity_preparation_status": "stored_record_mapping_confirmation_required",
+      "identity_basis": [
+        "The current target is documented, but the source export has no course-specific official URL or UCAS code binding the legacy record to it. Similar titles/revalidation context alone are not conclusive identity proof."
+      ],
+      "required_redirects": {},
+      "fee_observation": {
+        "amount": "21690.00",
+        "currency": "GBP",
+        "academic_year": "2027/28",
+        "basis": "published_entry_year_option_fee_only",
+        "annualized_amount": null,
+        "whole_programme_total_verified": false,
+        "applicant_quote_approved": false
+      },
+      "application_mechanism": "ucas_link_advertised",
+      "holds": [
+        "Confirm the stored-record-to-current-course mapping before a database correction.",
+        "BCU says international September2027 dates will be published inFebruary2027; applicant-specific window is not confirmed.",
+        "Confirm exact teaching site/delivery against the advertised multi-site scope; no location is silently rewritten."
+      ],
+      "required_acceptance_for_future_apply": [
+        "accept-title-change",
+        "accept-intake-change",
+        "explicit-reviewed-mapping-confirmation"
+      ],
+      "protected_fields": [
+        "course_id",
+        "university_id",
+        "level",
+        "subject_id",
+        "location",
+        "work_placement",
+        "overview",
+        "modules",
+        "entry_requirements",
+        "ucas_cao_code",
+        "is_active"
+      ],
+      "funding": {
+        "applicant_award_confirmed": false,
+        "deposit_quote_confirmed": false,
+        "international_scheme_status": "September2027_international_scheme_not_established;no_legacy_deduction",
+        "graduate_status": "exact_intake_and_award_eligibility_confirmation_required",
+        "deposit_status": "offer_region_gross_basis_actual_credits_and_deadline_confirmation_required"
+      },
+      "approved_for_import": false,
+      "eligible_for_current_comparison": false,
+      "scholarship_deduction_approved": false,
+      "numeric_deposit_approved": false,
+      "proposal_sha256": "834572ab873431c51ef8ef0a6eee111c3ce56cc6ac1a2c2213a1aed035611328"
+    },
+    {
+      "course_id": "C_UK012_118",
+      "before_course": {
+        "course_id": "C_UK012_118",
+        "university_id": "UK012",
+        "subject_id": 21,
+        "title": "MSc International MBA (Jan Start)",
+        "level": "PG",
+        "overview": "January intake for the flagship MBA focusing on strategic leadership and international operations.",
+        "modules": "Finance, Global Operations, Strategic Management, Marketing",
+        "entry_requirements": "2.2 Honours; 2 years experience; IELTS 6.5",
+        "duration": "1 Year",
+        "location": "City Centre Campus",
+        "start_year": 2026,
+        "start_month": "January",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "January",
+        "course_url": "www.bcu.ac.uk",
+        "created_at": "2026-03-28T18:15:04.771575+00:00",
+        "updated_at": "2026-03-28T18:15:04.771626+00:00"
+      },
+      "after_course": {
+        "course_id": "C_UK012_118",
+        "university_id": "UK012",
+        "subject_id": 21,
+        "title": "International MBA (Jan Start)",
+        "level": "PG",
+        "overview": "January intake for the flagship MBA focusing on strategic leadership and international operations.",
+        "modules": "Finance, Global Operations, Strategic Management, Marketing",
+        "entry_requirements": "2.2 Honours; 2 years experience; IELTS 6.5",
+        "duration": "15 Months",
+        "location": "City Centre Campus",
+        "start_year": 2027,
+        "start_month": "January",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "January",
+        "course_url": "https://www.bcu.ac.uk/courses/international-mba-2026-27",
+        "created_at": "2026-03-28T18:15:04.771575+00:00",
+        "updated_at": "2026-03-28T18:15:04.771626+00:00"
+      },
+      "proposed_course_changes": {
+        "title": "International MBA (Jan Start)",
+        "start_year": 2027,
+        "course_url": "https://www.bcu.ac.uk/courses/international-mba-2026-27",
+        "duration": "15 Months"
+      },
+      "course_source_key": "4067365fb85bb369",
+      "source_url": "https://www.bcu.ac.uk/courses/international-mba-2026-27",
+      "final_url": "https://www.bcu.ac.uk/courses/international-mba-2026-27",
+      "course_observation": {
+        "heading": "International MBA - MBA",
+        "facts": {
+          "Level": "Postgraduate Taught",
+          "Study mode": "Full Time",
+          "Award": "MBA",
+          "Start date": "January 2027",
+          "Fees": "View course fees",
+          "Location": "City Centre"
+        },
+        "international_label": true,
+        "international_restriction_explicit": false,
+        "key_info_extras": "This course is: Open to International Students",
+        "international_options": [
+          {
+            "award": "MBA",
+            "starting": "Jan 2027",
+            "mode": "Full Time",
+            "duration": "15 Months",
+            "application_form": {
+              "action": "/IppGateway/Apply",
+              "method": "post",
+              "hidden_fields": {
+                "mcr": "PT1602JAN-01I",
+                "seq": "0006"
+              }
+            },
+            "application_links": []
+          },
+          {
+            "award": "MBA",
+            "starting": "Jan 2027",
+            "mode": "Full Time",
+            "duration": "18 Months (Pre-Masters only)",
+            "application_form": {
+              "action": "/IppGateway/Apply",
+              "method": "post",
+              "hidden_fields": {
+                "mcr": "PT1601JAN-01I",
+                "seq": "0003"
+              }
+            },
+            "application_links": []
+          },
+          {
+            "award": "MBA",
+            "starting": "Jan 2027",
+            "mode": "Full Time",
+            "duration": "21 Months (Professional Placement)",
+            "application_form": {
+              "action": "/IppGateway/Apply",
+              "method": "post",
+              "hidden_fields": {
+                "mcr": "PT1604JAN-01I",
+                "seq": "0006"
+              }
+            },
+            "application_links": []
+          }
+        ],
+        "review_phrases": []
+      },
+      "selected_option": {
+        "award": "MBA",
+        "starting": "Jan 2027",
+        "mode": "Full Time",
+        "duration": "15 Months",
+        "amount": "20370.00",
+        "currency": "GBP",
+        "academic_year": "2026/27",
+        "fee_text": "£20,370 in 2026/27",
+        "application_form": {
+          "action": "/IppGateway/Apply",
+          "method": "post",
+          "hidden_fields": {
+            "mcr": "PT1602JAN-01I",
+            "seq": "0006"
+          }
+        },
+        "application_links": []
+      },
+      "intake_month": "January",
+      "intake_year": 2027,
+      "duration_months": 15,
+      "qualification": "MBA",
+      "identity_preparation_status": "stronger_documentary_identity_basis",
+      "identity_basis": [
+        "The stored title already identifies International MBA, but incorrectly prefixes MSc; the official page explicitly identifies15months as the standard January option."
+      ],
+      "required_redirects": {},
+      "fee_observation": {
+        "amount": "20370.00",
+        "currency": "GBP",
+        "academic_year": "2026/27",
+        "basis": "published_entry_year_option_fee_only",
+        "annualized_amount": null,
+        "whole_programme_total_verified": false,
+        "applicant_quote_approved": false
+      },
+      "application_mechanism": "direct_application_form_advertised",
+      "holds": [
+        "Confirm applicant domicile/category against the separateJanuary table; a genericDecember4 date is not universal. Deadline-day/capacity checks and evidence expiry remain active."
+      ],
+      "required_acceptance_for_future_apply": [
+        "accept-title-change",
+        "accept-intake-change",
+        "accept-duration-change",
+        "accept-qualification-change"
+      ],
+      "protected_fields": [
+        "course_id",
+        "university_id",
+        "level",
+        "subject_id",
+        "location",
+        "work_placement",
+        "overview",
+        "modules",
+        "entry_requirements",
+        "ucas_cao_code",
+        "is_active"
+      ],
+      "funding": {
+        "applicant_award_confirmed": false,
+        "deposit_quote_confirmed": false,
+        "international_scheme_status": "current2026_27_scheme_is_conditional_on_exact_applicant_eligibility",
+        "graduate_status": "exact_intake_and_award_eligibility_confirmation_required",
+        "deposit_status": "offer_region_gross_basis_actual_credits_and_deadline_confirmation_required"
+      },
+      "approved_for_import": false,
+      "eligible_for_current_comparison": false,
+      "scholarship_deduction_approved": false,
+      "numeric_deposit_approved": false,
+      "proposal_sha256": "e62ce53267223d6f5c6509a473bb7bd5edeedbdb9742f826fed7594f2677e209"
+    },
+    {
+      "course_id": "C_UK012_13",
+      "before_course": {
+        "course_id": "C_UK012_13",
+        "university_id": "UK012",
+        "subject_id": 23,
+        "title": "BA (Hons) Business and Management",
+        "level": "UG",
+        "overview": "Generalist management degree with focus on entrepreneurship, ethical leadership, and global organizations.",
+        "modules": "HRM, Marketing, Business Ethics, Strategic Management",
+        "entry_requirements": "UCAS 112 (BBC); IELTS 6.0",
+        "duration": "3 Years",
+        "location": "City Centre Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bcu.ac.uk",
+        "created_at": "2026-03-28T18:15:01.153830+00:00",
+        "updated_at": "2026-03-28T18:15:01.153903+00:00"
+      },
+      "after_course": {
+        "course_id": "C_UK012_13",
+        "university_id": "UK012",
+        "subject_id": 23,
+        "title": "BA (Hons) Business Management",
+        "level": "UG",
+        "overview": "Generalist management degree with focus on entrepreneurship, ethical leadership, and global organizations.",
+        "modules": "HRM, Marketing, Business Ethics, Strategic Management",
+        "entry_requirements": "UCAS 112 (BBC); IELTS 6.0",
+        "duration": "3 Years",
+        "location": "City Centre Campus",
+        "start_year": 2027,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "https://www.bcu.ac.uk/courses/business-management-ba-hons-2027-28",
+        "created_at": "2026-03-28T18:15:01.153830+00:00",
+        "updated_at": "2026-03-28T18:15:01.153903+00:00"
+      },
+      "proposed_course_changes": {
+        "title": "BA (Hons) Business Management",
+        "start_year": 2027,
+        "course_url": "https://www.bcu.ac.uk/courses/business-management-ba-hons-2027-28"
+      },
+      "course_source_key": "5e7146525797407d",
+      "source_url": "https://www.bcu.ac.uk/courses/business-management-ba-hons-2027-28",
+      "final_url": "https://www.bcu.ac.uk/courses/business-management-ba-hons-2027-28",
+      "course_observation": {
+        "heading": "Business Management - BA (Hons)",
+        "facts": {
+          "Level": "Undergraduate",
+          "Study mode": "Full Time/Part Time",
+          "Award": "BA (Hons)",
+          "Start date": "September 2027, January 2028",
+          "Fees": "View course fees",
+          "Location": "City Centre"
+        },
+        "international_label": true,
+        "international_restriction_explicit": false,
+        "key_info_extras": "This course is: Available with Professional Placement year Open to International Students",
+        "international_options": [
+          {
+            "award": "BA (Hons)",
+            "starting": "Sep 2027",
+            "mode": "Full Time",
+            "duration": "3 Years",
+            "application_form": {
+              "action": "/IppGateway/Apply",
+              "method": "post",
+              "hidden_fields": {
+                "mcr": "US1126SEP-01I",
+                "seq": "0007"
+              }
+            },
+            "application_links": []
+          },
+          {
+            "award": "BA (Hons)",
+            "starting": "Jan 2028",
+            "mode": "Full Time",
+            "duration": "3 years",
+            "application_form": {
+              "action": "/IppGateway/Apply",
+              "method": "post",
+              "hidden_fields": {
+                "mcr": "US1557JAN-01I",
+                "seq": "0003"
+              }
+            },
+            "application_links": []
+          }
+        ],
+        "review_phrases": [
+          "Please note that this course is not available for advanced entry in January due to the condensed delivery model. If you wish to join the course in year 2 or year 3, you will need to start your studies in September; please apply for the September intake and select the year you wish to apply for as part of your application.",
+          "Sayed delivers teaching on the modules of Strategic Management (MAN6073), Insights into Management (MAN4036), and Developing your Personal Brand (MKT4024). Sayed is also undertaking final year project supervision and PhD supervision."
+        ]
+      },
+      "selected_option": {
+        "award": "BA (Hons)",
+        "starting": "Sep 2027",
+        "mode": "Full Time",
+        "duration": "3 Years",
+        "amount": "19220.00",
+        "currency": "GBP",
+        "academic_year": "2027/28",
+        "fee_text": "£19,220 in 2027/28",
+        "application_form": {
+          "action": "/IppGateway/Apply",
+          "method": "post",
+          "hidden_fields": {
+            "mcr": "US1126SEP-01I",
+            "seq": "0007"
+          }
+        },
+        "application_links": []
+      },
+      "intake_month": "September",
+      "intake_year": 2027,
+      "duration_months": 36,
+      "qualification": "BA (Hons)",
+      "identity_preparation_status": "stored_record_mapping_confirmation_required",
+      "identity_basis": [
+        "The current target is documented, but the source export has no course-specific official URL or UCAS code binding the legacy record to it. Similar titles/revalidation context alone are not conclusive identity proof."
+      ],
+      "required_redirects": {},
+      "fee_observation": {
+        "amount": "19220.00",
+        "currency": "GBP",
+        "academic_year": "2027/28",
+        "basis": "published_entry_year_option_fee_only",
+        "annualized_amount": null,
+        "whole_programme_total_verified": false,
+        "applicant_quote_approved": false
+      },
+      "application_mechanism": "direct_application_form_advertised",
+      "holds": [
+        "Confirm the stored-record-to-current-course mapping before a database correction.",
+        "BCU says international September2027 dates will be published inFebruary2027; applicant-specific window is not confirmed."
+      ],
+      "required_acceptance_for_future_apply": [
+        "accept-title-change",
+        "accept-intake-change",
+        "explicit-reviewed-mapping-confirmation"
+      ],
+      "protected_fields": [
+        "course_id",
+        "university_id",
+        "level",
+        "subject_id",
+        "location",
+        "work_placement",
+        "overview",
+        "modules",
+        "entry_requirements",
+        "ucas_cao_code",
+        "is_active"
+      ],
+      "funding": {
+        "applicant_award_confirmed": false,
+        "deposit_quote_confirmed": false,
+        "international_scheme_status": "September2027_international_scheme_not_established;no_legacy_deduction",
+        "graduate_status": "exact_intake_and_award_eligibility_confirmation_required",
+        "deposit_status": "offer_region_gross_basis_actual_credits_and_deadline_confirmation_required"
+      },
+      "approved_for_import": false,
+      "eligible_for_current_comparison": false,
+      "scholarship_deduction_approved": false,
+      "numeric_deposit_approved": false,
+      "proposal_sha256": "cfb3c0f6e8d9aa11f1c78ba7ff1530cb7816cd66d128f63d065a6a764c1194e7"
+    },
+    {
+      "course_id": "C_UK012_140",
+      "before_course": {
+        "course_id": "C_UK012_140",
+        "university_id": "UK012",
+        "subject_id": 36,
+        "title": "BA (Hons) Criminology, Policing and Investigation",
+        "level": "UG",
+        "overview": "Focusing on criminal investigation techniques, forensic theory, and modern policing.",
+        "modules": "Criminal Law, Forensic Science, Policing Strategy, Investigation",
+        "entry_requirements": "UCAS 112 (BBC); IELTS 6.0",
+        "duration": "3 Years",
+        "location": "City Centre Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bcu.ac.uk",
+        "created_at": "2026-03-28T18:15:05.519150+00:00",
+        "updated_at": "2026-03-28T18:15:05.519191+00:00"
+      },
+      "after_course": {
+        "course_id": "C_UK012_140",
+        "university_id": "UK012",
+        "subject_id": 36,
+        "title": "BSc (Hons) Criminology, Policing and Investigation",
+        "level": "UG",
+        "overview": "Focusing on criminal investigation techniques, forensic theory, and modern policing.",
+        "modules": "Criminal Law, Forensic Science, Policing Strategy, Investigation",
+        "entry_requirements": "UCAS 112 (BBC); IELTS 6.0",
+        "duration": "3 Years",
+        "location": "City Centre Campus",
+        "start_year": 2027,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "https://www.bcu.ac.uk/courses/criminology-policing-and-investigation-bsc-hons-2027-28",
+        "created_at": "2026-03-28T18:15:05.519150+00:00",
+        "updated_at": "2026-03-28T18:15:05.519191+00:00"
+      },
+      "proposed_course_changes": {
+        "title": "BSc (Hons) Criminology, Policing and Investigation",
+        "start_year": 2027,
+        "course_url": "https://www.bcu.ac.uk/courses/criminology-policing-and-investigation-bsc-hons-2027-28"
+      },
+      "course_source_key": "06803230e3696cdb",
+      "source_url": "https://www.bcu.ac.uk/courses/criminology-policing-and-investigation-bsc-hons-2027-28",
+      "final_url": "https://www.bcu.ac.uk/courses/criminology-policing-and-investigation-bsc-hons-2027-28",
+      "course_observation": {
+        "heading": "Criminology, Policing and Investigation - BSc (Hons)",
+        "facts": {
+          "Level": "Undergraduate",
+          "Study mode": "Full Time",
+          "Award": "BSc (Hons)",
+          "Start date": "September 2027",
+          "Fees": "View course fees",
+          "Location": "City Centre"
+        },
+        "international_label": true,
+        "international_restriction_explicit": false,
+        "key_info_extras": "This course is: Available with Professional Placement year Open to International Students",
+        "international_options": [
+          {
+            "award": "BSc (Hons)",
+            "starting": "Sep 2027",
+            "mode": "Full Time",
+            "duration": "3 Years",
+            "application_form": {
+              "action": "/IppGateway/Apply",
+              "method": "post",
+              "hidden_fields": {
+                "mcr": "US0655SEP-01I",
+                "seq": "0011"
+              }
+            },
+            "application_links": []
+          }
+        ],
+        "review_phrases": [
+          "Guidance will be provided through taught sessions scheduled across the academic year, alongside supervision tailored to your i ndividual dissertation . You will be allocated a supervisor who will offer small ‑ group and/or one ‑ to ‑ one supervision at key stages of the research process . Assessment for the module takes the form of a written dissertation, with opportunities to submit up to three formative patches for feedback . A series of writing retreats will also be offered, enabling you to work in a supportive and collaborative environment with peers and supervisors."
+        ]
+      },
+      "selected_option": {
+        "award": "BSc (Hons)",
+        "starting": "Sep 2027",
+        "mode": "Full Time",
+        "duration": "3 Years",
+        "amount": "19220.00",
+        "currency": "GBP",
+        "academic_year": "2027/28",
+        "fee_text": "£19,220 in 2027/28",
+        "application_form": {
+          "action": "/IppGateway/Apply",
+          "method": "post",
+          "hidden_fields": {
+            "mcr": "US0655SEP-01I",
+            "seq": "0011"
+          }
+        },
+        "application_links": []
+      },
+      "intake_month": "September",
+      "intake_year": 2027,
+      "duration_months": 36,
+      "qualification": "BSc (Hons)",
+      "identity_preparation_status": "stronger_documentary_identity_basis",
+      "identity_basis": [
+        "Official former-name URL redirects to this exact current course/award."
+      ],
+      "required_redirects": {
+        "222a25f4b8cfe56a": "https://www.bcu.ac.uk/courses/criminology-policing-and-investigation-bsc-hons-2027-28"
+      },
+      "fee_observation": {
+        "amount": "19220.00",
+        "currency": "GBP",
+        "academic_year": "2027/28",
+        "basis": "published_entry_year_option_fee_only",
+        "annualized_amount": null,
+        "whole_programme_total_verified": false,
+        "applicant_quote_approved": false
+      },
+      "application_mechanism": "direct_application_form_advertised",
+      "holds": [
+        "BCU says international September2027 dates will be published inFebruary2027; applicant-specific window is not confirmed."
+      ],
+      "required_acceptance_for_future_apply": [
+        "accept-title-change",
+        "accept-intake-change",
+        "accept-qualification-change"
+      ],
+      "protected_fields": [
+        "course_id",
+        "university_id",
+        "level",
+        "subject_id",
+        "location",
+        "work_placement",
+        "overview",
+        "modules",
+        "entry_requirements",
+        "ucas_cao_code",
+        "is_active"
+      ],
+      "funding": {
+        "applicant_award_confirmed": false,
+        "deposit_quote_confirmed": false,
+        "international_scheme_status": "September2027_international_scheme_not_established;no_legacy_deduction",
+        "graduate_status": "exact_intake_and_award_eligibility_confirmation_required",
+        "deposit_status": "offer_region_gross_basis_actual_credits_and_deadline_confirmation_required"
+      },
+      "approved_for_import": false,
+      "eligible_for_current_comparison": false,
+      "scholarship_deduction_approved": false,
+      "numeric_deposit_approved": false,
+      "proposal_sha256": "9321de9029ef469872c5bb8560cb6f44559934bcd3d6f2321e79ce51bcebee1c"
+    },
+    {
+      "course_id": "C_UK012_155",
+      "before_course": {
+        "course_id": "C_UK012_155",
+        "university_id": "UK012",
+        "subject_id": 1,
+        "title": "MSc Accounting and Finance (Masters Stage)",
+        "level": "PG",
+        "overview": "An accelerated top-up pathway for qualified accountants to achieve a full MSc degree.",
+        "modules": "Research Methods, Accounting and Finance Dissertation",
+        "entry_requirements": "Professional qualification (ACCA/CIMA); IELTS 6.5",
+        "duration": "6 Months",
+        "location": "City Centre Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bcu.ac.uk",
+        "created_at": "2026-03-28T18:15:06.149709+00:00",
+        "updated_at": "2026-03-28T18:15:06.149749+00:00"
+      },
+      "after_course": {
+        "course_id": "C_UK012_155",
+        "university_id": "UK012",
+        "subject_id": 1,
+        "title": "MSc Accounting and Finance (Masters Stage)",
+        "level": "PG",
+        "overview": "An accelerated top-up pathway for qualified accountants to achieve a full MSc degree.",
+        "modules": "Research Methods, Accounting and Finance Dissertation",
+        "entry_requirements": "Professional qualification (ACCA/CIMA); IELTS 6.5",
+        "duration": "6 Months",
+        "location": "City Centre Campus",
+        "start_year": 2027,
+        "start_month": "May",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "May",
+        "course_url": "https://www.bcu.ac.uk/courses/accounting-and-finance-msc-masters-stage-2026-27",
+        "created_at": "2026-03-28T18:15:06.149709+00:00",
+        "updated_at": "2026-03-28T18:15:06.149749+00:00"
+      },
+      "proposed_course_changes": {
+        "start_year": 2027,
+        "start_month": "May",
+        "intake_months": "May",
+        "course_url": "https://www.bcu.ac.uk/courses/accounting-and-finance-msc-masters-stage-2026-27"
+      },
+      "course_source_key": "b61a79992601161d",
+      "source_url": "https://www.bcu.ac.uk/courses/accounting-and-finance-msc-masters-stage-2026-27",
+      "final_url": "https://www.bcu.ac.uk/courses/accounting-and-finance-msc-masters-stage-2026-27",
+      "course_observation": {
+        "heading": "Accounting and Finance (Masters Stage) - UK Campus - MSc",
+        "facts": {
+          "Level": "Postgraduate Taught",
+          "Study mode": "Full Time",
+          "Award": "MSc",
+          "Start date": "May 2027",
+          "Fees": "View course fees",
+          "Location": "City Centre"
+        },
+        "international_label": true,
+        "international_restriction_explicit": false,
+        "key_info_extras": "This course is: Open to International Students",
+        "international_options": [
+          {
+            "award": "MSc",
+            "starting": "May 2027",
+            "mode": "Full Time",
+            "duration": "6 Months",
+            "application_form": {
+              "action": "/IppGateway/Apply",
+              "method": "post",
+              "hidden_fields": {
+                "mcr": "PT1609MAY-01I",
+                "seq": "0006"
+              }
+            },
+            "application_links": []
+          }
+        ],
+        "review_phrases": [
+          "Late applications will be accepted where places are still available."
+        ]
+      },
+      "selected_option": {
+        "award": "MSc",
+        "starting": "May 2027",
+        "mode": "Full Time",
+        "duration": "6 Months",
+        "amount": "6325.00",
+        "currency": "GBP",
+        "academic_year": "2026/27",
+        "fee_text": "£6,325 in 2026/27",
+        "application_form": {
+          "action": "/IppGateway/Apply",
+          "method": "post",
+          "hidden_fields": {
+            "mcr": "PT1609MAY-01I",
+            "seq": "0006"
+          }
+        },
+        "application_links": []
+      },
+      "intake_month": "May",
+      "intake_year": 2027,
+      "duration_months": 6,
+      "qualification": "MSc",
+      "identity_preparation_status": "stronger_documentary_identity_basis",
+      "identity_basis": [
+        "Exact existing Masters Stage title/award and six-month duration are corroborated; its live published entry isMay2027 rather than storedSeptember2026."
+      ],
+      "required_redirects": {},
+      "fee_observation": {
+        "amount": "6325.00",
+        "currency": "GBP",
+        "academic_year": "2026/27",
+        "basis": "published_entry_year_option_fee_only",
+        "annualized_amount": null,
+        "whole_programme_total_verified": false,
+        "applicant_quote_approved": false
+      },
+      "application_mechanism": "direct_application_form_advertised",
+      "holds": [
+        "No exact May2027 international application/deposit/CAS deadline was established; do not borrowJanuary orSeptember dates."
+      ],
+      "required_acceptance_for_future_apply": [
+        "accept-intake-change"
+      ],
+      "protected_fields": [
+        "course_id",
+        "university_id",
+        "level",
+        "subject_id",
+        "location",
+        "work_placement",
+        "overview",
+        "modules",
+        "entry_requirements",
+        "ucas_cao_code",
+        "is_active"
+      ],
+      "funding": {
+        "applicant_award_confirmed": false,
+        "deposit_quote_confirmed": false,
+        "international_scheme_status": "Masters-stage_top-up_explicitly_excluded_from_current_international_PG_scheme_and_May_cohort_not_established",
+        "graduate_status": "exact_intake_and_award_eligibility_confirmation_required",
+        "deposit_status": "offer_region_gross_basis_actual_credits_and_deadline_confirmation_required"
+      },
+      "approved_for_import": false,
+      "eligible_for_current_comparison": false,
+      "scholarship_deduction_approved": false,
+      "numeric_deposit_approved": false,
+      "proposal_sha256": "893d7464159b6e108cd2b14962508166ddf29f009dfb4690d127e6560de5fdc2"
+    },
+    {
+      "course_id": "C_UK012_22",
+      "before_course": {
+        "course_id": "C_UK012_22",
+        "university_id": "UK012",
+        "subject_id": 36,
+        "title": "BA (Hons) Criminology",
+        "level": "UG",
+        "overview": "Examining the causes of crime, the justice system, and the societal impact of deviant behavior.",
+        "modules": "Criminal Justice, Victims, Policing, Global Crime",
+        "entry_requirements": "UCAS 112 (BBC); IELTS 6.0",
+        "duration": "3 Years",
+        "location": "City Centre Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bcu.ac.uk",
+        "created_at": "2026-03-28T18:15:01.407963+00:00",
+        "updated_at": "2026-03-28T18:15:01.408011+00:00"
+      },
+      "after_course": {
+        "course_id": "C_UK012_22",
+        "university_id": "UK012",
+        "subject_id": 36,
+        "title": "BSc (Hons) Criminology",
+        "level": "UG",
+        "overview": "Examining the causes of crime, the justice system, and the societal impact of deviant behavior.",
+        "modules": "Criminal Justice, Victims, Policing, Global Crime",
+        "entry_requirements": "UCAS 112 (BBC); IELTS 6.0",
+        "duration": "3 Years",
+        "location": "City Centre Campus",
+        "start_year": 2027,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "https://www.bcu.ac.uk/courses/criminology-bsc-hons-2027-28",
+        "created_at": "2026-03-28T18:15:01.407963+00:00",
+        "updated_at": "2026-03-28T18:15:01.408011+00:00"
+      },
+      "proposed_course_changes": {
+        "title": "BSc (Hons) Criminology",
+        "start_year": 2027,
+        "course_url": "https://www.bcu.ac.uk/courses/criminology-bsc-hons-2027-28"
+      },
+      "course_source_key": "b8f50d3ea4a69a3f",
+      "source_url": "https://www.bcu.ac.uk/courses/criminology-bsc-hons-2027-28",
+      "final_url": "https://www.bcu.ac.uk/courses/criminology-bsc-hons-2027-28",
+      "course_observation": {
+        "heading": "Criminology - BSc (Hons)",
+        "facts": {
+          "Level": "Undergraduate",
+          "Study mode": "Full Time/Part Time",
+          "Award": "BSc (Hons)",
+          "Start date": "September 2027",
+          "Fees": "View course fees",
+          "Location": "City Centre"
+        },
+        "international_label": true,
+        "international_restriction_explicit": false,
+        "key_info_extras": "This course is: Available with Professional Placement year Open to International Students",
+        "international_options": [
+          {
+            "award": "BSc (Hons)",
+            "starting": "Sep 2027",
+            "mode": "Full Time",
+            "duration": "3 Years",
+            "application_form": {
+              "action": "/IppGateway/Apply",
+              "method": "post",
+              "hidden_fields": {
+                "mcr": "US0682SEP-01I",
+                "seq": "0010"
+              }
+            },
+            "application_links": []
+          }
+        ],
+        "review_phrases": [
+          "Guidance will be provided through taught sessions scheduled across the academic year, alongside supervision tailored to your i ndividual dissertation . You will be allocated a supervisor who will offer small ‑ group and/or one ‑ to ‑ one supervision at key stages of the research process . Assessment for the module takes the form of a written dissertation, with opportunities to submit up to three formative patches for feedback . A series of writing retreats will also be offered, enabling you to work in a supportive and collaborative environment with peers and supervisors."
+        ]
+      },
+      "selected_option": {
+        "award": "BSc (Hons)",
+        "starting": "Sep 2027",
+        "mode": "Full Time",
+        "duration": "3 Years",
+        "amount": "19220.00",
+        "currency": "GBP",
+        "academic_year": "2027/28",
+        "fee_text": "£19,220 in 2027/28",
+        "application_form": {
+          "action": "/IppGateway/Apply",
+          "method": "post",
+          "hidden_fields": {
+            "mcr": "US0682SEP-01I",
+            "seq": "0010"
+          }
+        },
+        "application_links": []
+      },
+      "intake_month": "September",
+      "intake_year": 2027,
+      "duration_months": 36,
+      "qualification": "BSc (Hons)",
+      "identity_preparation_status": "stronger_documentary_identity_basis",
+      "identity_basis": [
+        "Official former-name URL redirects to this exact current course/award."
+      ],
+      "required_redirects": {
+        "84d3180de4343695": "https://www.bcu.ac.uk/courses/criminology-bsc-hons-2027-28"
+      },
+      "fee_observation": {
+        "amount": "19220.00",
+        "currency": "GBP",
+        "academic_year": "2027/28",
+        "basis": "published_entry_year_option_fee_only",
+        "annualized_amount": null,
+        "whole_programme_total_verified": false,
+        "applicant_quote_approved": false
+      },
+      "application_mechanism": "direct_application_form_advertised",
+      "holds": [
+        "BCU says international September2027 dates will be published inFebruary2027; applicant-specific window is not confirmed."
+      ],
+      "required_acceptance_for_future_apply": [
+        "accept-title-change",
+        "accept-intake-change",
+        "accept-qualification-change"
+      ],
+      "protected_fields": [
+        "course_id",
+        "university_id",
+        "level",
+        "subject_id",
+        "location",
+        "work_placement",
+        "overview",
+        "modules",
+        "entry_requirements",
+        "ucas_cao_code",
+        "is_active"
+      ],
+      "funding": {
+        "applicant_award_confirmed": false,
+        "deposit_quote_confirmed": false,
+        "international_scheme_status": "September2027_international_scheme_not_established;no_legacy_deduction",
+        "graduate_status": "exact_intake_and_award_eligibility_confirmation_required",
+        "deposit_status": "offer_region_gross_basis_actual_credits_and_deadline_confirmation_required"
+      },
+      "approved_for_import": false,
+      "eligible_for_current_comparison": false,
+      "scholarship_deduction_approved": false,
+      "numeric_deposit_approved": false,
+      "proposal_sha256": "a2794d5e76cd4c3d42b49f4a9463f12bfb507b9a6733c927e75c349cc4141670"
+    },
+    {
+      "course_id": "C_UK012_23",
+      "before_course": {
+        "course_id": "C_UK012_23",
+        "university_id": "UK012",
+        "subject_id": 117,
+        "title": "BA (Hons) Sociology",
+        "level": "UG",
+        "overview": "Scientific study of social behavior, social change, and human identity in a globalized world.",
+        "modules": "Social Theory, Identity, Research Methods, Globalisation",
+        "entry_requirements": "UCAS 112 (BBC); IELTS 6.0",
+        "duration": "3 Years",
+        "location": "City Centre Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bcu.ac.uk",
+        "created_at": "2026-03-28T18:15:01.434792+00:00",
+        "updated_at": "2026-03-28T18:15:01.434860+00:00"
+      },
+      "after_course": {
+        "course_id": "C_UK012_23",
+        "university_id": "UK012",
+        "subject_id": 117,
+        "title": "BSc (Hons) Sociology",
+        "level": "UG",
+        "overview": "Scientific study of social behavior, social change, and human identity in a globalized world.",
+        "modules": "Social Theory, Identity, Research Methods, Globalisation",
+        "entry_requirements": "UCAS 112 (BBC); IELTS 6.0",
+        "duration": "3 Years",
+        "location": "City Centre Campus",
+        "start_year": 2027,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "https://www.bcu.ac.uk/courses/sociology-bsc-hons-2027-28",
+        "created_at": "2026-03-28T18:15:01.434792+00:00",
+        "updated_at": "2026-03-28T18:15:01.434860+00:00"
+      },
+      "proposed_course_changes": {
+        "title": "BSc (Hons) Sociology",
+        "start_year": 2027,
+        "course_url": "https://www.bcu.ac.uk/courses/sociology-bsc-hons-2027-28"
+      },
+      "course_source_key": "58c84826b5d7cdb0",
+      "source_url": "https://www.bcu.ac.uk/courses/sociology-bsc-hons-2027-28",
+      "final_url": "https://www.bcu.ac.uk/courses/sociology-bsc-hons-2027-28",
+      "course_observation": {
+        "heading": "Sociology - BSc (Hons)",
+        "facts": {
+          "Level": "Undergraduate",
+          "Study mode": "Full Time/Part Time",
+          "Award": "BSc (Hons)",
+          "Start date": "September 2027",
+          "Fees": "View course fees",
+          "Location": "City Centre"
+        },
+        "international_label": true,
+        "international_restriction_explicit": false,
+        "key_info_extras": "This course is: Available with Professional Placement year Open to International Students",
+        "international_options": [
+          {
+            "award": "BSc (Hons)",
+            "starting": "Sep 2027",
+            "mode": "Full Time",
+            "duration": "3 Years",
+            "application_form": {
+              "action": "/IppGateway/Apply",
+              "method": "post",
+              "hidden_fields": {
+                "mcr": "US0689SEP-01I",
+                "seq": "0010"
+              }
+            },
+            "application_links": []
+          }
+        ],
+        "review_phrases": [
+          "It is expected that each one of the five pathways will engage students for a target of 128 hours over a semester . You will be assigned a ‘pathway’ tutor. Where ex ternal or internal placements operate , a workplace-based supervisor will be sought in addition.",
+          "Class contact will consist of a programme of lectures/workshops, scheduled by the individual programme teams. Based on the format of project chosen there will also be a series of (independent or group) supervisory meetings to be taken over the course of the academic year. Although there is some recommended reading for devising the research project the essential reading will reflect the negotiated topic and organisation under investigation."
+        ]
+      },
+      "selected_option": {
+        "award": "BSc (Hons)",
+        "starting": "Sep 2027",
+        "mode": "Full Time",
+        "duration": "3 Years",
+        "amount": "19220.00",
+        "currency": "GBP",
+        "academic_year": "2027/28",
+        "fee_text": "£19,220 in 2027/28",
+        "application_form": {
+          "action": "/IppGateway/Apply",
+          "method": "post",
+          "hidden_fields": {
+            "mcr": "US0689SEP-01I",
+            "seq": "0010"
+          }
+        },
+        "application_links": []
+      },
+      "intake_month": "September",
+      "intake_year": 2027,
+      "duration_months": 36,
+      "qualification": "BSc (Hons)",
+      "identity_preparation_status": "stronger_documentary_identity_basis",
+      "identity_basis": [
+        "Official former-name URL redirects to this exact current course/award."
+      ],
+      "required_redirects": {
+        "1bc50abfc929683f": "https://www.bcu.ac.uk/courses/sociology-bsc-hons-2027-28"
+      },
+      "fee_observation": {
+        "amount": "19220.00",
+        "currency": "GBP",
+        "academic_year": "2027/28",
+        "basis": "published_entry_year_option_fee_only",
+        "annualized_amount": null,
+        "whole_programme_total_verified": false,
+        "applicant_quote_approved": false
+      },
+      "application_mechanism": "direct_application_form_advertised",
+      "holds": [
+        "BCU says international September2027 dates will be published inFebruary2027; applicant-specific window is not confirmed."
+      ],
+      "required_acceptance_for_future_apply": [
+        "accept-title-change",
+        "accept-intake-change",
+        "accept-qualification-change"
+      ],
+      "protected_fields": [
+        "course_id",
+        "university_id",
+        "level",
+        "subject_id",
+        "location",
+        "work_placement",
+        "overview",
+        "modules",
+        "entry_requirements",
+        "ucas_cao_code",
+        "is_active"
+      ],
+      "funding": {
+        "applicant_award_confirmed": false,
+        "deposit_quote_confirmed": false,
+        "international_scheme_status": "September2027_international_scheme_not_established;no_legacy_deduction",
+        "graduate_status": "exact_intake_and_award_eligibility_confirmation_required",
+        "deposit_status": "offer_region_gross_basis_actual_credits_and_deadline_confirmation_required"
+      },
+      "approved_for_import": false,
+      "eligible_for_current_comparison": false,
+      "scholarship_deduction_approved": false,
+      "numeric_deposit_approved": false,
+      "proposal_sha256": "dfa513293095432b883b5aca5c9467bc98c2c9dea668b96c7be8233b5eaabe26"
+    },
+    {
+      "course_id": "C_UK012_28",
+      "before_course": {
+        "course_id": "C_UK012_28",
+        "university_id": "UK012",
+        "subject_id": 50,
+        "title": "BEng (Hons) Electronic Engineering",
+        "level": "UG",
+        "overview": "A practical degree covering microelectronics, embedded systems, and telecommunications.",
+        "modules": "Digital Circuits, Control Systems, Signal Processing, Embedded Systems",
+        "entry_requirements": "UCAS 112 (BBC); Math required; IELTS 6.0",
+        "duration": "3 Years",
+        "location": "City Centre Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bcu.ac.uk",
+        "created_at": "2026-03-28T18:15:01.583739+00:00",
+        "updated_at": "2026-03-28T18:15:01.583785+00:00"
+      },
+      "after_course": {
+        "course_id": "C_UK012_28",
+        "university_id": "UK012",
+        "subject_id": 50,
+        "title": "BEng (Hons) Electrical and Electronic Engineering",
+        "level": "UG",
+        "overview": "A practical degree covering microelectronics, embedded systems, and telecommunications.",
+        "modules": "Digital Circuits, Control Systems, Signal Processing, Embedded Systems",
+        "entry_requirements": "UCAS 112 (BBC); Math required; IELTS 6.0",
+        "duration": "3 Years",
+        "location": "City Centre Campus",
+        "start_year": 2027,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "https://www.bcu.ac.uk/courses/electrical-and-electronic-engineering-beng-2027-28",
+        "created_at": "2026-03-28T18:15:01.583739+00:00",
+        "updated_at": "2026-03-28T18:15:01.583785+00:00"
+      },
+      "proposed_course_changes": {
+        "title": "BEng (Hons) Electrical and Electronic Engineering",
+        "start_year": 2027,
+        "course_url": "https://www.bcu.ac.uk/courses/electrical-and-electronic-engineering-beng-2027-28"
+      },
+      "course_source_key": "448150249d3dff96",
+      "source_url": "https://www.bcu.ac.uk/courses/electrical-and-electronic-engineering-beng-2027-28",
+      "final_url": "https://www.bcu.ac.uk/courses/electrical-and-electronic-engineering-beng-2027-28",
+      "course_observation": {
+        "heading": "Electrical and Electronic Engineering - BEng (Hons)",
+        "facts": {
+          "Level": "Undergraduate",
+          "Study mode": "Full Time",
+          "Award": "BEng (Hons)",
+          "Start date": "September 2027",
+          "Fees": "View course fees",
+          "Location": "City Centre"
+        },
+        "international_label": true,
+        "international_restriction_explicit": false,
+        "key_info_extras": "This course is: Available with Professional Placement year Open to International Students",
+        "international_options": [
+          {
+            "award": "BEng (Hons)",
+            "starting": "Sep 2027",
+            "mode": "Full Time",
+            "duration": "3 years",
+            "application_form": {
+              "action": "/IppGateway/Apply",
+              "method": "post",
+              "hidden_fields": {
+                "mcr": "US1543SEP-01I",
+                "seq": "0002"
+              }
+            },
+            "application_links": []
+          }
+        ],
+        "review_phrases": [
+          "You will undertake an in-depth, research-informed project exploring a personally chosen topic aligned with your programme of study. Working with an allocated supervisor and mentor, you will define a project that results in a practical outcome (artefact) supported by contextual material."
+        ]
+      },
+      "selected_option": {
+        "award": "BEng (Hons)",
+        "starting": "Sep 2027",
+        "mode": "Full Time",
+        "duration": "3 years",
+        "amount": "19220.00",
+        "currency": "GBP",
+        "academic_year": "2027/28",
+        "fee_text": "£19,220 in 2027/28",
+        "application_form": {
+          "action": "/IppGateway/Apply",
+          "method": "post",
+          "hidden_fields": {
+            "mcr": "US1543SEP-01I",
+            "seq": "0002"
+          }
+        },
+        "application_links": []
+      },
+      "intake_month": "September",
+      "intake_year": 2027,
+      "duration_months": 36,
+      "qualification": "BEng (Hons)",
+      "identity_preparation_status": "stored_record_mapping_confirmation_required",
+      "identity_basis": [
+        "The current target is documented, but the source export has no course-specific official URL or UCAS code binding the legacy record to it. Similar titles/revalidation context alone are not conclusive identity proof."
+      ],
+      "required_redirects": {},
+      "fee_observation": {
+        "amount": "19220.00",
+        "currency": "GBP",
+        "academic_year": "2027/28",
+        "basis": "published_entry_year_option_fee_only",
+        "annualized_amount": null,
+        "whole_programme_total_verified": false,
+        "applicant_quote_approved": false
+      },
+      "application_mechanism": "direct_application_form_advertised",
+      "holds": [
+        "Confirm the stored-record-to-current-course mapping before a database correction.",
+        "BCU says international September2027 dates will be published inFebruary2027; applicant-specific window is not confirmed."
+      ],
+      "required_acceptance_for_future_apply": [
+        "accept-title-change",
+        "accept-intake-change",
+        "explicit-reviewed-mapping-confirmation"
+      ],
+      "protected_fields": [
+        "course_id",
+        "university_id",
+        "level",
+        "subject_id",
+        "location",
+        "work_placement",
+        "overview",
+        "modules",
+        "entry_requirements",
+        "ucas_cao_code",
+        "is_active"
+      ],
+      "funding": {
+        "applicant_award_confirmed": false,
+        "deposit_quote_confirmed": false,
+        "international_scheme_status": "September2027_international_scheme_not_established;no_legacy_deduction",
+        "graduate_status": "exact_intake_and_award_eligibility_confirmation_required",
+        "deposit_status": "offer_region_gross_basis_actual_credits_and_deadline_confirmation_required"
+      },
+      "approved_for_import": false,
+      "eligible_for_current_comparison": false,
+      "scholarship_deduction_approved": false,
+      "numeric_deposit_approved": false,
+      "proposal_sha256": "44a0798eb61cf727b6a6b8cf8b3d8ca79b67fdad8d99dffcb52890b46ceea988"
+    },
+    {
+      "course_id": "C_UK012_33",
+      "before_course": {
+        "course_id": "C_UK012_33",
+        "university_id": "UK012",
+        "subject_id": null,
+        "title": "BA (Hons) Fashion Branding and Communication",
+        "level": "UG",
+        "overview": "Combining creative direction with marketing to build and communicate powerful global fashion brands.",
+        "modules": "Brand Strategy, Styling, Fashion Media, Consumer Insights",
+        "entry_requirements": "UCAS 112 (BBC); IELTS 6.0",
+        "duration": "3 Years",
+        "location": "City Centre Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bcu.ac.uk",
+        "created_at": "2026-03-28T18:15:01.717372+00:00",
+        "updated_at": "2026-03-28T18:15:01.717410+00:00"
+      },
+      "after_course": {
+        "course_id": "C_UK012_33",
+        "university_id": "UK012",
+        "subject_id": null,
+        "title": "BA (Hons) Fashion Communication",
+        "level": "UG",
+        "overview": "Combining creative direction with marketing to build and communicate powerful global fashion brands.",
+        "modules": "Brand Strategy, Styling, Fashion Media, Consumer Insights",
+        "entry_requirements": "UCAS 112 (BBC); IELTS 6.0",
+        "duration": "3 Years",
+        "location": "City Centre Campus",
+        "start_year": 2027,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "https://www.bcu.ac.uk/courses/fashion-communication-ba-hons-2027-28",
+        "created_at": "2026-03-28T18:15:01.717372+00:00",
+        "updated_at": "2026-03-28T18:15:01.717410+00:00"
+      },
+      "proposed_course_changes": {
+        "title": "BA (Hons) Fashion Communication",
+        "start_year": 2027,
+        "course_url": "https://www.bcu.ac.uk/courses/fashion-communication-ba-hons-2027-28"
+      },
+      "course_source_key": "82c08cf32c669a90",
+      "source_url": "https://www.bcu.ac.uk/courses/fashion-communication-ba-hons-2027-28",
+      "final_url": "https://www.bcu.ac.uk/courses/fashion-communication-ba-hons-2027-28",
+      "course_observation": {
+        "heading": "Fashion Communication - BA (Hons)",
+        "facts": {
+          "Level": "Undergraduate",
+          "Study mode": "Full Time",
+          "Award": "BA (Hons)",
+          "Start date": "September 2027",
+          "Fees": "View course fees",
+          "Location": "City Centre"
+        },
+        "international_label": true,
+        "international_restriction_explicit": false,
+        "key_info_extras": "This course is: Available with Professional Placement year Open to International Students",
+        "international_options": [
+          {
+            "award": "BA (Hons)",
+            "starting": "Sep 2027",
+            "mode": "Full Time",
+            "duration": "3 years",
+            "application_form": {
+              "action": "/IppGateway/Apply",
+              "method": "post",
+              "hidden_fields": {
+                "mcr": "US1495SEP-01I",
+                "seq": "0003"
+              }
+            },
+            "application_links": []
+          }
+        ],
+        "review_phrases": []
+      },
+      "selected_option": {
+        "award": "BA (Hons)",
+        "starting": "Sep 2027",
+        "mode": "Full Time",
+        "duration": "3 years",
+        "amount": "19220.00",
+        "currency": "GBP",
+        "academic_year": "2027/28",
+        "fee_text": "£19,220 in 2027/28",
+        "application_form": {
+          "action": "/IppGateway/Apply",
+          "method": "post",
+          "hidden_fields": {
+            "mcr": "US1495SEP-01I",
+            "seq": "0003"
+          }
+        },
+        "application_links": []
+      },
+      "intake_month": "September",
+      "intake_year": 2027,
+      "duration_months": 36,
+      "qualification": "BA (Hons)",
+      "identity_preparation_status": "stored_record_mapping_confirmation_required",
+      "identity_basis": [
+        "The current target is documented, but the source export has no course-specific official URL or UCAS code binding the legacy record to it. Similar titles/revalidation context alone are not conclusive identity proof."
+      ],
+      "required_redirects": {},
+      "fee_observation": {
+        "amount": "19220.00",
+        "currency": "GBP",
+        "academic_year": "2027/28",
+        "basis": "published_entry_year_option_fee_only",
+        "annualized_amount": null,
+        "whole_programme_total_verified": false,
+        "applicant_quote_approved": false
+      },
+      "application_mechanism": "direct_application_form_advertised",
+      "holds": [
+        "Confirm the stored-record-to-current-course mapping before a database correction.",
+        "BCU says international September2027 dates will be published inFebruary2027; applicant-specific window is not confirmed."
+      ],
+      "required_acceptance_for_future_apply": [
+        "accept-title-change",
+        "accept-intake-change",
+        "explicit-reviewed-mapping-confirmation"
+      ],
+      "protected_fields": [
+        "course_id",
+        "university_id",
+        "level",
+        "subject_id",
+        "location",
+        "work_placement",
+        "overview",
+        "modules",
+        "entry_requirements",
+        "ucas_cao_code",
+        "is_active"
+      ],
+      "funding": {
+        "applicant_award_confirmed": false,
+        "deposit_quote_confirmed": false,
+        "international_scheme_status": "September2027_international_scheme_not_established;no_legacy_deduction",
+        "graduate_status": "exact_intake_and_award_eligibility_confirmation_required",
+        "deposit_status": "offer_region_gross_basis_actual_credits_and_deadline_confirmation_required"
+      },
+      "approved_for_import": false,
+      "eligible_for_current_comparison": false,
+      "scholarship_deduction_approved": false,
+      "numeric_deposit_approved": false,
+      "proposal_sha256": "06d75b107528a9acf9a6abe03c1958f24fd048c1c1e91238478411936ace6577"
+    },
+    {
+      "course_id": "C_UK012_40",
+      "before_course": {
+        "course_id": "C_UK012_40",
+        "university_id": "UK012",
+        "subject_id": 66,
+        "title": "BA (Hons) Graphic Communication",
+        "level": "UG",
+        "overview": "Exploring visual identity, typography, and digital design for global creative industries.",
+        "modules": "Typography, Branding, Information Design, UI/UX",
+        "entry_requirements": "UCAS 112 (BBC); Portfolio required; IELTS 6.0",
+        "duration": "3 Years",
+        "location": "City Centre Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bcu.ac.uk",
+        "created_at": "2026-03-28T18:15:01.930589+00:00",
+        "updated_at": "2026-03-28T18:15:01.930629+00:00"
+      },
+      "after_course": {
+        "course_id": "C_UK012_40",
+        "university_id": "UK012",
+        "subject_id": 66,
+        "title": "BA (Hons) Graphic Design",
+        "level": "UG",
+        "overview": "Exploring visual identity, typography, and digital design for global creative industries.",
+        "modules": "Typography, Branding, Information Design, UI/UX",
+        "entry_requirements": "UCAS 112 (BBC); Portfolio required; IELTS 6.0",
+        "duration": "3 Years",
+        "location": "City Centre Campus",
+        "start_year": 2027,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "https://www.bcu.ac.uk/courses/graphic-design-ba-hons-2027-28",
+        "created_at": "2026-03-28T18:15:01.930589+00:00",
+        "updated_at": "2026-03-28T18:15:01.930629+00:00"
+      },
+      "proposed_course_changes": {
+        "title": "BA (Hons) Graphic Design",
+        "start_year": 2027,
+        "course_url": "https://www.bcu.ac.uk/courses/graphic-design-ba-hons-2027-28"
+      },
+      "course_source_key": "935df366aab0f103",
+      "source_url": "https://www.bcu.ac.uk/courses/graphic-design-ba-hons-2027-28",
+      "final_url": "https://www.bcu.ac.uk/courses/graphic-design-ba-hons-2027-28",
+      "course_observation": {
+        "heading": "Graphic Design - BA (Hons)",
+        "facts": {
+          "Level": "Undergraduate",
+          "Study mode": "Full Time",
+          "Award": "BA (Hons)",
+          "Start date": "September 2027",
+          "Fees": "View course fees",
+          "Location": "City Centre"
+        },
+        "international_label": true,
+        "international_restriction_explicit": false,
+        "key_info_extras": "This course is: Available with Professional Placement year Open to International Students",
+        "international_options": [
+          {
+            "award": "BA (Hons)",
+            "starting": "Sep 2027",
+            "mode": "Full Time",
+            "duration": "3 years",
+            "application_form": {
+              "action": "/IppGateway/Apply",
+              "method": "post",
+              "hidden_fields": {
+                "mcr": "US1389SEP-01I",
+                "seq": "0005"
+              }
+            },
+            "application_links": []
+          }
+        ],
+        "review_phrases": []
+      },
+      "selected_option": {
+        "award": "BA (Hons)",
+        "starting": "Sep 2027",
+        "mode": "Full Time",
+        "duration": "3 years",
+        "amount": "19220.00",
+        "currency": "GBP",
+        "academic_year": "2027/28",
+        "fee_text": "£19,220 in 2027/28",
+        "application_form": {
+          "action": "/IppGateway/Apply",
+          "method": "post",
+          "hidden_fields": {
+            "mcr": "US1389SEP-01I",
+            "seq": "0005"
+          }
+        },
+        "application_links": []
+      },
+      "intake_month": "September",
+      "intake_year": 2027,
+      "duration_months": 36,
+      "qualification": "BA (Hons)",
+      "identity_preparation_status": "stored_record_mapping_confirmation_required",
+      "identity_basis": [
+        "The current target is documented, but the source export has no course-specific official URL or UCAS code binding the legacy record to it. Similar titles/revalidation context alone are not conclusive identity proof."
+      ],
+      "required_redirects": {},
+      "fee_observation": {
+        "amount": "19220.00",
+        "currency": "GBP",
+        "academic_year": "2027/28",
+        "basis": "published_entry_year_option_fee_only",
+        "annualized_amount": null,
+        "whole_programme_total_verified": false,
+        "applicant_quote_approved": false
+      },
+      "application_mechanism": "direct_application_form_advertised",
+      "holds": [
+        "Confirm the stored-record-to-current-course mapping before a database correction.",
+        "BCU says international September2027 dates will be published inFebruary2027; applicant-specific window is not confirmed."
+      ],
+      "required_acceptance_for_future_apply": [
+        "accept-title-change",
+        "accept-intake-change",
+        "explicit-reviewed-mapping-confirmation"
+      ],
+      "protected_fields": [
+        "course_id",
+        "university_id",
+        "level",
+        "subject_id",
+        "location",
+        "work_placement",
+        "overview",
+        "modules",
+        "entry_requirements",
+        "ucas_cao_code",
+        "is_active"
+      ],
+      "funding": {
+        "applicant_award_confirmed": false,
+        "deposit_quote_confirmed": false,
+        "international_scheme_status": "September2027_international_scheme_not_established;no_legacy_deduction",
+        "graduate_status": "exact_intake_and_award_eligibility_confirmation_required",
+        "deposit_status": "offer_region_gross_basis_actual_credits_and_deadline_confirmation_required"
+      },
+      "approved_for_import": false,
+      "eligible_for_current_comparison": false,
+      "scholarship_deduction_approved": false,
+      "numeric_deposit_approved": false,
+      "proposal_sha256": "c338665fcbb39c6c3fd611696dc5ef054db781634d16d73560e06a848f6e778d"
+    },
+    {
+      "course_id": "C_UK012_46",
+      "before_course": {
+        "course_id": "C_UK012_46",
+        "university_id": "UK012",
+        "subject_id": 9,
+        "title": "BA (Hons) Architecture",
+        "level": "UG",
+        "overview": "RIBA Part 1; focusing on sustainable urban design, architectural theory, and professional practice.",
+        "modules": "Design Studio, Technical Studies, History of Architecture, Environment",
+        "entry_requirements": "UCAS 128 (ABB); Portfolio required; IELTS 6.5",
+        "duration": "3 Years",
+        "location": "City Centre Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bcu.ac.uk",
+        "created_at": "2026-03-28T18:15:02.128058+00:00",
+        "updated_at": "2026-03-28T18:15:02.128100+00:00"
+      },
+      "after_course": {
+        "course_id": "C_UK012_46",
+        "university_id": "UK012",
+        "subject_id": 9,
+        "title": "BArch (Hons) Architecture",
+        "level": "UG",
+        "overview": "RIBA Part 1; focusing on sustainable urban design, architectural theory, and professional practice.",
+        "modules": "Design Studio, Technical Studies, History of Architecture, Environment",
+        "entry_requirements": "UCAS 128 (ABB); Portfolio required; IELTS 6.5",
+        "duration": "3 Years",
+        "location": "City Centre Campus",
+        "start_year": 2027,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "https://www.bcu.ac.uk/courses/architecture-barch-hons-2027-28",
+        "created_at": "2026-03-28T18:15:02.128058+00:00",
+        "updated_at": "2026-03-28T18:15:02.128100+00:00"
+      },
+      "proposed_course_changes": {
+        "title": "BArch (Hons) Architecture",
+        "start_year": 2027,
+        "course_url": "https://www.bcu.ac.uk/courses/architecture-barch-hons-2027-28"
+      },
+      "course_source_key": "913f5cd7bfe93f88",
+      "source_url": "https://www.bcu.ac.uk/courses/architecture-barch-hons-2027-28",
+      "final_url": "https://www.bcu.ac.uk/courses/architecture-barch-hons-2027-28",
+      "course_observation": {
+        "heading": "Architecture - BArch (Hons) *",
+        "facts": {
+          "Level": "Undergraduate",
+          "Study mode": "Full Time",
+          "Award": "BArch (Hons)",
+          "Start date": "September 2027",
+          "Fees": "View course fees",
+          "Location": "City Centre"
+        },
+        "international_label": true,
+        "international_restriction_explicit": false,
+        "key_info_extras": "This course is: Available with Professional Placement year Open to International Students",
+        "international_options": [
+          {
+            "award": "BArch (Hons)",
+            "starting": "Sep 2027",
+            "mode": "Full Time",
+            "duration": "3 years",
+            "application_form": {
+              "action": "/IppGateway/Apply",
+              "method": "post",
+              "hidden_fields": {
+                "mcr": "US1565SEP-01I",
+                "seq": "0001"
+              }
+            },
+            "application_links": []
+          }
+        ],
+        "review_phrases": [
+          "In addition to the A Level, BTEC and other level 3 requirements below, applicants for this course also need GCSE Maths at grade C/4 or above. Level 2 equivalents are not accepted."
+        ]
+      },
+      "selected_option": {
+        "award": "BArch (Hons)",
+        "starting": "Sep 2027",
+        "mode": "Full Time",
+        "duration": "3 years",
+        "amount": "19220.00",
+        "currency": "GBP",
+        "academic_year": "2027/28",
+        "fee_text": "£19,220 in 2027/28",
+        "application_form": {
+          "action": "/IppGateway/Apply",
+          "method": "post",
+          "hidden_fields": {
+            "mcr": "US1565SEP-01I",
+            "seq": "0001"
+          }
+        },
+        "application_links": []
+      },
+      "intake_month": "September",
+      "intake_year": 2027,
+      "duration_months": 36,
+      "qualification": "BArch (Hons)",
+      "identity_preparation_status": "stored_record_mapping_confirmation_required",
+      "identity_basis": [
+        "The current target is documented, but the source export has no course-specific official URL or UCAS code binding the legacy record to it. Similar titles/revalidation context alone are not conclusive identity proof."
+      ],
+      "required_redirects": {},
+      "fee_observation": {
+        "amount": "19220.00",
+        "currency": "GBP",
+        "academic_year": "2027/28",
+        "basis": "published_entry_year_option_fee_only",
+        "annualized_amount": null,
+        "whole_programme_total_verified": false,
+        "applicant_quote_approved": false
+      },
+      "application_mechanism": "direct_application_form_advertised",
+      "holds": [
+        "Confirm the stored-record-to-current-course mapping before a database correction.",
+        "BCU says international September2027 dates will be published inFebruary2027; applicant-specific window is not confirmed.",
+        "The headline/application option saysBArch while some body copy still saysBA; obtain qualification/revalidation confirmation before changing the storedBA."
+      ],
+      "required_acceptance_for_future_apply": [
+        "accept-title-change",
+        "accept-intake-change",
+        "accept-qualification-change",
+        "explicit-reviewed-mapping-confirmation"
+      ],
+      "protected_fields": [
+        "course_id",
+        "university_id",
+        "level",
+        "subject_id",
+        "location",
+        "work_placement",
+        "overview",
+        "modules",
+        "entry_requirements",
+        "ucas_cao_code",
+        "is_active"
+      ],
+      "funding": {
+        "applicant_award_confirmed": false,
+        "deposit_quote_confirmed": false,
+        "international_scheme_status": "September2027_international_scheme_not_established;no_legacy_deduction",
+        "graduate_status": "exact_intake_and_award_eligibility_confirmation_required",
+        "deposit_status": "offer_region_gross_basis_actual_credits_and_deadline_confirmation_required"
+      },
+      "approved_for_import": false,
+      "eligible_for_current_comparison": false,
+      "scholarship_deduction_approved": false,
+      "numeric_deposit_approved": false,
+      "proposal_sha256": "a54fe0c24e8bcbdc287211b344b790f518b41d230044abea010bfc0babac54f8"
+    },
+    {
+      "course_id": "C_UK012_51",
+      "before_course": {
+        "course_id": "C_UK012_51",
+        "university_id": "UK012",
+        "subject_id": null,
+        "title": "MA Future Media",
+        "level": "PG",
+        "overview": "A future-facing course combining advertising agency methods with digital media content creation.",
+        "modules": "Digital Strategy, Content Creation, Innovation Lab, Professional Project",
+        "entry_requirements": "2.2 Honours; Portfolio; IELTS 6.5",
+        "duration": "1 Year",
+        "location": "City Centre Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bcu.ac.uk",
+        "created_at": "2026-03-28T18:15:02.293318+00:00",
+        "updated_at": "2026-03-28T18:15:02.293362+00:00"
+      },
+      "after_course": {
+        "course_id": "C_UK012_51",
+        "university_id": "UK012",
+        "subject_id": null,
+        "title": "MA Advertising and Branding",
+        "level": "PG",
+        "overview": "A future-facing course combining advertising agency methods with digital media content creation.",
+        "modules": "Digital Strategy, Content Creation, Innovation Lab, Professional Project",
+        "entry_requirements": "2.2 Honours; Portfolio; IELTS 6.5",
+        "duration": "1 Year",
+        "location": "City Centre Campus",
+        "start_year": 2027,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "https://www.bcu.ac.uk/courses/advertising-and-branding-ma-2027-28",
+        "created_at": "2026-03-28T18:15:02.293318+00:00",
+        "updated_at": "2026-03-28T18:15:02.293362+00:00"
+      },
+      "proposed_course_changes": {
+        "title": "MA Advertising and Branding",
+        "start_year": 2027,
+        "course_url": "https://www.bcu.ac.uk/courses/advertising-and-branding-ma-2027-28"
+      },
+      "course_source_key": "771493b0c5176f5c",
+      "source_url": "https://www.bcu.ac.uk/courses/future-media-ma-2027-28",
+      "final_url": "https://www.bcu.ac.uk/courses/advertising-and-branding-ma-2027-28",
+      "course_observation": {
+        "heading": "Advertising and Branding - MA",
+        "facts": {
+          "Level": "Postgraduate Taught",
+          "Study mode": "Full Time/Part Time",
+          "Award": "MA",
+          "Start date": "September 2027",
+          "Location": "City Centre"
+        },
+        "international_label": true,
+        "international_restriction_explicit": false,
+        "key_info_extras": "This course is: Available with Professional Placement option Open to International Students",
+        "international_options": [
+          {
+            "award": "MA",
+            "starting": "Sep 2027",
+            "mode": "Full Time",
+            "duration": "1 year",
+            "application_form": null,
+            "application_links": [
+              {
+                "label": "Register interest",
+                "url": "https://100976engagecms.campusnexus.cloud/sign-up-for-updates"
+              }
+            ]
+          },
+          {
+            "award": "MA",
+            "starting": "Sep 2027",
+            "mode": "Full Time",
+            "duration": "18 months (including Professional Placement)",
+            "application_form": null,
+            "application_links": [
+              {
+                "label": "Register interest",
+                "url": "https://100976engagecms.campusnexus.cloud/sign-up-for-updates"
+              }
+            ]
+          }
+        ],
+        "review_phrases": []
+      },
+      "selected_option": {
+        "award": "MA",
+        "starting": "Sep 2027",
+        "mode": "Full Time",
+        "duration": "1 year",
+        "amount": null,
+        "currency": null,
+        "academic_year": null,
+        "fee_text": "TBC",
+        "application_form": null,
+        "application_links": [
+          {
+            "label": "Register interest",
+            "url": "https://100976engagecms.campusnexus.cloud/sign-up-for-updates"
+          }
+        ]
+      },
+      "intake_month": "September",
+      "intake_year": 2027,
+      "duration_months": 12,
+      "qualification": "MA",
+      "identity_preparation_status": "stronger_documentary_identity_basis",
+      "identity_basis": [
+        "Official former-name URL redirects to this exact current course/award."
+      ],
+      "required_redirects": {
+        "771493b0c5176f5c": "https://www.bcu.ac.uk/courses/advertising-and-branding-ma-2027-28"
+      },
+      "fee_observation": {
+        "amount": null,
+        "currency": "GBP",
+        "academic_year": "2027/28",
+        "basis": "published_entry_year_option_fee_only",
+        "annualized_amount": null,
+        "whole_programme_total_verified": false,
+        "applicant_quote_approved": false
+      },
+      "application_mechanism": "register_interest_only",
+      "holds": [
+        "BCU says international September2027 dates will be published inFebruary2027; applicant-specific window is not confirmed.",
+        "Exact international fee isTBC; no tuition import can be prepared from another option.",
+        "Register-interest does not establish open applications."
+      ],
+      "required_acceptance_for_future_apply": [
+        "accept-title-change",
+        "accept-intake-change"
+      ],
+      "protected_fields": [
+        "course_id",
+        "university_id",
+        "level",
+        "subject_id",
+        "location",
+        "work_placement",
+        "overview",
+        "modules",
+        "entry_requirements",
+        "ucas_cao_code",
+        "is_active"
+      ],
+      "funding": {
+        "applicant_award_confirmed": false,
+        "deposit_quote_confirmed": false,
+        "international_scheme_status": "September2027_international_scheme_not_established;no_legacy_deduction",
+        "graduate_status": "exact_intake_and_award_eligibility_confirmation_required",
+        "deposit_status": "offer_region_gross_basis_actual_credits_and_deadline_confirmation_required"
+      },
+      "approved_for_import": false,
+      "eligible_for_current_comparison": false,
+      "scholarship_deduction_approved": false,
+      "numeric_deposit_approved": false,
+      "proposal_sha256": "dff493e5266deecdee01f0b3abe240f36eb82a5c4b481a43b69888074bc05d68"
+    },
+    {
+      "course_id": "C_UK012_70",
+      "before_course": {
+        "course_id": "C_UK012_70",
+        "university_id": "UK012",
+        "subject_id": 47,
+        "title": "MA International Education",
+        "level": "PG",
+        "overview": "Analyzing educational systems and pedagogical leadership from a comparative and global perspective.",
+        "modules": "Global Policy, Comparative Education, Leadership, Research",
+        "entry_requirements": "2.2 Honours; IELTS 6.5",
+        "duration": "1 Year",
+        "location": "City South Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bcu.ac.uk",
+        "created_at": "2026-03-28T18:15:02.949604+00:00",
+        "updated_at": "2026-03-28T18:15:02.949648+00:00"
+      },
+      "after_course": {
+        "course_id": "C_UK012_70",
+        "university_id": "UK012",
+        "subject_id": 47,
+        "title": "MA Education (International Education)",
+        "level": "PG",
+        "overview": "Analyzing educational systems and pedagogical leadership from a comparative and global perspective.",
+        "modules": "Global Policy, Comparative Education, Leadership, Research",
+        "entry_requirements": "2.2 Honours; IELTS 6.5",
+        "duration": "1 Year",
+        "location": "City South Campus",
+        "start_year": 2027,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "https://www.bcu.ac.uk/courses/international-education-ma-2027-28",
+        "created_at": "2026-03-28T18:15:02.949604+00:00",
+        "updated_at": "2026-03-28T18:15:02.949648+00:00"
+      },
+      "proposed_course_changes": {
+        "title": "MA Education (International Education)",
+        "start_year": 2027,
+        "course_url": "https://www.bcu.ac.uk/courses/international-education-ma-2027-28"
+      },
+      "course_source_key": "45c5d5936960dd34",
+      "source_url": "https://www.bcu.ac.uk/courses/international-education-ma-2027-28",
+      "final_url": "https://www.bcu.ac.uk/courses/international-education-ma-2027-28",
+      "course_observation": {
+        "heading": "Education (International Education) - MA",
+        "facts": {
+          "Level": "Postgraduate Taught",
+          "Study mode": "Full Time",
+          "Award": "MA",
+          "Start date": "September 2027",
+          "Fees": "View course fees",
+          "Location": "City Centre / City South"
+        },
+        "international_label": true,
+        "international_restriction_explicit": false,
+        "key_info_extras": "This course is: Open to International Students",
+        "international_options": [
+          {
+            "award": "MA",
+            "starting": "Sep 2027",
+            "mode": "Full Time",
+            "duration": "1 year",
+            "application_form": {
+              "action": "/IppGateway/Apply",
+              "method": "post",
+              "hidden_fields": {
+                "mcr": "PT1200SEP-02I",
+                "seq": "0011"
+              }
+            },
+            "application_links": []
+          }
+        ],
+        "review_phrases": [
+          "Delivery will include some initial taught sessions face-to-face, followed by substantial independent learning activities and personal study, supported by supervision meetings which may be online or in-person.",
+          "If you are an international applicant you must provide us with a copy of your Good Conduct certificate as you may undertake supervised visits during the course.",
+          "Sorry, this course is not available to UK students.",
+          "This course is primarily based at our City Centre Campus, in the Benjamin Zephaniah Building (formerly University House), however, for some practical activities, such as sport, cookery or science lab sessions, you may be based at our City South Campus in Edgbaston, or the Alexander Stadium and Doug Ellis Sports Centre in Perry Barr."
+        ]
+      },
+      "selected_option": {
+        "award": "MA",
+        "starting": "Sep 2027",
+        "mode": "Full Time",
+        "duration": "1 year",
+        "amount": "19630.00",
+        "currency": "GBP",
+        "academic_year": "2027/28",
+        "fee_text": "£19,630 in 2027/28",
+        "application_form": {
+          "action": "/IppGateway/Apply",
+          "method": "post",
+          "hidden_fields": {
+            "mcr": "PT1200SEP-02I",
+            "seq": "0011"
+          }
+        },
+        "application_links": []
+      },
+      "intake_month": "September",
+      "intake_year": 2027,
+      "duration_months": 12,
+      "qualification": "MA",
+      "identity_preparation_status": "stored_record_mapping_confirmation_required",
+      "identity_basis": [
+        "The current target is documented, but the source export has no course-specific official URL or UCAS code binding the legacy record to it. Similar titles/revalidation context alone are not conclusive identity proof."
+      ],
+      "required_redirects": {},
+      "fee_observation": {
+        "amount": "19630.00",
+        "currency": "GBP",
+        "academic_year": "2027/28",
+        "basis": "published_entry_year_option_fee_only",
+        "annualized_amount": null,
+        "whole_programme_total_verified": false,
+        "applicant_quote_approved": false
+      },
+      "application_mechanism": "direct_application_form_advertised",
+      "holds": [
+        "Confirm the stored-record-to-current-course mapping before a database correction.",
+        "BCU says international September2027 dates will be published inFebruary2027; applicant-specific window is not confirmed.",
+        "Confirm exact teaching site/delivery against the advertised multi-site scope; no location is silently rewritten.",
+        "A module mentions online teaching; that alone does not establish whole-programme online delivery or campus/visa scope."
+      ],
+      "required_acceptance_for_future_apply": [
+        "accept-title-change",
+        "accept-intake-change",
+        "explicit-reviewed-mapping-confirmation"
+      ],
+      "protected_fields": [
+        "course_id",
+        "university_id",
+        "level",
+        "subject_id",
+        "location",
+        "work_placement",
+        "overview",
+        "modules",
+        "entry_requirements",
+        "ucas_cao_code",
+        "is_active"
+      ],
+      "funding": {
+        "applicant_award_confirmed": false,
+        "deposit_quote_confirmed": false,
+        "international_scheme_status": "September2027_international_scheme_not_established;no_legacy_deduction",
+        "graduate_status": "exact_intake_and_award_eligibility_confirmation_required",
+        "deposit_status": "offer_region_gross_basis_actual_credits_and_deadline_confirmation_required"
+      },
+      "approved_for_import": false,
+      "eligible_for_current_comparison": false,
+      "scholarship_deduction_approved": false,
+      "numeric_deposit_approved": false,
+      "proposal_sha256": "b2c1417c52360d46d443f2c0efdac224dd3f4c7bd85ab0632f6c93a2a0c8637a"
+    },
+    {
+      "course_id": "C_UK012_97",
+      "before_course": {
+        "course_id": "C_UK012_97",
+        "university_id": "UK012",
+        "subject_id": 33,
+        "title": "BSc (Hons) Computer Games Technology",
+        "level": "UG",
+        "overview": "Focused on technical programming, graphics, and engine architecture for the games industry.",
+        "modules": "C++ for Games, Graphics Programming, Physics, Engine Development",
+        "entry_requirements": "UCAS 112 (BBC); Math/Computing required; IELTS 6.0",
+        "duration": "3 Years",
+        "location": "City Centre Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bcu.ac.uk",
+        "created_at": "2026-03-28T18:15:03.976647+00:00",
+        "updated_at": "2026-03-28T18:15:03.976685+00:00"
+      },
+      "after_course": {
+        "course_id": "C_UK012_97",
+        "university_id": "UK012",
+        "subject_id": 33,
+        "title": "BSc (Hons) Game Technology",
+        "level": "UG",
+        "overview": "Focused on technical programming, graphics, and engine architecture for the games industry.",
+        "modules": "C++ for Games, Graphics Programming, Physics, Engine Development",
+        "entry_requirements": "UCAS 112 (BBC); Math/Computing required; IELTS 6.0",
+        "duration": "3 Years",
+        "location": "City Centre Campus",
+        "start_year": 2027,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "https://www.bcu.ac.uk/courses/game-technology-bsc-hons-2027-28",
+        "created_at": "2026-03-28T18:15:03.976647+00:00",
+        "updated_at": "2026-03-28T18:15:03.976685+00:00"
+      },
+      "proposed_course_changes": {
+        "title": "BSc (Hons) Game Technology",
+        "start_year": 2027,
+        "course_url": "https://www.bcu.ac.uk/courses/game-technology-bsc-hons-2027-28"
+      },
+      "course_source_key": "892686cd10f2694a",
+      "source_url": "https://www.bcu.ac.uk/courses/game-technology-bsc-hons-2027-28",
+      "final_url": "https://www.bcu.ac.uk/courses/game-technology-bsc-hons-2027-28",
+      "course_observation": {
+        "heading": "Game Technology - BSc (Hons)",
+        "facts": {
+          "Level": "Undergraduate",
+          "Study mode": "Full Time",
+          "Award": "BSc (Hons)",
+          "Start date": "September 2027",
+          "Fees": "View course fees",
+          "Location": "City Centre"
+        },
+        "international_label": true,
+        "international_restriction_explicit": false,
+        "key_info_extras": "This course is: Available with Professional Placement year Open to International Students",
+        "international_options": [
+          {
+            "award": "BSc (Hons)",
+            "starting": "Sep 2027",
+            "mode": "Full Time",
+            "duration": "3 years",
+            "application_form": {
+              "action": "/IppGateway/Apply",
+              "method": "post",
+              "hidden_fields": {
+                "mcr": "US1502SEP-01I",
+                "seq": "0003"
+              }
+            },
+            "application_links": []
+          }
+        ],
+        "review_phrases": []
+      },
+      "selected_option": {
+        "award": "BSc (Hons)",
+        "starting": "Sep 2027",
+        "mode": "Full Time",
+        "duration": "3 years",
+        "amount": "19220.00",
+        "currency": "GBP",
+        "academic_year": "2027/28",
+        "fee_text": "£19,220 in 2027/28",
+        "application_form": {
+          "action": "/IppGateway/Apply",
+          "method": "post",
+          "hidden_fields": {
+            "mcr": "US1502SEP-01I",
+            "seq": "0003"
+          }
+        },
+        "application_links": []
+      },
+      "intake_month": "September",
+      "intake_year": 2027,
+      "duration_months": 36,
+      "qualification": "BSc (Hons)",
+      "identity_preparation_status": "stronger_documentary_identity_basis",
+      "identity_basis": [
+        "Official Games placement article explicitly says Computer Games Technology was renamed Game Technology from September2025."
+      ],
+      "required_redirects": {},
+      "fee_observation": {
+        "amount": "19220.00",
+        "currency": "GBP",
+        "academic_year": "2027/28",
+        "basis": "published_entry_year_option_fee_only",
+        "annualized_amount": null,
+        "whole_programme_total_verified": false,
+        "applicant_quote_approved": false
+      },
+      "application_mechanism": "direct_application_form_advertised",
+      "holds": [
+        "BCU says international September2027 dates will be published inFebruary2027; applicant-specific window is not confirmed."
+      ],
+      "required_acceptance_for_future_apply": [
+        "accept-title-change",
+        "accept-intake-change"
+      ],
+      "protected_fields": [
+        "course_id",
+        "university_id",
+        "level",
+        "subject_id",
+        "location",
+        "work_placement",
+        "overview",
+        "modules",
+        "entry_requirements",
+        "ucas_cao_code",
+        "is_active"
+      ],
+      "funding": {
+        "applicant_award_confirmed": false,
+        "deposit_quote_confirmed": false,
+        "international_scheme_status": "September2027_international_scheme_not_established;no_legacy_deduction",
+        "graduate_status": "exact_intake_and_award_eligibility_confirmation_required",
+        "deposit_status": "offer_region_gross_basis_actual_credits_and_deadline_confirmation_required"
+      },
+      "approved_for_import": false,
+      "eligible_for_current_comparison": false,
+      "scholarship_deduction_approved": false,
+      "numeric_deposit_approved": false,
+      "proposal_sha256": "5ed3acbd3b80b84b575744a32e221099caefaf7750666f41f324e8dcbbb8e5a1"
+    }
+  ],
+  "sources": {
+    "0e4c385e05538154": {
+      "url": "https://www.bcu.ac.uk/blog/games/placement-with-bulkhead-studio",
+      "captured_at": "2026-11-03T01:52:38.913057+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/blog/games/placement-with-bulkhead-studio",
+      "file": "evidence/0e4c385e05538154.html",
+      "sha256": "b2a17e39777d5b38bafa6d45e19f50c3953fa3755e2054abffbd6eb0f8072de8",
+      "text_file": "evidence/0e4c385e05538154.txt",
+      "text_sha256": "3b84909b96c0e591daa26da202ec87d0424214374ec48a126ca886ed31643896",
+      "heading": "Games student Placement with Bulkhead Studios"
+    },
+    "b61a79992601161d": {
+      "url": "https://www.bcu.ac.uk/courses/accounting-and-finance-msc-masters-stage-2026-27",
+      "captured_at": "2026-11-03T01:52:38.915183+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/accounting-and-finance-msc-masters-stage-2026-27",
+      "file": "evidence/b61a79992601161d.html",
+      "sha256": "83b32cccd9d8578bf4b495686a5ff837ca83bd00e6ca4b16bff8d0ff5a55bea8",
+      "text_file": "evidence/b61a79992601161d.txt",
+      "text_sha256": "455ea3de64ed406d234cf8414e864f89057691540c11c38e9f9f45c2a2af73ec",
+      "heading": "Accounting and Finance (Masters Stage) - UK Campus - MSc"
+    },
+    "369260df52a3309e": {
+      "url": "https://www.bcu.ac.uk/courses/applied-theatre-ba-hons-2027-28",
+      "captured_at": "2026-11-03T01:52:38.919995+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/applied-theatre-ba-hons-2027-28",
+      "file": "evidence/369260df52a3309e.html",
+      "sha256": "81cc66ee954d38163d10b571a5dc9b0e0e99703d28a4b20febedf0ae2ba9641d",
+      "text_file": "evidence/369260df52a3309e.txt",
+      "text_sha256": "ee752079fee5df2bd67491c60597899580976cebe5d9379f64c4d4218e3af906",
+      "heading": "Applied Theatre (Community and Education) - BA (Hons)"
+    },
+    "06e4c122b6092285": {
+      "url": "https://www.bcu.ac.uk/courses/advertising-and-branding-ma-2027-28",
+      "captured_at": "2026-11-03T01:52:38.917968+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/advertising-and-branding-ma-2027-28",
+      "file": "evidence/06e4c122b6092285.html",
+      "sha256": "c0b356ff8021c8561a7451d61fbb0d93389c90fc57b52667a1d42b72559d3c1e",
+      "text_file": "evidence/06e4c122b6092285.txt",
+      "text_sha256": "11ac087fa4721be7b27c4fddd9aed298a0b2f5c8bd8cb1dc23a9cd9f4dbd62d0",
+      "heading": "Advertising and Branding - MA"
+    },
+    "a054bca9ec71a0a7": {
+      "url": "https://www.bcu.ac.uk/courses/accounting-and-finance-msc-masters-stage-2027-28",
+      "captured_at": "2026-11-03T01:52:38.916589+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/accounting-and-finance-msc-masters-stage-2027-28",
+      "file": "evidence/a054bca9ec71a0a7.html",
+      "sha256": "2dd0c5920a9bafddab3e8f8eb00e32090ac153afd1a573016a8ea1cbf6538542",
+      "text_file": "evidence/a054bca9ec71a0a7.txt",
+      "text_sha256": "0b26f499e47694386cbaf05264a0b10b8bfdbac06bc3f63d5d3daf1a7176bf8f",
+      "heading": "Accounting and Finance (Masters Stage) - UK Campus - MSc"
+    },
+    "5e7146525797407d": {
+      "url": "https://www.bcu.ac.uk/courses/business-management-ba-hons-2027-28",
+      "captured_at": "2026-11-03T01:52:50.482240+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/business-management-ba-hons-2027-28",
+      "file": "evidence/5e7146525797407d.html",
+      "sha256": "34178ff57cabaec3a4e24e453ac012c6b378ab4f07d34a3dc2c11343973d3187",
+      "text_file": "evidence/5e7146525797407d.txt",
+      "text_sha256": "c265b498c5f8062974ae81714d1dc4782d936b7d7458f0a71637e264d0f445ae",
+      "heading": "Business Management - BA (Hons)"
+    },
+    "43a4fc845d992aaa": {
+      "url": "https://www.bcu.ac.uk/courses/business-management-ba-hons-2026-27",
+      "captured_at": "2026-11-03T01:52:48.317141+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/business-management-ba-hons-2026-27",
+      "file": "evidence/43a4fc845d992aaa.html",
+      "sha256": "30bf8da10f108d29b8a47ba9d7df73a406a5797ac4324cea59922d50ce1baf34",
+      "text_file": "evidence/43a4fc845d992aaa.txt",
+      "text_sha256": "ced5ef330650a8c14135cfae39f0c1df4b8b33a9ad23a6d1bf4c7b61c8f1ad1c",
+      "heading": "Business Management - BA (Hons)"
+    },
+    "b8f50d3ea4a69a3f": {
+      "url": "https://www.bcu.ac.uk/courses/criminology-bsc-hons-2027-28",
+      "captured_at": "2026-11-03T01:52:51.151838+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/criminology-bsc-hons-2027-28",
+      "file": "evidence/b8f50d3ea4a69a3f.html",
+      "sha256": "832a978faecadf04c8619b612343030ecf8c0f45e39616e6fd0fd95bee29e00e",
+      "text_file": "evidence/b8f50d3ea4a69a3f.txt",
+      "text_sha256": "33b423b8e7fb879cac8bfa9c013b691fd57e842c20d2f43068a4bbe6ea5a2e03",
+      "heading": "Criminology - BSc (Hons)"
+    },
+    "d3c701adf657ecf6": {
+      "url": "https://www.bcu.ac.uk/courses/criminology-ma-2027-28",
+      "captured_at": "2026-11-03T01:52:51.208139+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/criminology-ma-2027-28",
+      "file": "evidence/d3c701adf657ecf6.html",
+      "sha256": "21f325bc6858f9a8a6f011bebdc2b3072e19698348975b377b5d077defc7e3bd",
+      "text_file": "evidence/d3c701adf657ecf6.txt",
+      "text_sha256": "100604fe7a97494ca2ff99df8eeda5be883766c07b86f23133bd67fc32d6d8f0",
+      "heading": "Criminology - MA"
+    },
+    "913f5cd7bfe93f88": {
+      "url": "https://www.bcu.ac.uk/courses/architecture-barch-hons-2027-28",
+      "captured_at": "2026-11-03T01:52:48.067910+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/architecture-barch-hons-2027-28",
+      "file": "evidence/913f5cd7bfe93f88.html",
+      "sha256": "5bd112a0bfbc6797434baee1e8b0f8497b95d80b994f90f84249a84afffe6164",
+      "text_file": "evidence/913f5cd7bfe93f88.txt",
+      "text_sha256": "61aa46fc00d3e5339e306b2b1ad8f798fc02c1562961a0ed3d68e9c9ad8a3772",
+      "heading": "Architecture - BArch (Hons) *"
+    },
+    "06803230e3696cdb": {
+      "url": "https://www.bcu.ac.uk/courses/criminology-policing-and-investigation-bsc-hons-2027-28",
+      "captured_at": "2026-11-03T01:52:53.982714+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/criminology-policing-and-investigation-bsc-hons-2027-28",
+      "file": "evidence/06803230e3696cdb.html",
+      "sha256": "0162d04db4b4fc5944107ddb23ebdf44791376e1c134147079eb39f6bd223371",
+      "text_file": "evidence/06803230e3696cdb.txt",
+      "text_sha256": "75be2c10b5d32a0924cc1ceea5a910d5f64b2110764534b8f4814a09d11c8d6a",
+      "heading": "Criminology, Policing and Investigation - BSc (Hons)"
+    },
+    "448150249d3dff96": {
+      "url": "https://www.bcu.ac.uk/courses/electrical-and-electronic-engineering-beng-2027-28",
+      "captured_at": "2026-11-03T01:52:54.006645+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/electrical-and-electronic-engineering-beng-2027-28",
+      "file": "evidence/448150249d3dff96.html",
+      "sha256": "0ef16adb2dba8aca834a0e8ccfdba0daa169645b118eb4839f8a763e3ae3f992",
+      "text_file": "evidence/448150249d3dff96.txt",
+      "text_sha256": "a84f0e94a0938912394feb469285966446e9949dbe9e699040959fdbe150d083",
+      "heading": "Electrical and Electronic Engineering - BEng (Hons)"
+    },
+    "6f092069b3be4d9e": {
+      "url": "https://www.bcu.ac.uk/courses/events-management-ba-hons-2027-28",
+      "captured_at": "2026-11-03T01:52:54.834229+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/events-management-ba-hons-2027-28",
+      "file": "evidence/6f092069b3be4d9e.html",
+      "sha256": "51a928605ca21b1f0807127d6f0ef1e86d0c5a4eaeee937c44b9a1b5a8d10be5",
+      "text_file": "evidence/6f092069b3be4d9e.txt",
+      "text_sha256": "7b96a21d51c748dd4a86486ccb7d64e6ecce7d72ba0bfe80525135035187e275",
+      "heading": "Events Management - BA (Hons)"
+    },
+    "1e357f485cbe42d8": {
+      "url": "https://www.bcu.ac.uk/courses/future-media-ma-2026-27",
+      "captured_at": "2026-11-03T01:52:55.555233+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/advertising-and-branding-ma-2027-28",
+      "file": "evidence/1e357f485cbe42d8.html",
+      "sha256": "5d15ca285da097384b4349050d1c086bd880bd83f4c842e0e9919f0e00c5e8ea",
+      "text_file": "evidence/1e357f485cbe42d8.txt",
+      "text_sha256": "11ac087fa4721be7b27c4fddd9aed298a0b2f5c8bd8cb1dc23a9cd9f4dbd62d0",
+      "heading": "Advertising and Branding - MA"
+    },
+    "82c08cf32c669a90": {
+      "url": "https://www.bcu.ac.uk/courses/fashion-communication-ba-hons-2027-28",
+      "captured_at": "2026-11-03T01:52:54.899256+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/fashion-communication-ba-hons-2027-28",
+      "file": "evidence/82c08cf32c669a90.html",
+      "sha256": "cd12b617ad980b5f98d27765ac5f3a2b1bd0ab20e7a03544e6a4d1428b43bb4b",
+      "text_file": "evidence/82c08cf32c669a90.txt",
+      "text_sha256": "fd705aed7d192461465f7ea362541c6dfbd8d6834c20746352251a81dc7f3e0f",
+      "heading": "Fashion Communication - BA (Hons)"
+    },
+    "4067365fb85bb369": {
+      "url": "https://www.bcu.ac.uk/courses/international-mba-2026-27",
+      "captured_at": "2026-11-03T01:53:00.763904+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/international-mba-2026-27",
+      "file": "evidence/4067365fb85bb369.html",
+      "sha256": "0e37c6d316ddad5a2809b8ca705f80637ce350fe7e48691b15d3d5b0ce7d41bd",
+      "text_file": "evidence/4067365fb85bb369.txt",
+      "text_sha256": "e48c85a2d48a2dec494bec2941df930d8d386b9e2de1bf3bb51182a7fec7b4f9",
+      "heading": "International MBA - MBA"
+    },
+    "892686cd10f2694a": {
+      "url": "https://www.bcu.ac.uk/courses/game-technology-bsc-hons-2027-28",
+      "captured_at": "2026-11-03T01:52:59.909814+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/game-technology-bsc-hons-2027-28",
+      "file": "evidence/892686cd10f2694a.html",
+      "sha256": "468e788f33f460384d6d84a7ae8663363e68ba61a992ecdcec696aa07392433d",
+      "text_file": "evidence/892686cd10f2694a.txt",
+      "text_sha256": "c0082f182de8c45fb31d35478b090433f70474a993a8f1c422837916c1c95b76",
+      "heading": "Game Technology - BSc (Hons)"
+    },
+    "935df366aab0f103": {
+      "url": "https://www.bcu.ac.uk/courses/graphic-design-ba-hons-2027-28",
+      "captured_at": "2026-11-03T01:52:59.988990+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/graphic-design-ba-hons-2027-28",
+      "file": "evidence/935df366aab0f103.html",
+      "sha256": "95ed0c9760f6812c270d3d32dd0717de58860929893eb8e7177eae9dff3a09ad",
+      "text_file": "evidence/935df366aab0f103.txt",
+      "text_sha256": "66f6862c7c3e489afbacf85f4ef96b6ade6c3afcd8d88f6530b57a59f9427d17",
+      "heading": "Graphic Design - BA (Hons)"
+    },
+    "771493b0c5176f5c": {
+      "url": "https://www.bcu.ac.uk/courses/future-media-ma-2027-28",
+      "captured_at": "2026-11-03T01:52:59.854379+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/advertising-and-branding-ma-2027-28",
+      "file": "evidence/771493b0c5176f5c.html",
+      "sha256": "647969f2696a3441d2abdd8cd3557e81eb3c39127fc13fc4e699230c1f79b543",
+      "text_file": "evidence/771493b0c5176f5c.txt",
+      "text_sha256": "11ac087fa4721be7b27c4fddd9aed298a0b2f5c8bd8cb1dc23a9cd9f4dbd62d0",
+      "heading": "Advertising and Branding - MA"
+    },
+    "45c5d5936960dd34": {
+      "url": "https://www.bcu.ac.uk/courses/international-education-ma-2027-28",
+      "captured_at": "2026-11-03T01:53:00.388511+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/international-education-ma-2027-28",
+      "file": "evidence/45c5d5936960dd34.html",
+      "sha256": "1464d28ca2c08b987530ffd97516b5543e774d32dfc18431a7ecdb9d7ab92630",
+      "text_file": "evidence/45c5d5936960dd34.txt",
+      "text_sha256": "13f98f22c6d82e098e2404b90ce5b06dce37b6d298dcf17fc8815592c5612cdb",
+      "heading": "Education (International Education) - MA"
+    },
+    "311a56fd8457f997": {
+      "url": "https://www.bcu.ac.uk/international/fees-costs-and-scholarships/pg-scholarships",
+      "captured_at": "2026-11-03T01:53:09.443709+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/international/fees-costs-and-scholarships/pg-scholarships",
+      "file": "evidence/311a56fd8457f997.html",
+      "sha256": "32865b4eea63a0f6fbd413668fa85b8cb3b051db614d78dfcf44f27ed987db22",
+      "text_file": "evidence/311a56fd8457f997.txt",
+      "text_sha256": "82dbb2a003b59258eb3190a4e19c5716c45e7e5bff020dc37a3cb1e4852ecc92",
+      "heading": "International Postgraduate Scholarships"
+    },
+    "58c84826b5d7cdb0": {
+      "url": "https://www.bcu.ac.uk/courses/sociology-bsc-hons-2027-28",
+      "captured_at": "2026-11-03T01:53:09.166696+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/sociology-bsc-hons-2027-28",
+      "file": "evidence/58c84826b5d7cdb0.html",
+      "sha256": "7204c281e20f4a2baa1adb63ead167519f4627c9512f26fe273110f62472bb9e",
+      "text_file": "evidence/58c84826b5d7cdb0.txt",
+      "text_sha256": "34e94b435c4e8dc6490b3ebd2c3b546ccb3c8b3e12a724c641330edfc277853c",
+      "heading": "Sociology - BSc (Hons)"
+    },
+    "d60631a0b8bde433": {
+      "url": "https://www.bcu.ac.uk/international/how-to-pay",
+      "captured_at": "2026-11-03T01:53:10.144151+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/international/how-to-pay",
+      "file": "evidence/d60631a0b8bde433.html",
+      "sha256": "ed570d64d441b8ff52960daf879acf008fbd73b0c9abcc75847a34311d75a1b3",
+      "text_file": "evidence/d60631a0b8bde433.txt",
+      "text_sha256": "ef2ce6da83e16dafbe7fc90ca2ef78d36777ad26ebea898f177e807b95c3ccd0",
+      "heading": "Paying your tuition fees as an overseas student"
+    },
+    "9a4e356ac8cbe8a3": {
+      "url": "https://www.bcu.ac.uk/courses/search?perpage=1000",
+      "captured_at": "2026-11-03T01:53:09.095226+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/search?perpage=1000",
+      "file": "evidence/9a4e356ac8cbe8a3.html",
+      "sha256": "0115780568861c6ae8897e7cd77ec0d736cf2efd268b9850f222d8b1f21ab46b",
+      "text_file": "evidence/9a4e356ac8cbe8a3.txt",
+      "text_sha256": "3eb6dff571342c920c13442bfead49ac34ddfad966be99760e662f7720471764",
+      "heading": "Course search results"
+    },
+    "919b2bcc2d5776ca": {
+      "url": "https://www.bcu.ac.uk/courses/sports-business-management-ba-hons-2027-28",
+      "captured_at": "2026-11-03T01:53:09.308538+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/sports-business-management-ba-hons-2027-28",
+      "file": "evidence/919b2bcc2d5776ca.html",
+      "sha256": "83b3b4e0d937f8b089095098318e418b92621bade123c0d84444650749910148",
+      "text_file": "evidence/919b2bcc2d5776ca.txt",
+      "text_sha256": "a87240402e62cac21ddbaeeb392ed2c8144c03e8ad729fb80f1daf8bf311165e",
+      "heading": "Sport Business Management - BA (Hons)"
+    },
+    "4ebc990e45bee5ad": {
+      "url": "https://www.bcu.ac.uk/international/your-application/key-dates",
+      "captured_at": "2026-11-03T01:53:15.071183+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/international/your-application/key-dates",
+      "file": "evidence/4ebc990e45bee5ad.html",
+      "sha256": "71868d1f2c8fd91ba979ae973c7063eb2ee75843e22a1fb4c673ae076dc8a0fc",
+      "text_file": "evidence/4ebc990e45bee5ad.txt",
+      "text_sha256": "79bd7c881373b0ba6489ac76544168fdf677d376cc149af953686cf5e5ec9a69",
+      "heading": "Dates"
+    },
+    "1ca9f2bfbef2b2d9": {
+      "url": "https://www.bcu.ac.uk/international/preparing-for-the-uk/get-your-cas",
+      "captured_at": "2026-11-03T01:53:14.855578+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/international/preparing-for-the-uk/get-your-cas",
+      "file": "evidence/1ca9f2bfbef2b2d9.html",
+      "sha256": "5e0073db32a13e63a4a8086790202ab996fce76d2376aa3162c14a32c4dcfcc0",
+      "text_file": "evidence/1ca9f2bfbef2b2d9.txt",
+      "text_sha256": "1a9a3a97f329f18e7c4701a758350ca55146a08ec33f91c24b1a332e13ec8f35",
+      "heading": "Getting your CAS"
+    },
+    "00f4795e668cd24e": {
+      "url": "https://www.bcu.ac.uk/student-info/types-of-study/postgraduate/fees-and-funding/graduate-scholarship",
+      "captured_at": "2026-11-03T01:53:15.193162+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/student-info/types-of-study/postgraduate/fees-and-funding/graduate-scholarship",
+      "file": "evidence/00f4795e668cd24e.html",
+      "sha256": "02fa021fede705e026b1deb8b3bc75a73b9a1bc785c9cb5a6b1f1caad0c1557e",
+      "text_file": "evidence/00f4795e668cd24e.txt",
+      "text_sha256": "ffda9b0d8ae5319803ae0ff1d37c2e1003d489dfac713cda6fe3730443022eeb",
+      "heading": "Graduate Scholarship"
+    },
+    "9c13c7783a172187": {
+      "url": "https://www.bcu.ac.uk/subject-areas/business-and-management/2026-courses",
+      "captured_at": "2026-11-03T01:53:15.224290+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/subject-areas/business-and-management/2026-courses",
+      "file": "evidence/9c13c7783a172187.html",
+      "sha256": "338c2500d2ca962bdd3c5d76f641a4a5d52c5e5a73cc3e50824e5478105f5dd5",
+      "text_file": "evidence/9c13c7783a172187.txt",
+      "text_sha256": "d959c04eda83daab025e241e2ed3b2005c4c811fd81e1b4e3d55c2cac3408a30",
+      "heading": "Revalidated courses for 2026 / 27 entry"
+    },
+    "84d3180de4343695": {
+      "url": "https://www.bcu.ac.uk/courses/criminology-ba-hons-2026-27",
+      "captured_at": "2026-11-03T01:54:47.726109+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/criminology-bsc-hons-2027-28",
+      "file": "evidence/84d3180de4343695.html",
+      "sha256": "6efe1851a715c96e223cf8966d85e68755df3384505d78b38373138d3a5b402e",
+      "text_file": "evidence/84d3180de4343695.txt",
+      "text_sha256": "33b423b8e7fb879cac8bfa9c013b691fd57e842c20d2f43068a4bbe6ea5a2e03",
+      "heading": "Criminology - BSc (Hons)"
+    },
+    "222a25f4b8cfe56a": {
+      "url": "https://www.bcu.ac.uk/courses/criminology-policing-and-investigation-ba-hons-2026-27",
+      "captured_at": "2026-11-03T01:54:47.726699+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/criminology-policing-and-investigation-bsc-hons-2027-28",
+      "file": "evidence/222a25f4b8cfe56a.html",
+      "sha256": "3758d61f42c3a55cf4c606a9988102a1d3928ce1088d337d65526980c4cc2eb3",
+      "text_file": "evidence/222a25f4b8cfe56a.txt",
+      "text_sha256": "75be2c10b5d32a0924cc1ceea5a910d5f64b2110764534b8f4814a09d11c8d6a",
+      "heading": "Criminology, Policing and Investigation - BSc (Hons)"
+    },
+    "1bc50abfc929683f": {
+      "url": "https://www.bcu.ac.uk/courses/sociology-ba-hons-2026-27",
+      "captured_at": "2026-11-03T01:54:47.746767+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/sociology-bsc-hons-2027-28",
+      "file": "evidence/1bc50abfc929683f.html",
+      "sha256": "fa7b374340ff776c41aecac15c54186679beec41d3c42c4f58b427348dd7fa5e",
+      "text_file": "evidence/1bc50abfc929683f.txt",
+      "text_sha256": "34e94b435c4e8dc6490b3ebd2c3b546ccb3c8b3e12a724c641330edfc277853c",
+      "heading": "Sociology - BSc (Hons)"
+    },
+    "e690d3831ce7c6b2": {
+      "url": "https://www.bcu.ac.uk/courses/international-mba-2027-28",
+      "captured_at": "2026-11-03T01:54:47.729227+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/international-mba-2027-28",
+      "file": "evidence/e690d3831ce7c6b2.html",
+      "sha256": "b0425360b57341ff52ae992511c59359be3e1aad7c6c8e0f4f5006f58d015e7b",
+      "text_file": "evidence/e690d3831ce7c6b2.txt",
+      "text_sha256": "f0b6962a5350e3d9903626160fffb25d8e0863ffbed5b2d4011ca00916eb5834",
+      "heading": "International MBA - MBA"
+    },
+    "ab5433bb049893cb": {
+      "url": "https://www.bcu.ac.uk/student-info/i-am-bcu/adriana-cahongo",
+      "captured_at": "2026-11-03T01:54:55.219511+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/student-info/i-am-bcu/adriana-cahongo",
+      "file": "evidence/ab5433bb049893cb.html",
+      "sha256": "c2c9f75b9371cec6ac3f962759c25732abac1cd8aad876ab465abb102899073a",
+      "text_file": "evidence/ab5433bb049893cb.txt",
+      "text_sha256": "f974c0e60c61fdb6e24e4a2936845fdc396fe22a37b312d98a8b9bf64893f98a",
+      "heading": "Adriana Cahongo"
+    }
+  },
+  "identity_preparation_counts": {
+    "stored_record_mapping_confirmation_required": 9,
+    "stronger_documentary_identity_basis": 7
+  },
+  "published_option_fee_observations": 15,
+  "unpublished_option_fee_observations": 1,
+  "january_application_windows": {
+    "Pakistan_and_Bangladesh": {
+      "applications_close": "2026-11-11",
+      "interview_deposit_due": "2026-11-16",
+      "CAS_documents_and_interview_due": "2026-11-27",
+      "CAS_deposit_due": "2026-12-04",
+      "last_CAS_issue": "2026-12-11"
+    },
+    "Ghana_India_Iran_Nepal_Nigeria_Sierra_Leone_Somalia": {
+      "applications_close": "2026-11-18",
+      "interview_deposit_due": "2026-11-23",
+      "CAS_documents_and_interview_due": "2026-12-04",
+      "CAS_deposit_due": "2026-12-11",
+      "last_CAS_issue": "2026-12-18"
+    },
+    "all_other_countries": {
+      "applications_close": "2026-12-04",
+      "interview_deposit_due": null,
+      "CAS_documents_and_interview_due": null,
+      "CAS_deposit_due": "2026-12-11",
+      "last_CAS_issue": "2026-12-23"
+    }
+  },
+  "guarded_preparation_rules": [
+    "No mutation is authorized by this preparation command.",
+    "Before any later apply: reconcile the complete database state, verify live exact-course/policy sources (or permitted dated fallback), require explicit correction flags and apply only approved candidates atomically.",
+    "Preserve all unrelated course/fee/funding/reference rows and fourJanuary receipts; retain before/after audit and rollback support.",
+    "Course identity corrections, fee import and current comparison eligibility are separate decisions.",
+    "Unconfirmed funding alone does not invalidate a verified gross fee; unknown application scope still withholds current quotes."
+  ],
+  "scholarship_page_questions": [
+    "Which exact course, award, intake, mode, duration and site does the offer confirm?",
+    "Does the award cover this entry year and applicant, and is it a tuition reduction rather than maintenance/loan support?",
+    "Is this the fullMaster programme or the excludedMaster’s-stage top-up?",
+    "Which domicile deadline category, applying-from payment region and actual prior payments are confirmed?",
+    "Which single confirmed tuition award applies, and what is the actual remaining offer deposit balance and due date?"
+  ],
+  "actionable_import_proposals": 0,
+  "database_changes": false,
+  "api_changes": false,
+  "combined_register_changed": false,
+  "status": "guarded_preparation_completed_no_imports"
+}

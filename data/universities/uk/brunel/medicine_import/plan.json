@@ -1,0 +1,228 @@
+{
+  "university_id": "UK015",
+  "assessment_date": "2026-11-09",
+  "expires_on": "2026-11-16",
+  "remaining55_review_sha256": "020c8b406caf2326cb94e289c54f734b2de0bd28fd21985f5529ad659416dfb9",
+  "sources": {
+    "captures/medicine-mbbs": {
+      "url": "https://www.brunel.ac.uk/study/courses/medicine-mbbs",
+      "final_url": "https://www.brunel.ac.uk/study/courses/medicine-mbbs",
+      "status": 200,
+      "captured_at": "2026-11-08T23:10:35.861486+00:00",
+      "file": "sources/captures__medicine-mbbs.html",
+      "sha256": "875a887fab50a1739715098ad1a0a6fb4ed8b169bd8f04f993308ca59bef7d43",
+      "kind": "course"
+    },
+    "extra/medicine-direct": {
+      "url": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MEDICINEMBBSFTD&code2=0001",
+      "final_url": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MEDICINEMBBSFTD&code2=0001",
+      "status": 200,
+      "captured_at": "2026-11-08T23:09:31.367844+00:00",
+      "file": "sources/extra__medicine-direct.json",
+      "sha256": "ae5b32d930337815e798b4a08e0d7beb0a4b3cef369d9ba72bdd29b1c46983a2",
+      "kind": "portal_projection",
+      "original_response_sha256": "c15552728ba61511c83988c0421cdc80563ad37f3abc5ce1fbc903fb35558484"
+    },
+    "policies/deposits": {
+      "url": "https://www.brunel.ac.uk/about/admissions/Deposits-and-tuition-fee-instalments",
+      "final_url": "https://www.brunel.ac.uk/about/admissions/Deposits-and-tuition-fee-instalments",
+      "status": 200,
+      "captured_at": "2026-11-08T23:09:29.128257+00:00",
+      "file": "sources/policies__deposits.html",
+      "sha256": "a941e6d81fa6ff27c122af493bbb7a28bfcf084cfc6afac9f963819affca727f",
+      "kind": "policy"
+    },
+    "policies/payments": {
+      "url": "https://www.brunel.ac.uk/international/fees-and-funding/making-a-payment",
+      "final_url": "https://www.brunel.ac.uk/international/fees-and-funding/making-a-payment",
+      "status": 200,
+      "captured_at": "2026-11-08T23:08:58.450855+00:00",
+      "file": "sources/policies__payments.html",
+      "sha256": "d1089fd4bb0606538a73540e74bfe8fde9f71341e3d6f8c1f1079028d603f271",
+      "kind": "policy"
+    },
+    "policies/graduate-discount": {
+      "url": "https://www.brunel.ac.uk/scholarships/brunel-graduate-discount",
+      "final_url": "https://www.brunel.ac.uk/scholarships/brunel-graduate-discount",
+      "status": 200,
+      "captured_at": "2026-11-08T23:08:37.768786+00:00",
+      "file": "sources/policies__graduate-discount.html",
+      "sha256": "c08bf9c997f8d88b7349aa12de7d4fa32805172454cfa6e16f517f83d4713894",
+      "kind": "policy"
+    },
+    "policies/eu-ug-2027": {
+      "url": "https://www.brunel.ac.uk/scholarships/eu-undergraduate-discount",
+      "final_url": "https://www.brunel.ac.uk/scholarships/eu-undergraduate-discount",
+      "status": 200,
+      "captured_at": "2026-11-08T23:09:29.125513+00:00",
+      "file": "sources/policies__eu-ug-2027.html",
+      "sha256": "bf9ecb56d48eba22b12702616116da27b76a9d5c53ca93c967969693c3ab31c9",
+      "kind": "policy"
+    },
+    "policies/beaconhouse": {
+      "url": "https://www.brunel.ac.uk/scholarships/beaconhouse-school-discount",
+      "final_url": "https://www.brunel.ac.uk/scholarships/beaconhouse-school-discount",
+      "status": 200,
+      "captured_at": "2026-11-08T23:09:29.063828+00:00",
+      "file": "sources/policies__beaconhouse.html",
+      "sha256": "2d0b94ca079b3cb853c65f87584e00377279d119f5b0732f35f4220cfdc3eaaf",
+      "kind": "policy"
+    }
+  },
+  "route": {
+    "kind": "exact_international_route_candidate",
+    "course_id": "C_UK015_76",
+    "start_month": "September",
+    "start_year": 2027,
+    "academic_year": "2027/28",
+    "duration": "5 Years",
+    "gross_annual_tuition_gbp": "49395.00",
+    "fee_basis": "annual_tuition",
+    "study_year": 1,
+    "application_url": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MEDICINEMBBSFTD&code2=0001",
+    "application_code": "MEDICINEMBBSFTD",
+    "international_apply_by": "2027-06-30",
+    "home_apply_by": "2026-10-15",
+    "source_key": "captures/medicine-mbbs",
+    "portal_projection_key": "extra/medicine-direct",
+    "requires_separate_guarded_preparation": true,
+    "import_approved": false,
+    "residency": "INTL",
+    "currency": "GBP",
+    "study_mode": "full_time",
+    "delivery": "on_campus"
+  },
+  "before": {
+    "course": {
+      "course_id": "C_UK015_76",
+      "university_id": "UK015",
+      "subject_id": 91,
+      "title": "Medicine MBBS",
+      "level": "UG",
+      "overview": "A primary medical qualification specifically for international students, focusing on clinical practice.",
+      "modules": "Clinical Science, Patient Care, Medical Ethics, Surgery, General Practice",
+      "entry_requirements": "AAA (Chemistry/Biology); UCAT required; IELTS 7.0 (7.0)",
+      "duration": "5 Years",
+      "location": "Uxbridge Campus",
+      "start_year": 2026,
+      "start_month": "September",
+      "is_active": true,
+      "ucas_cao_code": "",
+      "work_placement": false,
+      "intake_months": "September",
+      "course_url": "www.brunel.ac.uk",
+      "created_at": "2026-03-28T18:15:15.263596+00:00",
+      "updated_at": "2026-03-28T18:15:15.263630+00:00"
+    },
+    "tuition": {
+      "id": 7367,
+      "course_id": "C_UK015_76",
+      "residency": "INTL",
+      "tuition_fee": "44905.0",
+      "scholarship": "0.0",
+      "tuition_deposit": "5000",
+      "currency": "GBP",
+      "scholarship_source_id": null
+    }
+  },
+  "proposed": {
+    "course": {
+      "course_id": "C_UK015_76",
+      "university_id": "UK015",
+      "subject_id": 91,
+      "title": "Medicine MBBS",
+      "level": "UG",
+      "overview": "Five-year, full-time medical degree with clinical training for Home and international applicants.",
+      "modules": "Clinical Science, Patient Care, Medical Ethics, Surgery, General Practice",
+      "entry_requirements": "School-leaver A-level route: AAA including Chemistry or Biology and a second science. Brunel lists IELTS 7.0 overall with at least 7.0 in each area. International applicants do not require UCAT or GAMSAT. See Brunel's Medicine MBBS page for qualification, English language and Home admissions requirements.",
+      "duration": "5 Years",
+      "location": "Uxbridge Campus",
+      "start_year": 2027,
+      "start_month": "September",
+      "is_active": true,
+      "ucas_cao_code": "A100",
+      "work_placement": false,
+      "intake_months": "September",
+      "course_url": "https://www.brunel.ac.uk/study/courses/medicine-mbbs",
+      "created_at": "2026-03-28T18:15:15.263596+00:00",
+      "updated_at": "2026-03-28T18:15:15.263630+00:00"
+    },
+    "tuition": {
+      "id": 7367,
+      "course_id": "C_UK015_76",
+      "residency": "INTL",
+      "tuition_fee": "49395.00",
+      "scholarship": "0.0",
+      "tuition_deposit": null,
+      "currency": "GBP",
+      "scholarship_source_id": null
+    }
+  },
+  "changed_course_fields": {
+    "overview": {
+      "before": "A primary medical qualification specifically for international students, focusing on clinical practice.",
+      "after": "Five-year, full-time medical degree with clinical training for Home and international applicants."
+    },
+    "entry_requirements": {
+      "before": "AAA (Chemistry/Biology); UCAT required; IELTS 7.0 (7.0)",
+      "after": "School-leaver A-level route: AAA including Chemistry or Biology and a second science. Brunel lists IELTS 7.0 overall with at least 7.0 in each area. International applicants do not require UCAT or GAMSAT. See Brunel's Medicine MBBS page for qualification, English language and Home admissions requirements."
+    },
+    "start_year": {
+      "before": 2026,
+      "after": 2027
+    },
+    "ucas_cao_code": {
+      "before": "",
+      "after": "A100"
+    },
+    "course_url": {
+      "before": "www.brunel.ac.uk",
+      "after": "https://www.brunel.ac.uk/study/courses/medicine-mbbs"
+    }
+  },
+  "clinical_training": "Clinical training forms part of the five-year MBBS.",
+  "admissions": {
+    "international": {
+      "routes": [
+        "Brunel direct",
+        "UCAS"
+      ],
+      "published_deadline": "2027-06-30",
+      "earlier_closure_possible": true,
+      "capacity_confirmed": false
+    },
+    "home": {
+      "routes": [
+        "UCAS"
+      ],
+      "published_deadline": "2026-10-15"
+    }
+  },
+  "deposit_policy": {
+    "published_mbbs_amount_gbp": "10000.00",
+    "stage": "Before unconditional offer",
+    "deadline_basis": "Brunel sends a deadline following an offer.",
+    "credited_towards_tuition": true,
+    "applicant_quote_gbp": null,
+    "applicant_deadline": null,
+    "applicant_balance_gbp": null
+  },
+  "funding_review": {
+    "eu_ug_bursary": "MBBS excluded by the scheme.",
+    "beaconhouse_discount": "MBBS excluded by the scheme.",
+    "graduate_discount": "International MBBS eligibility requires written confirmation. The course reference is in the Home funding section and the discount introduction describes postgraduate courses.",
+    "nhs_funding": "Course-page funding information is scoped to Home graduates.",
+    "confirmed_applicant_award_gbp": null,
+    "net_tuition_after_award_gbp": null,
+    "scholarship_page_questions": [
+      "Has Brunel confirmed an award in writing for this international MBBS offer and fee year?",
+      "Does the offer specify the eligible tuition period, award amount and any stacking restrictions?"
+    ]
+  },
+  "required_approval": [
+    "September 2026 to September 2027 intake correction",
+    "Course details shown in the preview"
+  ],
+  "import_authorized": false,
+  "actionable_import_proposals": 0
+}

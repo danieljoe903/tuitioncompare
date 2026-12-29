@@ -1,0 +1,684 @@
+{
+  "assessed_on": "2026-11-07",
+  "records": [
+    {
+      "course_id": "C_UK014_13",
+      "before_course": {
+        "course_id": "C_UK014_13",
+        "university_id": "UK014",
+        "subject_id": 79,
+        "title": "LLB (Hons) Law",
+        "level": "UG",
+        "overview": "A qualifying law degree with a focus on practical advocacy and contemporary legal challenges.",
+        "modules": "Criminal Law, Contract Law, Public Law, Equity and Trusts",
+        "entry_requirements": "UCAS 112-128; IELTS 6.5 (6.0)",
+        "duration": "3 Years",
+        "location": "Lansdowne Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bournemouth.ac.uk",
+        "created_at": "2026-03-28T18:15:10.687454+00:00",
+        "updated_at": "2026-03-28T18:15:10.687487+00:00"
+      },
+      "legacy_tuition_rows": [
+        {
+          "id": 7041,
+          "course_id": "C_UK014_13",
+          "residency": "INTL",
+          "tuition_fee": "19635.0",
+          "scholarship": "2500.0",
+          "tuition_deposit": "5000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 7042,
+          "course_id": "C_UK014_13",
+          "residency": "EU",
+          "tuition_fee": "19635.0",
+          "scholarship": "2500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "proposed_course_changes": {
+        "start_year": 2027,
+        "location": "Talbot Campus"
+      },
+      "intl_tuition_id": 7041,
+      "proposal": {
+        "course_id": "C_UK014_13",
+        "gross_gbp": 18635,
+        "fee_scope": "entry_year",
+        "year": "2027/28",
+        "intake": "September 2027",
+        "duration_months": 36,
+        "proposed_campus": "Talbot Campus",
+        "application_evidence_url": "https://www.ucas.com/explore/courses/797d638e-82eb-d6ad-8a63-ac5c3ac6b3d3/course?studyYear=2027",
+        "published_fee_card": "September 2027 start",
+        "fee_text": "£10,050 (UK, ROI & CI), £18,635 (Int'l)*",
+        "course_source_url": "https://www.bournemouth.ac.uk/study/courses/llb-hons-law-1",
+        "approved_for_import": false,
+        "applicant_window_confirmed": false,
+        "full_programme_total_gbp": null,
+        "applicant_scholarship_gbp": null,
+        "applicant_deposit_gbp": null
+      },
+      "reason": "Use the separate standard Law UCAS route (M100/B50). BU’s course page button leads to foundation; its own course facts distinguish the three-year standard route from M102. Correct Lansdowne to Talbot.",
+      "application_check": "independent_UCAS_listing_recheck_required",
+      "required_source_urls": [
+        "https://www.bournemouth.ac.uk/study/courses/llb-hons-law-1",
+        "https://www.bournemouth.ac.uk/study/undergraduate/fees-funding/undergraduate-tuition-fees",
+        "https://www.bournemouth.ac.uk/study/undergraduate/how-apply/how-when-apply/application-guide-international-students",
+        "https://www.ucas.com/explore/courses/797d638e-82eb-d6ad-8a63-ac5c3ac6b3d3/course?studyYear=2027"
+      ],
+      "official_course_url": "https://www.bournemouth.ac.uk/study/courses/llb-hons-law-1",
+      "application_url": "https://www.ucas.com/explore/courses/797d638e-82eb-d6ad-8a63-ac5c3ac6b3d3/course?studyYear=2027",
+      "documentary_proposal": {
+        "course_changes": {
+          "start_year": 2027,
+          "location": "Talbot Campus"
+        },
+        "intl_tuition_id": 7041,
+        "gross_tuition_gbp": 18635,
+        "academic_year": "2027/28",
+        "study_period": "entry_year",
+        "basis": "annual_tuition",
+        "intake": "September 2027"
+      },
+      "fee_observation": {
+        "amount_gbp": 18635,
+        "academic_year": "2027/28",
+        "study_period": "entry_year",
+        "fee_text": "£10,050 (UK, ROI & CI), £18,635 (Int'l)*"
+      },
+      "ucas_selected_option": {
+        "id": "7bdeefc0-cbe8-4faf-8479-050e5f0e815d",
+        "label": "Bachelor of Law (with Honours) • Full-Time • 3 Years"
+      }
+    },
+    {
+      "course_id": "C_UK014_28",
+      "before_course": {
+        "course_id": "C_UK014_28",
+        "university_id": "UK014",
+        "subject_id": null,
+        "title": "MA Producing for Film and Television",
+        "level": "PG",
+        "overview": "Preparing for the business side of the screen industries, from finance to distribution.",
+        "modules": "Development and Finance, Production Management, Media Law, Final Project",
+        "entry_requirements": "2.2 Honours; IELTS 6.5 (6.0)",
+        "duration": "1 Year",
+        "location": "Talbot Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bournemouth.ac.uk",
+        "created_at": "2026-03-28T18:15:11.129734+00:00",
+        "updated_at": "2026-03-28T18:15:11.129777+00:00"
+      },
+      "legacy_tuition_rows": [
+        {
+          "id": 7071,
+          "course_id": "C_UK014_28",
+          "residency": "INTL",
+          "tuition_fee": "18900.0",
+          "scholarship": "4500.0",
+          "tuition_deposit": "5000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 7072,
+          "course_id": "C_UK014_28",
+          "residency": "EU",
+          "tuition_fee": "18900.0",
+          "scholarship": "4500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "proposed_course_changes": {
+        "start_year": 2027
+      },
+      "intl_tuition_id": 7071,
+      "proposal": {
+        "course_id": "C_UK014_28",
+        "gross_gbp": 19750,
+        "fee_scope": "entry_year",
+        "year": "2027/28",
+        "intake": "September 2027",
+        "duration_months": 12,
+        "proposed_campus": "Talbot Campus",
+        "application_evidence_url": "https://evision.bournemouth.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D_MAPFTF_00&code2=0013",
+        "published_fee_card": "September 2027",
+        "fee_text": "£11,750 (UK, ROI & CI) £19,750 (Int'l)",
+        "course_source_url": "https://www.bournemouth.ac.uk/study/courses/ma-producing-film-television",
+        "approved_for_import": false,
+        "applicant_window_confirmed": false,
+        "full_programme_total_gbp": null,
+        "applicant_scholarship_gbp": null,
+        "applicant_deposit_gbp": null
+      },
+      "reason": "The exact Talbot MA lists one year full-time, a September 2027 overseas card and a subsequent-year pricing caveat. Prepare only the published entry-year amount. Confirm fee wording before enabling any programme-total quote.",
+      "application_check": "published_myHub_option",
+      "required_source_urls": [
+        "https://www.bournemouth.ac.uk/study/courses/ma-producing-film-television",
+        "https://www.bournemouth.ac.uk/study/postgraduate/fees-funding/fees",
+        "https://www.bournemouth.ac.uk/study/postgraduate/how-apply"
+      ],
+      "official_course_url": "https://www.bournemouth.ac.uk/study/courses/ma-producing-film-television",
+      "application_url": "https://evision.bournemouth.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D_MAPFTF_00&code2=0013",
+      "documentary_proposal": {
+        "course_changes": {
+          "start_year": 2027
+        },
+        "intl_tuition_id": 7071,
+        "gross_tuition_gbp": 19750,
+        "academic_year": "2027/28",
+        "study_period": "entry_year",
+        "basis": "annual_tuition",
+        "intake": "September 2027"
+      },
+      "fee_observation": {
+        "amount_gbp": 19750,
+        "academic_year": "2027/28",
+        "study_period": "entry_year",
+        "fee_text": "£11,750 (UK, ROI & CI) £19,750 (Int'l)"
+      }
+    },
+    {
+      "course_id": "C_UK014_33",
+      "before_course": {
+        "course_id": "C_UK014_33",
+        "university_id": "UK014",
+        "subject_id": 23,
+        "title": "MSc International Management",
+        "level": "PG",
+        "overview": "Equipping leaders for global trade environments with a focus on sustainable strategy.",
+        "modules": "Global Strategy, Leadership, Financial Management, Marketing",
+        "entry_requirements": "2.2 Honours; IELTS 6.0 (5.5)",
+        "duration": "1 Year",
+        "location": "Talbot Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bournemouth.ac.uk",
+        "created_at": "2026-03-28T18:15:11.291150+00:00",
+        "updated_at": "2026-03-28T18:15:11.291180+00:00"
+      },
+      "legacy_tuition_rows": [
+        {
+          "id": 7081,
+          "course_id": "C_UK014_33",
+          "residency": "INTL",
+          "tuition_fee": "18900.0",
+          "scholarship": "4500.0",
+          "tuition_deposit": "5000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 7082,
+          "course_id": "C_UK014_33",
+          "residency": "EU",
+          "tuition_fee": "18900.0",
+          "scholarship": "4500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "proposed_course_changes": {
+        "start_year": 2027,
+        "location": "Lansdowne Campus (with additional activities on Talbot Campus)"
+      },
+      "intl_tuition_id": 7081,
+      "proposal": {
+        "course_id": "C_UK014_33",
+        "gross_gbp": 19075,
+        "fee_scope": "entry_year",
+        "year": "2027/28",
+        "intake": "September 2027",
+        "duration_months": 12,
+        "proposed_campus": "Lansdowne Campus (with additional activities on Talbot Campus)",
+        "application_evidence_url": "https://evision.bournemouth.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D_MSIMF_01&code2=0013",
+        "published_fee_card": "2027/2028",
+        "fee_text": "£12,075 (UK, ROI & CI) £19,075* (Int'l)",
+        "course_source_url": "https://www.bournemouth.ac.uk/study/courses/msc-international-management",
+        "approved_for_import": false,
+        "applicant_window_confirmed": false,
+        "full_programme_total_gbp": null,
+        "applicant_scholarship_gbp": null,
+        "applicant_deposit_gbp": null
+      },
+      "reason": "Use the one-year standard option. Correct the stored Talbot-only location to Lansdowne with additional Talbot activity. Keep the 24-month placement option separate.",
+      "application_check": "published_myHub_option",
+      "required_source_urls": [
+        "https://www.bournemouth.ac.uk/study/courses/msc-international-management",
+        "https://www.bournemouth.ac.uk/study/postgraduate/fees-funding/fees",
+        "https://www.bournemouth.ac.uk/study/postgraduate/how-apply"
+      ],
+      "official_course_url": "https://www.bournemouth.ac.uk/study/courses/msc-international-management",
+      "application_url": "https://evision.bournemouth.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D_MSIMF_01&code2=0013",
+      "documentary_proposal": {
+        "course_changes": {
+          "start_year": 2027,
+          "location": "Lansdowne Campus (with additional activities on Talbot Campus)"
+        },
+        "intl_tuition_id": 7081,
+        "gross_tuition_gbp": 19075,
+        "academic_year": "2027/28",
+        "study_period": "entry_year",
+        "basis": "annual_tuition",
+        "intake": "September 2027"
+      },
+      "fee_observation": {
+        "amount_gbp": 19075,
+        "academic_year": "2027/28",
+        "study_period": "entry_year",
+        "fee_text": "£12,075 (UK, ROI & CI) £19,075* (Int'l)"
+      }
+    },
+    {
+      "course_id": "C_UK014_86",
+      "before_course": {
+        "course_id": "C_UK014_86",
+        "university_id": "UK014",
+        "subject_id": 79,
+        "title": "LLB (Hons) Law (with Foundation Year)",
+        "level": "UG",
+        "overview": "Extended pathway building foundational legal research and academic literacy for aspiring solicitors.",
+        "modules": "Law and Society, English Legal System, Academic Skills, Ethics",
+        "entry_requirements": "UCAS 80; IELTS 6.5 (6.0)",
+        "duration": "4 Years",
+        "location": "Lansdowne Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bournemouth.ac.uk",
+        "created_at": "2026-03-28T18:15:12.795749+00:00",
+        "updated_at": "2026-03-28T18:15:12.795785+00:00"
+      },
+      "legacy_tuition_rows": [
+        {
+          "id": 7187,
+          "course_id": "C_UK014_86",
+          "residency": "INTL",
+          "tuition_fee": "19635.0",
+          "scholarship": "2500.0",
+          "tuition_deposit": "5000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 7188,
+          "course_id": "C_UK014_86",
+          "residency": "EU",
+          "tuition_fee": "19635.0",
+          "scholarship": "2500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "proposed_course_changes": {
+        "start_year": 2027,
+        "location": "Talbot Campus"
+      },
+      "intl_tuition_id": 7187,
+      "proposal": {
+        "course_id": "C_UK014_86",
+        "gross_gbp": 18635,
+        "fee_scope": "foundation_year",
+        "year": "2027/28",
+        "intake": "September 2027",
+        "duration_months": 48,
+        "proposed_campus": "Talbot Campus",
+        "application_evidence_url": "https://www.ucas.com/explore/courses/22d81c1c-9232-4c18-933b-fe506bbe8b27/law-with-foundation-year?studyYear=2027",
+        "published_fee_card": "September 2027 start",
+        "fee_text": "Foundation year: £5,760 (UK, ROI & CI), £18,635 (Int'l)",
+        "course_source_url": "https://www.bournemouth.ac.uk/study/courses/llb-hons-law-1",
+        "approved_for_import": false,
+        "applicant_window_confirmed": false,
+        "full_programme_total_gbp": null,
+        "applicant_scholarship_gbp": null,
+        "applicant_deposit_gbp": null
+      },
+      "reason": "Correct Lansdowne to Talbot. Use the separate M102 foundation route and the explicit foundation-year line.",
+      "application_check": "independent_UCAS_listing_recheck_required",
+      "required_source_urls": [
+        "https://www.bournemouth.ac.uk/study/courses/llb-hons-law-1",
+        "https://www.bournemouth.ac.uk/study/undergraduate/fees-funding/undergraduate-tuition-fees",
+        "https://www.bournemouth.ac.uk/study/undergraduate/how-apply/how-when-apply/application-guide-international-students",
+        "https://www.ucas.com/explore/courses/22d81c1c-9232-4c18-933b-fe506bbe8b27/law-with-foundation-year?studyYear=2027"
+      ],
+      "official_course_url": "https://www.bournemouth.ac.uk/study/courses/llb-hons-law-1",
+      "application_url": "https://www.ucas.com/explore/courses/22d81c1c-9232-4c18-933b-fe506bbe8b27/law-with-foundation-year?studyYear=2027",
+      "documentary_proposal": {
+        "course_changes": {
+          "start_year": 2027,
+          "location": "Talbot Campus"
+        },
+        "intl_tuition_id": 7187,
+        "gross_tuition_gbp": 18635,
+        "academic_year": "2027/28",
+        "study_period": "foundation_year",
+        "basis": "annual_tuition",
+        "intake": "September 2027"
+      },
+      "fee_observation": {
+        "amount_gbp": 18635,
+        "academic_year": "2027/28",
+        "study_period": "foundation_year",
+        "fee_text": "Foundation year: £5,760 (UK, ROI & CI), £18,635 (Int'l)"
+      },
+      "ucas_selected_option": {
+        "id": "5e3d30ea-5c79-44d7-8098-df219d99cc3f",
+        "label": "Bachelor of Law (with Honours) • Full-Time • Integrated foundation year • 4 Years"
+      }
+    }
+  ],
+  "sources": {
+    "https://www.bournemouth.ac.uk/study/courses/llb-hons-law-1": {
+      "kind": "course",
+      "september": true,
+      "law": true,
+      "projection": {
+        "heading": "LLB (Hons) Law",
+        "facts": {
+          "Next start date": "September 2027, September 2028",
+          "Location": "Bournemouth University, Talbot Campus",
+          "Duration": "3 years full-time or 4 years full-time including an optional 30-week placement. Foundation year: 4 years full-time or 5 years full-time including an optional 30-week placement",
+          "International entry requirements": "For September 2027 entry: If English is not your first language you'll need IELTS (Academic) 6.0 with minimum 5.5 in each component, or equivalent . For more information check out our international entry requirements"
+        },
+        "september_options": [],
+        "header_application_links": [
+          "https://www.ucas.com/explore/courses/22d81c1c-9232-4c18-933b-fe506bbe8b27/law-with-foundation-year?studyYear=2027"
+        ],
+        "fee_cards": [
+          {
+            "heading": "September 2027 start",
+            "price": "£10,050 (UK, ROI & CI), £18,635 (Int'l)*",
+            "subtext": [
+              ""
+            ],
+            "additional": [
+              "*European Access Scholarship: Eligible European students will receive a tuition fee reduction to £12,075 .",
+              "Foundation year: £5,760 (UK, ROI & CI), £18,635 (Int'l)",
+              "Placement year: the tuition fee for a placement year is based on the academic year in which the placement takes place. For students completing their placement in the 2027/28 academic year, the fee is £1,955 (UK, ROI, CI and Int'l)."
+            ]
+          }
+        ],
+        "annual_statements": [
+          "All fees are quoted in pounds sterling and are per year. You can find full information about funding your studies and paying your fees in our undergraduate fees and funding section. That’s also where you’ll find information about the scholarships and bursaries on offer"
+        ],
+        "application_notices": [],
+        "ucas_codes": [
+          "B50",
+          "M100",
+          "M102"
+        ]
+      },
+      "capture": {
+        "url": "https://www.bournemouth.ac.uk/study/courses/llb-hons-law-1",
+        "checked_on": "2026-11-07",
+        "status": 200,
+        "final_url": "https://www.bournemouth.ac.uk/study/courses/llb-hons-law-1",
+        "sha256": "b328b91e6a03c7a6cc1de81120c8b5c6b1f0570ba8e05c27ce969c395ed38d6c"
+      }
+    },
+    "https://www.bournemouth.ac.uk/study/undergraduate/fees-funding/undergraduate-tuition-fees": {
+      "kind": "ug_fees",
+      "projection": [
+        "2027/28 entry fees for international students",
+        "4 March 2026: Placement year tuition fee copy updated",
+        "9 October 2026: Fees for 2027/28 added, information about the European Access Scholarship added",
+        "For all fee regions, the placement year tuition fee is determined by the year you are on placement and your level of study. It is a reduced fee which will not exceed 20% of the standard annual university tuition fee (UK, ROI, CI) for the academic year you complete your placement.",
+        "Our annual full-time tuition fee for international students joining us in 2027/28 is between £17,685 and £20,685 for an undergraduate (BA/BSc/BEng) degree (including Foundation Years) delivered at one of our campuses or partner colleges.",
+        "Placement year fee",
+        "Placement year tuition fee",
+        "The tuition fee for a placement year is based on the academic year in which the placement takes place. For students completing their placement in the 2027/28 academic year, the fee is £1,955 (UK, ROI, CI and International)."
+      ],
+      "capture": {
+        "url": "https://www.bournemouth.ac.uk/study/undergraduate/fees-funding/undergraduate-tuition-fees",
+        "checked_on": "2026-11-07",
+        "status": 200,
+        "final_url": "https://www.bournemouth.ac.uk/study/undergraduate/fees-funding/undergraduate-tuition-fees",
+        "sha256": "f39f52a209e767a072504240171dcb6f61897bde391816fc84d7f8d2d4f3ba2b"
+      }
+    },
+    "https://www.bournemouth.ac.uk/study/undergraduate/how-apply/how-when-apply/application-guide-international-students": {
+      "kind": "ug_apply",
+      "projection": [
+        "Applications for undergraduate courses starting in September 2027 are now open. The UCAS 'equal consideration' application deadline for the majority of undergraduate courses is 18:00 on 13 January – we will continue to accept Late applications through UCAS until 30 June 2027 if course places are still available",
+        "If you apply for deferred entry, the conditions of any offer we make to you must be satisfied by early September 2027. In addition, any applicable fees, funding, accommodation and other terms covered in the Student Agreement will be for your year of entry (September 2028), not the year that you apply. All of this information may be subject to change, so you should consider this before you make your decision."
+      ],
+      "capture": {
+        "url": "https://www.bournemouth.ac.uk/study/undergraduate/how-apply/how-when-apply/application-guide-international-students",
+        "checked_on": "2026-11-06",
+        "status": 200,
+        "final_url": "https://www.bournemouth.ac.uk/study/undergraduate/how-apply/how-when-apply/application-guide-international-students",
+        "sha256": "38e2fd4a6a1dcbd28e8d0bf0318e23fa93e77d0e4101f5f0b7ecd85ddddd769f"
+      }
+    },
+    "https://www.ucas.com/explore/courses/797d638e-82eb-d6ad-8a63-ac5c3ac6b3d3/course?studyYear=2027": {
+      "kind": "ucas",
+      "capture": {
+        "url": "https://www.ucas.com/explore/courses/797d638e-82eb-d6ad-8a63-ac5c3ac6b3d3/course?studyYear=2027",
+        "final_url": "https://www.ucas.com/explore/courses/797d638e-82eb-d6ad-8a63-ac5c3ac6b3d3/course?studyYear=2027",
+        "status": 200,
+        "checked_on": "2026-11-07",
+        "sha256": "3f6be169a03169bbcf82db9ad794e9f633ee3010129248825439f5db942976fc"
+      },
+      "projection": {
+        "heading": "Law",
+        "entry_year": "2027-2028",
+        "provider": "B50",
+        "options": [
+          {
+            "id": "1b51653d-2b88-43b9-ad71-6b9a409a4bae",
+            "label": "Bachelor of Law (with Honours) • Full-Time • Placement (mandatory) • 4 Years"
+          },
+          {
+            "id": "7bdeefc0-cbe8-4faf-8479-050e5f0e815d",
+            "label": "Bachelor of Law (with Honours) • Full-Time • 3 Years"
+          }
+        ]
+      }
+    },
+    "https://www.bournemouth.ac.uk/study/courses/ma-producing-film-television": {
+      "kind": "course",
+      "september": true,
+      "projection": {
+        "heading": "MA Producing Film & Television",
+        "facts": {
+          "Next start date": "September 2027, September 2028",
+          "Location": "Bournemouth University, Talbot Campus",
+          "Duration": "1 year full-time",
+          "International entry requirements": "If English is not your first language you'll need IELTS (Academic) 6.5 with a minimum of 6.0 in writing, speaking, listening and reading. For more information check out our full entry requirements ."
+        },
+        "september_options": [],
+        "header_application_links": [
+          "https://evision.bournemouth.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D_MAPFTF_00&code2=0013"
+        ],
+        "fee_cards": [
+          {
+            "heading": "September 2027",
+            "price": "£11,750 (UK, ROI & CI) £19,750 (Int'l)",
+            "subtext": [
+              ""
+            ],
+            "additional": [
+              "*European Access Scholarship: Eligible European students will receive a tuition fee reduction to £12,075 .",
+              "Part-time study: Fees are charged on a pro-rata basis of the full-time fee"
+            ]
+          }
+        ],
+        "annual_statements": [],
+        "application_notices": []
+      },
+      "capture": {
+        "url": "https://www.bournemouth.ac.uk/study/courses/ma-producing-film-television",
+        "checked_on": "2026-11-07",
+        "status": 200,
+        "final_url": "https://www.bournemouth.ac.uk/study/courses/ma-producing-film-television",
+        "sha256": "f1ff2ff42e04a0710fc38104d54ecfda56c0f62279596ac04b05dc9cbffae36c"
+      }
+    },
+    "https://www.bournemouth.ac.uk/study/postgraduate/fees-funding/fees": {
+      "kind": "pg_fees",
+      "projection": [
+        "Home fees for September 2027 and January 2028 entry:",
+        "MBA – £20,000",
+        "October 2026: September 2026 entry information removed and September 2027 entry information added",
+        "Overseas fees for January 2027 entry:",
+        "Overseas fees for September 2027 and January 2028 entry:",
+        "The government offers a non-means tested postgraduate loan paid in three instalments during the academic year to cover tuition fees and living costs. The figure for September 2027 and January 2028 entry is not yet available. For January 2026 entry, a loan of up to £12,858 is available."
+      ],
+      "capture": {
+        "url": "https://www.bournemouth.ac.uk/study/postgraduate/fees-funding/fees",
+        "checked_on": "2026-11-07",
+        "status": 200,
+        "final_url": "https://www.bournemouth.ac.uk/study/postgraduate/fees-funding/fees",
+        "sha256": "274ba619ac92eb01d4123ecfb7ea8f9fcde4d265cec7e0af8d5d19748d48178a"
+      }
+    },
+    "https://www.bournemouth.ac.uk/study/postgraduate/how-apply": {
+      "kind": "pg_apply",
+      "projection": [
+        "Application deadlines",
+        "How to apply for a postgraduate taught course",
+        "To apply for a postgraduate taught course, go to the course page that you’re interested in and click the ‘Apply now’ button. You will then be taken to our online application portal, myHub.",
+        "We are unable to release a Confirmation of Acceptance for Studies (CAS) until the deposit of £5,000 is fully received and confirmed by our Finance Department, which can take up to ten working days. We recommend the use of Flywire for any payments, as they come to the university quicker than bank transfers. Please refer to your offer letter for the deposit payment deadline. For information, visit our How to pay your deposit page. All outstanding actions within myHub must also be completed for the CAS to be issued.",
+        "You can apply for any of our taught postgraduate courses (MA, MSc, MBA, LLM) directly through BU using myHub, our online application portal, with the exception of: MA Social Work, MSc Adult Nursing, MSc Mental Health Nursing and MSc/PG Dip Physician Associate Studies, where you have to apply through the UCAS website ."
+      ],
+      "capture": {
+        "url": "https://www.bournemouth.ac.uk/study/postgraduate/how-apply",
+        "checked_on": "2026-11-07",
+        "status": 200,
+        "final_url": "https://www.bournemouth.ac.uk/study/postgraduate/how-apply",
+        "sha256": "8420c73bad51069ab9f7fc81e9319c50f12b6a9da713e813395b92b513ec2f29"
+      }
+    },
+    "https://www.bournemouth.ac.uk/study/courses/msc-international-management": {
+      "kind": "course",
+      "september": true,
+      "projection": {
+        "heading": "MSc International Management",
+        "facts": {
+          "Next start date": "January 2027, September 2027",
+          "Location": "Bournemouth University, Lansdowne Campus (with additional activities on Talbot Campus)",
+          "Duration": "September: 1 year full-time or 2 years with optional 30-week work placement. January: 16 months full-time or 2 years with optional 30-week work placement",
+          "International entry requirements": "If English is not your first language you'll need IELTS (Academic) 6.0 with a minimum of 5.5 in each component, or equivalent . For more information see our full entry requirements ."
+        },
+        "september_options": [
+          {
+            "start": "September, 2027",
+            "mode": "Full time according to Funding Council definitions",
+            "duration": "1 YEAR",
+            "links": [
+              "https://evision.bournemouth.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D_MSIMF_01&code2=0013"
+            ]
+          },
+          {
+            "start": "September, 2027",
+            "mode": "Full-time with placement",
+            "duration": "24 MONTHS",
+            "links": [
+              "https://evision.bournemouth.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D_MSIMS_01&code2=0009"
+            ]
+          }
+        ],
+        "header_application_links": [
+          "https://evision.bournemouth.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D_MSIMF_02&code2=0012",
+          "https://evision.bournemouth.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D_MSIMS_02&code2=0008",
+          "https://evision.bournemouth.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D_MSIMF_01&code2=0013",
+          "https://evision.bournemouth.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D_MSIMS_01&code2=0009",
+          "https://www.ucas.com"
+        ],
+        "fee_cards": [
+          {
+            "heading": "2027/2028",
+            "price": "£12,075 (UK, ROI & CI) £19,075* (Int'l)",
+            "subtext": [
+              "September 2027 and January 2028"
+            ],
+            "additional": [
+              "*European Access Scholarship: Eligible European students will receive a tuition fee reduction to £12,075 .",
+              "Part-time study: Fees are charged on a pro-rata basis of the full-time fee",
+              "Placement year: £1,955"
+            ]
+          }
+        ],
+        "annual_statements": [
+          "All fees are quoted in pounds sterling and are per year. You can find full information about funding your studies and paying your fees in our postgraduate fees and funding section. That’s also where you’ll find information about the scholarships on offer"
+        ],
+        "application_notices": []
+      },
+      "capture": {
+        "url": "https://www.bournemouth.ac.uk/study/courses/msc-international-management",
+        "checked_on": "2026-11-07",
+        "status": 200,
+        "final_url": "https://www.bournemouth.ac.uk/study/courses/msc-international-management",
+        "sha256": "b68ca5806cad7e48286ab57617caec49243d2a7741bf29424e41b959215a6828"
+      }
+    },
+    "https://www.ucas.com/explore/courses/22d81c1c-9232-4c18-933b-fe506bbe8b27/law-with-foundation-year?studyYear=2027": {
+      "kind": "ucas",
+      "capture": {
+        "url": "https://www.ucas.com/explore/courses/22d81c1c-9232-4c18-933b-fe506bbe8b27/law-with-foundation-year?studyYear=2027",
+        "final_url": "https://www.ucas.com/explore/courses/22d81c1c-9232-4c18-933b-fe506bbe8b27/law-with-foundation-year?studyYear=2027",
+        "status": 200,
+        "checked_on": "2026-11-07",
+        "sha256": "8d92c5868626a038160f2d52c573eb40109795ef0104012f7fba4dd669666782"
+      },
+      "projection": {
+        "heading": "Law (with Foundation Year)",
+        "entry_year": "2027-2028",
+        "provider": "B50",
+        "options": [
+          {
+            "id": "5e3d30ea-5c79-44d7-8098-df219d99cc3f",
+            "label": "Bachelor of Law (with Honours) • Full-Time • Integrated foundation year • 4 Years"
+          },
+          {
+            "id": "774a0485-b0fa-4afb-9486-b20c76adcfa8",
+            "label": "Bachelor of Law (with Honours) • Full-Time • Integrated foundation year • Placement (mandatory) • 5 Years"
+          }
+        ]
+      }
+    }
+  },
+  "funding": {
+    "scholarship": "Applicant scholarship applicability awaiting confirmation.",
+    "deposit": "Confirm the offer deposit amount and deadline."
+  },
+  "excluded_january_ids": [
+    "C_UK014_95",
+    "C_UK014_97",
+    "C_UK014_98"
+  ],
+  "january_finding": {
+    "source_url": "https://www.bournemouth.ac.uk/study/international/completing-your-application/responding-your-postgraduate-offer",
+    "finding": "Typical January deposit date is 1 November. BU directs applicants to their offer deadline and does not automatically withdraw unpaid offers. Confirm individual admissions/CAS/remaining capacity before activating these three routes.",
+    "confirmed_application_submission_deadline": null,
+    "checked_on": "2026-11-07",
+    "capture_sha256": "730bee6198d0a743d65a0647b12b7210d0de9a1ac79f58949a9f7704c7961a56"
+  }
+}

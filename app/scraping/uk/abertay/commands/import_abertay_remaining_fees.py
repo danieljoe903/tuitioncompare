@@ -519,6 +519,13 @@ class Command(BaseCommand):
                             for record in postgraduate
                             if record.get("kind")
                             == "postgraduate_research"
+                            and (
+                                record.get("status") == "extracted"
+                                or (
+                                    record.get("status") == "needs_review"
+                                    and record.get("error_code") == "missing_fee_table"
+                                )
+                            )
                             and award is not None
                             and research_award(
                                 record.get("source_title", "")
@@ -843,6 +850,10 @@ class Command(BaseCommand):
                 "undergraduate_remaining_pages": remaining[
                     "undergraduate_remaining"
                 ],
+                "pending_source_failures": (
+                    remaining.get("undergraduate_pending_source_failures", [])
+                    + remaining.get("postgraduate_pending_source_failures", [])
+                ),
                 "eu_records": remaining.get("eu_records", []),
                 "eu_note": (
                     "Only INTL tuition records are eligible "
@@ -923,6 +934,10 @@ class Command(BaseCommand):
             f"Proposed/updated records: {changed_count}"
         )
         self.stdout.write(f"Blocked records: {len(blocked)}")
+        self.stdout.write(
+            "Source records marked pending: "
+            f"{len(report['pending_source_failures'])}"
+        )
         self.stdout.write(
             f"Skipped early-2026 records: {len(skipped)}"
         )

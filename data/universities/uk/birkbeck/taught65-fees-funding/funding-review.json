@@ -1,0 +1,427 @@
+{
+  "assessment_date": "2026-10-31",
+  "status": "documentary_only_no_active_deduction_rules",
+  "schemes": [
+    {
+      "id": "policy--lifelong-learning",
+      "name": "Lifelong Learning Guarantee",
+      "course_scope": "all 65; joint/partner provision requires case-by-case confirmation",
+      "status_for_autumn_2027": "2027_28_terms_confirmation_required",
+      "notes": "Current page has 2026/27 headings but refers to new enrolments from October 2026 and future study. Save the ongoing policy for review, without assuming its rates cover 2027/28. CertHE-or-higher completed Birkbeck award required; CertCE/CertPE insufficient. Applies only to self-paid portion; fully sponsored excluded. Stacking normally prohibited unless expressly allowed. Joint Birkbeck/UCL Educational Neuroscience needs separate confirmation.",
+      "documentary_terms": {
+        "2026_27_undergraduate_percent": "10",
+        "2026_27_masters_MA_MRes_MSc_LLM_percent": "20"
+      },
+      "active_deduction_rule": false,
+      "confirmed_award": false,
+      "source_key": "policy--lifelong-learning"
+    },
+    {
+      "id": "policy--excellence-autumn",
+      "name": "International Excellence (autumn)",
+      "course_scope": "UG and PG",
+      "status_for_autumn_2027": "published_cohort_does_not_cover_2027",
+      "notes": "Published autumn 2026 cohort; competitive, eligible residence/nationality, overseas status, unconditional offer and self-funding conditions. First-year reduction only; award confirmation required. Do not carry into 2027/28.",
+      "documentary_terms": {
+        "2026_first_year_range_GBP": [
+          "1000",
+          "5000"
+        ]
+      },
+      "active_deduction_rule": false,
+      "confirmed_award": false,
+      "source_key": "policy--excellence-autumn"
+    },
+    {
+      "id": "policy--global-future",
+      "name": "Global Future",
+      "course_scope": "full-time masters",
+      "status_for_autumn_2027": "published_cohort_does_not_cover_2027",
+      "notes": "Published cohorts January 2026, autumn 2026 and January 2027. Eligible ordinary residence in EU member countries/Australia/Brazil/Canada, overseas status and self-funding. First-year home-fee parity is conditional and is not a home tuition classification. No stacking or third-party sponsorship.",
+      "documentary_terms": null,
+      "active_deduction_rule": false,
+      "confirmed_award": false,
+      "source_key": "policy--global-future"
+    },
+    {
+      "id": "policy--vice-chancellor",
+      "name": "Vice Chancellor International",
+      "course_scope": "UG except foundation; taught masters",
+      "status_for_autumn_2027": "published_cohort_does_not_cover_2027",
+      "notes": "Published autumn 2026/January 2027, eligible domicile Bangladesh/India/Nepal/Pakistan/Vietnam. New full-time overseas students only. No stacking or third-party sponsorship.",
+      "documentary_terms": {
+        "old_UG_per_year_GBP": "1000",
+        "old_UG_max_years": 3,
+        "old_masters_first_year_GBP": "3000"
+      },
+      "active_deduction_rule": false,
+      "confirmed_award": false,
+      "source_key": "policy--vice-chancellor"
+    },
+    {
+      "id": "policy--oncampus",
+      "name": "OnCampus Progression",
+      "course_scope": "progression from OnCampus UFP/IY1/Pre-Master",
+      "status_for_autumn_2027": "detailed_terms_and_2027_cohort_unconfirmed",
+      "notes": "General first-year fee reduction mentioned, but page still says eligibility/application details for 2026/27 forthcoming. This is not automatic funding for a Birkbeck foundation-year entrant.",
+      "documentary_terms": {
+        "general_first_year_GBP": "2000"
+      },
+      "active_deduction_rule": false,
+      "confirmed_award": false,
+      "source_key": "policy--oncampus"
+    },
+    {
+      "id": "policy--great",
+      "name": "GREAT Indonesia",
+      "course_scope": "eligible one-year masters",
+      "status_for_autumn_2027": "published_cohort_does_not_cover_2027",
+      "notes": "Autumn 2026; Indonesia residence/passport; deadline 7 June 2026. Educational Neuroscience excluded. No stacking.",
+      "documentary_terms": {
+        "old_first_year_GBP": "10000"
+      },
+      "active_deduction_rule": false,
+      "confirmed_award": false,
+      "source_key": "policy--great"
+    },
+    {
+      "id": "policy--acker",
+      "name": "Acker psychology",
+      "course_scope": "C_UK011_26, C_UK011_40",
+      "status_for_autumn_2027": "closed_2026_27_2027_terms_unconfirmed",
+      "notes": "Psychology Conversion and Educational Neuroscience listed; international/home; merit and financial need. No confirmed applicant award.",
+      "documentary_terms": {
+        "old_total_GBP": "5000"
+      },
+      "active_deduction_rule": false,
+      "confirmed_award": false,
+      "source_key": "policy--acker"
+    },
+    {
+      "id": "policy--carena",
+      "name": "Carena archaeology",
+      "course_scope": "C_UK011_33",
+      "status_for_autumn_2027": "closed_2026_27_2027_terms_unconfirmed",
+      "notes": "Archaeology and Heritage; international/home; merit and statement/references. Award total split across years if applicable; one Birkbeck scholarship/highest award only.",
+      "documentary_terms": {
+        "old_total_tuition_GBP": "5000"
+      },
+      "active_deduction_rule": false,
+      "confirmed_award": false,
+      "source_key": "policy--carena"
+    },
+    {
+      "id": "policy--environment",
+      "name": "Environment and Sustainability",
+      "course_scope": "C_UK011_43",
+      "status_for_autumn_2027": "closed_2026_27_2027_terms_unconfirmed",
+      "notes": "Deadline 30 September 2026; unrestricted UK work status, intended UK environmental career and relevant dissertation required. Total award is not all tuition.",
+      "documentary_terms": {
+        "old_tuition_remission_GBP": "4000",
+        "old_study_grant_GBP": "1000"
+      },
+      "active_deduction_rule": false,
+      "confirmed_award": false,
+      "source_key": "policy--environment"
+    },
+    {
+      "id": "policy--cyril",
+      "name": "Cyril Taylor",
+      "course_scope": "selected computing/business/social-science masters",
+      "status_for_autumn_2027": "home_fee_only_and_past_cohort",
+      "notes": "2026/27 Home students; deadline July/August 2026. £15,000 total includes possible cash remainder after fees, not universal international tuition discount.",
+      "documentary_terms": {
+        "old_total_GBP": "15000"
+      },
+      "active_deduction_rule": false,
+      "confirmed_award": false,
+      "source_key": "policy--cyril"
+    },
+    {
+      "id": "policy--economics",
+      "name": "Economics Postgraduate",
+      "course_scope": "C_UK011_29",
+      "status_for_autumn_2027": "home_fee_only_and_closed",
+      "notes": "2026/27 Home students; deadline passed.",
+      "documentary_terms": {
+        "old_tuition_total_GBP": "3125"
+      },
+      "active_deduction_rule": false,
+      "confirmed_award": false,
+      "source_key": "policy--economics"
+    },
+    {
+      "id": "policy--peltz",
+      "name": "Peltz",
+      "course_scope": "selected humanities/science MA/MSc",
+      "status_for_autumn_2027": "part_time_only_and_closed",
+      "notes": "2026/27 part-time only, home/international; does not cover selected full-time routes.",
+      "documentary_terms": {
+        "old_total_tuition_GBP": "3500"
+      },
+      "active_deduction_rule": false,
+      "confirmed_award": false,
+      "source_key": "policy--peltz"
+    },
+    {
+      "id": "policy--karen-yu",
+      "name": "Karen Yu",
+      "course_scope": "C_UK011_68",
+      "status_for_autumn_2027": "home_part_time_second_year_only",
+      "notes": "Deadline 31 July 2026. Home, part-time, second year; not selected one-year full-time international route.",
+      "documentary_terms": {
+        "old_tuition_award_GBP": "3000"
+      },
+      "active_deduction_rule": false,
+      "confirmed_award": false,
+      "source_key": "policy--karen-yu"
+    },
+    {
+      "id": "policy--sophie-warne",
+      "name": "Sophie Warne",
+      "course_scope": "C_UK011_68",
+      "status_for_autumn_2027": "home_fee_only_and_closed",
+      "notes": "2026/27; fees or maintenance, not necessarily tuition.",
+      "documentary_terms": {
+        "old_total_GBP": "1750"
+      },
+      "active_deduction_rule": false,
+      "confirmed_award": false,
+      "source_key": "policy--sophie-warne"
+    },
+    {
+      "id": "policy--royal-art",
+      "name": "Royal Female School of Art Foundation",
+      "course_scope": "C_UK011_03, C_UK011_04",
+      "status_for_autumn_2027": "past_deadline_2027_terms_unconfirmed",
+      "notes": "Deadline 1 September 2026. Hardship-based, any gender; tuition/books/travel/childcare. Award not necessarily allocated to tuition. Programme intensity-specific caps.",
+      "documentary_terms": {
+        "old_accelerated_3yr_BA_max_GBP": "1500"
+      },
+      "active_deduction_rule": false,
+      "confirmed_award": false,
+      "source_key": "policy--royal-art"
+    },
+    {
+      "id": "policy--goldman",
+      "name": "Goldman Sachs Diversity",
+      "course_scope": "selected UG",
+      "status_for_autumn_2027": "home_fee_maintenance_and_closed",
+      "notes": "Cash bursary for Home-fee students and living costs; not an international tuition deduction.",
+      "documentary_terms": null,
+      "active_deduction_rule": false,
+      "confirmed_award": false,
+      "source_key": "policy--goldman"
+    },
+    {
+      "id": "policy--etherton",
+      "name": "Sir Terence Etherton",
+      "course_scope": "LLB or LLMQLD final year",
+      "status_for_autumn_2027": "home_final_year_and_past_deadline",
+      "notes": "Deadline 30 October 2026, final year in 2026/27; study/living-cost support, not entry-year international tuition discount.",
+      "documentary_terms": null,
+      "active_deduction_rule": false,
+      "confirmed_award": false,
+      "source_key": "policy--etherton"
+    },
+    {
+      "id": "policy--access-pg",
+      "name": "Access to Postgraduate Study",
+      "course_scope": "masters",
+      "status_for_autumn_2027": "home_fee_only_and_closed",
+      "notes": "2026/27, Home status, no prior level-7 qualification, income/other criteria. Not international deduction.",
+      "documentary_terms": null,
+      "active_deduction_rule": false,
+      "confirmed_award": false,
+      "source_key": "policy--access-pg"
+    },
+    {
+      "id": "policy--foundation-success",
+      "name": "Foundation Year Success",
+      "course_scope": "progression after Birkbeck foundation",
+      "status_for_autumn_2027": "home_progression_cash_award_past_cohort",
+      "notes": "2026/27 Home students progressing after foundation, not new foundation-year entrants. Cash support, not automatic tuition reduction.",
+      "documentary_terms": null,
+      "active_deduction_rule": false,
+      "confirmed_award": false,
+      "source_key": "policy--foundation-success"
+    },
+    {
+      "id": "policy--compass",
+      "name": "Compass Sanctuary",
+      "course_scope": "forced migrants resident in UK",
+      "status_for_autumn_2027": "past_cohort_and_selected_mode_mismatch",
+      "notes": "2026/27 closed; degree support part-time, UK asylum-related residence/status and no student finance. 2027 details pending. Not general Student visa scholarship.",
+      "documentary_terms": null,
+      "active_deduction_rule": false,
+      "confirmed_award": false,
+      "source_key": "policy--compass"
+    },
+    {
+      "id": "policy--earth-enabling",
+      "name": "Earth and Planetary Sciences Enabling Fund",
+      "course_scope": "Geology, Planetary Science with Astronomy, Astrobiology",
+      "status_for_autumn_2027": "non_tuition_enrolled_student_support",
+      "notes": "Fieldwork and non-fieldwork academic expenses; not a tuition waiver. Exact project and enrolment conditions required.",
+      "documentary_terms": null,
+      "active_deduction_rule": false,
+      "confirmed_award": false,
+      "source_key": "policy--earth-enabling"
+    },
+    {
+      "id": "policy--emily",
+      "name": "Emily Paige Short",
+      "course_scope": "Earth/planetary sciences",
+      "status_for_autumn_2027": "non_tuition_past_cohort",
+      "notes": "Current students, additional academic activities; deadlines November 2026/February and May 2027 belong to 2026/27 and precede autumn 2027 entrants.",
+      "documentary_terms": {
+        "old_max_GBP": "1000"
+      },
+      "active_deduction_rule": false,
+      "confirmed_award": false,
+      "source_key": "policy--emily"
+    },
+    {
+      "id": "policy--research-expenses",
+      "name": "Environmental research project support",
+      "course_scope": "eligible environmental dissertation projects",
+      "status_for_autumn_2027": "source_unavailable",
+      "notes": "Linked official page returned HTTP 404; no amount, eligibility or 2027 scope approved.",
+      "documentary_terms": null,
+      "active_deduction_rule": false,
+      "confirmed_award": false,
+      "source_key": "policy--research-expenses"
+    },
+    {
+      "id": "policy--chevening",
+      "name": "Birkbeck Chevening information",
+      "course_scope": "eligible one-year taught masters",
+      "status_for_autumn_2027": "university_page_stale_external_checks_saved",
+      "notes": "Birkbeck page still describes September 2026 with October 2025 deadline. External timeline confirms 2027/28 cycle; new applications closed in October 2026; country-specific status required. Existing submitted applications are not awards.",
+      "documentary_terms": null,
+      "active_deduction_rule": false,
+      "confirmed_award": false,
+      "source_key": "policy--chevening"
+    },
+    {
+      "id": "external--chevening-nigeria",
+      "name": "Chevening country evidence: Nigeria",
+      "course_scope": "country-specific example only",
+      "status_for_autumn_2027": "closed_for_new_2027_28_applications",
+      "notes": "Official Nigeria page explicitly closes 2027/28 applications. Does not establish any applicant nationality or cover every country.",
+      "documentary_terms": null,
+      "active_deduction_rule": false,
+      "confirmed_award": false,
+      "source_key": "external--chevening-nigeria"
+    },
+    {
+      "id": "external--commonwealth-masters",
+      "name": "Commonwealth Masters 2027/28",
+      "course_scope": "eligible countries; approved one-year taught masters",
+      "status_for_autumn_2027": "closed_for_new_2027_28_applications",
+      "notes": "Official CSC deadline 20 October 2026; nominations/selection remain separate. Approved tuition can be covered for selected scholars, but no individual award or exact programme funding agreement inferred.",
+      "documentary_terms": null,
+      "active_deduction_rule": false,
+      "confirmed_award": false,
+      "source_key": "external--commonwealth-masters"
+    },
+    {
+      "id": "policy--ubel",
+      "name": "ESRC UBEL 2027/28",
+      "course_scope": "research training plus PhD; selected pathways, not standalone masters discount",
+      "status_for_autumn_2027": "pre_registration_deadline_passed_existing_registered_applicants_only",
+      "notes": "Pre-registration 30 October 2026; preliminary deadline 9 November; shortlisted full application 1 February 2027. Supervisor, pathway, research proposal and training assessment required. Do not infer standalone MRes/MA/MSc funding or full overseas fee coverage.",
+      "documentary_terms": null,
+      "active_deduction_rule": false,
+      "confirmed_award": false,
+      "source_key": "policy--ubel"
+    },
+    {
+      "id": "external--freshfields",
+      "name": "Freshfields Stephen Lawrence Scholarship",
+      "course_scope": "eligible law students subject to sponsor criteria",
+      "status_for_autumn_2027": "exact_2027_scope_unconfirmed",
+      "notes": "Official sponsor page says 2026 Scheme applications are closed. Career-access programme for eligible first-year students at participating universities; exact 2027 application window and any tuition allocation remain unconfirmed.",
+      "documentary_terms": null,
+      "active_deduction_rule": false,
+      "confirmed_award": false,
+      "source_key": "external--freshfields"
+    },
+    {
+      "id": "course--hobsbawm",
+      "name": "Eric Hobsbawm scholarships",
+      "course_scope": "History/Historical Research/Archaeology references",
+      "status_for_autumn_2027": "exact_2027_terms_unconfirmed",
+      "notes": "Course pages mention availability subject to funding; no exact 2027 amount/deadline approved. History MRes page mentions MA students, so MRes eligibility must not be inferred.",
+      "documentary_terms": null,
+      "active_deduction_rule": false,
+      "confirmed_award": false,
+      "source_key": "course--hobsbawm"
+    }
+  ],
+  "deposit_policy": {
+    "id": "student_visa_general_5000",
+    "source_key": "policy--deposit",
+    "policy_amount_GBP": "5000",
+    "policy_type": "general_current_CAS_deposit",
+    "scope": "Applicants requiring Student visa CAS, subject to published exemption conditions. Reconfirm policy and offer requirements for 2027 before payment.",
+    "credited_toward_tuition": true,
+    "additional_charge": false,
+    "deduct_from_net_tuition_as_award": false,
+    "amount_paid": null,
+    "applicant_quote": null,
+    "timing": "Cleared before CAS assessment/issue; no universal autumn 2027 calendar deadline approved.",
+    "payment": "Full amount in a single transaction; not instalments.",
+    "refund": "Normally non-refundable, subject to published terms/exceptions; no unconditional refund promise.",
+    "exemptions": "Published full-tuition Birkbeck studentship/scholarship, Commonwealth Shared, Chevening or national-government scholarship, with unconditional evidence; partial awards do not waive deposit. Government loan covering entire tuition is also addressed in policy.",
+    "applicant_exemption_confirmed": null
+  },
+  "scholarship_page_questions": [
+    {
+      "id": "cohort",
+      "question": "Does the published award explicitly cover your exact September/October 2027 programme and qualification?",
+      "required_evidence": "Current 2027/28 terms or university confirmation; general course link is insufficient."
+    },
+    {
+      "id": "award",
+      "question": "Have you received a confirmed award, and what amount is specifically allocated to tuition?",
+      "required_evidence": "Award letter, fee allocation and applicable study year; do not deduct maintenance, travel or research expenses."
+    },
+    {
+      "id": "alumni",
+      "question": "Have you completed a qualifying Birkbeck award, and has Birkbeck confirmed the 2027/28 alumni rate for this course?",
+      "required_evidence": "Award completion, direct/joint provision and current cohort terms."
+    },
+    {
+      "id": "self_paid",
+      "question": "What proportion of tuition will you pay yourself, and are other awards or sponsorship involved?",
+      "required_evidence": "Confirmed self-paid portion, sponsorship and explicit stacking permission."
+    },
+    {
+      "id": "scope",
+      "question": "Do you meet the confirmed fee-status, residence, mode and stage-of-study requirements?",
+      "required_evidence": "Relevant current scheme conditions; never infer nationality, residency or visa needs."
+    },
+    {
+      "id": "ubel",
+      "question": "For UBEL, did you pre-register by 30 October 2026 and obtain pathway/supervisor confirmation for the research-training route?",
+      "required_evidence": "Pre-registration and submitted application evidence; no automatic standalone masters discount."
+    },
+    {
+      "id": "deposit",
+      "question": "Does your offer require a Student visa CAS deposit, and has an exemption been confirmed?",
+      "required_evidence": "Offer/CAS instructions, cleared payments and any unconditional full-funding confirmation."
+    },
+    {
+      "id": "joint",
+      "question": "For the joint Educational Neuroscience award, which institution administers the fee and confirms funding or deposit scope?",
+      "required_evidence": "Programme/offer confirmation; do not inherit an alumni exception for collaborative provision."
+    }
+  ],
+  "compare_tuition_questions_added": false,
+  "confirmation_messages": [
+    "Scholarship applicability for your exact 2027/28 intake and confirmed award is awaiting confirmation.",
+    "Confirm your CAS deposit amount, exemption and deadline with Birkbeck. Any paid deposit is credited toward tuition; it is not a scholarship or extra tuition charge."
+  ],
+  "scope_limit": "Reviews relevant university-linked funding and selected official sponsor sources. Not an exhaustive catalogue of every external funding provider."
+}

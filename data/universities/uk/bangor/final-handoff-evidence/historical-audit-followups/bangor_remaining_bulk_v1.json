@@ -1,0 +1,1136 @@
+{
+  "university_id": "UK008",
+  "owner": "bangor_remaining_bulk_v1",
+  "generated_at": "2026-10-28T14:10:04.200073+00:00",
+  "database_changes": false,
+  "mappings_approved": false,
+  "sources_revalidated_by_preview": false,
+  "review_basis": "All 60 reconciled using collected evidence and retained review decisions; three course corrections rechecked in the import source capture. This preview does not claim a fresh scrape of all courses.",
+  "summary": {
+    "reviewed_records": 60,
+    "original_batch_size": 60,
+    "supported_fee_proposals": 2,
+    "already_verified_in_batch": 0,
+    "course_detail_only_fee_pending": 1,
+    "other_pending_for_handoff": 57,
+    "blocked": 0
+  },
+  "records": [
+    {
+      "course_id": "C_BAN008_01",
+      "title": "BA (Hons) Business and Management (Top-up)",
+      "is_active": true,
+      "category": "identity_mapping_pending",
+      "reason": "Separate Business and Management Top-up award not established by a standard degree plus general advanced-entry guidance. Confirm exact route and international fee; original export lacked an INTL tuition row.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "level": "TOPUP",
+        "location": "Bangor Campus"
+      }
+    },
+    {
+      "course_id": "C_BAN008_RES_01",
+      "title": "MRes Psychology",
+      "is_active": true,
+      "category": "research_award_mode_start_fee_pending",
+      "reason": "MRes Psychology: exact recruiting award/route not established by a broad Psychology research page. No fixed new intake or fee year selected; no scholarship amount inferred.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "level": "MRES",
+        "location": "Bangor Campus"
+      }
+    },
+    {
+      "course_id": "C_BAN008_RES_02",
+      "title": "MRes Marine Biology",
+      "is_active": true,
+      "category": "research_award_mode_start_fee_pending",
+      "reason": "MRes Marine Biology: related Ocean Sciences MScRes is a different title/award; no automatic substitution. No fixed new intake or fee year selected; no scholarship amount inferred.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "level": "MRES",
+        "location": "Bangor Campus"
+      }
+    },
+    {
+      "course_id": "C_BAN008_RES_03",
+      "title": "MRes Education",
+      "is_active": true,
+      "category": "research_award_mode_start_fee_pending",
+      "reason": "MRes Education: MPhil/PhD evidence does not establish exact MRes route. No fixed new intake or fee year selected; no scholarship amount inferred.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "level": "MRES",
+        "location": "Bangor Campus"
+      }
+    },
+    {
+      "course_id": "C_BAN008_RES_04",
+      "title": "MRes Social Policy",
+      "is_active": true,
+      "category": "research_award_mode_start_fee_pending",
+      "reason": "MRes Social Policy: related broader MARes is not proof of this exact MRes award. No fixed new intake or fee year selected; no scholarship amount inferred.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "level": "MRES",
+        "location": "Bangor Campus"
+      }
+    },
+    {
+      "course_id": "C_BAN008_RES_05",
+      "title": "MRes Sport and Exercise Science",
+      "is_active": true,
+      "category": "research_award_mode_start_fee_pending",
+      "reason": "MRes Sport and Exercise Science: confirm exact mode/start and whether published research fee band covers this MRes; retain individual duration evidence. No fixed new intake or fee year selected; no scholarship amount inferred.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "level": "MRES",
+        "location": "Bangor Campus"
+      }
+    },
+    {
+      "course_id": "C_BAN008_RES_06",
+      "title": "MPhil (Research) Business",
+      "is_active": true,
+      "category": "research_award_mode_start_fee_pending",
+      "reason": "Business MPhil: subject page supports MPhil study but exact programme mapping, route, agreed start and mode remain unconfirmed. Retain typical two-year full-time/three-year part-time guidance. No fixed new intake or fee year selected; no scholarship amount inferred.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "2 Years",
+        "level": "MRES",
+        "location": "Bangor Campus"
+      }
+    },
+    {
+      "course_id": "C_BAN008_RES_07",
+      "title": "MScRes Biological Sciences",
+      "is_active": true,
+      "category": "research_award_mode_start_fee_pending",
+      "reason": "MScRes Biological Sciences accepted award/title and URL correction audited. Stored MRES grouping unchanged; exact mode, start and research fee applicability remain pending. No fixed new intake or fee year selected; no scholarship amount inferred.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "https://www.bangor.ac.uk/courses/postgraduate-research/biological-sciences-mscres",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "level": "MRES",
+        "location": "Bangor Campus"
+      }
+    },
+    {
+      "course_id": "C_BAN008_RES_08",
+      "title": "MRes Music",
+      "is_active": true,
+      "category": "research_award_mode_start_fee_pending",
+      "reason": "MRes Music: MARes versus MMusRes award scope unresolved; no automatic replacement. No fixed new intake or fee year selected; no scholarship amount inferred.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "level": "MRES",
+        "location": "Bangor Campus"
+      }
+    },
+    {
+      "course_id": "C_BAN008_RES_09",
+      "title": "MRes Welsh / Cymraeg",
+      "is_active": true,
+      "category": "research_award_mode_start_fee_pending",
+      "reason": "MRes Welsh/Cymraeg: exact MRes award not established by MPhil/PhD evidence. No fixed new intake or fee year selected; no scholarship amount inferred.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "level": "MRES",
+        "location": "Bangor Campus"
+      }
+    },
+    {
+      "course_id": "C_UK008_01",
+      "title": "BSc (Hons) Accounting and Finance",
+      "is_active": true,
+      "category": "undergraduate_2027_fee_pending",
+      "reason": "September 2027 route details reviewed; applicable 2027/28 international tuition remains unconfirmed. Course-detail updates do not complete the fee review. Do not carry forward September 2026 prices.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2027,
+        "duration": "3 Years",
+        "level": "UG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_02",
+      "title": "BSc (Hons) Business Management",
+      "is_active": true,
+      "category": "undergraduate_2027_fee_pending",
+      "reason": "September 2027 route details reviewed; applicable 2027/28 international tuition remains unconfirmed. Course-detail updates do not complete the fee review. Do not carry forward September 2026 prices.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2027,
+        "duration": "3 Years",
+        "level": "UG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_03",
+      "title": "BSc (Hons) Computer Science",
+      "is_active": true,
+      "category": "undergraduate_2027_fee_pending",
+      "reason": "September 2027 route details reviewed; applicable 2027/28 international tuition remains unconfirmed. Course-detail updates do not complete the fee review. Do not carry forward September 2026 prices.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2027,
+        "duration": "3 Years",
+        "level": "UG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_04",
+      "title": "LLB (Hons) Law",
+      "is_active": true,
+      "category": "undergraduate_2027_fee_pending",
+      "reason": "September 2027 route details reviewed; applicable 2027/28 international tuition remains unconfirmed. Course-detail updates do not complete the fee review. Do not carry forward September 2026 prices.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2027,
+        "duration": "3 Years",
+        "level": "UG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_05",
+      "title": "BSc (Hons) Psychology",
+      "is_active": true,
+      "category": "undergraduate_2027_fee_pending",
+      "reason": "September 2027 route details reviewed; applicable 2027/28 international tuition remains unconfirmed. Course-detail updates do not complete the fee review. Do not carry forward September 2026 prices.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2027,
+        "duration": "3 Years",
+        "level": "UG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_06",
+      "title": "BSc (Hons) Marine Biology",
+      "is_active": true,
+      "category": "undergraduate_2027_fee_pending",
+      "reason": "September 2027 route details reviewed; applicable 2027/28 international tuition remains unconfirmed. Course-detail updates do not complete the fee review. Do not carry forward September 2026 prices.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2027,
+        "duration": "3 Years",
+        "level": "UG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_07",
+      "title": "BSc (Hons) Zoology with Herpetology",
+      "is_active": true,
+      "category": "undergraduate_2027_fee_pending",
+      "reason": "September 2027 route details reviewed; applicable 2027/28 international tuition remains unconfirmed. Course-detail updates do not complete the fee review. Do not carry forward September 2026 prices.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2027,
+        "duration": "3 Years",
+        "level": "UG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_08",
+      "title": "BSc (Hons) Environmental Science",
+      "is_active": true,
+      "category": "undergraduate_2027_fee_pending",
+      "reason": "September 2027 route details reviewed; applicable 2027/28 international tuition remains unconfirmed. Course-detail updates do not complete the fee review. Do not carry forward September 2026 prices.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2027,
+        "duration": "3 Years",
+        "level": "UG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_09",
+      "title": "BSc (Hons) Marketing",
+      "is_active": true,
+      "category": "undergraduate_2027_fee_pending",
+      "reason": "September 2027 route details reviewed; applicable 2027/28 international tuition remains unconfirmed. Course-detail updates do not complete the fee review. Do not carry forward September 2026 prices.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2027,
+        "duration": "3 Years",
+        "level": "UG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_10",
+      "title": "BA (Hons) Criminology and Criminal Justice",
+      "is_active": true,
+      "category": "undergraduate_route_intake_pending",
+      "reason": "Exact forthcoming undergraduate award/route and recruiting intake still need confirmation before assigning its international fee.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "3 Years",
+        "level": "UG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_11",
+      "title": "BA (Hons) English Literature",
+      "is_active": true,
+      "category": "undergraduate_route_intake_pending",
+      "reason": "Exact forthcoming undergraduate award/route and recruiting intake still need confirmation before assigning its international fee.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "3 Years",
+        "level": "UG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_12",
+      "title": "BA (Hons) History",
+      "is_active": true,
+      "category": "undergraduate_route_intake_pending",
+      "reason": "Exact forthcoming undergraduate award/route and recruiting intake still need confirmation before assigning its international fee.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "3 Years",
+        "level": "UG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_14",
+      "title": "MBA International Business",
+      "is_active": true,
+      "category": "route_intake_fee_review",
+      "reason": "Separate stored September MBA record: verify exact course/intake and applicable fee. Do not copy the reviewed January MBA record or retire it as a duplicate without evidence.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "level": "PG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_15",
+      "title": "MSc Data Science",
+      "is_active": true,
+      "category": "identity_mapping_pending",
+      "reason": "Stored MSc Data Science is not automatically the already-reviewed MSc Advanced Data Science. Confirm exact award/route and current intake.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "level": "PG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_16",
+      "title": "MSc Applied Behaviour Analysis",
+      "is_active": true,
+      "category": "route_intake_fee_review",
+      "reason": "Active canonical Applied Behaviour Analysis course. Duplicate C_UK008_56 retired; canonical current recruiting intake, mode-specific duration and applicable international fee remain unverified.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "level": "PG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_17",
+      "title": "MSc Environmental Forestry",
+      "is_active": true,
+      "category": "mode_intake_fee_pending",
+      "reason": "Campus Environmental Forestry URL corrected and audited. Confirm current intake, mode and international fee; do not use the separate distance-learning price.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "https://www.bangor.ac.uk/courses/postgraduate-taught/environmental-forestry-msc",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "level": "PG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_19",
+      "title": "Master of Public Health (MPH)",
+      "is_active": true,
+      "category": "identity_mapping_pending",
+      "reason": "Exact Master of Public Health (MPH) award not established. MSc Public Health and Health Promotion is a different award and not an automatic replacement.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "level": "PG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_20",
+      "title": "MA Education Studies",
+      "is_active": true,
+      "category": "mode_intake_fee_pending",
+      "reason": "Education Studies full-time URL corrected. Confirm intended 12-month route and current intake/fee; keep the 15-month placement route and its fee separate.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "https://www.bangor.ac.uk/courses/postgraduate-taught/education-studies-full-time-ma",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "level": "PG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_21",
+      "title": "MA Creative Writing",
+      "is_active": true,
+      "category": "language_intake_fee_pending",
+      "reason": "Separate English and Welsh MA Creative Writing routes exist. Confirm teaching language and upcoming recruiting intake; reviewed headings show 2026 entry. No 2027 fee inferred.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.aub.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "level": "PG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_22",
+      "title": "MSc Marine Biology",
+      "is_active": true,
+      "category": "route_intake_fee_review",
+      "reason": "Exact Marine Biology MSc URL corrected and audited. Old September 2026 heading does not confirm an upcoming intake or applicable fee.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "https://www.bangor.ac.uk/courses/postgraduate-taught/marine-biology-msc",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "level": "PG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_23",
+      "title": "MSc Electronic Engineering",
+      "is_active": true,
+      "category": "mode_intake_fee_pending",
+      "reason": "Exact Electronic Engineering MSc URL corrected and audited. Confirm current intake and selected mode; published duration is one year full-time or two years part-time.",
+      "status": "supported_fee_proposal",
+      "proposed": {
+        "course_url": "https://www.bangor.ac.uk/courses/postgraduate-taught/electronic-engineering-msc",
+        "start_month": "January",
+        "start_year": 2027,
+        "duration": "1 Year",
+        "study_mode": "full_time",
+        "academic_year": "2026/27",
+        "fee_basis": "annual_tuition",
+        "tuition_fee": "22500.00",
+        "currency": "GBP"
+      },
+      "reviewed_on": "2026-10-28",
+      "fee_band": "Electronic Engineering",
+      "evidence_note": "January list explicitly names Electronic Engineering. Individual heading retains September 2026. GBP 22,500 annual January 2027 Electronic Engineering band includes the stated GBP 500 bench fee; do not add it again.",
+      "scholarship": "Conditional exact offer-letter amount; applicant status and funding facts required.",
+      "deposit": "Offer-letter amount/deadline, subject to applicant/CAS assessment; credited against tuition.",
+      "stored": {
+        "course_url": "https://www.bangor.ac.uk/courses/postgraduate-taught/electronic-engineering-msc",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "level": "PG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_28",
+      "title": "BSc (Hons) Business Management (with Foundation Year)",
+      "is_active": true,
+      "category": "undergraduate_2027_fee_pending",
+      "reason": "September 2027 route details reviewed; applicable 2027/28 international tuition remains unconfirmed. Course-detail updates do not complete the fee review. Do not carry forward September 2026 prices.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2027,
+        "duration": "4 Years",
+        "level": "UG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_29",
+      "title": "BSc (Hons) Computer Science (with Foundation Year)",
+      "is_active": true,
+      "category": "undergraduate_2027_fee_pending",
+      "reason": "September 2027 route details reviewed; applicable 2027/28 international tuition remains unconfirmed. Course-detail updates do not complete the fee review. Do not carry forward September 2026 prices.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2027,
+        "duration": "4 Years",
+        "level": "UG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_30",
+      "title": "BSc (Hons) Marine Biology & Oceanography",
+      "is_active": true,
+      "category": "undergraduate_2027_fee_pending",
+      "reason": "September 2027 route details reviewed; applicable 2027/28 international tuition remains unconfirmed. Course-detail updates do not complete the fee review. Do not carry forward September 2026 prices.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2027,
+        "duration": "3 Years",
+        "level": "UG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_31",
+      "title": "BSc (Hons) Zoology with Animal Behaviour",
+      "is_active": true,
+      "category": "undergraduate_2027_fee_pending",
+      "reason": "September 2027 route details reviewed; applicable 2027/28 international tuition remains unconfirmed. Course-detail updates do not complete the fee review. Do not carry forward September 2026 prices.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2027,
+        "duration": "3 Years",
+        "level": "UG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_32",
+      "title": "BSc (Hons) Sport and Exercise Science",
+      "is_active": true,
+      "category": "undergraduate_2027_fee_pending",
+      "reason": "September 2027 route details reviewed; applicable 2027/28 international tuition remains unconfirmed. Course-detail updates do not complete the fee review. Do not carry forward September 2026 prices.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2027,
+        "duration": "3 Years",
+        "level": "UG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_33",
+      "title": "BSc (Hons) Healthcare Science",
+      "is_active": true,
+      "category": "identity_mapping_pending",
+      "reason": "Generic Healthcare Science record does not identify a confirmed specialist award/route. Confirm speciality and recruiting intake before assigning fees.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "3 Years",
+        "level": "UG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_34",
+      "title": "BSc (Hons) Physical Geography",
+      "is_active": true,
+      "category": "identity_mapping_pending",
+      "reason": "Physical Geography and combined Physical Geography/Oceanography are different titles. No replacement accepted; exact stored award/current route remains pending.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "3 Years",
+        "level": "UG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_35",
+      "title": "BSc (Hons) Forestry",
+      "is_active": true,
+      "category": "undergraduate_2027_fee_pending",
+      "reason": "September 2027 route details reviewed; applicable 2027/28 international tuition remains unconfirmed. Course-detail updates do not complete the fee review. Do not carry forward September 2026 prices.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2027,
+        "duration": "3 Years",
+        "level": "UG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_40",
+      "title": "MSc Public Health and Health Promotion",
+      "is_active": true,
+      "category": "mode_intake_fee_pending",
+      "reason": "Public Health and Health Promotion MSc URL corrected. Confirm current January recruitment, campus versus distance learning, study mode and fee year. Stored GBP 19,008 is unverified for this record.",
+      "status": "supported_fee_proposal",
+      "proposed": {
+        "course_url": "https://www.bangor.ac.uk/courses/postgraduate-taught/public-health-and-health-promotion-msc",
+        "start_month": "January",
+        "start_year": 2027,
+        "duration": "1 Year",
+        "study_mode": "full_time",
+        "academic_year": "2026/27",
+        "fee_basis": "annual_tuition",
+        "tuition_fee": "19000.00",
+        "currency": "GBP"
+      },
+      "reviewed_on": "2026-10-28",
+      "fee_band": "Healthcare Sciences",
+      "evidence_note": "January 2027 intake list names this exact MSc under Health Sciences. Individual page heading remains 2025 / September; course text explicitly provides the one-year full-time MSc. GBP 19,000 uses the Healthcare Sciences subject band, not the unverified stored GBP 19,008 or a distance-learning price.",
+      "scholarship": "Conditional exact offer-letter amount; applicant status and funding facts required.",
+      "deposit": "Offer-letter amount/deadline, subject to applicant/CAS assessment; credited against tuition.",
+      "stored": {
+        "course_url": "https://www.bangor.ac.uk/courses/postgraduate-taught/public-health-and-health-promotion-msc",
+        "start_month": "January",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "level": "PG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_41",
+      "title": "MSc Broadband and Optical Communications",
+      "is_active": true,
+      "category": "fee_band_and_intake_pending",
+      "reason": "Broadband and Optical Communications appears on January list, but computing and Electronic Engineering bands differ (GBP 20,500 versus GBP 22,500 in reviewed evidence). Confirm exact intake and applicable band.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "January",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "level": "PG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_42",
+      "title": "MSc Clinical and Health Psychology",
+      "is_active": true,
+      "category": "route_intake_fee_review",
+      "reason": "Clinical and Health Psychology exact MSc found; course advertises September 2026. Confirm upcoming intake and chosen mode before assigning its fee.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "level": "PG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_43",
+      "title": "MSc Cognitive Neuroscience",
+      "is_active": true,
+      "category": "identity_mapping_pending",
+      "reason": "Exact MSc Cognitive Neuroscience route/intake not established. Do not replace automatically with related neuroscience awards.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "level": "PG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_44",
+      "title": "MSc Environmental Management",
+      "is_active": true,
+      "category": "identity_mapping_pending",
+      "reason": "Stored MSc Environmental Management differs from Environmental and Business Management MSc and Environmental Management MBA. Exact award/accepted replacement remains pending.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "level": "PG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_47",
+      "title": "LLM International Criminal Law and Human Rights",
+      "is_active": true,
+      "category": "identity_mapping_pending",
+      "reason": "International Criminal Law and Human Rights record remains active. Shared candidate with C_UK008_18 does not prove duplicate identity; no retirement approved.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "level": "PG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_51",
+      "title": "BA (Hons) Linguistics",
+      "is_active": true,
+      "category": "identity_mapping_pending",
+      "reason": "Stored BA Linguistics differs from related combined awards. Exact award and forthcoming intake require confirmation.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "3 Years",
+        "level": "UG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_52",
+      "title": "BMus (Hons) Music",
+      "is_active": true,
+      "category": "mode_intake_fee_pending",
+      "reason": "Exact BMus Music W302 URL/code corrected, not BA Music W300. Confirm current intake and mode-specific duration/fee.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "https://www.bangor.ac.uk/courses/undergraduate/w302-music-bmus-hons",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "3 Years",
+        "level": "UG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_53",
+      "title": "BA (Hons) Drama, Theatre and Performance",
+      "is_active": true,
+      "category": "undergraduate_route_intake_pending",
+      "reason": "Exact forthcoming undergraduate award/route and recruiting intake still need confirmation before assigning its international fee.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "3 Years",
+        "level": "UG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_54",
+      "title": "BA (Hons) Politics",
+      "is_active": true,
+      "category": "undergraduate_route_intake_pending",
+      "reason": "Exact forthcoming undergraduate award/route and recruiting intake still need confirmation before assigning its international fee.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "3 Years",
+        "level": "UG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_55",
+      "title": "BA (Hons) Sociology",
+      "is_active": true,
+      "category": "undergraduate_route_intake_pending",
+      "reason": "Exact forthcoming undergraduate award/route and recruiting intake still need confirmation before assigning its international fee.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "3 Years",
+        "level": "UG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_57",
+      "title": "MSc Medical Molecular Biology with Genetics",
+      "is_active": true,
+      "category": "confirmed_2027_route_fee_pending",
+      "reason": "MSc Medical Molecular Biology with Genetics: official September 2027 one-year full-time route supported. GBP 26,000 including GBP 5,000 bench fee belongs to September 2026 only. Obtain 2027/28 fee; do not add bench fee twice.",
+      "status": "course_detail_only_fee_pending",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "detail_proposal": {
+        "course_url": "https://www.bangor.ac.uk/courses/postgraduate-taught/medical-molecular-biology-with-genetics",
+        "start_year": 2027,
+        "start_month": "September",
+        "intake_months": "September",
+        "duration": "1 Year"
+      },
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "level": "PG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_58",
+      "title": "MSc Genomics and Precision Medicine",
+      "is_active": true,
+      "category": "identity_mapping_pending",
+      "reason": "Former Genomics and Precision Medicine URL returned broader Medical Sciences page. Confirm exact current recruiting route, mode, duration and intake. A redirect or historical fee table proves neither closure nor availability.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "level": "PG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_59",
+      "title": "MA Music Education",
+      "is_active": true,
+      "category": "mode_intake_fee_pending",
+      "reason": "Exact Music Education MA shows September 2026; GBP 22,500 relates to 2026/27. Confirm next recruiting intake and mode-specific duration/fee.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "level": "PG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_60",
+      "title": "MA Translation Studies",
+      "is_active": true,
+      "category": "identity_mapping_pending",
+      "reason": "Translation Studies has historical course/fee evidence, but exact forthcoming taught route/intake not established. Redirect or capture failure is not closure proof; do not substitute a research award.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "level": "PG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_61",
+      "title": "MA Philosophy and Religion",
+      "is_active": true,
+      "category": "identity_mapping_pending",
+      "reason": "Exact Philosophy and Religion MA recruiting route not established. Related PhD evidence does not confirm this taught award.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "level": "PG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_63",
+      "title": "PhD Agriculture",
+      "is_active": true,
+      "category": "research_award_mode_start_fee_pending",
+      "reason": "Agriculture PhD exact URL corrected and audited. Preserve published duration range and full/part-time wording; exact start/mode and fee-band applicability still pending.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "https://www.bangor.ac.uk/courses/postgraduate-research/agriculture-phd",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "3 Years",
+        "level": "PG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_64",
+      "title": "PhD Ocean Sciences",
+      "is_active": true,
+      "category": "research_award_mode_start_fee_pending",
+      "reason": "Ocean Sciences PhD: published GBP 24,500 research band includes the stated GBP 2,000 bench fee. Confirm exact start/mode/year and route applicability; do not add bench fee again.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "3 Years",
+        "level": "PG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_65",
+      "title": "PhD Law",
+      "is_active": true,
+      "category": "research_award_mode_start_fee_pending",
+      "reason": "Law PhD: GBP 18,500 annual research-band candidates reviewed for both years. Variable start and duration require agreed exact start/mode before selecting a fee year.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "3 Years",
+        "level": "PG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_68",
+      "title": "PGCE Primary (with QTS)",
+      "is_active": true,
+      "category": "identity_mapping_pending",
+      "reason": "PGCE Primary with QTS generic stored record: confirm English versus Welsh route, exact code and upcoming intake. Preserve saved dedicated PGCE follow-up for final handoff.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "level": "PG",
+        "location": "Main Campus Bangor"
+      }
+    },
+    {
+      "course_id": "C_UK008_70",
+      "title": "MSc Nanotechnology and Microfabrication",
+      "is_active": true,
+      "category": "fee_band_and_intake_pending",
+      "reason": "Nanotechnology and Microfabrication is named on January list, but January fee cell is N/A in reviewed evidence. Confirm actual international fee and exact intake; do not infer fee from September.",
+      "status": "pending_for_handoff",
+      "proposed": null,
+      "reviewed_on": "2026-10-28",
+      "stored": {
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "level": "PG",
+        "location": "Main Campus Bangor"
+      }
+    }
+  ],
+  "blocked": []
+}

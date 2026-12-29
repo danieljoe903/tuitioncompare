@@ -1,0 +1,35 @@
+{
+  "university_id": "UK020",
+  "university": "City St George’s, University of London",
+  "review_date": "2026-12-14",
+  "batch": "6",
+  "database_write_performed": false,
+  "included_course_ids": [
+    "C_UK020_143",
+    "C_UK020_144",
+    "C_UK020_145",
+    "C_UK020_146",
+    "C_UK020_147",
+    "C_UK020_149",
+    "C_UK020_150"
+  ],
+  "included_course_count": 7,
+  "tuition_rows_added": 14,
+  "application_deadline_exclusion": "2026-12-14 through 2027-01-10 inclusive. Included routes are September 2027. Official postgraduate policy says most applications are rolling, may close when full, and no exact application/registration deadline was published for these routes. January 2027 Applied Nutrition and general LLM excluded pending exact registration/late-application cutoff review; their CAS issuance cutoffs are tracked separately.",
+  "course_batch_sha256": "d81f6b7accd7adacbf5bf2c02c0fb4a389201aaa6845bf1d6bb08a4b02cc6cb8",
+  "tuition_batch_sha256": "f83231e6be702512a916449f708cd9ae7d3d81e6758f1ecdca55726c5b3fea0b",
+  "verification_ledger_sha256": "2daefea0cfb7399dbfc7f580bc90798f5574dfc2d3b5241664f2c606fa960673",
+  "batch_files": {
+    "courses": "uk020_courses_import.csv",
+    "tuition": "uk020_tuition_import.csv",
+    "verification_ledger": "uk020_course_verification_ledger_20261214.csv"
+  },
+  "excluded_or_pending": [
+    "C_UK020_141: January 2027 Applied Nutrition; exact course registration/late-application cutoff not published; CAS issuance cutoff 20 December 2026 tracked separately.",
+    "C_UK020_148: January 2027 general LLM; exact course registration/late-application cutoff not published; CAS issuance cutoff 4 January 2027 tracked separately.",
+    "C_UK020_142: financially confirmed September 2027 route, outside the requested 143–150 batch; not included in this dry run."
+  ],
+  "scholarships": "Conditional scholarships only; no applicant-specific fixed award confirmed. No default deduction; net equals gross until award evidence is confirmed.",
+  "deposits": "No fixed course-specific deposit amounts confirmed for included courses. Deposit is offer-dependent; batch clears unsupported seeded deposit values.",
+  "database_import_command": "python manage.py import_uk020_verified_batch6 [--apply]"
+}

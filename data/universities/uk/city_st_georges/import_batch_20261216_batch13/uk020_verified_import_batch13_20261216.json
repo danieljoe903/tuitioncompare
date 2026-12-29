@@ -1,0 +1,26 @@
+{
+  "university_id": "UK020",
+  "batch": "13",
+  "created_at": "2026-12-16",
+  "included_course_ids": [
+    "C_UK020_192"
+  ],
+  "included_course_count": 1,
+  "route_scope": "BSc (Hons) Computer Science with Integrated Foundation Year, UCAS G40F; Home-student-only route",
+  "verified_fee_academic_year": "2027/28",
+  "verified_home_fee_gbp": "10050.00",
+  "international_fee_status": "N/A; official route page says currently available only to Home students",
+  "scholarship_deduction_gbp": "0.00",
+  "baseline_net_home_fee_gbp": "10050.00",
+  "deposit_gbp": null,
+  "application_deadline": "2027-01-13 18:00 UK time; UCAS equal-consideration date, not final closing; outside 10 January exclusion",
+  "database_import_authorized": true,
+  "database_write_performed": false,
+  "courses_sha256": "ea415c336cad221a0a38616cd68ad7a24fc4393b0f19c033e474900322ad751a",
+  "tuition_sha256": "fd417bbdf1967f8d223768dcc137eae07729366e83f05b5605ba9edbcf76064a",
+  "ledger_sha256": "2e1c824f99c022b2210bc4adb1333a9f49cd08534c042785d26e89ce24923e61",
+  "importer_sha256": "180b0951e7e5eab27719d8d5f8e81b002974bf2c0d5af035dd77870d428d432e",
+  "user_reported_database_write": true,
+  "user_reported_apply_result": "Imported one verified Home tuition row and removed two exact seeded legacy rows on 2026-12-16.",
+  "repeat_run_behavior": "Matching batch-created Home provenance is accepted; command exits without further writes when already applied."
+}

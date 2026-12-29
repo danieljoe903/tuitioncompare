@@ -1,0 +1,1 @@
+from app.scraping.uk.newman.commands.import_newman_january6 import Command

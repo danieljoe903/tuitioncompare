@@ -1,4 +1,7 @@
-from .scholarship_calculation import calculate_scholarships
+from .scholarship_calculation import (
+    calculate_scholarships,
+    potential_award_projection,
+)
 from .fee_models import fee_metadata
 
 from django.shortcuts import render, get_object_or_404, redirect
@@ -7,7 +10,7 @@ from app.services import (
     boolean_answer
 )
 from django.http import JsonResponse
-from .models import Tuition, University, Course, Scholarship, Subject, BlogPost
+from .models import Tuition, University, Course, Scholarship, ScholarshipRule, Subject, BlogPost
 from app.deposit_calculation import calculate_aberystwyth_deposit
 from django.db.models import Q, Count
 
@@ -32,6 +35,9 @@ from .scholarship_calculation import calculate_scholarships
 import random
 
 from difflib import SequenceMatcher
+import re
+from datetime import date
+from django.utils import timezone
 
 
 
@@ -234,6 +240,15 @@ def get_scholarships(request):
     data = []
 
     for scholarship in scholarships:
+        try:
+            rule = scholarship.calculation_rule
+            rule_data = rule.rules if isinstance(rule.rules, dict) else {}
+            rule_verified = bool(rule.verified)
+            rule_source = rule.source_url
+        except ScholarshipRule.DoesNotExist:
+            rule_data = {}
+            rule_verified = False
+            rule_source = ""
 
         data.append({
 
@@ -258,6 +273,24 @@ def get_scholarships(request):
             'description': scholarship.description,
 
             'url': scholarship.url,
+            'academic_year': scholarship.academic_year,
+            'source_status': scholarship.source_status,
+            'source_checked_at': (
+                scholarship.source_checked_at.isoformat()
+                if scholarship.source_checked_at else None
+            ),
+            'calculation_status': 'verified' if rule_verified else 'pending_review',
+            'calculation_rule': {
+                'kind': rule_data.get('kind'),
+                'value': rule_data.get('value'),
+                'amount_tiers': rule_data.get('amount_tiers', []),
+                'conditions': rule_data.get('conditions', {}),
+                'study_years': rule_data.get('study_years', []),
+                'award_status': rule_data.get('award_status'),
+                'award_letter_required': bool(rule_data.get('award_letter_required', False)),
+                'eligibility_questions': rule_data.get('eligibility_questions', []),
+                'source_url': rule_source,
+            },
 
             'university_id': scholarship.university.university_id if scholarship.university else None,
 
@@ -643,7 +676,7 @@ def get_rankings(request):
 
     return JsonResponse({'rankings': data, 'count': len(data)})
 
-def abertay_fee_verification_error(tuition, source):
+def abertay_fee_verification_error(tuition, source, *, public_catalogue=False):
     """Check previously imported Abertay international fee evidence."""
     if source is None:
         return (
@@ -663,6 +696,15 @@ def abertay_fee_verification_error(tuition, source):
     }
 
     expected_url = supported_sources.get(source.academic_year)
+    # Public catalogue mode can show an exact later-year receipt once the
+    # official annual fee page and its stored International category agree.
+    # Applicant comparison stays on the explicitly reviewed years above.
+    if (
+        expected_url is None
+        and public_catalogue
+        and re.fullmatch(r"https://www\.abertay\.ac\.uk/study-apply/money-fees-and-funding/tuition-fees-20\d{2}-20\d{2}/?", source.source_url or "")
+    ):
+        expected_url = source.source_url
 
     if expected_url is None:
         return "The fee's academic year has not been verified."
@@ -711,6 +753,29 @@ def abertay_fee_verification_error(tuition, source):
 
     if not isinstance(raw, dict):
         return "The fee evidence is missing or invalid."
+
+    if public_catalogue:
+        today = timezone.localdate()
+        # A saved verified fee belongs in this view only while its applicable
+        # entry route is still ahead. An explicit application deadline or
+        # evidence expiry takes precedence when the scraper stored one.
+        for key in ("application_deadline", "registration_deadline", "evidence_expires_on", "expires_on"):
+            value = raw.get(key)
+            if value:
+                try:
+                    if date.fromisoformat(str(value)[:10]) <= today:
+                        return "The verified Abertay application or fee evidence has expired."
+                except ValueError:
+                    return "The verified Abertay application or fee expiry date needs review."
+        start_months = {
+            "january": 1, "february": 2, "march": 3, "april": 4,
+            "may": 5, "june": 6, "july": 7, "august": 8,
+            "september": 9, "october": 10, "november": 11, "december": 12,
+        }
+        start_year = tuition.course.start_year
+        start_month = start_months.get(str(tuition.course.start_month or "").strip().casefold())
+        if start_year and start_month and date(int(start_year), start_month, 1) <= today:
+            return "The verified Abertay intake has reached its start date."
 
     if raw.get("source_fee_category") != "International":
         return (
@@ -772,9 +837,19 @@ def abertay_fee_verification_error(tuition, source):
     return None
 
 
-def compare_tuition(request):
+def compare_tuition(request, *, _diagnostic_mode=False):
+    # Birkbeck guarded taught65 comparison v1
+    from app.scraping.uk.birkbeck.core import fee_error as birkbeck_fee_error, selection_error as birkbeck_selection_error
+    from app.scraping.uk.birkbeck.calculation import (calculate as birkbeck_calculate, deposit as birkbeck_deposit, saved_profile as birkbeck_profile, metadata as birkbeck_metadata)
+    # BIMM guarded bulk comparison v1
+    from app.scraping.uk.bimm.calculation import (calculate as bimm_calculate, deposit as bimm_deposit, saved_profile as bimm_profile, metadata as bimm_metadata)
+    from app.scraping.uk.bimm.core import fee_error as bimm_fee_error
     """Compare tuition, applicable scholarships and deposit policies."""
 
+    # Bath Spa bulk comparison v1
+    from app.scraping.uk.bath_spa.calculation import (fee_error as bath_spa_fee_error, fee_metadata as bath_spa_metadata, saved_profile as bath_spa_profile, calculate as bath_spa_calculate, deposit as bath_spa_deposit)
+    # Bangor January 2027 comparison v1
+    from app.scraping.uk.bangor.calculation import (fee_error as bangor_fee_error, fee_metadata as bangor_metadata, saved_profile as bangor_profile, calculate as bangor_calculate, deposit as bangor_deposit)
     # Aston first30 comparison v1
     from app.scraping.uk.aston.calculation import (fee_error as aston_fee_error, fee_metadata as aston_metadata, saved_profile as aston_profile, calculate as aston_calculate, deposit as aston_deposit)
     # AUP reviewed23 comparison v1
@@ -794,6 +869,12 @@ def compare_tuition(request):
         calculate_deposit as arden_deposit, eligibility_questions as arden_questions,
     )
 
+    # BIMM course-country routing v1
+    from app.scraping.uk.bimm.remaining47 import country_query as bimm_country_query, country_for as bimm_country_for
+    # UK019 is excluded until Cardiff University records are verified.
+    supported_uk_universities = {
+        f"UK{number:03d}" for number in range(1, 21)
+    } - {"UK019"}
     comparison_basis = request.GET.get("comparison_basis", "annual").strip()
     if comparison_basis not in {"annual", "programme_total", "per_level"}:
         return JsonResponse({"error": "Invalid comparison_basis."}, status=400)
@@ -802,12 +883,16 @@ def compare_tuition(request):
     destination = request.GET.get("destination", "").strip().upper()
     programme = request.GET.get("programme", "").strip().upper()
     subject = " ".join(request.GET.get("subject", "").split())
+    browse_all_uk = request.GET.get("browse_all_uk", "").strip() == "1"
+    selected_university_id = request.GET.get("university_id", "").strip().upper()
 
     fee_status = request.GET.get(
         "fee_status", "international"
     ).strip().lower()
 
-    if not all([destination, programme, subject]):
+    if not destination or (
+        not browse_all_uk and not all([programme, subject])
+    ):
         return JsonResponse(
             {"error": "Missing required parameters."},
             status=400,
@@ -817,6 +902,8 @@ def compare_tuition(request):
         "UK": "UK",
         "IRELAND": "IE",
         "IE": "IE",
+        "GERMANY": "DE",
+        "DE": "DE",
     }.get(destination)
 
     level = {
@@ -830,9 +917,17 @@ def compare_tuition(request):
         "MRES": "MRES",
     }.get(programme)
 
-    if country is None or level is None:
+    if country is None or (
+        not browse_all_uk and level is None
+    ):
         return JsonResponse(
             {"error": "Invalid destination or programme type."},
+            status=400,
+        )
+
+    if browse_all_uk and country != "UK":
+        return JsonResponse(
+            {"error": "Browse all verified courses is currently UK-only."},
             status=400,
         )
 
@@ -871,7 +966,6 @@ def compare_tuition(request):
         # General scholarship eligibility.
         "new_entrant",
         "full_time",
-        "on_campus_dundee",
         "academic_conditions_met",
         "partner_discount",
         "repeat_year",
@@ -879,6 +973,16 @@ def compare_tuition(request):
         "offer_received",
         "applied_by_deadline",
         "external_funding",
+        "award_letter_confirmed",
+        "deposit_paid_by_deadline",
+        "bcu_graduate_eligible_award",
+        "bcu_first_eligible_postgraduate_enrolment",
+        "bcu_graduated_2012_or_later",
+        "bcu_course_eligible",
+        "brunel_bursary_qualification_confirmed",
+        "aberystwyth_graduated_2027",
+        "aberystwyth_grade_2_2_or_above",
+        "aberystwyth_staff_candidate",
 
         # Visa, funding and payment eligibility.
         "requires_student_visa",
@@ -1009,6 +1113,33 @@ def compare_tuition(request):
             "offer_received": (
                 "Have you received an offer for this course?"
             ),
+            "self_funded": (
+                "Will you pay the tuition fees yourself without government or other external sponsorship?"
+            ),
+            "pg_2_1_equivalent_met": (
+                "Do you meet the scholarship's minimum UK 2:1 equivalent qualification requirement?"
+            ),
+            "award_letter_confirmed": (
+                "Does your university award letter confirm this scholarship?"
+            ),
+            "deposit_paid_by_deadline": (
+                "Did the university receive your required deposit by the scholarship deadline?"
+            ),
+            "bcu_graduate_eligible_award": (
+                "Have you completed one of the BCU degrees or PGCE qualifications listed in the Graduate Scholarship terms?"
+            ),
+            "bcu_first_eligible_postgraduate_enrolment": (
+                "Is this your first enrolment on an eligible Master’s, MRes or PhD qualification?"
+            ),
+            "bcu_graduated_2012_or_later": (
+                "Did you graduate from BCU in 2012 or later?"
+            ),
+            "bcu_course_eligible": (
+                "Is this course outside BCU’s listed Graduate Scholarship exclusions?"
+            ),
+            "brunel_bursary_qualification_confirmed": (
+                "Has your qualification route been confirmed as eligible for this Brunel bursary?"
+            ),
             "external_funding": (
                 "Will you receive external funding for your studies?"
             ),
@@ -1044,6 +1175,15 @@ def compare_tuition(request):
                 "Has ARU confirmed that your funding arrangement "
                 "is eligible for this scholarship?"
             ),
+            "aberystwyth_graduated_2027": (
+                "Did you graduate from an Aberystwyth University degree in 2027?"
+            ),
+            "aberystwyth_grade_2_2_or_above": (
+                "Did you achieve at least a 2:2 in your Aberystwyth undergraduate degree?"
+            ),
+            "aberystwyth_staff_candidate": (
+                "Are you applying as a member of Aberystwyth University staff?"
+            ),
         }
 
         # These facts come from the selected course or fee record.
@@ -1053,6 +1193,12 @@ def compare_tuition(request):
             "level",
             "fee_status",
             "currency",
+            # Aberystwyth award tiers are determined from the selected
+            # course record, not supplied by the applicant.
+            "aber_subject_group",
+            "aber_degree_band",
+            "aber_course_eligible",
+            "aber_grad_course_eligible",
             "course_kind",
             "postgraduate_taught",
             "arden_online_gross_quote",
@@ -1120,8 +1266,20 @@ def compare_tuition(request):
                         dict(question),
                     )
 
-            # Build missing definitions from actual saved conditions.
-            for key, allowed in conditions.items():
+            # Build missing definitions from common and amount-tier rules.
+            rule_conditions = dict(conditions)
+            for tier in data.get("amount_tiers", []):
+                if isinstance(tier, dict):
+                    for key, allowed in tier.get("conditions", {}).items():
+                        if key in rule_conditions:
+                            rule_conditions[key] = list(dict.fromkeys(
+                                value for value in rule_conditions[key]
+                                if value in allowed
+                            ))
+                        else:
+                            rule_conditions[key] = allowed
+
+            for key, allowed in rule_conditions.items():
                 if (
                     key in automatic_fields
                     or key in questions
@@ -1169,8 +1327,16 @@ def compare_tuition(request):
                 questions[key] = question
 
         return list(questions.values())
-    def reviewed_fee_error(tuition, source):
+    def reviewed_fee_error(tuition, source, *, public_catalogue=False):
+        if str(tuition.course.university_id) == "UK011":
+            return birkbeck_fee_error(tuition, source, public_catalogue=public_catalogue)
+        if str(tuition.course.university_id) == "UK010":
+            return bimm_fee_error(tuition, source)
         """Verify Aberystwyth and ARU fees before any deduction."""
+        if str(tuition.course.university_id) == "UK009":
+            return bath_spa_fee_error(tuition, source)
+        if str(tuition.course.university_id) == "UK008":
+            return bangor_fee_error(tuition, source)
         if str(tuition.course.university_id) == "UK007":
             return aston_fee_error(tuition, source)
         if str(tuition.course.university_id) == "UK006":
@@ -1271,15 +1437,32 @@ def compare_tuition(request):
 
         return None
 
+    if selected_university_id and (
+        selected_university_id not in supported_uk_universities
+        or country != "UK"
+        or not browse_all_uk
+    ):
+        return JsonResponse(
+            {"error": "Invalid university filter."},
+            status=400,
+        )
+
+    course_filters = [bimm_country_query(country), Q(is_active=True)]
+    if browse_all_uk:
+        course_filters.append(
+            Q(university_id__in=supported_uk_universities)
+        )
+        if selected_university_id:
+            course_filters.append(Q(university_id=selected_university_id))
+    else:
+        course_filters.extend((
+            Q(level__in=levels[level]),
+            Q(title__icontains=subject),
+        ))
+
     courses = (
         Course.objects
-        .annotate(comparison_search_title=Lower("title"))
-        .filter(
-            university__country=country,
-            is_active=True,
-            level__in=levels[level],
-            comparison_search_title__contains=subject.lower(),
-        )
+        .filter(*course_filters)
         .select_related("university", "subject")
         .prefetch_related(
             "tuitions",
@@ -1294,6 +1477,9 @@ def compare_tuition(request):
         university = course.university
         university_id = str(course.university_id)
 
+        if country == "UK" and university_id not in supported_uk_universities:
+            continue
+
         abertay = country == "UK" and university_id == "UK001"
         aberystwyth = country == "UK" and university_id == "UK002"
         aru = country == "UK" and university_id == "UK003"
@@ -1301,6 +1487,20 @@ def compare_tuition(request):
         aub = country == "UK" and university_id == "UK005"
         aup = country == "UK" and university_id == "UK006"
         aston = country == "UK" and university_id == "UK007"
+        bangor = country == "UK" and university_id == "UK008"
+        birkbeck = country == "UK" and university_id == "UK011"
+        bath_spa = country == "UK" and university_id == "UK009"
+        bimm = university_id == "UK010"
+        tcd = country == "IE" and university_id == "IRL001"
+        tcd_importer = (
+            "tcd_ug_active_2027_28_guarded_preview"
+            if course.level == "UG"
+            else "tcd_pg_active_2027_28_guarded_import"
+            if course.level in {"PG", "PGT", "MRES"}
+            else None
+        )
+        if bimm and bimm_country_for(course) != country:
+            continue
 
         eligibility_questions = {
             "scholarship": [],
@@ -1324,6 +1524,9 @@ def compare_tuition(request):
             "fee_status": "international",
         }
 
+        if bimm:
+            base.update(delivery_country=bimm_country_for(course), parent_university_country=university.country, delivery_country_status="Recorded campus routing; exact course and fee verification remain separate.")
+
         def unavailable(reason):
             return {
                 **base,
@@ -1333,7 +1536,7 @@ def compare_tuition(request):
                 "fee_label": "Fee verification required",
                 "fee_note": reason,
                 "academic_year": "",
-                "currency": university.currency,
+                "currency": None if bimm and country != "UK" else university.currency,
                 "source_fee_category": None,
                 "fee_source_url": "",
                 "tuition_fee": None,
@@ -1347,6 +1550,166 @@ def compare_tuition(request):
                     "No deduction calculated without a confirmed fee."
                 ),
             }
+
+        # Brunel owned September clinical MSc comparison v1
+        if str(course.pk) in {'C_UK015_46', 'C_UK015_47'}:
+            from app.scraping.uk.brunel.guarded_clinical_msc import comparison_result as clinical_msc_result
+            results.append(clinical_msc_result(course, request, unavailable, public_catalogue=browse_all_uk))
+            continue
+
+        # Brunel owned September Primary PGCE X100 comparison v1
+        if str(course.pk) == 'C_UK015_36':
+            from app.scraping.uk.brunel.guarded_x100 import comparison_result as x100_result
+            results.append(x100_result(course, request, unavailable, public_catalogue=browse_all_uk))
+            continue
+
+        # Brunel owned September Design MA comparison v1
+        if str(course.pk) == 'C_UK015_72':
+            from app.scraping.uk.brunel.guarded_design_ma import comparison_result as design_ma_result
+            results.append(design_ma_result(course, request, unavailable, public_catalogue=browse_all_uk))
+            continue
+
+        # Brunel owned Medicine comparison v1
+        if str(course.pk) == 'C_UK015_76':
+            from app.scraping.uk.brunel.guarded_medicine import comparison_result as medicine_result
+            results.append(medicine_result(course, request, unavailable, public_catalogue=browse_all_uk))
+            continue
+
+        # Brunel owned guarded10 comparison v1
+        from app.scraping.uk.brunel.guarded10_preparation import IDS as brunel10_ids
+        if str(course.pk) in brunel10_ids:
+            from app.scraping.uk.brunel.guarded10 import comparison_result as brunel10_result
+            results.append(brunel10_result(course, request, unavailable, public_catalogue=browse_all_uk))
+            continue
+
+        # Brunel owned September41 comparison v1
+        from app.scraping.uk.brunel.september41 import IDS as brunel41_ids
+        if str(course.pk) in brunel41_ids:
+            from app.scraping.uk.brunel.guarded41 import comparison_result as brunel41_result
+            results.append(brunel41_result(course, request, unavailable, public_catalogue=browse_all_uk))
+            continue
+
+        # Brunel initial review hold v1
+        if university_id == "UK015":
+            results.append(unavailable("Brunel exact course, dated intake, international fee and applicant funding remain under review. No legacy monetary quote is authorised."))
+            continue
+
+        # Bournemouth supported4 comparison v1
+        if university_id == "UK014" and course.pk in {"C_UK014_13", "C_UK014_28", "C_UK014_33", "C_UK014_86"}:
+            from app.scraping.uk.bournemouth.supported4_guard import comparison_result as supported4_result
+            results.append(supported4_result(course, request, unavailable, public_catalogue=browse_all_uk))
+            continue
+
+        # Bournemouth September45 guarded comparison v1
+        if university_id == "UK014" and course.pk in {
+                "C_BOU014_01", "C_UK014_04", "C_UK014_06", "C_UK014_07", "C_UK014_09",
+                "C_UK014_12", "C_UK014_14", "C_UK014_15", "C_UK014_16", "C_UK014_19",
+                "C_UK014_21", "C_UK014_22", "C_UK014_23", "C_UK014_24", "C_UK014_25",
+                "C_UK014_26", "C_UK014_27", "C_UK014_28", "C_UK014_29", "C_UK014_32",
+                "C_UK014_33", "C_UK014_35", "C_UK014_36", "C_UK014_38", "C_UK014_42",
+                "C_UK014_45", "C_UK014_48", "C_UK014_49", "C_UK014_50", "C_UK014_51",
+                "C_UK014_52", "C_UK014_53", "C_UK014_54", "C_UK014_58", "C_UK014_59",
+                "C_UK014_60", "C_UK014_61", "C_UK014_63", "C_UK014_64", "C_UK014_65",
+                "C_UK014_78", "C_UK014_84", "C_UK014_85", "C_UK014_86", "C_UK014_87",
+        }:
+            from app.scraping.uk.bournemouth.guarded_september35 import comparison_result as bournemouth_result
+            results.append(bournemouth_result(course, request, unavailable, public_catalogue=browse_all_uk))
+            continue
+
+        # BNU September postgraduate3 published tuition v1
+        if university_id == "UK016" and course.pk in ('C_UK016_19', 'C_UK016_20', 'C_UK016_104'):
+            from app.scraping.uk.bnu.pgt12_public_comparison import comparison_result as bnu_result
+            results.append(bnu_result(course, request, unavailable, pgt3=True))
+            continue
+
+        # BNU April Supply Chain ownership v1
+        if university_id == "UK016" and course.pk in {"C_UK016_66", "C_UK016_195"}:
+            if not course.is_active:
+                continue
+            from app.scraping.uk.bnu.pgt12_public_comparison import supply_result
+            results.append(supply_result(course, request, unavailable))
+            continue
+
+        # BNU postgraduate12 published tuition v1
+        if university_id == "UK016" and course.pk in {
+                "C_UK016_18",
+                "C_UK016_193",
+                "C_UK016_197",
+                "C_UK016_198",
+                "C_UK016_199",
+                "C_UK016_24",
+                "C_UK016_25",
+                "C_UK016_45",
+                "C_UK016_46",
+                "C_UK016_50",
+                "C_UK016_64",
+                "C_UK016_65",
+        }:
+            from app.scraping.uk.bnu.pgt12_public_comparison import comparison_result as bnu_result
+            results.append(bnu_result(course, request, unavailable))
+            continue
+
+        # Cardiff Met May ACS published course fee v1
+        if university_id == "UK018" and course.pk == "C_UK018_93":
+            from app.scraping.uk.cardiff_met.may_acs_comparison import comparison_result as may_acs_result
+            results.append(may_acs_result(course, request, unavailable))
+            continue
+
+        # Cardiff Met September UG7 conditional EU price v1
+        if university_id == "UK018" and course.pk in ('C_UK018_11', 'C_UK018_17', 'C_UK018_26', 'C_UK018_51', 'C_UK018_52', 'C_UK018_53', 'C_UK018_56'):
+            from app.scraping.uk.cardiff_met.guarded7_eu_comparison import comparison_result as ug7_eu_result
+            results.append(ug7_eu_result(course, request, unavailable))
+            continue
+
+        # Cardiff Met September UG28 annual tuition v1
+        if university_id == "UK018" and course.pk in ('C_UK018_01', 'C_UK018_02', 'C_UK018_05', 'C_UK018_06', 'C_UK018_08', 'C_UK018_09', 'C_UK018_10', 'C_UK018_124', 'C_UK018_13', 'C_UK018_14', 'C_UK018_15', 'C_UK018_151', 'C_UK018_16', 'C_UK018_28', 'C_UK018_29', 'C_UK018_34', 'C_UK018_38', 'C_UK018_57', 'C_UK018_58', 'C_UK018_59', 'C_UK018_61', 'C_UK018_62', 'C_UK018_63', 'C_UK018_76', 'C_UK018_81', 'C_UK018_82', 'C_UK018_83', 'C_UK018_86'):
+            from app.scraping.uk.cardiff_met.september_ug28_comparison import comparison_result as ug28_result
+            results.append(ug28_result(course, request, unavailable))
+            continue
+
+        # Cardiff Met September8 published tuition v1
+        if university_id == "UK018" and course.pk in ('C_UK018_22', 'C_UK018_24', 'C_UK018_41', 'C_UK018_65', 'C_UK018_74', 'C_UK018_91', 'C_UK018_BF_SEP27', 'C_UK018_PM_SEP27'):
+            from app.scraping.uk.cardiff_met.september8_comparison import comparison_result as september8_result
+            results.append(september8_result(course, request, unavailable))
+            continue
+
+        # Cardiff Met January4 published tuition v1
+        if university_id == "UK018" and course.pk in ('C_UK018_138', 'C_UK018_141', 'C_UK018_162', 'C_UK018_97'):
+            from app.scraping.uk.cardiff_met.january4_comparison import comparison_result as cardiff_met_result
+            results.append(cardiff_met_result(course, request, unavailable))
+            continue
+
+        # Bournemouth January3 metadata review hold v1
+        if university_id == "UK014" and course.pk in {"C_UK014_95", "C_UK014_97", "C_UK014_98"}:
+            results.append(unavailable("Bournemouth January fee period, scholarship and offer deposit require confirmation."))
+            continue
+
+        # Birmingham Newman guarded January6 comparison v1
+        if university_id == "UK013":
+            from app.scraping.uk.newman.guarded6 import comparison_result as newman_result
+            results.append(newman_result(
+                course, request, unavailable,
+                public_catalogue=browse_all_uk,
+            ))
+            continue
+
+        # BCU supported MBA comparison v1
+        if university_id == "UK012" and str(course.pk) == "C_UK012_118":
+            from app.scraping.uk.bcu.mba_supported import comparison_result as bcu_mba_result
+            results.append(bcu_mba_result(
+                course, request, unavailable,
+                public_catalogue=browse_all_uk,
+            ))
+            continue
+
+        # BCU guarded January4 comparison v1
+        if university_id == "UK012":
+            from app.scraping.uk.bcu.guarded4 import comparison_result as bcu_january_result
+            results.append(bcu_january_result(
+                course, request, unavailable,
+                public_catalogue=browse_all_uk,
+            ))
+            continue
 
         tuitions = [
             item
@@ -1370,19 +1733,58 @@ def compare_tuition(request):
         except TuitionSource.DoesNotExist:
             source = None
 
+        # City St George's guarded batches 1–11 predate TuitionSource and
+        # therefore need their reviewed course/fee snapshot checked before
+        # they can enter the verified UK catalogue. The adapter only accepts
+        # explicitly imported IDs with an exact active course, intake, URL,
+        # residency and fee match.
+        if university_id == "UK020":
+            from app.scraping.uk.city_st_georges.comparison_validation import (
+                comparison_evidence as uk020_comparison_evidence,
+            )
+            source = uk020_comparison_evidence(tuition, source)
+
         raw = (
             source.raw_fees
             if source is not None
             and isinstance(source.raw_fees, dict)
             else {}
         )
+        tcd_deposit_policy = (
+            raw.get("deposit_policy")
+            if isinstance(raw.get("deposit_policy"), dict)
+            else {}
+        )
+        tcd_scholarship_policy = (
+            raw.get("scholarship_policy")
+            if isinstance(raw.get("scholarship_policy"), dict)
+            else {}
+        )
+
+        if tcd and (
+            source is None
+            or source.academic_year != "2027/28"
+            or not tcd_importer
+            or raw.get("importer") != tcd_importer
+            or raw.get("verified") is not True
+        ):
+            results.append(unavailable(
+                "This TCD route has no verified 2027/28 international fee receipt."
+            ))
+            continue
+
+        if birkbeck and not browse_all_uk:
+            reason = birkbeck_selection_error(request, course.course_id)
+            if reason:
+                results.append(unavailable(reason))
+                continue
 
         if aub and source is not None:
             base.update(aub_review_summary(source, raw))
 
         # Programme totals are explicitly requested and never ranked with annual fees.
         if comparison_basis != "annual" and not (
-            (arden and arden_filter(raw, comparison_basis)) or (aub and aub_filter(raw, comparison_basis))
+            (arden and arden_filter(raw, comparison_basis)) or (aub and aub_filter(raw, comparison_basis)) or bimm
         ):
             continue
 
@@ -1394,18 +1796,46 @@ def compare_tuition(request):
             "deposit": review_questions(raw, "deposit_review"),
         }
 
+        if birkbeck:
+            eligibility_questions = {"scholarship": [], "deposit": []}
+
         if abertay:
-            reason = abertay_fee_verification_error(tuition, source)
+            reason = abertay_fee_verification_error(tuition, source, public_catalogue=browse_all_uk)
 
             if reason:
                 results.append(unavailable(reason))
                 continue
 
-        if aberystwyth or aru or arden or aub or aup or aston:
-            reason = reviewed_fee_error(tuition, source)
+        if country == "UK":
+            reason = reviewed_fee_error(tuition, source, public_catalogue=browse_all_uk)
 
             if reason:
                 results.append(unavailable(reason))
+                continue
+
+            # Generic UK catalogue entries must carry an explicit saved
+            # verification receipt. University membership, an active Course
+            # row, or a populated tuition amount does not verify a fee.
+            # University-specific guarded comparison branches above validate
+            # their own exact import receipts; City St George's has a legacy
+            # snapshot validator that synthesises its verified source object.
+            if university_id != "UK020":
+                from app.scraping.uk.refresh.verified_source_adapter import (
+                    _verified_source_marker,
+                )
+
+                if _verified_source_marker(source) is None:
+                    results.append(unavailable(
+                        "This course fee has no saved verification receipt."
+                    ))
+                    continue
+
+        if bimm:
+            from app.scraping.uk.bimm.core import comparison_manifest as bimm_manifest
+            spec = bimm_manifest().get(course.course_id)
+            expected_basis = "programme_total" if spec and spec["fee_basis"] == "full_time_course_fee" else "annual"
+            if comparison_basis != expected_basis:
+                results.append(unavailable("Select " + expected_basis + " to compare this verified BIMM fee period."))
                 continue
 
         if arden:
@@ -1428,7 +1858,7 @@ def compare_tuition(request):
             )
             continue
 
-        metadata = {} if (arden or aub or aup or aston) else dict(fee_metadata(tuition) or {})
+        metadata = {} if (arden or aub or aup or aston or bangor or bath_spa or bimm or birkbeck) else dict(fee_metadata(tuition) or {})
 
         academic_year = (
             source.academic_year
@@ -1515,6 +1945,14 @@ def compare_tuition(request):
             metadata.update(aup_metadata(source, raw))
         if aston:
             metadata.update(aston_metadata(source, raw))
+        if bangor:
+            metadata.update(bangor_metadata(source, raw))
+        if bath_spa:
+            metadata.update(bath_spa_metadata(source, raw))
+        if bimm:
+            metadata.update(bimm_metadata(source, raw))
+        if birkbeck:
+            metadata.update(birkbeck_metadata(source, raw))
 
         award_level = {
             "PGT": "PG",
@@ -1526,6 +1964,44 @@ def compare_tuition(request):
             for award in university.scholarships.all()
             if award.level == award_level
         ]
+
+        award_confirmation_required = False
+        for award in awards:
+            try:
+                rule = award.calculation_rule
+            except AttributeError:
+                continue
+            rule_data = rule.rules
+            if (
+                not rule.verified
+                or not isinstance(rule_data, dict)
+                or rule_data.get("academic_year") != academic_year
+            ):
+                continue
+            condition_groups = [rule_data.get("conditions", {})]
+            amount_tiers = rule_data.get("amount_tiers", [])
+            if isinstance(amount_tiers, list):
+                condition_groups.extend(
+                    tier.get("conditions", {})
+                    for tier in amount_tiers
+                    if isinstance(tier, dict)
+                )
+            confirmation_keys = (
+                "award_letter_confirmed",
+                "award_confirmed",
+                "award_amount_confirmed",
+            )
+            if any(
+                isinstance(group, dict)
+                and any(
+                    isinstance(group.get(key), list)
+                    and True in group[key]
+                    for key in confirmation_keys
+                )
+                for group in condition_groups
+            ):
+                award_confirmation_required = True
+                break
 
         comparison_tuition = SimpleNamespace(
             tuition_fee=amount,
@@ -1539,6 +2015,14 @@ def compare_tuition(request):
         )
 
         course_profile = dict(profile)
+        if bangor:
+            course_profile.update(bangor_profile(request, course.course_id, academic_year))
+        if bath_spa:
+            course_profile.update(bath_spa_profile(request, course.course_id, academic_year))
+        if bimm:
+            course_profile.update(bimm_profile(request, course.course_id, academic_year))
+        if birkbeck:
+            course_profile.update(birkbeck_profile(request, course.course_id, academic_year))
         # Aston reviewed30 awards v1
         if aston:
             course_profile.update(aston_profile(request, course.course_id, academic_year))
@@ -1557,6 +2041,10 @@ def compare_tuition(request):
                 raw.get("course_kind") == "postgraduate_taught"
             )
 
+        if aberystwyth:
+            from app.scraping.uk.aberystwyth.profile import aberystwyth_course_profile
+            course_profile.update(aberystwyth_course_profile(course))
+
         # The calculator matches the course, fee year, study year,
         # eligibility conditions and permitted award combinations.
         # Unknown personal facts are not automatically set to True.
@@ -1565,16 +2053,38 @@ def compare_tuition(request):
             comparison_tuition.source_metadata = source
         if aup or aston:
             comparison_tuition.source_metadata = source
-        calculation = (aston_calculate if aston else aup_calculate if aup else aub_calculate if aub else calculate_scholarships)(
+        calculation_awards = [] if tcd else awards
+        calculation = (birkbeck_calculate if birkbeck else bimm_calculate if bimm else bath_spa_calculate if bath_spa else bangor_calculate if bangor else aston_calculate if aston else aup_calculate if aup else aub_calculate if aub else calculate_scholarships)(
             comparison_tuition,
-            awards,
+            calculation_awards,
             course_profile,
             academic_year=academic_year,
             study_year=1,
             allow_unverified_legacy=(
-                university_id not in {"UK001", "UK002", "UK003", "UK004", "UK005", "UK006", "UK007"}
+                university_id not in {"UK001", "UK002", "UK003", "UK004", "UK005", "UK006", "UK007", "UK008", "UK009", "UK010", "UK011", "IRL001"}
             ),
         )
+
+        # TCD postgraduate awards require separate applications and are
+        # competitive. A catalogue rule or an old stored amount is not an
+        # applicant award confirmation, so the comparison always uses gross
+        # verified tuition until a dedicated confirmation flow is recorded.
+        if tcd:
+            calculation.update({
+                "discount": Decimal("0.00"),
+                "net": amount,
+                "applied": [],
+                "potential_award_projection": None,
+            })
+
+        if aru and Decimal(str(calculation.get("discount", 0))) == 0:
+            calculation["potential_award_projection"] = potential_award_projection(
+                comparison_tuition,
+                awards,
+                course_profile,
+                academic_year=academic_year,
+                study_year=1,
+            )
 
         if arden:
             calculation["comparison_period"] = metadata["comparison_period"]
@@ -1586,13 +2096,17 @@ def compare_tuition(request):
         discount = Decimal(str(calculation["discount"]))
         net_tuition = Decimal(str(calculation["net"]))
 
-        scholarship_info = "; ".join(
-            (
-                f"{award['name']}: {currency} "
-                f"{'up to ' if award.get('is_maximum') else ''}"
-                f"{award['amount']} "
+        def format_applied_award(award):
+            tier = f" ({award['tier']})" if award.get("tier") else ""
+            maximum_label = "up to " if award.get("is_maximum") else ""
+            return (
+                f"{award['name']}{tier}: {currency} "
+                f"{maximum_label}{award['amount']} "
                 "(for the compared study year)"
             )
+
+        scholarship_info = "; ".join(
+            format_applied_award(award)
             for award in calculation.get("applied", [])
         )
 
@@ -1602,6 +2116,47 @@ def compare_tuition(request):
                 if discount > 0
                 else "No verified award applied"
             )
+
+        if tcd:
+            if course.level == "UG":
+                award_ranges = []
+                for key in ("global_excellence_ug", "claddagh_ug", "e3_balanced_solutions_ug"):
+                    award = tcd_scholarship_policy.get(key)
+                    amount_range = award.get("award_range_eur") if isinstance(award, dict) else None
+                    if isinstance(amount_range, dict) and amount_range.get("min") is not None and amount_range.get("max") is not None:
+                        award_ranges.append(f"€{amount_range['min']}–€{amount_range['max']}")
+                range_text = " and ".join(dict.fromkeys(award_ranges))
+                business_award = tcd_scholarship_policy.get("global_sustainable_business_ug")
+                business_amount = business_award.get("amount_eur") if isinstance(business_award, dict) else None
+                general_rule = str(
+                    tcd_scholarship_policy.get("general_rule")
+                    or "TCD undergraduate scholarships are competitive or require a separate application."
+                )
+                scholarship_info = general_rule
+                if range_text:
+                    scholarship_info += f" Published award ranges include {range_text}."
+                if business_amount:
+                    scholarship_info += f" Global and Sustainable Business lists a €{business_amount} first-year award for that programme."
+                scholarship_info += " No tuition deduction is included until the award and tuition allocation are confirmed."
+            else:
+                award_ranges = []
+                for key in ("global_excellence_pg", "e3_pg"):
+                    award = tcd_scholarship_policy.get(key)
+                    amount_range = award.get("award_range_eur") if isinstance(award, dict) else None
+                    if isinstance(amount_range, dict):
+                        minimum = amount_range.get("min")
+                        maximum = amount_range.get("max")
+                        if minimum is not None and maximum is not None:
+                            award_ranges.append(f"€{minimum}–€{maximum}")
+                range_text = " and ".join(dict.fromkeys(award_ranges)) or "published amounts vary"
+                general_rule = str(
+                    tcd_scholarship_policy.get("general_rule")
+                    or "Competitive or separately applied awards are not deducted until the award and tuition allocation are confirmed."
+                )
+                scholarship_info = (
+                    f"{general_rule} Eligible TCD postgraduate awards publish "
+                    f"amounts such as {range_text}; programme and application rules vary."
+                )
 
         if aub and discount == 0:
             scholarship_info = "Scholarship eligibility or award amount not confirmed. Complete the scholarship page."
@@ -1628,6 +2183,35 @@ def compare_tuition(request):
             "missing_facts": [],
         }
 
+        if tcd:
+            deposit_sources = tcd_deposit_policy.get("sources", [])
+            offer_policy_url = next(
+                (url for url in deposit_sources if str(url).startswith("https://www.tcd.ie/")),
+                "https://www.tcd.ie/study/international/offer-holders/",
+            )
+            deposit_rule = str(
+                tcd_deposit_policy.get("acceptance_deposit_rule")
+                or "The required acceptance deposit depends on the course and visa requirements and is stated in the offer/portal."
+            )
+            visa_payment_rule = str(tcd_deposit_policy.get("visa_payment_rule") or "")
+            deposit_calculation = {
+                "available": False,
+                "amount": None,
+                "currency": "EUR",
+                "academic_year": academic_year,
+                "source_url": offer_policy_url,
+                "policy_checked_at": tcd_deposit_policy.get("reviewed_at") or raw.get("policy_reviewed_at"),
+                "rule": deposit_rule,
+                "is_estimate": False,
+                "label": "Deposit amount is offer-specific",
+                "note": " ".join(part for part in (
+                    "Check the TCD offer portal for the required amount.",
+                    visa_payment_rule,
+                    "This visa-related tuition prepayment is not a universal deposit." if tcd_deposit_policy.get("visa_payment_is_universal_deposit") is False else "",
+                ) if part),
+                "missing_facts": ["course-specific offer deposit", "visa requirement"],
+            }
+
         if abertay:
             deposit_calculation = calculate_abertay_deposit(
                 academic_year=academic_year,
@@ -1650,6 +2234,18 @@ def compare_tuition(request):
             deposit_calculation = arden_deposit(
                 tuition=tuition, academic_year=academic_year,
             )
+
+        elif birkbeck:
+            deposit_calculation = birkbeck_deposit(tuition=tuition, academic_year=academic_year, profile=course_profile)
+
+        elif bimm:
+            deposit_calculation = bimm_deposit(tuition=tuition, academic_year=academic_year, profile=course_profile)
+
+        elif bath_spa:
+            deposit_calculation = bath_spa_deposit(tuition=tuition, academic_year=academic_year)
+
+        elif bangor:
+            deposit_calculation = bangor_deposit(tuition=tuition, academic_year=academic_year)
 
         elif aston:
             deposit_calculation = aston_deposit(tuition=tuition, academic_year=academic_year, profile=course_profile)
@@ -1684,14 +2280,17 @@ def compare_tuition(request):
             }
 
         # Return saved scholarship questions for Aberystwyth too.
-        eligibility_questions["scholarship"] = merge_questions(
-            eligibility_questions["scholarship"],
-            saved_scholarship_questions(
-                awards,
-                course.course_id,
-                academic_year,
-            ),
-        )
+        if tcd:
+            eligibility_questions = {"scholarship": [], "deposit": []}
+        else:
+            eligibility_questions["scholarship"] = merge_questions(
+                eligibility_questions["scholarship"],
+                saved_scholarship_questions(
+                    awards,
+                    course.course_id,
+                    academic_year,
+                ),
+            )
 
         if aub:
             eligibility_questions = {"scholarship": [], "deposit": []}
@@ -1707,7 +2306,38 @@ def compare_tuition(request):
             eligibility_questions = {"scholarship": [], "deposit": []}
             scholarship_info = "Confirmed Aston award deducted." if discount > 0 else "Aston award conditions require saved confirmation. Visit the scholarship page."
 
-        verified_fee = abertay or aberystwyth or aru or arden or aub or aup or aston
+        if bangor:
+            eligibility_questions = {"scholarship": [], "deposit": []}
+            scholarship_info = "Confirmed Bangor award deducted." if discount > 0 else "Bangor award amount requires confirmation. Visit the scholarship page."
+
+        if bath_spa:
+            eligibility_questions = {"scholarship": [], "deposit": []}
+            # Bath Spa confirmed policy scopes v1
+            # Bath Spa study scope messages v1
+            from app.scraping.uk.bath_spa.calculation import scholarship_message as bath_spa_message
+            scholarship_info = bath_spa_message(course.course_id, discount)
+
+        if bimm:
+            eligibility_questions = {"scholarship": [], "deposit": []}
+            scholarship_info = "Confirmed BIMM tuition reduction deducted." if discount > 0 else "Scholarship applicability and award confirmation required. Visit the scholarship page."
+
+        if birkbeck:
+            eligibility_questions = {"scholarship": [], "deposit": []}
+            scholarship_info = "Confirmed individual tuition award deducted." if discount > 0 else "Scholarship applicability and award confirmation required. Visit the scholarship page."
+
+        if country == "UK" and discount == 0 and award_confirmation_required:
+            scholarship_info = (
+                "A scholarship award and its amount must be confirmed before "
+                "a deduction can be applied. No unconfirmed discount is "
+                "included here; visit the Scholarship page for award details."
+            )
+
+        # Reaching this point for a UK row means its source, fee year,
+        # category, currency, basis and stored amount passed the UK checks.
+        verified_fee = country == "UK" or (
+            abertay or aberystwyth or aru or arden or aub or aup or aston
+            or bangor or bath_spa or bimm or birkbeck or tcd
+        )
 
         results.append({
             **base,
@@ -1734,6 +2364,24 @@ def compare_tuition(request):
             }} if arden else {}),
             "scholarship_calculation": calculation,
             "scholarship_info": scholarship_info,
+            "scholarship_confirmation_required": (
+                country == "UK"
+                and discount == 0
+                and award_confirmation_required
+            ) or (tcd and discount == 0),
+            "scholarship_policy_url": (
+                tcd_scholarship_policy.get("directory_url")
+                or (
+                    "https://www.tcd.ie/study/international/scholarships/undergraduate/geug.php"
+                    if course.level == "UG"
+                    else "https://www.tcd.ie/study/international/scholarships/postgraduate/"
+                )
+                if tcd else None
+            ),
+            "deposit_policy_url": (
+                deposit_calculation.get("source_url")
+                if tcd else None
+            ),
 
             "tuition_deposit": (
                 float(deposit_calculation["amount"])
@@ -1742,32 +2390,133 @@ def compare_tuition(request):
                 else None
             ),
             "deposit_calculation": deposit_calculation,
-            "eligibility_questions": eligibility_questions,
         })
 
-    results.sort(
-        key=lambda result: (
-            not result["fee_available"],
-            result["currency"] or "",
-            (
+    # BIMM current-intake availability v1
+    from app.scraping.uk.bimm.intake_availability import apply_results as bimm_apply_intake_status
+    results = bimm_apply_intake_status(
+        results,
+        preserve_verified_fees=browse_all_uk,
+    )
+
+    pending_excluded_count = 0
+    if country == "UK":
+        def displayability_error(result):
+            if (
+                result.get("fee_available") is not True
+            ):
+                return result.get("fee_note") or "The comparison adapter did not approve this fee."
+            if result.get("fee_verified") is not True:
+                return result.get("fee_note") or "The saved fee is not marked verified."
+            if not result.get("academic_year"):
+                return "The fee has no verified academic year."
+            if not result.get("fee_source_url"):
+                return "The fee has no source URL."
+            if not result.get("currency"):
+                return "The fee has no currency."
+            try:
+                fee = Decimal(str(result.get("tuition_fee")))
+            except (InvalidOperation, TypeError, ValueError):
+                return "The tuition amount is missing or invalid."
+            if not fee.is_finite() or fee <= 0:
+                return "The tuition amount is not a positive finite value."
+            return None
+
+        if _diagnostic_mode:
+            for result in results:
+                reason = displayability_error(result)
+                result["catalogue_visibility"] = "displayable" if reason is None else "excluded"
+                result["catalogue_visibility_reason"] = reason or "All comparison visibility checks passed."
+            pending_excluded_count = sum(
+                result["catalogue_visibility"] == "excluded" for result in results
+            )
+        else:
+            pending_excluded_count = sum(
+                displayability_error(result) is not None for result in results
+            )
+            results = [
+                result for result in results
+                if displayability_error(result) is None
+            ]
+
+    if browse_all_uk:
+        sort_order = request.GET.get("sort", "lowest").strip().lower()
+        results.sort(key=lambda result: result["currency"] or "")
+        results.sort(
+            key=lambda result: (
                 result["net_tuition"]
                 if result["net_tuition"] is not None
                 else 0
             ),
+            reverse=sort_order == "highest",
         )
+    else:
+        results.sort(
+            key=lambda result: (
+                not result["fee_available"],
+                result["currency"] or "",
+                (
+                    result["net_tuition"]
+                    if result["net_tuition"] is not None
+                    else 0
+                ),
+            )
+        )
+
+    total_verified_course_count = (
+        len(results) - pending_excluded_count
+        if _diagnostic_mode and country == "UK"
+        else len(results)
     )
+    verified_university_count = len({
+        result.get("university_id") for result in results
+        if result.get("catalogue_visibility") != "excluded"
+    })
+    page = 1
+    page_size = 36
+    total_pages = 1
+    university_options = []
+    if browse_all_uk and not _diagnostic_mode:
+        try:
+            page = max(1, int(request.GET.get("page", "1")))
+        except (TypeError, ValueError):
+            page = 1
+        total_pages = max(
+            1,
+            (total_verified_course_count + page_size - 1) // page_size,
+        )
+        page = min(page, total_pages)
+        start = (page - 1) * page_size
+        results = results[start:start + page_size]
+        university_options = list(
+            University.objects
+            .filter(
+                country="UK",
+                university_id__in=supported_uk_universities,
+            )
+            .order_by("name")
+            .values("university_id", "name")
+        )
 
     return JsonResponse({
         "results": results,
-        "count": len(results),
+        "count": total_verified_course_count,
+        "page": page,
+        "page_size": page_size if browse_all_uk else None,
+        "total_pages": total_pages,
+        "verified_university_count": verified_university_count,
+        "university_options": university_options,
         "filters": {
             "country": country,
             "level": level,
             "subject": subject,
+            "browse_all_uk": browse_all_uk,
+            "university_id": selected_university_id,
             "fee_status": "international",
             "residency": "INTL",
             "comparison_basis": comparison_basis,
         },
+        "pending_excluded_count": pending_excluded_count,
     })
 
 

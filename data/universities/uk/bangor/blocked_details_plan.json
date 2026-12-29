@@ -1,0 +1,135 @@
+{
+  "owner": "bangor_bulk_details_v2",
+  "university_id": "UK008",
+  "review_date": "2026-10-28",
+  "proposals": [
+    {
+      "course_id": "C_UK008_11",
+      "expected_title": "BA (Hons) English Literature",
+      "level": "UG",
+      "changes": {
+        "course_url": "https://www.bangor.ac.uk/courses/undergraduate/8h25-english-literature-ba-hons",
+        "start_month": "September",
+        "start_year": 2027,
+        "intake_months": "September",
+        "duration": "3 Years",
+        "ucas_cao_code": "8H25"
+      },
+      "source_checks": [
+        {
+          "url": "https://www.ucas.com/explore/courses/75e3e05f-34a5-8d23-cb5f-022db0c55eba/course?studyYear=2027",
+          "kind": "ucas_route",
+          "code": "8H25",
+          "title": "English Literature",
+          "start_date": "20 September 2027",
+          "duration": "3 Years",
+          "qualification": "Bachelor of Arts (with Honours)"
+        },
+        {
+          "url": "https://www.bangor.ac.uk/courses/undergraduate/8h25-english-literature-ba-hons",
+          "kind": "title_award",
+          "title": "English Literature",
+          "qualification": "BA (Hons)"
+        }
+      ],
+      "outcome": "UCAS confirms exact full-time 3-year BA route, code and 20 September 2027 start. International tuition for 2027/28 remains pending.",
+      "pending_category": "undergraduate_2027_fee_pending"
+    },
+    {
+      "course_id": "C_UK008_12",
+      "expected_title": "BA (Hons) History",
+      "level": "UG",
+      "changes": {
+        "course_url": "https://www.bangor.ac.uk/courses/undergraduate/v100-history-ba-hons",
+        "start_month": "September",
+        "start_year": 2027,
+        "intake_months": "September",
+        "duration": "3 Years",
+        "ucas_cao_code": "V100"
+      },
+      "source_checks": [
+        {
+          "url": "https://www.ucas.com/explore/courses/7bb64cc6-8f3d-fb59-c4d7-a994a0440ec7/history?studyYear=2027",
+          "kind": "ucas_route",
+          "code": "V100",
+          "title": "History",
+          "start_date": "20 September 2027",
+          "duration": "3 Years",
+          "qualification": "Bachelor of Arts (with Honours)"
+        },
+        {
+          "url": "https://www.bangor.ac.uk/courses/undergraduate/v100-history-ba-hons",
+          "kind": "title_award",
+          "title": "History",
+          "qualification": "BA (Hons)"
+        }
+      ],
+      "outcome": "UCAS confirms exact full-time 3-year BA route, code and 20 September 2027 start. International tuition for 2027/28 remains pending.",
+      "pending_category": "undergraduate_2027_fee_pending"
+    },
+    {
+      "course_id": "C_UK008_54",
+      "expected_title": "BA (Hons) Politics",
+      "level": "UG",
+      "changes": {
+        "course_url": "https://www.bangor.ac.uk/courses/undergraduate/l200-politics-ba-hons",
+        "start_month": "September",
+        "start_year": 2027,
+        "intake_months": "September",
+        "duration": "3 Years",
+        "ucas_cao_code": "L200"
+      },
+      "source_checks": [
+        {
+          "url": "https://www.ucas.com/explore/courses/0bd0b0fd-fbe1-4a71-9bf5-f0add4a94f99/politics?studyYear=2027",
+          "kind": "ucas_route",
+          "code": "L200",
+          "title": "Politics",
+          "start_date": "20 September 2027",
+          "duration": "3 Years",
+          "qualification": "Bachelor of Arts (with Honours)"
+        },
+        {
+          "url": "https://www.bangor.ac.uk/courses/undergraduate/l200-politics-ba-hons",
+          "kind": "title_award",
+          "title": "Politics",
+          "qualification": "BA (Hons)"
+        }
+      ],
+      "outcome": "UCAS confirms exact full-time 3-year BA route, code and 20 September 2027 start. International tuition for 2027/28 remains pending.",
+      "pending_category": "undergraduate_2027_fee_pending"
+    },
+    {
+      "course_id": "C_UK008_55",
+      "expected_title": "BA (Hons) Sociology",
+      "level": "UG",
+      "changes": {
+        "course_url": "https://www.bangor.ac.uk/courses/undergraduate/l300-sociology-ba-hons",
+        "start_month": "September",
+        "start_year": 2027,
+        "intake_months": "September",
+        "duration": "3 Years",
+        "ucas_cao_code": "L300"
+      },
+      "source_checks": [
+        {
+          "url": "https://www.ucas.com/explore/courses/aa08f01f-cae7-931a-9cc3-3bdfe540b7db/sociology?studyYear=2027",
+          "kind": "ucas_route",
+          "code": "L300",
+          "title": "Sociology",
+          "start_date": "20 September 2027",
+          "duration": "3 Years",
+          "qualification": "Bachelor of Arts (with Honours)"
+        },
+        {
+          "url": "https://www.bangor.ac.uk/courses/undergraduate/l300-sociology-ba-hons",
+          "kind": "title_award",
+          "title": "Sociology",
+          "qualification": "BA (Hons)"
+        }
+      ],
+      "outcome": "UCAS confirms exact full-time 3-year BA route, code and 20 September 2027 start. International tuition for 2027/28 remains pending.",
+      "pending_category": "undergraduate_2027_fee_pending"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+from app.scraping.uk.bangor.commands.reconcile_bangor_social_work_restriction import Command

@@ -1,0 +1,242 @@
+{
+  "university_id": "UK016",
+  "reviewed_on": "2026-11-11",
+  "review_until": "2026-11-17",
+  "records": [
+    {
+      "course_id": "C_UK016_19",
+      "award": "MSc Cyber Security",
+      "source": {
+        "url": "https://www.bucks.ac.uk/courses/postgraduate/msc-cyber-security",
+        "final_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-cyber-security",
+        "status": 200,
+        "sha256": "1483fb16d8c52a67bda383a4c0714b019b5697b00bc73662a5328486bc4463ce"
+      },
+      "course_facts": {
+        "Study Mode": "Full Time",
+        "Location": "High Wycombe",
+        "Duration": "One or Two Years",
+        "Start Date": "January, April and September 2027"
+      },
+      "expected_intl_id": 7453,
+      "start_month": "September",
+      "start_year": 2027,
+      "fee": {
+        "fee_year": "2027/28",
+        "amount": "16280.00",
+        "basis": "annual_tuition_standard_one_year_only",
+        "scope": "standard_one_year_course",
+        "evidence": "(1-year programme) Home: \u00a311,790 International: \u00a316,280"
+      },
+      "study_mode": "full_time",
+      "delivery": "on_campus",
+      "duration_months": 12,
+      "location": "High Wycombe",
+      "portal": {
+        "id": 80273,
+        "code": "MSCYBSFT",
+        "month": 9,
+        "academic_year": 2027,
+        "catalogue_sha256": "30e7e97b438e5ee45ebef02eb08f052baadf65cfb22671ddfad14258c296e273",
+        "financial_quote_authority": false
+      }
+    },
+    {
+      "course_id": "C_UK016_20",
+      "award": "MSc Artificial Intelligence",
+      "source": {
+        "url": "https://www.bucks.ac.uk/courses/postgraduate/msc-artificial-intelligence",
+        "final_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-artificial-intelligence",
+        "status": 200,
+        "sha256": "d8b8ca166233e9a233d5d923d0c5402b4750692803414fdd9662a03d815d71dc"
+      },
+      "course_facts": {
+        "Study Mode": "Full Time",
+        "Location": "High Wycombe",
+        "Duration": "One or Two Years",
+        "Start Date": "January, April and September 2027"
+      },
+      "expected_intl_id": 7455,
+      "start_month": "September",
+      "start_year": 2027,
+      "fee": {
+        "fee_year": "2027/28",
+        "amount": "16280.00",
+        "basis": "annual_tuition_standard_one_year_only",
+        "scope": "standard_one_year_course",
+        "evidence": "(1-year programme) Home: \u00a311,790 International: \u00a316,280"
+      },
+      "study_mode": "full_time",
+      "delivery": "on_campus",
+      "duration_months": 12,
+      "location": "High Wycombe",
+      "portal": {
+        "id": 80250,
+        "code": "MSARINFT",
+        "month": 9,
+        "academic_year": 2027,
+        "catalogue_sha256": "30e7e97b438e5ee45ebef02eb08f052baadf65cfb22671ddfad14258c296e273",
+        "financial_quote_authority": false
+      }
+    },
+    {
+      "course_id": "C_UK016_23",
+      "award": "MSc Data Science",
+      "source": {
+        "url": "https://www.bucks.ac.uk/courses/postgraduate/msc-data-science",
+        "final_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-data-science",
+        "status": 200,
+        "sha256": "08deb5c14f391b9f3a126c514d9d664df99b9ec3255635eccd3d36835c5e4feb"
+      },
+      "course_facts": {
+        "Study Mode": "Full Time",
+        "Location": "High Wycombe",
+        "Duration": "One or Two Years",
+        "Start Date": "January, April and September 2027"
+      },
+      "expected_intl_id": 7461,
+      "start_month": "April",
+      "start_year": 2027,
+      "fee": {
+        "fee_year": "2026/27",
+        "amount": "16280.00",
+        "basis": "annual_tuition_standard_one_year_only",
+        "scope": "standard_one_year_course",
+        "evidence": "(1-year programme) Home: \u00a311,790 International: \u00a316,280"
+      },
+      "study_mode": "full_time",
+      "delivery": "on_campus",
+      "duration_months": 12,
+      "location": "High Wycombe",
+      "portal": {
+        "id": 83456,
+        "code": "MSDATSFT",
+        "month": 4,
+        "academic_year": 2026,
+        "catalogue_sha256": "869e7492130f07775fce9df0053abafec0eb9abe348e603f1ea064575c030171",
+        "financial_quote_authority": false
+      }
+    },
+    {
+      "course_id": "C_UK016_104",
+      "award": "MSc Aviation Security",
+      "source": {
+        "url": "https://www.bucks.ac.uk/courses/postgraduate/msc-aviation-security",
+        "final_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-aviation-security",
+        "status": 200,
+        "sha256": "66f77c971c390e7b5067ab9d98541feedeb24b109a2ee49fa044417d2d8989a9"
+      },
+      "course_facts": {
+        "Study Mode": "Part Time",
+        "Location": "Distance Learning",
+        "Duration": "Two Years",
+        "Start Date": "September 2027"
+      },
+      "expected_intl_id": 7623,
+      "start_month": "September",
+      "start_year": 2027,
+      "fee": {
+        "fee_year": "2027/28",
+        "amount": "6090.00",
+        "basis": "annual_tuition",
+        "scope": "standard_course",
+        "evidence": "Overseas/International, Academic Year 2027 - 2028: \u00a36,090 per year"
+      },
+      "study_mode": "part_time",
+      "delivery": "distance_learning",
+      "duration_months": 24,
+      "location": "Distance Learning",
+      "portal": {
+        "id": 80223,
+        "code": "MSASMTDP",
+        "month": 9,
+        "academic_year": 2027,
+        "catalogue_sha256": "30e7e97b438e5ee45ebef02eb08f052baadf65cfb22671ddfad14258c296e273",
+        "financial_quote_authority": false
+      }
+    }
+  ],
+  "guide": {
+    "url": "https://www.bucks.ac.uk/study/international/international-students-how-apply",
+    "sha256": "c17760115e9b06b76137deca39c3cfd4ad946a4c5a035dd3d15723b829e29d95",
+    "visa_required_applications_paused": true,
+    "published_april_deadlines": {
+      "general_international": "2027-02-22",
+      "based_in_pakistan_or_bangladesh": "2027-02-01"
+    },
+    "published_september_deadline": null
+  },
+  "application_form": {
+    "url": "https://forms.student-crm.com/Forms/view/57c0b11e-c194-4edc-92cb-f05e7ab6cfa8",
+    "captured_sha256": "80c005a170231087c260c19f2c18d0296cad8b595045ce203ead5e10b9d161d4"
+  },
+  "funding_sources": {
+    "scholarships": {
+      "url": "https://www.bucks.ac.uk/life/fees-and-funding/financial-support-bursaries-and-scholarships/international",
+      "final_url": "https://www.bucks.ac.uk/life/fees-and-funding/financial-support-bursaries-and-scholarships/international",
+      "status": 200,
+      "sha256": "acd4b3f892e3d90e6c451f13fe510b644eac984d7ac89a7c2f7d947b165dcef8"
+    },
+    "alumni": {
+      "url": "https://www.bucks.ac.uk/alumni/alumni-benefits-services",
+      "final_url": "https://www.bucks.ac.uk/alumni/alumni-benefits-services",
+      "status": 200,
+      "sha256": "02e61582e48a5cc7f6add3cde4aca02e9248e6c4867e69f0593f45a6528302c9"
+    },
+    "payment": {
+      "url": "https://www.bucks.ac.uk/international-students-tuition-fee-payments",
+      "final_url": "https://www.bucks.ac.uk/international-students-tuition-fee-payments",
+      "status": 200,
+      "sha256": "65b2c42df7c6e8dc3ebc5d23512465c8013ba6d1d0f9ba4bf9439a6df92f90f4"
+    }
+  },
+  "scholarship_questions": [
+    {
+      "question": "Does the exact offer confirm a January or April 2027 start in academic year 2026/27?",
+      "required_answer_for_vc": "Yes; September 2027 cannot use these terms."
+    },
+    {
+      "question": "Are you self-funded and assessed for Overseas tuition fees?",
+      "required_answer_for_vc": "Both confirmed."
+    },
+    {
+      "question": "Is the offered programme full-time, taught, at least one year long and charged at least GBP15000?",
+      "required_answer_for_vc": "All confirmed; MSc Nursing excluded."
+    },
+    {
+      "question": "Have you received another BNU scholarship, bursary or fee discount?",
+      "required_answer_for_vc": "No combination; confirm one applicable award."
+    },
+    {
+      "question": "Have you completed a full BNU undergraduate or top-up degree, and no previous BNU postgraduate degree?",
+      "required_answer_for_alumni": "Confirmed qualifying BNU graduate."
+    },
+    {
+      "question": "Will you enrol directly with BNU at High Wycombe or Uxbridge from January 2027 onward?",
+      "required_answer_for_alumni": "Confirmed campus and direct enrolment; partner, Nottingham and distance routes cannot inherit eligibility."
+    },
+    {
+      "question": "Does BNU confirm your specific award and how it applies across years?",
+      "required_answer": "Confirm before recording a numeric applicant deduction; never stack VC and alumni awards."
+    },
+    {
+      "question": "What deposit amount and deadline does your exact offer require, and what have you already paid?",
+      "required_answer": "Use the offer and confirmed payments; unknown amount stays null."
+    }
+  ],
+  "display_messages": {
+    "scholarship": "Scholarship applicability awaiting confirmation. Visit the Scholarship page with your BNU offer letter.",
+    "deposit": "Confirm your deposit amount and deadline with BNU using your offer letter.",
+    "net_tuition": "Apply only the confirmed applicable scholarship; no universal discounted net quote is authorised by this review."
+  },
+  "aviation_duration_sources": {
+    "programme_specification": "https://www.bucks.ac.uk/sites/default/files/2024-08/MSc%20Aviation%20Security%20%28Distance%20Learning%29%20Programme%20Specification.pdf",
+    "ucas_listing": "https://www.ucas.com/explore/courses/8808a6a7-dae8-4bd6-8d7a-11de90b977aa/course",
+    "finding": "BNU course page and MSASMTDP programme specification state two years. UCAS structured duration says 18 months while its summary describes two years."
+  },
+  "held_record": {
+    "course_id": "C_UK016_21",
+    "portal_id": 80550,
+    "reason": "Exact September campus binding remains unconfirmed."
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "assessment_date": "2026-11-03",
+  "scope_course_ids": [
+    "C_UK012_116",
+    "C_UK012_119",
+    "C_UK012_123",
+    "C_UK012_124"
+  ],
+  "academic_year": "2026/27",
+  "intake": "January 2027",
+  "confirmed_applicant_awards": 0,
+  "numeric_applicant_deposit_quotes": 0,
+  "international_pg_scholarship": {
+    "source_key": "311a56fd8457f997",
+    "amount": "3000.00",
+    "currency": "GBP",
+    "type": "fixed_tuition_discount",
+    "automatic_if_eligible": true,
+    "separate_application_required": false,
+    "conditions": [
+      "Self-funded international fee payer",
+      "Offer/place on an eligible full-time taught Master’s in 2026/27",
+      "Joining in September 2026 or January 2027 and enrolling/beginning study in 2026/27",
+      "BCU confirms applicable scholarship details in offer letter; invoice discount applies after enrolment",
+      "First-time joining scope must be confirmed; BCUIC Pre-Master’s progression is excluded"
+    ],
+    "exclusions": [
+      "Royal Birmingham Conservatoire Acting/Music",
+      "Below-Master’s qualifications including PgDip/PgCert/GradDip",
+      "Postgraduate research including MRes/PhD/EdD/DHealth/DSport",
+      "MSc Accounting and Finance Master’s-stage top-up (not the standard full MSc)",
+      "PGCE",
+      "Partner-delivered courses",
+      "Part-time",
+      "Professional Practice/CPD",
+      "Short courses",
+      "Distance/online delivery",
+      "Study abroad/exchange",
+      "Pre-sessional English"
+    ],
+    "scope_note": "These four regular full-time on-campus MSc routes fit the documentary course category; individual eligibility and offer/invoice evidence are still required. The saved legacy GBP2,000/high-grade rules do not establish this cohort award."
+  },
+  "graduate_scholarship": {
+    "source_key": "00f4795e668cd24e",
+    "percent": "20",
+    "type": "tuition_percentage_discount",
+    "conditions": [
+      "Achieved an eligible full BCU award (BA/BSc/BMus/LLB/MA/MSc/MMus/LLM/PGCE)",
+      "First enrolment on an eligible Master’s or PhD course in 2026/27",
+      "Self-funded UK/EU/international status and no excluded programme/partner scope",
+      "Pre-2012 graduates require direct BCU advice; no automatic processing assumed for them"
+    ],
+    "exclusions": [
+      "Non-full Master’s/PhD qualifications, including CPD/PGCE/PgCert/PgDip/Graduate Diploma",
+      "Franchise/validated partner provision",
+      "Current ERASMUS students"
+    ],
+    "automatic_processing_from_graduation_year": 2012,
+    "scope_note": "Top page mentions 2026/27 and 2027/28; the reviewed eligibility body explicitly covers 2026/27. This review does not extend rules to the 71 September 2027 records."
+  },
+  "stacking": {
+    "source_keys": [
+      "311a56fd8457f997",
+      "00f4795e668cd24e"
+    ],
+    "rule": "One BCU scholarship only; if BCU confirms eligibility for more than one, use the larger, never add them.",
+    "eligibility_overlap_note": "The international first-time joining condition and graduate conditions are separate; do not infer simultaneous eligibility from arithmetic."
+  },
+  "conditional_tuition_examples": {
+    "gross_annual_tuition": "18970.00",
+    "no_confirmed_applicant_award_net": "18970.00",
+    "only_if_3000_award_confirmed_net": "15970.00",
+    "only_if_20_percent_graduate_award_confirmed_discount": "3794.00",
+    "only_if_20_percent_graduate_award_confirmed_net": "15176.00",
+    "actual_applicant_quote": false
+  },
+  "deposits": {
+    "source_keys": [
+      "d60631a0b8bde433",
+      "1ca9f2bfbef2b2d9",
+      "311a56fd8457f997"
+    ],
+    "offer_letter_required": true,
+    "gross_fee_basis_not_net_after_scholarship": true,
+    "tuition_credit_not_extra_charge": true,
+    "pre_interview": [
+      {
+        "applying_from": "India: Punjab or Haryana",
+        "published_requirement": "50% of tuition fee"
+      },
+      {
+        "applying_from": "Bangladesh, Ghana, India excluding Punjab/Haryana, Iran, Nepal, Nigeria, Pakistan, Sierra Leone, Somalia",
+        "published_requirement": "GBP1,000"
+      }
+    ],
+    "before_CAS": [
+      {
+        "applying_from": "Bangladesh, Pakistan, India: Punjab or Haryana",
+        "published_requirement": "Full gross tuition fee; actual payments must be credited and individual balance confirmed"
+      },
+      {
+        "applying_from": "Other countries/regions",
+        "published_requirement": "50% of gross tuition fee; actual payments must be credited and individual balance confirmed"
+      }
+    ],
+    "no_universal_deposit_quote": true,
+    "conflicts_and_confirmation_notes": [
+      "The general scholarship page and linked FAQ refer to 50%, whereas payment/CAS pages specify full gross tuition for Bangladesh, Pakistan and Punjab/Haryana. Do not flatten country-specific requirements into one rate.",
+      "Punjab/Haryana initial requirement is 50%, but subsequent wording subtracts an initial GBP1,000. Confirm the actual credited payment and remaining balance with BCU; no automatic remainder is approved.",
+      "CAS wording subtracts GBP1,000 for other regions even where no such initial payment has been established. Never assume a payment or deduct it twice.",
+      "Scholarship discounts are credited after enrolment and do not automatically reduce gross-fee pre-CAS requirements.",
+      "Recognised sponsorship/100% funding may have separate evidence/exemptions; verify the actual offer and sponsor letter.",
+      "How-to-pay text mentions payment within ten weeks and possible removal after nine; do not infer an individual enforcement timetable."
+    ],
+    "refunds": {
+      "source_key": "e015a41fa4f00ac8",
+      "document_type": "Linked Student Fees and Funding FAQs 2026/27, image-only PDF",
+      "review_method": "OCR for navigation; cover and refund page visually checked",
+      "documentary_note": "FAQ page 14 (printed 13/15) discusses withdrawal within 14 days of course start and a GBP1,000 CAS-processing deduction for international students, with later liability subject to policy. This does not establish every pre-CAS/visa-refusal refund case.",
+      "individual_refund_quote_authorized": false,
+      "next_action": "Check applicable formal policy, offer/CAS stage, reason for withdrawal/refusal and actual credited payments with BCU before quoting refund eligibility or cash amount."
+    }
+  },
+  "scholarship_page_questions": [
+    "Which exact MSc, January 2027 intake and full-time on-campus option does the offer confirm?",
+    "What country of domicile has BCU confirmed for the application deadline?",
+    "Which country and region is BCU using for pre-interview/CAS payment requirements?",
+    "Is the applicant self-funded with international fee status, and are they joining BCU for the first time within the scheme’s meaning?",
+    "Does the offer identify an applicable GBP3,000 scholarship or a confirmed Graduate Scholarship?",
+    "Has the applicant achieved an eligible full BCU award, when did they graduate, and is this first enrolment on the relevant postgraduate course?",
+    "Is there another BCU award, sponsorship, partner/BCUIC progression or other exclusion?",
+    "What payments has BCU actually received/credited, and what deposit amount and deadline are stated for this offer/CAS stage?",
+    "Has BCU resolved any conflicting deposit wording affecting this applicant?"
+  ],
+  "comparison_questions_added": false,
+  "funding_rules_or_deposit_policies_written": false
+}

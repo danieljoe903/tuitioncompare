@@ -1,0 +1,1 @@
+from app.scraping.uk.bimm.commands.review_bimm_remaining47 import Command,semantic

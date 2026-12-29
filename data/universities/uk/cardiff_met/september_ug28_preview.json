@@ -1,0 +1,1438 @@
+{
+  "university_id": "UK018",
+  "reviewed_on": "2026-11-13",
+  "export_sha256": "a25638947647e0bd5b0948dbc54669aab1656c370a1457d32769cff331856a60",
+  "source_fee_url": "https://www.cardiffmet.ac.uk/support/fees-and-finance/tuition-fees/academic-year-202728/",
+  "fee_year": "2027/28",
+  "entry_year_annual_tuition_gbp": 16000,
+  "records": [
+    {
+      "course": {
+        "course_id": "C_UK018_01",
+        "university_id": "UK018",
+        "title": "BA (Hons) Business and Management",
+        "level": "UG",
+        "subject_id": null,
+        "duration": "3 Years",
+        "location": "Llandaff Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk",
+        "ucas_cao_code": ""
+      },
+      "tuitions": [
+        {
+          "id": 8217,
+          "course_id": "C_UK018_01",
+          "residency": "INTL",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 8218,
+          "course_id": "C_UK018_01",
+          "residency": "EU",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/ba-business-and-management/",
+      "ucas_url": "https://www.ucas.com/explore/courses/c4b8d337-0bf5-47e2-bacf-35a2337521b3/course?studyYear=2027",
+      "ucas_code": "M200",
+      "observations": {
+        "listed_start": "21 September 2027",
+        "study_mode": "full_time",
+        "duration_years": 3,
+        "fee_gbp": 16000,
+        "campus": "Llandaff Campus",
+        "ucas_code": "M200"
+      }
+    },
+    {
+      "course": {
+        "course_id": "C_UK018_02",
+        "university_id": "UK018",
+        "title": "BSc (Hons) Sport and Exercise Science",
+        "level": "UG",
+        "subject_id": 119,
+        "duration": "3 Years",
+        "location": "Cyncoed Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk",
+        "ucas_cao_code": ""
+      },
+      "tuitions": [
+        {
+          "id": 8219,
+          "course_id": "C_UK018_02",
+          "residency": "INTL",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 8220,
+          "course_id": "C_UK018_02",
+          "residency": "EU",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/bsc-sport-and-exercise-science/",
+      "ucas_url": "https://www.ucas.com/explore/courses/01971f83-1e12-6783-6235-f80b5384c03b/sport-and-exercise-science?studyYear=2027",
+      "ucas_code": "C600",
+      "observations": {
+        "listed_start": "21 September 2027",
+        "study_mode": "full_time",
+        "duration_years": 3,
+        "fee_gbp": 16000,
+        "campus": "Cyncoed Campus",
+        "ucas_code": "C600"
+      }
+    },
+    {
+      "course": {
+        "course_id": "C_UK018_05",
+        "university_id": "UK018",
+        "title": "BSc (Hons) Biomedical Science",
+        "level": "UG",
+        "subject_id": null,
+        "duration": "3 Years",
+        "location": "Llandaff Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk",
+        "ucas_cao_code": ""
+      },
+      "tuitions": [
+        {
+          "id": 8225,
+          "course_id": "C_UK018_05",
+          "residency": "INTL",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 8226,
+          "course_id": "C_UK018_05",
+          "residency": "EU",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/bsc-biomedical-science/",
+      "ucas_url": "https://www.ucas.com/explore/courses/0b06d875-03c2-5d1d-a123-8ea757e479e3/biomedical-science?studyYear=2027",
+      "ucas_code": "B900",
+      "observations": {
+        "listed_start": "21 September 2027",
+        "study_mode": "full_time",
+        "duration_years": 3,
+        "fee_gbp": 16000,
+        "campus": "Llandaff Campus",
+        "ucas_code": "B900"
+      }
+    },
+    {
+      "course": {
+        "course_id": "C_UK018_06",
+        "university_id": "UK018",
+        "title": "BA (Hons) Interior Design",
+        "level": "UG",
+        "subject_id": 9,
+        "duration": "3 Years",
+        "location": "Llandaff Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk",
+        "ucas_cao_code": ""
+      },
+      "tuitions": [
+        {
+          "id": 8227,
+          "course_id": "C_UK018_06",
+          "residency": "INTL",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 8228,
+          "course_id": "C_UK018_06",
+          "residency": "EU",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/ba-interior-design/",
+      "ucas_url": "https://www.ucas.com/explore/courses/705f0983-d9c1-dea1-abad-2ac5300da925/interior-design?studyYear=2027",
+      "ucas_code": "56F1",
+      "observations": {
+        "listed_start": "21 September 2027",
+        "study_mode": "full_time",
+        "duration_years": 3,
+        "fee_gbp": 16000,
+        "campus": "Llandaff Campus",
+        "ucas_code": "56F1"
+      }
+    },
+    {
+      "course": {
+        "course_id": "C_UK018_08",
+        "university_id": "UK018",
+        "title": "BA (Hons) Marketing Management",
+        "level": "UG",
+        "subject_id": 84,
+        "duration": "3 Years",
+        "location": "Llandaff Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk",
+        "ucas_cao_code": ""
+      },
+      "tuitions": [
+        {
+          "id": 8231,
+          "course_id": "C_UK018_08",
+          "residency": "INTL",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 8232,
+          "course_id": "C_UK018_08",
+          "residency": "EU",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/ba-marketing-management/",
+      "ucas_url": "https://www.ucas.com/explore/courses/813c25f3-ec51-7ed7-b96a-f989aa48c4a7/marketing-management?studyYear=2027",
+      "ucas_code": "N500",
+      "observations": {
+        "listed_start": "21 September 2027",
+        "study_mode": "full_time",
+        "duration_years": 3,
+        "fee_gbp": 16000,
+        "campus": "Llandaff Campus",
+        "ucas_code": "N500"
+      }
+    },
+    {
+      "course": {
+        "course_id": "C_UK018_09",
+        "university_id": "UK018",
+        "title": "LLB (Hons) Law",
+        "level": "UG",
+        "subject_id": 79,
+        "duration": "3 Years",
+        "location": "Llandaff Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk",
+        "ucas_cao_code": ""
+      },
+      "tuitions": [
+        {
+          "id": 8233,
+          "course_id": "C_UK018_09",
+          "residency": "INTL",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 8234,
+          "course_id": "C_UK018_09",
+          "residency": "EU",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/llb-law/",
+      "ucas_url": "https://www.ucas.com/explore/courses/147f7f2a-cc23-4b22-95cd-9e4a65107e00/llb-law?studyYear=2027",
+      "ucas_code": "M100",
+      "observations": {
+        "listed_start": "21 September 2027",
+        "study_mode": "full_time",
+        "duration_years": 3,
+        "fee_gbp": 16000,
+        "campus": "Llandaff Campus",
+        "ucas_code": "M100"
+      }
+    },
+    {
+      "course": {
+        "course_id": "C_UK018_10",
+        "university_id": "UK018",
+        "title": "BSc (Hons) Psychology",
+        "level": "UG",
+        "subject_id": 107,
+        "duration": "3 Years",
+        "location": "Llandaff Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk",
+        "ucas_cao_code": ""
+      },
+      "tuitions": [
+        {
+          "id": 8235,
+          "course_id": "C_UK018_10",
+          "residency": "INTL",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 8236,
+          "course_id": "C_UK018_10",
+          "residency": "EU",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/bsc-psychology/",
+      "ucas_url": "https://www.ucas.com/explore/courses/4ff076a9-02c8-34a4-fdbf-f05f10c47efe/psychology?studyYear=2027",
+      "ucas_code": "C800",
+      "observations": {
+        "listed_start": "21 September 2027",
+        "study_mode": "full_time",
+        "duration_years": 3,
+        "fee_gbp": 16000,
+        "campus": "Llandaff Campus",
+        "ucas_code": "C800"
+      }
+    },
+    {
+      "course": {
+        "course_id": "C_UK018_124",
+        "university_id": "UK018",
+        "title": "BSc (Hons) Environmental Health",
+        "level": "UG",
+        "subject_id": null,
+        "duration": "3 Years",
+        "location": "Llandaff Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk",
+        "ucas_cao_code": ""
+      },
+      "tuitions": [
+        {
+          "id": 8463,
+          "course_id": "C_UK018_124",
+          "residency": "INTL",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 8464,
+          "course_id": "C_UK018_124",
+          "residency": "EU",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/bsc-environmental-health/",
+      "ucas_url": "https://www.ucas.com/explore/courses/08d26703-ffe1-ec30-76d2-1f8fcb567bce/environmental-health?studyYear=2027",
+      "ucas_code": "B910",
+      "observations": {
+        "listed_start": "21 September 2027",
+        "study_mode": "full_time",
+        "duration_years": 3,
+        "fee_gbp": 16000,
+        "campus": "Llandaff Campus",
+        "ucas_code": "B910"
+      }
+    },
+    {
+      "course": {
+        "course_id": "C_UK018_13",
+        "university_id": "UK018",
+        "title": "BSc (Hons) Sport Coaching",
+        "level": "UG",
+        "subject_id": 119,
+        "duration": "3 Years",
+        "location": "Cyncoed Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk",
+        "ucas_cao_code": ""
+      },
+      "tuitions": [
+        {
+          "id": 8241,
+          "course_id": "C_UK018_13",
+          "residency": "INTL",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 8242,
+          "course_id": "C_UK018_13",
+          "residency": "EU",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/bsc-sport-coaching/",
+      "ucas_url": "https://www.ucas.com/explore/courses/2dd1d1f8-9854-14d6-cee4-20bfe4a19d01/sport-coaching?studyYear=2027",
+      "ucas_code": "C603",
+      "observations": {
+        "listed_start": "21 September 2027",
+        "study_mode": "full_time",
+        "duration_years": 3,
+        "fee_gbp": 16000,
+        "campus": "Cyncoed Campus",
+        "ucas_code": "C603"
+      }
+    },
+    {
+      "course": {
+        "course_id": "C_UK018_14",
+        "university_id": "UK018",
+        "title": "BA (Hons) Fashion Design",
+        "level": "UG",
+        "subject_id": null,
+        "duration": "3 Years",
+        "location": "Llandaff Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk",
+        "ucas_cao_code": ""
+      },
+      "tuitions": [
+        {
+          "id": 8243,
+          "course_id": "C_UK018_14",
+          "residency": "INTL",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 8244,
+          "course_id": "C_UK018_14",
+          "residency": "EU",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/ba-fashion-design/",
+      "ucas_url": "https://www.ucas.com/explore/courses/c35cf434-4b4e-c2e7-e2a3-54c3b0fd0c65/fashion-design?studyYear=2027",
+      "ucas_code": "N84C",
+      "observations": {
+        "listed_start": "21 September 2027",
+        "study_mode": "full_time",
+        "duration_years": 3,
+        "fee_gbp": 16000,
+        "campus": "Llandaff Campus",
+        "ucas_code": "N84C"
+      }
+    },
+    {
+      "course": {
+        "course_id": "C_UK018_15",
+        "university_id": "UK018",
+        "title": "BA (Hons) International Tourism Management",
+        "level": "UG",
+        "subject_id": null,
+        "duration": "3 Years",
+        "location": "Llandaff Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk",
+        "ucas_cao_code": ""
+      },
+      "tuitions": [
+        {
+          "id": 8245,
+          "course_id": "C_UK018_15",
+          "residency": "INTL",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 8246,
+          "course_id": "C_UK018_15",
+          "residency": "EU",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/ba-international-tourism-management/",
+      "ucas_url": "https://www.ucas.com/explore/courses/065409c6-a848-1389-4951-bef80bda4137/international-tourism-management?studyYear=2027",
+      "ucas_code": "N801",
+      "observations": {
+        "listed_start": "21 September 2027",
+        "study_mode": "full_time",
+        "duration_years": 3,
+        "fee_gbp": 16000,
+        "campus": "Llandaff Campus",
+        "ucas_code": "N801"
+      }
+    },
+    {
+      "course": {
+        "course_id": "C_UK018_151",
+        "university_id": "UK018",
+        "title": "BSc (Hons) Computer Games Design & Development",
+        "level": "UG",
+        "subject_id": 33,
+        "duration": "3 Years",
+        "location": "Llandaff Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk",
+        "ucas_cao_code": ""
+      },
+      "tuitions": [
+        {
+          "id": 8517,
+          "course_id": "C_UK018_151",
+          "residency": "INTL",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 8518,
+          "course_id": "C_UK018_151",
+          "residency": "EU",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/bsc-computer-games-design-and-development/",
+      "ucas_url": "https://www.ucas.com/explore/courses/96e0ec36-af87-b590-6f73-f30e4efc900e/computer-games-design-and-development?studyYear=2027",
+      "ucas_code": "433Y",
+      "observations": {
+        "listed_start": "21 September 2027",
+        "study_mode": "full_time",
+        "duration_years": 3,
+        "fee_gbp": 16000,
+        "campus": "Llandaff Campus",
+        "ucas_code": "433Y"
+      }
+    },
+    {
+      "course": {
+        "course_id": "C_UK018_16",
+        "university_id": "UK018",
+        "title": "BSc (Hons) Dental Technology",
+        "level": "UG",
+        "subject_id": null,
+        "duration": "3 Years",
+        "location": "Llandaff Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk",
+        "ucas_cao_code": ""
+      },
+      "tuitions": [
+        {
+          "id": 8247,
+          "course_id": "C_UK018_16",
+          "residency": "INTL",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 8248,
+          "course_id": "C_UK018_16",
+          "residency": "EU",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/bsc-dental-technology/",
+      "ucas_url": "https://www.ucas.com/explore/courses/37db70ce-577d-b347-23b0-5dcf3310d702/dental-technology?studyYear=2027",
+      "ucas_code": "B840",
+      "observations": {
+        "listed_start": "21 September 2027",
+        "study_mode": "full_time",
+        "duration_years": 3,
+        "fee_gbp": 16000,
+        "campus": "Llandaff Campus",
+        "ucas_code": "B840"
+      }
+    },
+    {
+      "course": {
+        "course_id": "C_UK018_28",
+        "university_id": "UK018",
+        "title": "BSc (Hons) Sport Performance Analysis",
+        "level": "UG",
+        "subject_id": 119,
+        "duration": "3 Years",
+        "location": "Cyncoed Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk",
+        "ucas_cao_code": ""
+      },
+      "tuitions": [
+        {
+          "id": 8271,
+          "course_id": "C_UK018_28",
+          "residency": "INTL",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 8272,
+          "course_id": "C_UK018_28",
+          "residency": "EU",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/bsc-sport-performance-analysis/",
+      "ucas_url": "https://www.ucas.com/explore/courses/6c688d72-4323-2c61-9bd5-ecd63a5b6272/course?studyYear=2027",
+      "ucas_code": "C690",
+      "observations": {
+        "listed_start": "21 September 2027",
+        "study_mode": "full_time",
+        "duration_years": 3,
+        "fee_gbp": 16000,
+        "campus": "Cyncoed Campus",
+        "ucas_code": "C690"
+      }
+    },
+    {
+      "course": {
+        "course_id": "C_UK018_29",
+        "university_id": "UK018",
+        "title": "BSc (Hons) Software Engineering",
+        "level": "UG",
+        "subject_id": 33,
+        "duration": "3 Years",
+        "location": "Llandaff Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk",
+        "ucas_cao_code": ""
+      },
+      "tuitions": [
+        {
+          "id": 8273,
+          "course_id": "C_UK018_29",
+          "residency": "INTL",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 8274,
+          "course_id": "C_UK018_29",
+          "residency": "EU",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/bsc-software-engineering/",
+      "ucas_url": "https://www.ucas.com/explore/courses/11a05531-e145-48f1-90f9-3298d0539dcd/software-engineering?studyYear=2027",
+      "ucas_code": "G600",
+      "observations": {
+        "listed_start": "21 September 2027",
+        "study_mode": "full_time",
+        "duration_years": 3,
+        "fee_gbp": 16000,
+        "campus": "Llandaff Campus",
+        "ucas_code": "G600"
+      }
+    },
+    {
+      "course": {
+        "course_id": "C_UK018_34",
+        "university_id": "UK018",
+        "title": "BA (Hons) Animation",
+        "level": "UG",
+        "subject_id": null,
+        "duration": "3 Years",
+        "location": "Llandaff Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk",
+        "ucas_cao_code": ""
+      },
+      "tuitions": [
+        {
+          "id": 8283,
+          "course_id": "C_UK018_34",
+          "residency": "INTL",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 8284,
+          "course_id": "C_UK018_34",
+          "residency": "EU",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/ba-animation/",
+      "ucas_url": "https://www.ucas.com/explore/courses/7cc068ce-6696-2f67-8dd6-cbd3570bb373/animation?studyYear=2027",
+      "ucas_code": "6HJ3",
+      "observations": {
+        "listed_start": "21 September 2027",
+        "study_mode": "full_time",
+        "duration_years": 3,
+        "fee_gbp": 16000,
+        "campus": "Llandaff Campus",
+        "ucas_code": "6HJ3"
+      }
+    },
+    {
+      "course": {
+        "course_id": "C_UK018_38",
+        "university_id": "UK018",
+        "title": "BA (Hons) Illustration",
+        "level": "UG",
+        "subject_id": 41,
+        "duration": "3 Years",
+        "location": "Llandaff Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk",
+        "ucas_cao_code": ""
+      },
+      "tuitions": [
+        {
+          "id": 8291,
+          "course_id": "C_UK018_38",
+          "residency": "INTL",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 8292,
+          "course_id": "C_UK018_38",
+          "residency": "EU",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/ba-illustration/",
+      "ucas_url": "https://www.ucas.com/explore/courses/50f17b68-3da9-6695-342b-2b4ad8752a8c/course?studyYear=2027",
+      "ucas_code": "W220",
+      "observations": {
+        "listed_start": "21 September 2027",
+        "study_mode": "full_time",
+        "duration_years": 3,
+        "fee_gbp": 16000,
+        "campus": "Llandaff Campus",
+        "ucas_code": "W220"
+      }
+    },
+    {
+      "course": {
+        "course_id": "C_UK018_57",
+        "university_id": "UK018",
+        "title": "BA (Hons) Ceramics",
+        "level": "UG",
+        "subject_id": null,
+        "duration": "3 Years",
+        "location": "Llandaff Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk",
+        "ucas_cao_code": ""
+      },
+      "tuitions": [
+        {
+          "id": 8329,
+          "course_id": "C_UK018_57",
+          "residency": "INTL",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 8330,
+          "course_id": "C_UK018_57",
+          "residency": "EU",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/ba-ceramics/",
+      "ucas_url": "https://www.ucas.com/explore/courses/9a87b8a5-dde1-6c86-bcc9-21463e58290b/ceramics?studyYear=2027",
+      "ucas_code": "W232",
+      "observations": {
+        "listed_start": "21 September 2027",
+        "study_mode": "full_time",
+        "duration_years": 3,
+        "fee_gbp": 16000,
+        "campus": "Llandaff Campus",
+        "ucas_code": "W232"
+      }
+    },
+    {
+      "course": {
+        "course_id": "C_UK018_58",
+        "university_id": "UK018",
+        "title": "BA (Hons) Fine Art",
+        "level": "UG",
+        "subject_id": null,
+        "duration": "3 Years",
+        "location": "Llandaff Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk",
+        "ucas_cao_code": ""
+      },
+      "tuitions": [
+        {
+          "id": 8331,
+          "course_id": "C_UK018_58",
+          "residency": "INTL",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 8332,
+          "course_id": "C_UK018_58",
+          "residency": "EU",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/ba-fine-art/",
+      "ucas_url": "https://www.ucas.com/explore/courses/2c1c2765-237b-2080-b55b-bce9cae0476c/fine-art?studyYear=2027",
+      "ucas_code": "W100",
+      "observations": {
+        "listed_start": "21 September 2027",
+        "study_mode": "full_time",
+        "duration_years": 3,
+        "fee_gbp": 16000,
+        "campus": "Llandaff Campus",
+        "ucas_code": "W100"
+      }
+    },
+    {
+      "course": {
+        "course_id": "C_UK018_59",
+        "university_id": "UK018",
+        "title": "BA (Hons) Primary Education Studies",
+        "level": "UG",
+        "subject_id": 47,
+        "duration": "3 Years",
+        "location": "Cyncoed Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk",
+        "ucas_cao_code": ""
+      },
+      "tuitions": [
+        {
+          "id": 8333,
+          "course_id": "C_UK018_59",
+          "residency": "INTL",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 8334,
+          "course_id": "C_UK018_59",
+          "residency": "EU",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/ba-primary-education-studies/",
+      "ucas_url": "https://www.ucas.com/explore/courses/ffcaf3b1-f91c-f705-0662-a8939b6b09a5/course?studyYear=2027",
+      "ucas_code": "D93T",
+      "observations": {
+        "listed_start": "21 September 2027",
+        "study_mode": "full_time",
+        "duration_years": 3,
+        "fee_gbp": 16000,
+        "campus": "Cyncoed Campus",
+        "ucas_code": "D93T"
+      }
+    },
+    {
+      "course": {
+        "course_id": "C_UK018_61",
+        "university_id": "UK018",
+        "title": "BSc (Hons) Sport and Physical Education",
+        "level": "UG",
+        "subject_id": 119,
+        "duration": "3 Years",
+        "location": "Cyncoed Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk",
+        "ucas_cao_code": ""
+      },
+      "tuitions": [
+        {
+          "id": 8337,
+          "course_id": "C_UK018_61",
+          "residency": "INTL",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 8338,
+          "course_id": "C_UK018_61",
+          "residency": "EU",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/bsc-sport-and-physical-education/",
+      "ucas_url": "https://www.ucas.com/explore/courses/ad7aaf68-2000-9876-66e0-29dd7e785bd9/course?studyYear=2027",
+      "ucas_code": "C604",
+      "observations": {
+        "listed_start": "21 September 2027",
+        "study_mode": "full_time",
+        "duration_years": 3,
+        "fee_gbp": 16000,
+        "campus": "Cyncoed Campus",
+        "ucas_code": "C604"
+      }
+    },
+    {
+      "course": {
+        "course_id": "C_UK018_62",
+        "university_id": "UK018",
+        "title": "BSc (Hons) Sport Conditioning, Rehabilitation & Massage",
+        "level": "UG",
+        "subject_id": 119,
+        "duration": "3 Years",
+        "location": "Cyncoed Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk",
+        "ucas_cao_code": ""
+      },
+      "tuitions": [
+        {
+          "id": 8339,
+          "course_id": "C_UK018_62",
+          "residency": "INTL",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 8340,
+          "course_id": "C_UK018_62",
+          "residency": "EU",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/bsc-sport-conditioning-rehabilitation-and-massage/",
+      "ucas_url": "https://www.ucas.com/explore/courses/1625df84-b6c1-559a-5d91-6fbf1fc16bb1/course?studyYear=2027",
+      "ucas_code": "C607",
+      "observations": {
+        "listed_start": "21 September 2027",
+        "study_mode": "full_time",
+        "duration_years": 3,
+        "fee_gbp": 16000,
+        "campus": "Cyncoed Campus",
+        "ucas_code": "C607"
+      }
+    },
+    {
+      "course": {
+        "course_id": "C_UK018_63",
+        "university_id": "UK018",
+        "title": "BSc (Hons) Sport Media",
+        "level": "UG",
+        "subject_id": 119,
+        "duration": "3 Years",
+        "location": "Cyncoed Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk",
+        "ucas_cao_code": ""
+      },
+      "tuitions": [
+        {
+          "id": 8341,
+          "course_id": "C_UK018_63",
+          "residency": "INTL",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 8342,
+          "course_id": "C_UK018_63",
+          "residency": "EU",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/bsc-sport-media/",
+      "ucas_url": "https://www.ucas.com/explore/courses/fe5981a4-7759-4760-9559-0ae0fe100e12/course?studyYear=2027",
+      "ucas_code": "C610",
+      "observations": {
+        "listed_start": "21 September 2027",
+        "study_mode": "full_time",
+        "duration_years": 3,
+        "fee_gbp": 16000,
+        "campus": "Cyncoed Campus",
+        "ucas_code": "C610"
+      }
+    },
+    {
+      "course": {
+        "course_id": "C_UK018_76",
+        "university_id": "UK018",
+        "title": "BA (Hons) Accounting & Economics",
+        "level": "UG",
+        "subject_id": null,
+        "duration": "3 Years",
+        "location": "Llandaff Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk",
+        "ucas_cao_code": ""
+      },
+      "tuitions": [
+        {
+          "id": 8367,
+          "course_id": "C_UK018_76",
+          "residency": "INTL",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 8368,
+          "course_id": "C_UK018_76",
+          "residency": "EU",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/ba-accounting-and-economics/",
+      "ucas_url": "https://www.ucas.com/explore/courses/4a05bfc2-c65f-4f76-a94a-dee375767a15/accounting-and-economics?studyYear=2027",
+      "ucas_code": "NL41",
+      "observations": {
+        "listed_start": "21 September 2027",
+        "study_mode": "full_time",
+        "duration_years": 3,
+        "fee_gbp": 16000,
+        "campus": "Llandaff Campus",
+        "ucas_code": "NL41"
+      }
+    },
+    {
+      "course": {
+        "course_id": "C_UK018_81",
+        "university_id": "UK018",
+        "title": "BA (Hons) Aviation Management",
+        "level": "UG",
+        "subject_id": null,
+        "duration": "3 Years",
+        "location": "Llandaff Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk",
+        "ucas_cao_code": ""
+      },
+      "tuitions": [
+        {
+          "id": 8377,
+          "course_id": "C_UK018_81",
+          "residency": "INTL",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 8378,
+          "course_id": "C_UK018_81",
+          "residency": "EU",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/ba-aviation-management/",
+      "ucas_url": "https://www.ucas.com/explore/courses/6f2ac7ac-fed9-4b75-929f-75303f1f618f/aviation-management?studyYear=2027",
+      "ucas_code": "N854",
+      "observations": {
+        "listed_start": "21 September 2027",
+        "study_mode": "full_time",
+        "duration_years": 3,
+        "fee_gbp": 16000,
+        "campus": "Llandaff Campus",
+        "ucas_code": "N854"
+      }
+    },
+    {
+      "course": {
+        "course_id": "C_UK018_82",
+        "university_id": "UK018",
+        "title": "BA (Hons) Brand & Marketing Management",
+        "level": "UG",
+        "subject_id": 84,
+        "duration": "3 Years",
+        "location": "Llandaff Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk",
+        "ucas_cao_code": ""
+      },
+      "tuitions": [
+        {
+          "id": 8379,
+          "course_id": "C_UK018_82",
+          "residency": "INTL",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 8380,
+          "course_id": "C_UK018_82",
+          "residency": "EU",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/ba-brand-and-marketing-management/",
+      "ucas_url": "https://www.ucas.com/explore/courses/4c38cbd3-8853-4b2f-84ff-1a787753a985/course",
+      "ucas_code": "N506",
+      "observations": {
+        "listed_start": "21 September 2027",
+        "study_mode": "full_time",
+        "duration_years": 3,
+        "fee_gbp": 16000,
+        "campus": "Llandaff Campus",
+        "ucas_code": "N506"
+      }
+    },
+    {
+      "course": {
+        "course_id": "C_UK018_83",
+        "university_id": "UK018",
+        "title": "BSc (Hons) Biomedical Science (Health, Exercise & Nutrition)",
+        "level": "UG",
+        "subject_id": null,
+        "duration": "3 Years",
+        "location": "Llandaff Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk",
+        "ucas_cao_code": ""
+      },
+      "tuitions": [
+        {
+          "id": 8381,
+          "course_id": "C_UK018_83",
+          "residency": "INTL",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 8382,
+          "course_id": "C_UK018_83",
+          "residency": "EU",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/bsc-biomedical-science-health-exercise-and-nutrition/",
+      "ucas_url": "https://www.ucas.com/explore/courses/dbbb659f-ccd2-ca3b-79fa-9198777d3963/course?studyYear=2027",
+      "ucas_code": "707W",
+      "observations": {
+        "listed_start": "21 September 2027",
+        "study_mode": "full_time",
+        "duration_years": 3,
+        "fee_gbp": 16000,
+        "campus": "Llandaff Campus",
+        "ucas_code": "707W"
+      }
+    },
+    {
+      "course": {
+        "course_id": "C_UK018_86",
+        "university_id": "UK018",
+        "title": "BA (Hons) Advertising & Marketing Management",
+        "level": "UG",
+        "subject_id": null,
+        "duration": "3 Years",
+        "location": "Llandaff Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk",
+        "ucas_cao_code": ""
+      },
+      "tuitions": [
+        {
+          "id": 8387,
+          "course_id": "C_UK018_86",
+          "residency": "INTL",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 8388,
+          "course_id": "C_UK018_86",
+          "residency": "EU",
+          "tuition_fee": "16000.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/ba-advertising-and-marketing-management/",
+      "ucas_url": "https://www.ucas.com/explore/courses/f1f92cea-c2f8-4bd7-8b5e-f0a1bf0e7b85/advertising-and-marketing-management?studyYear=2027",
+      "ucas_code": "N502",
+      "observations": {
+        "listed_start": "21 September 2027",
+        "study_mode": "full_time",
+        "duration_years": 3,
+        "fee_gbp": 16000,
+        "campus": "Llandaff Campus",
+        "ucas_code": "N502"
+      }
+    }
+  ]
+}

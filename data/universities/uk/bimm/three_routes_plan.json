@@ -1,0 +1,196 @@
+{
+  "university_id": "UK010",
+  "checked_on": "2026-10-31",
+  "spec": {
+    "course_id": "C_UK010_79",
+    "official_award": "MA Documentary & Factual",
+    "qualification": "MA",
+    "school": "MetFilm School",
+    "campus": "Berlin",
+    "delivery_country": "DE",
+    "study_mode": "full_time",
+    "duration_months": 12,
+    "intake_year": 2027,
+    "academic_year": "2027/28",
+    "comparison_period": "programme_total",
+    "fee_basis": "full_time_course_fee",
+    "amount": "20500.00",
+    "currency": "EUR",
+    "course_code": "",
+    "course_url": "https://www.metfilmschool.ac.uk/courses/postgraduate/ma-documentary-factual/",
+    "cohort_url": "https://www.metfilmschool.ac.uk/courses/postgraduate/ma-documentary-factual/",
+    "fee_url": "https://www.metfilmschool.ac.uk/courses/postgraduate/ma-documentary-factual/",
+    "course_changes": {
+      "location": "Berlin Campus",
+      "start_year": 2027,
+      "start_month": "September",
+      "intake_months": "September",
+      "course_url": "https://www.metfilmschool.ac.uk/courses/postgraduate/ma-documentary-factual/"
+    },
+    "funding_scope": "berlin_documentary_2027",
+    "published_provisional": false,
+    "fee_note": "Published whole-course tuition for the one-year full-time Berlin MA Documentary & Factual starting September 2027. No annual/programme conversion. Scholarship deductions require confirmed eligibility and award; deposit applicability and amount await individual confirmation."
+  },
+  "expected_course": {
+    "title": "MA Documentary and Factual",
+    "level": "PG",
+    "is_active": true,
+    "course_url": "https://www.metfilmschool.ac.uk/courses/postgraduate/ma-documentary-factual/",
+    "start_month": "September",
+    "start_year": 2027,
+    "intake_months": "September",
+    "duration": "1 Year",
+    "location": "Berlin Campus",
+    "work_placement": false,
+    "ucas_cao_code": ""
+  },
+  "original_intl": {
+    "id": 6183,
+    "course_id": "C_UK010_79",
+    "residency": "INTL",
+    "tuition_fee": "20500.0",
+    "scholarship": "2000.0",
+    "tuition_deposit": "4000",
+    "currency": "GBP",
+    "scholarship_source_id": null
+  },
+  "sources": {
+    "https://www.metfilmschool.ac.uk/courses/postgraduate/ma-documentary-factual/": {
+      "heading": "MA Documentary & Factual",
+      "required_terms": [
+        "1 year",
+        "Berlin",
+        "20 September 2027",
+        "22 September 2028",
+        "20,500",
+        "International Students",
+        "prices below cover the duration",
+        "Apply Now",
+        "from 2027",
+        "\u20ac1,000",
+        "cannot be used with any other discount"
+      ],
+      "finding": "Dated Berlin September 2027 option advertises applications and EUR20500 for the whole course. Eligible MetFilm/BIMM alumni have a conditional EUR1000 benefit from 2027; no stacking.",
+      "reviewed_on": "2026-10-31",
+      "review_sha256": "5735cb45f0432886f45702c2b3a85d6445f4fe237b7fc8576c6d1194526967f2"
+    },
+    "https://www.bimm-university.de/courses/ma-documentary-and-factual/": {
+      "heading": "MA Documentary and Factual",
+      "required_terms": [
+        "1-year full-time",
+        "Mode of attendance: Full time",
+        "Length of course: 1 year",
+        "Campus delivery: Berlin",
+        "BIMM University"
+      ],
+      "finding": "The exact named Berlin course is expressly full-time, one year. This supplies the course mode separately from the dated MetFilm option.",
+      "reviewed_on": "2026-10-31",
+      "review_sha256": "4ae5e90539b2fd158092b12a8f13df96cb5cb0802285cee05d06451860718484"
+    }
+  },
+  "availability": {
+    "course_id": "C_UK010_79",
+    "intake_year": 2027,
+    "checked_on": "2026-10-31",
+    "recheck_after": "2026-11-14",
+    "eligible_for_current_comparison": true,
+    "status": "applications_advertised",
+    "message": "Applications are advertised for Berlin September 2027. Confirm remaining places and your individual deadline with MetFilm School.",
+    "source_urls": [
+      "https://www.metfilmschool.ac.uk/courses/postgraduate/ma-documentary-factual/",
+      "https://www.bimm-university.de/courses/ma-documentary-and-factual/"
+    ],
+    "spec_fingerprint": "2d89f9d65f42ae38e4da8883f7fbd32f3ddad3d1495c41fc9b156b4c1bc33e72"
+  },
+  "three_route_review": [
+    {
+      "course_id": "C_UK010_46",
+      "course": "MA Choreography",
+      "outcome": "fee_year_confirmation_pending",
+      "fee_import_approved": false,
+      "advertised_intake": "September 2027",
+      "duration": "1 year full-time",
+      "campus": "Essex",
+      "published_candidate_fee": {
+        "amount": "16500.00",
+        "currency": "GBP",
+        "cohort_binding": "2027_not_explicitly_established"
+      },
+      "remaining_reason": "Official catalogue identifies the September 2027 route, but the international fee table is undated and includes 2026 discount/payment terms. No exact primary-source 2027 fee binding was established in this review.",
+      "message": "Applications are advertised for September 2027. Tuition for this intake is awaiting confirmation; no current fee, scholarship deduction or deposit quote is available.",
+      "source_urls": [
+        "https://performerscollege.ac.uk/courses/ma-choreography/",
+        "https://performerscollege.ac.uk/postgraduate/",
+        "https://performerscollege.ac.uk/international/fees-finance/"
+      ],
+      "duplicate_status": "Canonical 46 retained; duplicate 53 already retired. No further retirement."
+    },
+    {
+      "course_id": "C_UK010_79",
+      "course": "MA Documentary & Factual",
+      "outcome": "guarded_fee_proposal",
+      "fee_import_approved": true,
+      "advertised_intake": "September 2027",
+      "campus": "Berlin",
+      "resolved_blocker": "Exact named Berlin course explicitly states full-time, one year on the current German provider page. Combined with the dated MetFilm fee option.",
+      "source_binding": "Cross-source interpretation of matching named course, campus and duration; generic scholarship references to both modes are not used as mode proof.",
+      "source_urls": [
+        "https://www.metfilmschool.ac.uk/courses/postgraduate/ma-documentary-factual/",
+        "https://www.bimm-university.de/courses/ma-documentary-and-factual/"
+      ],
+      "amount": "20500.00",
+      "currency": "EUR",
+      "fee_basis": "full_time_course_fee",
+      "funding": "Conditional alumni EUR1000 terms saved; no award inferred. Deposit applicability/amount/deadline pending."
+    },
+    {
+      "course_id": "C_UK010_86",
+      "course": "CertHE Screen and Film (Berlin)",
+      "outcome": "2027_eligibility_scope_confirmation_pending",
+      "fee_import_approved": false,
+      "advertised_intake": "September 2027",
+      "duration": "1 year full-time",
+      "campus": "Berlin",
+      "published_candidate_fee": {
+        "amount": "16950.00",
+        "currency": "EUR",
+        "basis": "whole_course",
+        "dated_option": "13 September 2027 - 12 May 2028"
+      },
+      "visa_condition": "German course page limits admission to students who do not require a visa to study in Germany. Do not infer visa need from nationality, and do not classify all international students as prohibited.",
+      "remaining_reason": "The MetFilm page advertises a dated 2027 Berlin price, while the German course page retains a September 2026 launch note and a visa restriction. Confirm applicability of the eligibility rule to the exact 2027 offer before approving a generally available international quote.",
+      "message": "Berlin September 2027 applications are advertised. This course has a visa eligibility restriction; eligibility for the 2027 intake and matching fees/funding require confirmation. No current monetary quote is displayed.",
+      "source_urls": [
+        "https://www.metfilmschool.ac.uk/courses/undergraduate/cert-he-screen-and-film/",
+        "https://www.bimm-university.de/courses/cert-he-screen-and-film/"
+      ],
+      "scholarship": "Postgraduate alumni award does not establish CertHE eligibility; no old 2026 discount carried forward.",
+      "deposit": "2027 individual applicability and amount pending."
+    }
+  ],
+  "protected_verified_count": 54,
+  "funding": {
+    "scholarship_status": "conditional_eligibility_and_award_confirmation_required",
+    "award_currency": "EUR",
+    "conditional_alumni_amount": "1000.00",
+    "eligible_completed_awards": [
+      "undergraduate_degree",
+      "masters_or_postgraduate_certificate_or_diploma"
+    ],
+    "qualifying_institutions": [
+      "MetFilm School",
+      "BIMM University"
+    ],
+    "applies_from_intake_year": 2027,
+    "stacking": "exclusive",
+    "deposit_status": "awaiting_confirmation",
+    "numeric_deposit_approved": false,
+    "eligibility_questions_saved_for_later_scholarship_page": [
+      "Have you successfully completed a qualifying MetFilm School or BIMM University award?",
+      "Has the school confirmed a EUR1000 tuition reduction for this exact Berlin September 2027 full-time programme, for the selected comparison period?",
+      "Have you accepted the offer and confirmed international fee status?",
+      "Do you have another discount, bursary or scholarship? These benefits cannot be combined.",
+      "Has the school confirmed deposit applicability, amount, deadline and tuition-credit treatment for the exact offer?"
+    ]
+  }
+}

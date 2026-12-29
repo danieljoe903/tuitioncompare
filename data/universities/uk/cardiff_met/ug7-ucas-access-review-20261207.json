@@ -1,0 +1,63 @@
+{
+  "reviewed_on": "2026-12-07",
+  "expires_on": "2026-12-14",
+  "scope": "Only these exact seven 2027 UCAS URLs after HTTP403; original evidence age retained. Not an intake reopening, capacity confirmation or applicant award.",
+  "options": {
+    "https://www.ucas.com/explore/courses/2198c9b3-b5ae-2204-b839-41c66ae2e730/accounting-and-finance?studyYear=2027": {
+      "original_capture_sha256": "b26a9f28a107f0fe49dbb690533ff97a1b5867e162106c0f93aaadbda1c22faf",
+      "original_reviewed_at": "2026-12-07T16:11:53.022400+00:00",
+      "projection_sha256": "fd8b5dac0e55a14c962c445c1545ec1de099b3aeaf9bdf521e1cdfa61def16eb",
+      "independently_rechecked_at": "2026-12-07T22:28:50.190014+00:00",
+      "independent_check": "exact_pinned_projection_matched",
+      "independently_observed_sha256": "b26a9f28a107f0fe49dbb690533ff97a1b5867e162106c0f93aaadbda1c22faf"
+    },
+    "https://www.ucas.com/explore/courses/379adf1a-0d42-4d62-b6e4-79a8e0b37b5a/course?studyYear=2027": {
+      "original_capture_sha256": "ca5b369092b70ec9204af66975779d761a54d2fc5775cc5175da0227cf2914d9",
+      "original_reviewed_at": "2026-12-07T16:11:53.025422+00:00",
+      "projection_sha256": "dda9504f28c5c7c8bb6ec3af38c0a5fd2d32839034f299a277b2e4d7017fa8f2",
+      "independently_rechecked_at": "2026-12-07T22:28:50.109620+00:00",
+      "independent_check": "exact_pinned_projection_matched",
+      "independently_observed_sha256": "ca5b369092b70ec9204af66975779d761a54d2fc5775cc5175da0227cf2914d9"
+    },
+    "https://www.ucas.com/explore/courses/4b48b39e-ff65-d9b6-d13c-f9c213ca69e1/product-design?studyYear=2027": {
+      "original_capture_sha256": "1f075816630b8d48b6725f53b3b1c86140567b1e2472cef05a4d8be05bc20c6d",
+      "original_reviewed_at": "2026-12-07T16:11:53.024734+00:00",
+      "projection_sha256": "2b27a1ca8b9cd806e43ba18054db12a020bdf75b1b88e1f4d5dfa0bed91e0222",
+      "independently_rechecked_at": "2026-12-07T22:28:50.158081+00:00",
+      "independent_check": "exact_pinned_projection_matched",
+      "independently_observed_sha256": "1f075816630b8d48b6725f53b3b1c86140567b1e2472cef05a4d8be05bc20c6d"
+    },
+    "https://www.ucas.com/explore/courses/5578cb69-a0b6-5976-25ae-dba9f24721b8/artist-designer-maker?studyYear=2027": {
+      "original_capture_sha256": "cb2530475ad7537d65ac8f19813cc38974ff7c7b776d74b8b60fa54108848f9b",
+      "original_reviewed_at": "2026-12-07T16:11:58.313045+00:00",
+      "projection_sha256": "8af87791c7b98793ac513d023e8875def256c9e48c7aa468bfe3153c4b2f745f",
+      "independently_rechecked_at": "2026-12-07T22:28:55.900755+00:00",
+      "independent_check": "exact_pinned_projection_matched",
+      "independently_observed_sha256": "cb2530475ad7537d65ac8f19813cc38974ff7c7b776d74b8b60fa54108848f9b"
+    },
+    "https://www.ucas.com/explore/courses/9e2c3274-55e5-4a3d-bc5d-58a60e96607e/business-and-management-entrepreneurship?studyYear=2027": {
+      "original_capture_sha256": "23948c2aa97de8e895f25b0a7d764a502fb1aa0dcfca1b4fa86ac6c0c189f7bf",
+      "original_reviewed_at": "2026-12-07T16:11:58.312340+00:00",
+      "projection_sha256": "e2ce9469c47447010806edffe7df59f2fa60ef073d31b321937a06b57ccb9473",
+      "independently_rechecked_at": "2026-12-07T22:28:55.794435+00:00",
+      "independent_check": "exact_pinned_projection_matched",
+      "independently_observed_sha256": "23948c2aa97de8e895f25b0a7d764a502fb1aa0dcfca1b4fa86ac6c0c189f7bf"
+    },
+    "https://www.ucas.com/explore/courses/e1e4a8e9-b8c2-4f47-ba90-795675bc5b67/course?studyYear=2027": {
+      "original_capture_sha256": "afa9cb68ba0a32d60ce27338f6d222c55b9f1c28b45f4de1e60c1ccfde0d90ff",
+      "original_reviewed_at": "2026-12-07T16:11:53.025837+00:00",
+      "projection_sha256": "72ed10607ced05a111d462ab2ca703234b3f4e1ea8b6d061126f2c379605da01",
+      "independently_rechecked_at": "2026-12-07T22:28:55.882249+00:00",
+      "independent_check": "exact_pinned_projection_matched",
+      "independently_observed_sha256": "afa9cb68ba0a32d60ce27338f6d222c55b9f1c28b45f4de1e60c1ccfde0d90ff"
+    },
+    "https://www.ucas.com/explore/courses/f3a4a53c-0f0c-4a84-8314-a5e7298db4da/business-and-management-marketing?studyYear=2027": {
+      "original_capture_sha256": "8575faf949debade3b7a6632db935aaaf44793ab38ca65021ed8d775eba7e2a5",
+      "original_reviewed_at": "2026-12-07T16:11:58.309392+00:00",
+      "projection_sha256": "cfd3996fa73209bd47c1d15151f4cdd50d0b7251794cc26d529e73a885a26578",
+      "independently_rechecked_at": "2026-12-07T22:28:55.905837+00:00",
+      "independent_check": "exact_pinned_projection_matched",
+      "independently_observed_sha256": "8575faf949debade3b7a6632db935aaaf44793ab38ca65021ed8d775eba7e2a5"
+    }
+  }
+}

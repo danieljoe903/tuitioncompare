@@ -1,0 +1,30 @@
+{
+  "university_id": "UK020",
+  "university": "City St George’s, University of London",
+  "review_date": "2026-12-12",
+  "batch": "4",
+  "database_write_performed": false,
+  "included_course_ids": [
+    "C_UK020_49",
+    "C_UK020_50"
+  ],
+  "included_course_count": 2,
+  "tuition_rows_added": 4,
+  "application_deadline_exclusion": "2026-12-12 through 2027-01-10 inclusive. C_UK020_49 has published application dates of 29 January (studentship) and 31 March 2027 (self-funded); C_UK020_50 lists September 2027 applications with no fixed course-specific deadline. No deadline falls inside the excluded window.",
+  "course_batch_sha256": "0cbb92b07f6a2305bf04cec29fc6238e790ddf90c6971ab6d97b0495fbc434ec",
+  "tuition_batch_sha256": "26e1f6309625ec702410e86f979a65912d0fc62a766d3858608cb1464cfc55d5",
+  "verification_ledger_sha256": "6aff7d862006878a287941bb84009f89cf9398f949234f4174eb4012be02cd0d",
+  "batch_files": {
+    "courses": "uk020_courses_import.csv",
+    "tuition": "uk020_tuition_import.csv",
+    "verification_ledger": "uk020_course_verification_ledger_20261212.csv"
+  },
+  "excluded_or_pending": [
+    "C_UK020_46: generic LLM route and 2027/28 fee/mode ambiguity",
+    "C_UK020_47: PGDip full-time/part-time choice affects duration and annual fee; database has no study-mode field",
+    "C_UK020_48: current Computer Science PhD/MPhil page has 2026/27 fees only; intended 2027/28 duration/fee needs confirmation"
+  ],
+  "scholarships": "No default tuition deductions. Bayes PhD studentships are competitive, and MRes funding is eligibility-based; apply only after an individual award is confirmed.",
+  "deposits": "No numeric course-specific deposit confirmed; legacy deposits reset to NULL. Any required deposit and deadline are offer-specific.",
+  "database_import_command": "python manage.py import_uk020_verified_batch4 [--apply]"
+}

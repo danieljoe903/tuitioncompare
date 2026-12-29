@@ -1,0 +1,268 @@
+{
+  "status": "connected_contract_frontend_deferred",
+  "questions_location": "scholarship_page",
+  "compare_tuition_asks_questions": false,
+  "saved_session_contract": {
+    "path": "scholarship_eligibility.UK010.<course_id>",
+    "required_scope_fields": [
+      "academic_year",
+      "currency",
+      "study_mode",
+      "intake_year",
+      "comparison_period"
+    ],
+    "answers_key": "answers",
+    "scope_mismatch_effect": "Ignore saved answers; apply no deduction or numeric deposit."
+  },
+  "questions": [
+    {
+      "key": "offer_scope_confirmed",
+      "type": "boolean",
+      "label": "Does your university-confirmed offer match this exact school, award/pathway, campus, country, mode and intake?",
+      "unknown_or_false_effect": "No corresponding deduction or numeric deposit until all required conditions are confirmed.",
+      "yes_effect": "Pass this condition only; all other scope and confirmation conditions must still pass."
+    },
+    {
+      "key": "international_fee_status_confirmed",
+      "type": "boolean",
+      "label": "Has the university confirmed international fee status for this offer?",
+      "unknown_or_false_effect": "No corresponding deduction or numeric deposit until all required conditions are confirmed.",
+      "yes_effect": "Pass this condition only; all other scope and confirmation conditions must still pass."
+    },
+    {
+      "key": "offer_accepted",
+      "type": "boolean",
+      "label": "Have you accepted this offer?",
+      "unknown_or_false_effect": "No corresponding deduction or numeric deposit until all required conditions are confirmed.",
+      "yes_effect": "Pass this condition only; all other scope and confirmation conditions must still pass."
+    },
+    {
+      "key": "award_key",
+      "type": "choice",
+      "label": "Which exact tuition award has the university confirmed?",
+      "unknown_or_false_effect": "No corresponding deduction or numeric deposit until all required conditions are confirmed.",
+      "yes_effect": "Pass this condition only; all other scope and confirmation conditions must still pass.",
+      "options": [
+        "regional",
+        "early_acceptance",
+        "creative_futures"
+      ],
+      "answer_effects": {
+        "regional": "Music UK 2026/27 only: confirmed GBP6000 annually; qualifying passport and accepted/deposit conditions.",
+        "early_acceptance": "Music or MetStudios UK 2026 only: confirmed GBP2000 for this fee year, timely acceptance/deposit by 2026-08-06; no deferral or stacking.",
+        "creative_futures": "Eligible completed award, exact MA scope and confirmed GBP1000 period; Music from 2026 or selected MetFilm MA 2027."
+      }
+    },
+    {
+      "key": "award_confirmed",
+      "type": "boolean",
+      "label": "Has the university confirmed this specific award for you?",
+      "unknown_or_false_effect": "No corresponding deduction or numeric deposit until all required conditions are confirmed.",
+      "yes_effect": "Pass this condition only; all other scope and confirmation conditions must still pass."
+    },
+    {
+      "key": "confirmed_award_amount",
+      "type": "money",
+      "label": "What tuition reduction has the university confirmed in the same currency?",
+      "unknown_or_false_effect": "No corresponding deduction or numeric deposit until all required conditions are confirmed.",
+      "yes_effect": "Pass this condition only; all other scope and confirmation conditions must still pass."
+    },
+    {
+      "key": "comparison_period_confirmed",
+      "type": "boolean",
+      "label": "Does the confirmation cover the exact academic year or programme total being compared?",
+      "unknown_or_false_effect": "No corresponding deduction or numeric deposit until all required conditions are confirmed.",
+      "yes_effect": "Pass this condition only; all other scope and confirmation conditions must still pass."
+    },
+    {
+      "key": "tuition_reduction_confirmed",
+      "type": "boolean",
+      "label": "Is this a tuition reduction, rather than a living-cost or cash payment?",
+      "unknown_or_false_effect": "No corresponding deduction or numeric deposit until all required conditions are confirmed.",
+      "yes_effect": "Pass this condition only; all other scope and confirmation conditions must still pass."
+    },
+    {
+      "key": "other_discount_or_scholarship",
+      "type": "boolean",
+      "label": "Are you receiving any other discount, bursary or scholarship? These benefits are exclusive.",
+      "unknown_or_false_effect": "False passes this condition; unknown blocks.",
+      "yes_effect": "Block these exclusive deductions."
+    },
+    {
+      "key": "eu_eea_swiss_passport_confirmed",
+      "type": "boolean",
+      "label": "Has the university confirmed your qualifying EU/EEA/Swiss passport for the Music regional discount?",
+      "unknown_or_false_effect": "No corresponding deduction or numeric deposit until all required conditions are confirmed.",
+      "yes_effect": "Pass this condition only; all other scope and confirmation conditions must still pass."
+    },
+    {
+      "key": "outside_eu_eea_confirmed",
+      "type": "boolean",
+      "label": "Has the university confirmed that you are outside EU/EEA and ineligible for home fees?",
+      "unknown_or_false_effect": "No corresponding deduction or numeric deposit until all required conditions are confirmed.",
+      "yes_effect": "Pass this condition only; all other scope and confirmation conditions must still pass."
+    },
+    {
+      "key": "deposit_requirement_satisfied",
+      "type": "boolean",
+      "label": "Has the university confirmed the applicable deposit requirement is satisfied or waived?",
+      "unknown_or_false_effect": "No corresponding deduction or numeric deposit until all required conditions are confirmed.",
+      "yes_effect": "Pass this condition only; all other scope and confirmation conditions must still pass."
+    },
+    {
+      "key": "not_deferred",
+      "type": "boolean",
+      "label": "Is this the original qualifying intake without deferral?",
+      "unknown_or_false_effect": "No corresponding deduction or numeric deposit until all required conditions are confirmed.",
+      "yes_effect": "Pass this condition only; all other scope and confirmation conditions must still pass."
+    },
+    {
+      "key": "offer_accepted_on",
+      "type": "date",
+      "label": "On what date did you accept your offer?",
+      "unknown_or_false_effect": "No corresponding deduction or numeric deposit until all required conditions are confirmed.",
+      "yes_effect": "Pass this condition only; all other scope and confirmation conditions must still pass."
+    },
+    {
+      "key": "deposit_requirement_satisfied_on",
+      "type": "date",
+      "label": "On what date was the deposit paid or its waiver confirmed? For 2026 early acceptance, both dates must be by 6 August 2026.",
+      "unknown_or_false_effect": "No corresponding deduction or numeric deposit until all required conditions are confirmed.",
+      "yes_effect": "Pass this condition only; all other scope and confirmation conditions must still pass."
+    },
+    {
+      "key": "qualifying_bimm_award_completed",
+      "type": "boolean",
+      "label": "Have you completed a qualifying BIMM undergraduate or postgraduate award, including eligible PGCert/PGDip?",
+      "unknown_or_false_effect": "No corresponding deduction or numeric deposit until all required conditions are confirmed.",
+      "yes_effect": "Pass this condition only; all other scope and confirmation conditions must still pass."
+    },
+    {
+      "key": "qualifying_bimm_or_metfilm_award_completed",
+      "type": "boolean",
+      "label": "Have you completed a qualifying BIMM or MetFilm award under the 2027 Creative Futures policy?",
+      "unknown_or_false_effect": "No corresponding deduction or numeric deposit until all required conditions are confirmed.",
+      "yes_effect": "Pass this condition only; all other scope and confirmation conditions must still pass."
+    },
+    {
+      "key": "funding_type",
+      "type": "choice",
+      "label": "Has the university confirmed self-funding, government loan/grant funding, or another funding type? A personal loan is self-funding.",
+      "unknown_or_false_effect": "No corresponding deduction or numeric deposit until all required conditions are confirmed.",
+      "yes_effect": "Pass this condition only; all other scope and confirmation conditions must still pass.",
+      "options": [
+        "self_funded",
+        "government_loan_or_grant",
+        "other_or_unknown"
+      ],
+      "answer_effects": {
+        "self_funded": "Published GBP4000 branch, still requires exact offer amount/deadline confirmation.",
+        "government_loan_or_grant": "Published GBP1000 branch, still requires exact offer amount/deadline confirmation.",
+        "other_or_unknown": "No numeric amount; confirm with the university."
+      }
+    },
+    {
+      "key": "deposit_confirmed_for_offer",
+      "type": "boolean",
+      "label": "Has the university confirmed your exact deposit amount for this offer?",
+      "unknown_or_false_effect": "No corresponding deduction or numeric deposit until all required conditions are confirmed.",
+      "yes_effect": "Pass this condition only; all other scope and confirmation conditions must still pass."
+    },
+    {
+      "key": "confirmed_deposit_amount",
+      "type": "money",
+      "label": "What deposit has the university confirmed?",
+      "unknown_or_false_effect": "No corresponding deduction or numeric deposit until all required conditions are confirmed.",
+      "yes_effect": "Pass this condition only; all other scope and confirmation conditions must still pass."
+    },
+    {
+      "key": "deposit_deadline_confirmed",
+      "type": "boolean",
+      "label": "Has the university confirmed the deposit deadline?",
+      "unknown_or_false_effect": "No corresponding deduction or numeric deposit until all required conditions are confirmed.",
+      "yes_effect": "Pass this condition only; all other scope and confirmation conditions must still pass."
+    },
+    {
+      "key": "confirmed_deposit_deadline",
+      "type": "date",
+      "label": "What exact deposit deadline appears in your confirmation?",
+      "unknown_or_false_effect": "No corresponding deduction or numeric deposit until all required conditions are confirmed.",
+      "yes_effect": "Pass this condition only; all other scope and confirmation conditions must still pass."
+    }
+  ],
+  "retained_other_campus_question_drafts": {
+    "status": "reviewed_question_drafts_not_imported",
+    "questions_location": "scholarship_page",
+    "compare_tuition_asks_questions": false,
+    "questions": [
+      {
+        "key": "bimm_exact_offer",
+        "question": "Has the university confirmed your exact school, course, campus, mode and intake?",
+        "answer_effect": "Required before any scoped benefit.",
+        "unanswered": "Keep corresponding eligibility or deposit amount unconfirmed."
+      },
+      {
+        "key": "bimm_fee_status",
+        "question": "What fee status has the university confirmed?",
+        "answer_effect": "Use official fee status, not a generic nationality assumption.",
+        "unanswered": "Keep corresponding eligibility or deposit amount unconfirmed."
+      },
+      {
+        "key": "bimm_passport_region",
+        "question": "Which passport/ID country group has the university confirmed for this award?",
+        "answer_effect": "Select the correct published regional rule; unknown blocks regional deduction.",
+        "unanswered": "Keep corresponding eligibility or deposit amount unconfirmed."
+      },
+      {
+        "key": "bimm_award_confirmed",
+        "question": "Has the university confirmed this specific tuition award?",
+        "answer_effect": "No confirmation means no deduction; does not mean no scholarship exists.",
+        "unanswered": "Keep corresponding eligibility or deposit amount unconfirmed."
+      },
+      {
+        "key": "bimm_award_period",
+        "question": "Which academic year or whole-course period does the award cover?",
+        "answer_effect": "Must match the comparison period.",
+        "unanswered": "Keep corresponding eligibility or deposit amount unconfirmed."
+      },
+      {
+        "key": "bimm_early_acceptance_dates",
+        "question": "Were offer acceptance and required deposit completed by the published award deadline?",
+        "answer_effect": "For 2026 EAD, evidence must establish timely completion by 6 August 2026; not renewed for later intake.",
+        "unanswered": "Keep corresponding eligibility or deposit amount unconfirmed."
+      },
+      {
+        "key": "bimm_alumni_completed",
+        "question": "Have you completed a qualifying BIMM/MetFilm award under this exact policy?",
+        "answer_effect": "Required for Creative Futures; eligible provider and award must match.",
+        "unanswered": "Keep corresponding eligibility or deposit amount unconfirmed."
+      },
+      {
+        "key": "bimm_other_awards",
+        "question": "Has the university approved another discount or scholarship?",
+        "answer_effect": "Published exclusive benefits do not stack; retain confirmed alternative separately.",
+        "unanswered": "Keep corresponding eligibility or deposit amount unconfirmed."
+      },
+      {
+        "key": "bimm_berlin_launch",
+        "question": "Does your confirmed 2026 full-time Berlin MA Music for Film, Media and Games award qualify for the graduate launch scholarship?",
+        "answer_effect": "Requires exact 50% tuition award and base confirmation; no automatic deduction.",
+        "unanswered": "Keep corresponding eligibility or deposit amount unconfirmed."
+      },
+      {
+        "key": "bimm_funding_type",
+        "question": "Has the university confirmed self-funding or an eligible government loan/grant?",
+        "answer_effect": "UK deposit branches require exact funded status; a personal loan is not a government grant/loan.",
+        "unanswered": "Keep corresponding eligibility or deposit amount unconfirmed."
+      },
+      {
+        "key": "bimm_deposit_offer",
+        "question": "What exact deposit amount, currency and deadline does your university offer confirm?",
+        "answer_effect": "Unknown remains null. Deposit is credited toward tuition, not a second deduction.",
+        "unanswered": "Keep corresponding eligibility or deposit amount unconfirmed."
+      }
+    ],
+    "no_real_applicant_answers_saved": true,
+    "compare_tuition_note": "Show verified gross, confirmed matching tuition reduction, net and verified deposit amount or guidance. No legacy amount or guessed zero."
+  }
+}

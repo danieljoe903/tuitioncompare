@@ -1,0 +1,54 @@
+{
+  "status": "saved_scholarship_page_drafts",
+  "compare_page_questions": false,
+  "questions": [
+    {
+      "id": "exact_berlin_scope",
+      "question": "Does your offer confirm this Berlin course, full-time mode and September 2026 intake?",
+      "answers": [
+        "yes",
+        "no",
+        "unknown"
+      ]
+    },
+    {
+      "id": "international_fee_status",
+      "question": "Has BIMM confirmed that the international/non-EU fee tariff applies to you?",
+      "answers": [
+        "yes",
+        "no",
+        "unknown"
+      ]
+    },
+    {
+      "id": "confirmed_award",
+      "question": "Does your award letter confirm the award name, EUR amount or percentage, and tuition period?",
+      "answers": [
+        "yes",
+        "no",
+        "unknown"
+      ]
+    },
+    {
+      "id": "launch_eligibility",
+      "question": "For the 2026 Film, Media and Games launch award, are you an eligible BIMM graduate or current final-year BIMM student?",
+      "answers": [
+        "graduate",
+        "current_final_year",
+        "neither",
+        "unknown"
+      ]
+    },
+    {
+      "id": "no_stacking",
+      "question": "Are you using this award without another discount or scholarship?",
+      "answers": [
+        "yes",
+        "no",
+        "unknown"
+      ]
+    }
+  ],
+  "missing_award_message": "Scholarship applicability awaiting confirmation; no unconfirmed deduction.",
+  "deposit_message": "Confirm your exact offer deposit and deadline. The deposit is credited against tuition and is not a second scholarship deduction."
+}

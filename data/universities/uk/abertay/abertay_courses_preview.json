@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-10-16T22:46:18.347664+00:00",
+  "generated_at": "2026-12-22T22:57:46.779233+00:00",
   "academic_year": "2026/27",
-  "processed": 54,
-  "extracted": 54,
-  "needs_review": 0,
+  "processed": 57,
+  "extracted": 56,
+  "needs_review": 1,
   "request_failed": 0,
   "records": [
     {
@@ -537,6 +537,59 @@
       }
     },
     {
+      "catalogue_title": "Business Management with Law BA (Hons)",
+      "source_url": "https://www.abertay.ac.uk/course-search/undergraduate/business-management-with-law/",
+      "response_url": "https://www.abertay.ac.uk/course-search/undergraduate/business-management-with-law/",
+      "status": "extracted",
+      "data": {
+        "title": "BA (Hons) Business Management with Law",
+        "start_month": "September",
+        "duration": "2 years (full-time)",
+        "award_title": "BA (Hons)",
+        "ucas_code": "N2M1",
+        "academic_year": "2026/27",
+        "fee_status": "International",
+        "currency": "GBP",
+        "raw_fee": "£16,950",
+        "annual_tuition": "16950.00",
+        "footnote_marker": "",
+        "fee_categories": [
+          {
+            "source_fee_category": "Scotland",
+            "academic_year": "2026/27",
+            "currency": "GBP",
+            "raw_annual_fee": "£1,820 (typically paid by SAAS)",
+            "annual_tuition": "1820.00",
+            "footnote_marker": "",
+            "annotation": "(typically paid by SAAS)",
+            "amount_requires_review": false
+          },
+          {
+            "source_fee_category": "England/Wales/N Ireland/Rep of Ireland",
+            "academic_year": "2026/27",
+            "currency": "GBP",
+            "raw_annual_fee": "£9,790",
+            "annual_tuition": "9790.00",
+            "footnote_marker": "",
+            "annotation": "",
+            "amount_requires_review": false
+          },
+          {
+            "source_fee_category": "International",
+            "academic_year": "2026/27",
+            "currency": "GBP",
+            "raw_annual_fee": "£16,950",
+            "annual_tuition": "16950.00",
+            "footnote_marker": "",
+            "annotation": "",
+            "amount_requires_review": false
+          }
+        ],
+        "fee_source_url": "https://www.abertay.ac.uk/course-search/undergraduate/business-management-with-law/",
+        "fee_method": "course_page"
+      }
+    },
+    {
       "catalogue_title": "Business Management with People Management (Yr3) BA (Hons)",
       "source_url": "https://www.abertay.ac.uk/course-search/undergraduate/business-management-with-people-management/",
       "response_url": "https://www.abertay.ac.uk/course-search/undergraduate/business-management-with-people-management/",
@@ -590,16 +643,16 @@
       }
     },
     {
-      "catalogue_title": "Civil and Environmental Engineering (Yr2) MEng/BEng (Hons)",
+      "catalogue_title": "Civil and Environmental Engineering (Yr2) BEng (Hons)",
       "source_url": "https://www.abertay.ac.uk/course-search/undergraduate/civil-and-environmental-engineering/",
       "response_url": "https://www.abertay.ac.uk/course-search/undergraduate/civil-and-environmental-engineering/",
       "status": "extracted",
       "data": {
         "title": "MEng/BEng (Hons) Civil and Environmental Engineering",
         "start_month": "September",
-        "duration": "3 years (full-time) BEng (Hons) | 4 years (full-time) MEng",
-        "award_title": "MEng/BEng (Hons)",
-        "ucas_code": "H3H3 BEng (Hons) | H2H2 MEng",
+        "duration": "3 years (full-time) BEng (Hons)",
+        "award_title": "BEng (Hons)",
+        "ucas_code": "H3H3 BEng (Hons)",
         "academic_year": "2026/27",
         "fee_status": "International",
         "currency": "GBP",
@@ -643,16 +696,16 @@
       }
     },
     {
-      "catalogue_title": "Civil and Environmental Engineering w/ D&A College MEng/BEng (Hons)",
+      "catalogue_title": "Civil and Environmental Engineering w/ D&A College BEng (Hons)",
       "source_url": "https://www.abertay.ac.uk/course-search/undergraduate/civil-and-environmental-engineering-with-dundee-angus-college/",
       "response_url": "https://www.abertay.ac.uk/course-search/undergraduate/civil-and-environmental-engineering-with-dundee-angus-college/",
       "status": "extracted",
       "data": {
-        "title": "MEng/BEng (Hons) Civil and Environmental Engineering (with D&A College)",
+        "title": "BEng (Hons) Civil and Environmental Engineering (with D&A College)",
         "start_month": "September",
-        "duration": "4 years (full-time) BEng (Hons) | 5 years (full-time) MEng",
-        "award_title": "MEng/BEng (Hons)",
-        "ucas_code": "HDH3 BEng (Hons) | HDH2 MEng",
+        "duration": "4 years (full-time) BEng (Hons)",
+        "award_title": "BEng (Hons)",
+        "ucas_code": "HDH3 BEng (Hons)",
         "academic_year": "2026/27",
         "fee_status": "International",
         "currency": "GBP",
@@ -1083,10 +1136,27 @@
         "raw_fee": "£16,950",
         "annual_tuition": "16950.00",
         "footnote_marker": "",
-        "fee_source_url": "https://www.abertay.ac.uk/study-apply/money-fees-and-funding/tuition-fees-2026-2027/",
-        "fee_method": "reviewed_central_default",
-        "fee_rule": "All other Undergraduate Bachelors Degree Programmes",
         "fee_categories": [
+          {
+            "source_fee_category": "Scotland",
+            "academic_year": "2026/27",
+            "currency": "GBP",
+            "raw_annual_fee": "£1,820 (typically paid by SAAS)",
+            "annual_tuition": "1820.00",
+            "footnote_marker": "",
+            "annotation": "(typically paid by SAAS)",
+            "amount_requires_review": false
+          },
+          {
+            "source_fee_category": "England/Wales/N Ireland/Rep of Ireland",
+            "academic_year": "2026/27",
+            "currency": "GBP",
+            "raw_annual_fee": "£9,790",
+            "annual_tuition": "9790.00",
+            "footnote_marker": "",
+            "annotation": "",
+            "amount_requires_review": false
+          },
           {
             "source_fee_category": "International",
             "academic_year": "2026/27",
@@ -1097,7 +1167,9 @@
             "annotation": "",
             "amount_requires_review": false
           }
-        ]
+        ],
+        "fee_source_url": "https://www.abertay.ac.uk/course-search/undergraduate/criminology-and-policing/",
+        "fee_method": "course_page"
       }
     },
     {
@@ -1258,6 +1330,13 @@
         "fee_source_url": "https://www.abertay.ac.uk/course-search/undergraduate/digital-marketing-with-events-management/",
         "fee_method": "course_page"
       }
+    },
+    {
+      "catalogue_title": "Digital Media Technology BA (Hons)",
+      "source_url": "https://www.abertay.ac.uk/course-search/undergraduate/digital-media-technology/",
+      "response_url": "https://www.abertay.ac.uk/course-search/undergraduate/digital-media-technology/",
+      "status": "needs_review",
+      "error": "Course is not approved for this fallback."
     },
     {
       "catalogue_title": "Engineering Management (Yr2) BSc (Hons)",
@@ -2002,6 +2081,59 @@
       }
     },
     {
+      "catalogue_title": "Live and Digital Production (Esports) BSc (Hons)",
+      "source_url": "https://www.abertay.ac.uk/course-search/undergraduate/live-and-digital-production-esports/",
+      "response_url": "https://www.abertay.ac.uk/course-search/undergraduate/live-and-digital-production-esports/",
+      "status": "extracted",
+      "data": {
+        "title": "Live and Digital Production (Esports)",
+        "start_month": "September",
+        "duration": "4 years (full-time)",
+        "award_title": "BSc (Hons)",
+        "ucas_code": "G416",
+        "academic_year": "2026/27",
+        "fee_status": "International",
+        "currency": "GBP",
+        "raw_fee": "£16,950",
+        "annual_tuition": "16950.00",
+        "footnote_marker": "",
+        "fee_categories": [
+          {
+            "source_fee_category": "Scotland",
+            "academic_year": "2026/27",
+            "currency": "GBP",
+            "raw_annual_fee": "£1,820 (typically paid by SAAS)",
+            "annual_tuition": "1820.00",
+            "footnote_marker": "",
+            "annotation": "(typically paid by SAAS)",
+            "amount_requires_review": false
+          },
+          {
+            "source_fee_category": "England/Wales/N Ireland/Rep of Ireland",
+            "academic_year": "2026/27",
+            "currency": "GBP",
+            "raw_annual_fee": "£9,790",
+            "annual_tuition": "9790.00",
+            "footnote_marker": "",
+            "annotation": "",
+            "amount_requires_review": false
+          },
+          {
+            "source_fee_category": "International",
+            "academic_year": "2026/27",
+            "currency": "GBP",
+            "raw_annual_fee": "£16,950",
+            "annual_tuition": "16950.00",
+            "footnote_marker": "",
+            "annotation": "",
+            "amount_requires_review": false
+          }
+        ],
+        "fee_source_url": "https://www.abertay.ac.uk/course-search/undergraduate/live-and-digital-production-esports/",
+        "fee_method": "course_page"
+      }
+    },
+    {
       "catalogue_title": "Marketing BA (Hons)",
       "source_url": "https://www.abertay.ac.uk/course-search/undergraduate/marketing/",
       "response_url": "https://www.abertay.ac.uk/course-search/undergraduate/marketing/",
@@ -2283,10 +2415,27 @@
         "raw_fee": "£16,950",
         "annual_tuition": "16950.00",
         "footnote_marker": "",
-        "fee_source_url": "https://www.abertay.ac.uk/study-apply/money-fees-and-funding/tuition-fees-2026-2027/",
-        "fee_method": "reviewed_central_default",
-        "fee_rule": "All other Undergraduate Bachelors Degree Programmes",
         "fee_categories": [
+          {
+            "source_fee_category": "Scotland",
+            "academic_year": "2026/27",
+            "currency": "GBP",
+            "raw_annual_fee": "£1,820 (typically paid by SAAS)",
+            "annual_tuition": "1820.00",
+            "footnote_marker": "",
+            "annotation": "(typically paid by SAAS)",
+            "amount_requires_review": false
+          },
+          {
+            "source_fee_category": "England/Wales/N Ireland/Rep of Ireland",
+            "academic_year": "2026/27",
+            "currency": "GBP",
+            "raw_annual_fee": "£9,790",
+            "annual_tuition": "9790.00",
+            "footnote_marker": "",
+            "annotation": "",
+            "amount_requires_review": false
+          },
           {
             "source_fee_category": "International",
             "academic_year": "2026/27",
@@ -2297,7 +2446,9 @@
             "annotation": "",
             "amount_requires_review": false
           }
-        ]
+        ],
+        "fee_source_url": "https://www.abertay.ac.uk/course-search/undergraduate/psychology-and-counselling/",
+        "fee_method": "course_page"
       }
     },
     {

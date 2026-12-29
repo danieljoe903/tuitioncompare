@@ -1,0 +1,3330 @@
+{
+  "university_id": "UK016",
+  "assessment_date": "2026-11-10",
+  "records": [
+    {
+      "id": "C_BNU016_01",
+      "title": "BA (Hons) Business Management (Top-up)",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-business-management-top",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, one year, High Wycombe / Uxbridge. Confirm the campus for the specific intake. This and the other Business Management top-up record share the same page and scope. Review them as a possible duplicate pair."
+    },
+    {
+      "id": "C_BNU016_RES_01",
+      "title": "Masters by Research (Health and Social Care)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/research-degrees-health-and-wellbeing",
+      "secondary_label": "Research guidance",
+      "advertised": "",
+      "note": "BNU’s Graduate School lists MPhil, PhD and EdD. Confirm the separately named master’s-by-research award and subject route."
+    },
+    {
+      "id": "C_BNU016_RES_02",
+      "title": "Masters by Research (Business and Law)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/research/graduate-school",
+      "secondary_label": "Research guidance",
+      "advertised": "",
+      "note": "BNU’s Graduate School lists MPhil, PhD and EdD. Confirm the separately named master’s-by-research award and subject route."
+    },
+    {
+      "id": "C_BNU016_RES_03",
+      "title": "Masters by Research (Creative and Digital Industries)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/research-degrees-culture-and-identity",
+      "secondary_label": "Research guidance",
+      "advertised": "",
+      "note": "BNU’s Graduate School lists MPhil, PhD and EdD. Confirm the separately named master’s-by-research award and subject route."
+    },
+    {
+      "id": "C_BNU016_RES_04",
+      "title": "Masters by Research (Society and Culture)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/research-degrees-culture-and-identity",
+      "secondary_label": "Research guidance",
+      "advertised": "",
+      "note": "BNU’s Graduate School lists MPhil, PhD and EdD. Confirm the separately named master’s-by-research award and subject route."
+    },
+    {
+      "id": "C_UK016_01",
+      "title": "BSc (Hons) Aviation Management",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-aviation-management",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, three or four years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_02",
+      "title": "BSc (Hons) Air Transport with Commercial Pilot Training",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-aviation-management-commercial-pilot-training-aeroplanes",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "Current award is Aviation Management with Commercial Pilot Training in Aeroplanes. BNU separately lists a helicopter route. Confirm the historic award and aircraft route."
+    },
+    {
+      "id": "C_UK016_03",
+      "title": "BSc (Hons) Adult Nursing",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-adult-nursing",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January and September 2027",
+      "note": "BNU lists full time, three or four years, High Wycombe / Uxbridge."
+    },
+    {
+      "id": "C_UK016_04",
+      "title": "BSc (Hons) Mental Health Nursing",
+      "status": "Official page, route held",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-mental-health-nursing",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January and September 2027",
+      "note": "BNU lists full time, three or four years, Uxbridge. Confirm the stored campus, mode or duration before treating the option as exact."
+    },
+    {
+      "id": "C_UK016_05",
+      "title": "BA (Hons) 3D Game Art",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-3d-game-art",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, three years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_06",
+      "title": "BA (Hons) Animation",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-animation",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, three years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_07",
+      "title": "BSc (Hons) Computer Science",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-computer-science",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January and September 2027",
+      "note": "BNU lists full time, three or four years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_08",
+      "title": "BSc (Hons) Cyber Security",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-cyber-security",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January and September 2027",
+      "note": "BNU lists full time, three or four years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_09",
+      "title": "BSc (Hons) International Business Studies",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-international-business-studies",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January, April and September 2027",
+      "note": "BNU lists full time, three or four years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_10",
+      "title": "BSc (Hons) Accounting and Finance",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-finance-and-accounting",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "BNU uses Finance and Accounting. Confirm the record-to-award mapping before substituting this title."
+    },
+    {
+      "id": "C_UK016_100",
+      "title": "MSc Digital Marketing Leadership (Jan Start)",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-digital-marketing-leadership",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January, April and September 2027",
+      "note": "BNU lists full time, one or two years, High Wycombe / Nottingham. Confirm the campus for the specific intake. The one-year standard option is the relevant match. The retrieved tuition section is labelled 2027/28."
+    },
+    {
+      "id": "C_UK016_101",
+      "title": "MSc Applied Positive Psychology (Part-time)",
+      "status": "Official page, route held",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-applied-positive-psychology-pt",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists part time, two or three years, Distance Learning. Confirm the stored campus, mode or duration before treating the option as exact. Two stored Applied Positive Psychology part-time rows appear to overlap."
+    },
+    {
+      "id": "C_UK016_102",
+      "title": "MSc Applied Positive Psychology (Full-time)",
+      "status": "Official page, route held",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-applied-positive-psychology-pt",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists part time, two or three years, Distance Learning. Confirm the stored campus, mode or duration before treating the option as exact."
+    },
+    {
+      "id": "C_UK016_103",
+      "title": "MSc Human Performance Optimization",
+      "status": "Official page, route held",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-human-performance-optimisation",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists part time, two years, Blended Learning. Confirm the stored campus, mode or duration before treating the option as exact."
+    },
+    {
+      "id": "C_UK016_104",
+      "title": "MSc Aviation Security (Part-time)",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-aviation-security",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists part time, two years, Distance Learning."
+    },
+    {
+      "id": "C_UK016_105",
+      "title": "BSc (Hons) Specialist Practitioner (Community Children's Nursing)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-childrens-nursing",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "Children’s Nursing is a pre-registration degree. A Community Children’s Nursing specialist-practitioner route requires its own award and admissions evidence."
+    },
+    {
+      "id": "C_UK016_106",
+      "title": "BSc (Hons) Aviation Management with Logistics",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-aviation-management-logistics",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, three or four years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_107",
+      "title": "BSc (Hons) Aviation Management with Logistics (with Foundation Year)",
+      "status": "Official page + UCAS option",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-aviation-management-logistics",
+      "secondary": "https://www.ucas.com/explore/courses/73fefab1-2518-461e-ba66-be161604b610/aviation-management-with-logistics-with-foundation-year?studyYear=2027",
+      "secondary_label": "UCAS foundation option",
+      "advertised": "September 2027",
+      "note": "The UCAS option identifies a four-year foundation degree and links to this BNU page."
+    },
+    {
+      "id": "C_UK016_108",
+      "title": "MSc Mental Health Nursing (Pre-registration)",
+      "status": "Official page, route held",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-mental-health-nursing",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, two years, Uxbridge. BNU describes a pre-registration route at Uxbridge. Confirm the stored High Wycombe campus separately."
+    },
+    {
+      "id": "C_UK016_109",
+      "title": "MSc Adult Nursing (Pre-registration)",
+      "status": "Official page, route held",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-adult-nursing",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, two years, Uxbridge. BNU describes a pre-registration route at Uxbridge. Confirm the stored High Wycombe campus separately."
+    },
+    {
+      "id": "C_UK016_11",
+      "title": "LLB (Hons) Law",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/llb-hons-law",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, three or four years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_110",
+      "title": "BSc (Hons) Operating Department Practice",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-operating-department-practice",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, three or four years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_111",
+      "title": "BSc (Hons) Professional Practice (Healthcare)",
+      "status": "Official page, route held",
+      "official": "https://www.bucks.ac.uk/courses/professional/bsc-hons-professional-practice-healthcare",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January and September 2027",
+      "note": "BNU lists full time, one year, Uxbridge. Confirm the stored campus, mode or duration before treating the option as exact."
+    },
+    {
+      "id": "C_UK016_112",
+      "title": "BSc (Hons) Professional Policing",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/sites/default/files/2023-01/BSc%20%28Hons%29%20Professional%20Policing%20Programme%20Specification.pdf",
+      "secondary_label": "BNU document",
+      "advertised": "",
+      "note": "The checked BNU Professional Policing URL returned HTTP 403. Programme specifications establish the award, without confirming a current admissions page."
+    },
+    {
+      "id": "C_UK016_113",
+      "title": "BA (Hons) Primary Education (with QTS)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-childhood-studies-primary-education",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "The page is Childhood Studies with Primary Education. Confirm the stored Primary Education award and QTS separately."
+    },
+    {
+      "id": "C_UK016_114",
+      "title": "BSc (Hons) Psychology with Forensic Psychology",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-criminal-psychology",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "The 2027 UCAS listing uses Forensic Psychology and links BNU’s Criminal Psychology route. Neither source states the stored Psychology with Forensic Psychology award title."
+    },
+    {
+      "id": "C_UK016_115",
+      "title": "BSc (Hons) Psychology with Social Psychology",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-psychology",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "BNU Psychology is a related programme. A Social Psychology award or named pathway was not confirmed."
+    },
+    {
+      "id": "C_UK016_116",
+      "title": "BA (Hons) Textiles Design",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-textile-design-top",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "The live Textile Design page covers a one-year top-up. The stored record requires a three-year degree."
+    },
+    {
+      "id": "C_UK016_117",
+      "title": "BA (Hons) Textiles Design (with Foundation Year)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-textile-design-top",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "The live Textile Design page is a top-up. Confirm the separately advertised four-year foundation route."
+    },
+    {
+      "id": "C_UK016_118",
+      "title": "BA (Hons) Illustration",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-illustration",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, three years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_119",
+      "title": "BA (Hons) Illustration (with Foundation Year)",
+      "status": "Official page, route held",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-illustration",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "The BNU page confirms the base award. Confirm the separate four-year foundation option, campus and intake."
+    },
+    {
+      "id": "C_UK016_12",
+      "title": "BSc (Hons) Psychology",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-psychology",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, three or four years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_120",
+      "title": "BA (Hons) Graphic Design",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-graphic-design",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, three years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_121",
+      "title": "BA (Hons) Graphic Design (with Foundation Year)",
+      "status": "UCAS listing, BNU page unavailable",
+      "official": null,
+      "secondary": "https://www.ucas.com/explore/courses/2e323c3c-fd62-4f79-856e-6c26d5539fb1/course",
+      "secondary_label": "UCAS",
+      "advertised": "September 2027",
+      "note": "The exact UCAS option links to a BNU course page that returned HTTP 403."
+    },
+    {
+      "id": "C_UK016_122",
+      "title": "BSc (Hons) Software Engineering",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-software-engineering",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, three or four years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_123",
+      "title": "BSc (Hons) Software Engineering (with Foundation Year)",
+      "status": "Official page + UCAS option",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-software-engineering",
+      "secondary": "https://www.ucas.com/explore/courses/d85ca2a1-50f7-4c2f-93d4-26e2a1254a7a/software-engineering-with-foundation-year?studyYear=2027",
+      "secondary_label": "UCAS foundation option",
+      "advertised": "September 2027",
+      "note": "The UCAS option identifies a four-year foundation degree and links to this BNU page."
+    },
+    {
+      "id": "C_UK016_124",
+      "title": "BSc (Hons) Artificial Intelligence",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-computer-science-artificial-intelligence",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "The live undergraduate award is Computer Science with Artificial Intelligence. Confirm the standalone Artificial Intelligence award mapping."
+    },
+    {
+      "id": "C_UK016_125",
+      "title": "BSc (Hons) Artificial Intelligence (with Foundation Year)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-computer-science-artificial-intelligence",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "The related award adds Computer Science. Confirm the award and foundation option independently."
+    },
+    {
+      "id": "C_UK016_126",
+      "title": "BSc (Hons) Computing",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-computer-science",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "Computer Science is a related degree. Confirm a separately advertised BSc Computing award."
+    },
+    {
+      "id": "C_UK016_127",
+      "title": "BSc (Hons) Computing (with Foundation Year)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-computer-science",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "Confirm the separate BSc Computing award and its foundation year."
+    },
+    {
+      "id": "C_UK016_128",
+      "title": "BA (Hons) Business Management and Marketing",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-business-management",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "BNU lists Business Management and Marketing separately. Confirm the joint award or named pathway."
+    },
+    {
+      "id": "C_UK016_129",
+      "title": "BA (Hons) Business Management and Marketing (with Foundation Year)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-business-management",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "Confirm the joint Business Management and Marketing award and foundation route."
+    },
+    {
+      "id": "C_UK016_13",
+      "title": "BA (Hons) Fashion Design",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-fashion-design",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, three years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_130",
+      "title": "BA (Hons) Business Management and Human Resources",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-business-management",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "Confirm the Human Resources pathway and the award title."
+    },
+    {
+      "id": "C_UK016_131",
+      "title": "BA (Hons) Business Management and Human Resources (with Foundation Year)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-business-management",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "Confirm the Human Resources pathway and its foundation route."
+    },
+    {
+      "id": "C_UK016_132",
+      "title": "BSc (Hons) Sport and Exercise Psychology",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-psychology",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "A BNU Psychology specification documents the Sport and Exercise Psychology pathway. A current exact admissions course page was not established."
+    },
+    {
+      "id": "C_UK016_133",
+      "title": "BSc (Hons) Sport and Exercise Psychology (with Foundation Year)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-psychology",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "Confirm Sport and Exercise Psychology as a current foundation entry route, beyond the historical programme specification."
+    },
+    {
+      "id": "C_UK016_134",
+      "title": "BSc (Hons) Sports Coaching",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-sports-coaching-performance-sport",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "BNU advertises named BA Sports Coaching pathways. Confirm the stored BSc award and the specific pathway."
+    },
+    {
+      "id": "C_UK016_135",
+      "title": "BSc (Hons) Sports Coaching (with Foundation Year)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-sports-coaching-performance-sport",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "Confirm the BSc award, named pathway and foundation route separately from BNU’s advertised BA."
+    },
+    {
+      "id": "C_UK016_136",
+      "title": "BA (Hons) Fashion Promotion and Communication",
+      "status": "UCAS listing, BNU page unavailable",
+      "official": null,
+      "secondary": "https://www.ucas.com/explore/courses/e2dd7995-0841-49e2-a122-2cfec6c71bc4/course?studyYear=2027",
+      "secondary_label": "UCAS",
+      "advertised": "September 2027",
+      "note": "The exact UCAS option links to a BNU course page that returned HTTP 403."
+    },
+    {
+      "id": "C_UK016_137",
+      "title": "BA (Hons) Fashion Promotion and Communication (with Foundation Year)",
+      "status": "UCAS listing, BNU page unavailable",
+      "official": null,
+      "secondary": "https://www.ucas.com/explore/courses/b671f235-46be-4900-8a33-affa92da7c59/fashion-promotion-and-communication-with-foundation-year?studyYear=2027",
+      "secondary_label": "UCAS",
+      "advertised": "September 2027",
+      "note": "The exact UCAS option links to a BNU course page that returned HTTP 403."
+    },
+    {
+      "id": "C_UK016_138",
+      "title": "BA (Hons) Costume Design and Making",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-costume-design-and-making",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, three years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_139",
+      "title": "BA (Hons) Costume Design and Making (with Foundation Year)",
+      "status": "Official page, route held",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-costume-design-and-making",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "The BNU page confirms the base award. Confirm the separate four-year foundation option, campus and intake."
+    },
+    {
+      "id": "C_UK016_14",
+      "title": "BSc (Hons) Architectural Design and Technology",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-architectural-design-and-technology",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, three years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_140",
+      "title": "BA (Hons) Set Design for Stage and Screen",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-set-design-stage-and-screen",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, three or four years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_141",
+      "title": "BA (Hons) Set Design for Stage and Screen (with Foundation Year)",
+      "status": "Official page, route held",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-set-design-stage-and-screen",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "The BNU page confirms the base award. Confirm the separate four-year foundation option, campus and intake."
+    },
+    {
+      "id": "C_UK016_142",
+      "title": "EdD Professional Doctorate in Education",
+      "status": "Official page, route held",
+      "official": "https://www.bucks.ac.uk/research/graduate-school",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "4 January 2027",
+      "note": "BNU’s Graduate School describes a part-time, work-based EdD and advertises a 4 January 2027 start. The stored October 2026 record needs a separate intake and duration review."
+    },
+    {
+      "id": "C_UK016_143",
+      "title": "MPhil Art, Design, Performance and Environment",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/research-degrees-culture-and-identity",
+      "secondary_label": "Research guidance",
+      "advertised": "",
+      "note": "The Graduate School publishes the general research awards. Confirm the exact named subject, mode, supervisor and intake."
+    },
+    {
+      "id": "C_UK016_144",
+      "title": "MPhil Business, Management, Aviation and Security",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/research/graduate-school",
+      "secondary_label": "Research guidance",
+      "advertised": "",
+      "note": "The Graduate School publishes the general research awards. Confirm the exact named subject, mode, supervisor and intake."
+    },
+    {
+      "id": "C_UK016_145",
+      "title": "MPhil Nursing, Health and Wellbeing",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/research-degrees-health-and-wellbeing",
+      "secondary_label": "Research guidance",
+      "advertised": "",
+      "note": "The Graduate School publishes the general research awards. Confirm the exact named subject, mode, supervisor and intake."
+    },
+    {
+      "id": "C_UK016_146",
+      "title": "BA (Hons) Animation (Top-Up)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-animation",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "The live Animation page lists standard and online degrees. The checked top-up URL returned HTTP 404."
+    },
+    {
+      "id": "C_UK016_147",
+      "title": "BA (Hons) 3D Game Art (Top-Up)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-3d-game-art",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "The live 3D Game Art page lists standard and online degrees. The checked top-up URL returned HTTP 404."
+    },
+    {
+      "id": "C_UK016_148",
+      "title": "BA (Hons) Business Management (Top-Up)",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-business-management-top",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, one year, High Wycombe / Uxbridge. Confirm the campus for the specific intake. This and the other Business Management top-up record share the same page and scope. Review them as a possible duplicate pair."
+    },
+    {
+      "id": "C_UK016_149",
+      "title": "BSc (Hons) Aviation Management (Top-Up)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-aviation-management",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "The live page is the standard degree. Confirm a separate one-year top-up."
+    },
+    {
+      "id": "C_UK016_15",
+      "title": "BSc (Hons) Health and Social Care",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/foundation/fda-health-and-social-care",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "The matching subject is offered as FDA Health and Social Care. The stored award is a BSc."
+    },
+    {
+      "id": "C_UK016_150",
+      "title": "BA (Hons) Early Childhood Studies (Top-Up)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-professional-practice-education",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "BNU’s Professional Practice top-up has a different award title. Confirm an exact Early Childhood Studies top-up."
+    },
+    {
+      "id": "C_UK016_151",
+      "title": "BA (Hons) Costume Design and Making (Top-up)",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-costume-design-and-making-top",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, one year, High Wycombe."
+    },
+    {
+      "id": "C_UK016_152",
+      "title": "BA (Hons) Fashion Design (Top-up)",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-fashion-design-top",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, one year, High Wycombe."
+    },
+    {
+      "id": "C_UK016_153",
+      "title": "BA (Hons) Graphic Design (Top-up)",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-graphic-design-top",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, one year, High Wycombe."
+    },
+    {
+      "id": "C_UK016_154",
+      "title": "BA (Hons) Illustration (Top-up)",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-illustration-top",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, one year, High Wycombe."
+    },
+    {
+      "id": "C_UK016_155",
+      "title": "BA (Hons) Interior and Spatial Design (Top-up)",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-interior-and-spatial-design-top",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, one year, High Wycombe."
+    },
+    {
+      "id": "C_UK016_156",
+      "title": "BA (Hons) Textiles Design (Top-up)",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-textile-design-top",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, one year, High Wycombe."
+    },
+    {
+      "id": "C_UK016_157",
+      "title": "BA (Hons) Visual Effects (Top-up)",
+      "status": "No exact page located",
+      "official": null,
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "",
+      "note": "The checked Visual Effects top-up URL returned HTTP 404. A UCAS standard or foundation listing does not cover this top-up."
+    },
+    {
+      "id": "C_UK016_158",
+      "title": "BA (Hons) Music Business (Top-up)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-music-business",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "The standard three-year Music Business degree does not establish a one-year top-up."
+    },
+    {
+      "id": "C_UK016_159",
+      "title": "BSc (Hons) Air Transport with Commercial Pilot Training (with Foundation Year)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-aviation-management-commercial-pilot-training-aeroplanes",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "Confirm the older Air Transport award and specific aircraft pathway. A four-year foundation option needs its own evidence."
+    },
+    {
+      "id": "C_UK016_16",
+      "title": "BSc (Hons) Sport and Exercise Science",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-sport-and-exercise-science",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, three or four years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_160",
+      "title": "BSc (Hons) Sports Coaching (Top-up)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-sports-coaching-performance-sport",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "The related course is a BA Sports Coaching pathway. Confirm a separately advertised BSc top-up."
+    },
+    {
+      "id": "C_UK016_161",
+      "title": "BA (Hons) Creative Media Production (Top-up)",
+      "status": "No exact page located",
+      "official": null,
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "",
+      "note": "Confirm the named award and its own advertised option. A nearby title or base route is insufficient."
+    },
+    {
+      "id": "C_UK016_162",
+      "title": "BSc (Hons) Professional Policing (Top-up)",
+      "status": "No exact page located",
+      "official": null,
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "",
+      "note": "No current BNU course page verified for the one-year Professional Policing top-up. The standard Professional Policing specification does not identify this option."
+    },
+    {
+      "id": "C_UK016_163",
+      "title": "MSc Cyber Security (with Professional Placement)",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-cyber-security",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January, April and September 2027",
+      "note": "BNU explicitly describes the two-year placement variant on the shared course page. Verify the placement-specific intake and application route before any update."
+    },
+    {
+      "id": "C_UK016_164",
+      "title": "MSc Artificial Intelligence (with Professional Placement)",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-artificial-intelligence",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January, April and September 2027",
+      "note": "BNU explicitly describes the two-year placement variant on the shared course page. Verify the placement-specific intake and application route before any update."
+    },
+    {
+      "id": "C_UK016_165",
+      "title": "MSc Data Science (with Professional Placement)",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-data-science",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January, April and September 2027",
+      "note": "BNU explicitly describes the two-year placement variant on the shared course page. Verify the placement-specific intake and application route before any update."
+    },
+    {
+      "id": "C_UK016_166",
+      "title": "MSc International Business Management (with Professional Placement)",
+      "status": "Official page, route held",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-international-business-management",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January, April and September 2027",
+      "note": "The page matches the base award. The two-year placement option for the stored route could not be confirmed."
+    },
+    {
+      "id": "C_UK016_167",
+      "title": "MSc Digital Marketing Leadership (with Professional Placement)",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-digital-marketing-leadership",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January, April and September 2027",
+      "note": "BNU explicitly describes the two-year placement variant on the shared course page. Verify the placement-specific intake and application route before any update."
+    },
+    {
+      "id": "C_UK016_168",
+      "title": "MSc Construction Project Management (with Professional Placement)",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-construction-project-management",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January, April and September 2027",
+      "note": "BNU explicitly describes the two-year placement variant on the shared course page. Verify the placement-specific intake and application route before any update."
+    },
+    {
+      "id": "C_UK016_169",
+      "title": "MSc Engineering Management (with Professional Placement)",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-engineering-management-ft",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January, April and September 2027",
+      "note": "BNU explicitly describes the two-year placement variant on the shared course page. Verify the placement-specific intake and application route before any update."
+    },
+    {
+      "id": "C_UK016_17",
+      "title": "International MBA",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/sites/default/files/2021-12/IMBA%20for%20international%20students%20Programme%20Specification.pdf",
+      "secondary_label": "BNU historical document",
+      "advertised": "",
+      "note": "The previous university MBA URL returned HTTP 404. The programme specification establishes historical award identity only."
+    },
+    {
+      "id": "C_UK016_170",
+      "title": "MSc Sustainable Electrical Power Engineering (with Professional Placement)",
+      "status": "Official page, route held",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-sustainable-electrical-power-engineering",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January and September 2027",
+      "note": "The page matches the base award. The two-year placement option for the stored route could not be confirmed."
+    },
+    {
+      "id": "C_UK016_171",
+      "title": "MSc Hospitality Leadership (with Professional Placement)",
+      "status": "Official page, route held",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-hospitality-leadership",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January and September 2027, April 2028",
+      "note": "The page matches the base award. The two-year placement option for the stored route could not be confirmed. BNU lists High Wycombe."
+    },
+    {
+      "id": "C_UK016_172",
+      "title": "MSc International Supply Chain Management (with Professional Placement)",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-international-supply-chain-management",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January, April and September 2027",
+      "note": "BNU explicitly describes the two-year placement variant on the shared course page. Verify the placement-specific intake and application route before any update."
+    },
+    {
+      "id": "C_UK016_173",
+      "title": "MSc Finance and Investment (with Professional Placement)",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-finance-and-investment",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January, April and September 2027",
+      "note": "BNU explicitly describes the two-year placement variant on the shared course page. Verify the placement-specific intake and application route before any update."
+    },
+    {
+      "id": "C_UK016_174",
+      "title": "International MBA (with Professional Placement)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/sites/default/files/2021-12/IMBA%20for%20international%20students%20Programme%20Specification.pdf",
+      "secondary_label": "BNU historical document",
+      "advertised": "",
+      "note": "The previous BNU MBA page returned HTTP 404. Confirm the two-year placement route separately from standard, partner and top-up MBA variants."
+    },
+    {
+      "id": "C_UK016_175",
+      "title": "MSc Applied Forensic Psychology (with Professional Placement)",
+      "status": "Official page, route held",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-applied-forensic-psychology",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "The page matches the base award. The two-year placement option for the stored route could not be confirmed. BNU lists Distance Learning."
+    },
+    {
+      "id": "C_UK016_176",
+      "title": "BSc (Hons) Health and Social Care (Top-Up)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/professional/ba-hons-integrated-health-and-social-care-top",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "BNU lists a BA Integrated Health and Social Care top-up. The stored title and BSc award differ. UCAS also identifies a separate partner route."
+    },
+    {
+      "id": "C_UK016_177",
+      "title": "BSc (Hons) Psychology (Top-Up)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-psychology",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "BNU’s Psychology degree does not establish a separate one-year top-up."
+    },
+    {
+      "id": "C_UK016_178",
+      "title": "BSc (Hons) International Business Studies (with Foundation Year)",
+      "status": "Official page + UCAS option",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-international-business-studies",
+      "secondary": "https://www.ucas.com/explore/courses/68c05a55-ee50-4eda-9722-63cfc078c9e0/course?studyYear=2027",
+      "secondary_label": "UCAS foundation option",
+      "advertised": "September 2027",
+      "note": "The UCAS option identifies a four-year foundation degree and links to this BNU page."
+    },
+    {
+      "id": "C_UK016_179",
+      "title": "BSc (Hons) Cloud Computing",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-computer-science",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "Cloud Computing appears as a module or topic within related degrees. A standalone BSc route was not confirmed."
+    },
+    {
+      "id": "C_UK016_18",
+      "title": "MSc Computer Science (Conversion)",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-computer-science-conversion",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January, April and September 2027",
+      "note": "BNU lists full time, one year, High Wycombe."
+    },
+    {
+      "id": "C_UK016_180",
+      "title": "BSc (Hons) Cloud Computing (with Foundation Year)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-computer-science",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "Confirm a standalone Cloud Computing award with foundation entry."
+    },
+    {
+      "id": "C_UK016_181",
+      "title": "BSc (Hons) Criminology (Top-Up)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-criminology",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "BNU’s standard Criminology degree does not establish the one-year top-up."
+    },
+    {
+      "id": "C_UK016_182",
+      "title": "LLB (Hons) Law (Top-Up)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/llb-hons-law",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "BNU’s standard LLB does not establish a separate one-year top-up."
+    },
+    {
+      "id": "C_UK016_183",
+      "title": "FDA Health and Social Care",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/foundation/fda-health-and-social-care",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, two years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_184",
+      "title": "BA (Hons) Games Development",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-computer-games-development",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "BNU advertises BSc Computer Games Development. The stored award is BA Games Development."
+    },
+    {
+      "id": "C_UK016_185",
+      "title": "BA (Hons) Games Development (with Foundation Year)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-computer-games-development",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "The BNU Computer Games Development foundation option is a BSc pathway. The stored award is a BA."
+    },
+    {
+      "id": "C_UK016_186",
+      "title": "BA (Hons) Visual Effects (with Foundation Year)",
+      "status": "UCAS listing, BNU page unavailable",
+      "official": null,
+      "secondary": "https://www.ucas.com/explore/courses/21a746a2-935e-42af-b900-4d3e821e33c7/visual-effects-with-foundation-year?studyYear=2027",
+      "secondary_label": "UCAS",
+      "advertised": "September 2027",
+      "note": "UCAS identifies the award and duration. A working exact BNU course page was not established."
+    },
+    {
+      "id": "C_UK016_187",
+      "title": "BA (Hons) Product Design",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-product-and-furniture-design",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "BNU advertises BSc Product and Furniture Design. The stored award is BA Product Design."
+    },
+    {
+      "id": "C_UK016_188",
+      "title": "BA (Hons) Product Design (with Foundation Year)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-product-and-furniture-design",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "BNU’s related foundation option is in BSc Product and Furniture Design. The stored award is a BA."
+    },
+    {
+      "id": "C_UK016_189",
+      "title": "BA (Hons) Dance and Fitness",
+      "status": "No exact page located",
+      "official": null,
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "",
+      "note": "The BNU course is Dance. Confirm the exact Dance and Fitness award."
+    },
+    {
+      "id": "C_UK016_19",
+      "title": "MSc Cyber Security",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-cyber-security",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January, April and September 2027",
+      "note": "BNU lists full time, one or two years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_190",
+      "title": "BA (Hons) Dance and Fitness (with Foundation Year)",
+      "status": "No exact page located",
+      "official": null,
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "",
+      "note": "The BNU course is Dance. Confirm the exact Dance and Fitness award and foundation route."
+    },
+    {
+      "id": "C_UK016_191",
+      "title": "BSc (Hons) Health and Wellbeing (April Start)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-health-and-social-science",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "Health and Social Science is a different title. Confirm the Health and Wellbeing award and April intake."
+    },
+    {
+      "id": "C_UK016_192",
+      "title": "BA (Hons) Business Management and Finance (April Start)",
+      "status": "No exact page located",
+      "official": null,
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "",
+      "note": "Finance and Business and Business Management are different titles. Confirm the stored joint award and April intake."
+    },
+    {
+      "id": "C_UK016_193",
+      "title": "MSc Computer Science (Conversion) (April Start)",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-computer-science-conversion",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January, April and September 2027",
+      "note": "BNU lists full time, one year, High Wycombe."
+    },
+    {
+      "id": "C_UK016_194",
+      "title": "MSc Digital Marketing (April Start)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/postgraduate/msc-digital-marketing-leadership",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "The live MSc is Digital Marketing Leadership. Confirm the stored Digital Marketing award before mapping."
+    },
+    {
+      "id": "C_UK016_195",
+      "title": "MSc International Supply Chain Management (April Start)",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-international-supply-chain-management",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January, April and September 2027",
+      "note": "BNU lists full time, one or two years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_196",
+      "title": "MSc Strategic Project Management (April Start)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/postgraduate/msc-construction-project-management",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "Construction Project Management has a different title. Confirm the exact Strategic Project Management award and April intake."
+    },
+    {
+      "id": "C_UK016_197",
+      "title": "MPH Public Health (April Start)",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/mph-public-health",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January, April and September 2027",
+      "note": "BNU lists full time, one year, High Wycombe."
+    },
+    {
+      "id": "C_UK016_198",
+      "title": "MSc Artificial Intelligence (April Start)",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-artificial-intelligence",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January, April and September 2027",
+      "note": "BNU lists full time, one or two years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_199",
+      "title": "MSc Cyber Security (April Start)",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-cyber-security",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January, April and September 2027",
+      "note": "BNU lists full time, one or two years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_20",
+      "title": "MSc Artificial Intelligence",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-artificial-intelligence",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January, April and September 2027",
+      "note": "BNU lists full time, one or two years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_200",
+      "title": "International MBA (April Start)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/sites/default/files/2022-04/International%20Master%20of%20Business%20Administration%20Joining%20Instructions%20-%20April%202022.pdf",
+      "secondary_label": "BNU historical document",
+      "advertised": "",
+      "note": "The previous BNU MBA page returned HTTP 404. The historical April MBA joining instructions do not establish a new April intake."
+    },
+    {
+      "id": "C_UK016_21",
+      "title": "MSc Digital Marketing Leadership",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-digital-marketing-leadership",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January, April and September 2027",
+      "note": "BNU lists full time, one or two years, High Wycombe / Nottingham. Confirm the campus for the specific intake."
+    },
+    {
+      "id": "C_UK016_22",
+      "title": "MSc Hospitality Leadership",
+      "status": "Official page, route held",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-hospitality-leadership",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January and September 2027, April 2028",
+      "note": "BNU lists full time, one year, High Wycombe. Confirm the stored campus, mode or duration before treating the option as exact."
+    },
+    {
+      "id": "C_UK016_23",
+      "title": "MSc Data Science",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-data-science",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January, April and September 2027",
+      "note": "BNU lists full time, one or two years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_24",
+      "title": "MPH Public Health",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/mph-public-health",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January, April and September 2027",
+      "note": "BNU lists full time, one year, High Wycombe."
+    },
+    {
+      "id": "C_UK016_25",
+      "title": "MSc Social Work",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-social-work",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, two years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_26",
+      "title": "BA (Hons) Audio and Music Production",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-audio-and-music-production",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, three or four years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_27",
+      "title": "BA (Hons) Music Business",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-music-business",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, three years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_28",
+      "title": "BA (Hons) Interior and Spatial Design",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-interior-and-spatial-design",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, three years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_29",
+      "title": "BA (Hons) Acting for Stage and Screen",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-acting-stage-and-screen",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, three years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_30",
+      "title": "BA (Hons) Event Management",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-events-management",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, three years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_31",
+      "title": "BSc (Hons) Aviation Management (with Foundation Year)",
+      "status": "Official page + UCAS option",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-aviation-management",
+      "secondary": "https://www.ucas.com/explore/courses/6ddfcc48-9615-4e0e-955b-15c502521569/aviation-management-with-foundation-year?optionId=2a636483-d4bd-464f-8377-52bfa885dc3a",
+      "secondary_label": "UCAS foundation option",
+      "advertised": "September 2027",
+      "note": "The UCAS option identifies a four-year foundation degree and links to this BNU page."
+    },
+    {
+      "id": "C_UK016_32",
+      "title": "BA (Hons) 3D Game Art (with Foundation Year)",
+      "status": "Official page + UCAS option",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-3d-game-art",
+      "secondary": "https://www.ucas.com/explore/courses/d26668af-5b06-45ea-aa5f-e5853c9f10b2/3d-game-art-with-foundation-year?studyYear=2027",
+      "secondary_label": "UCAS foundation option",
+      "advertised": "September 2027",
+      "note": "The UCAS option identifies a four-year foundation degree and links to this BNU page."
+    },
+    {
+      "id": "C_UK016_33",
+      "title": "BA (Hons) Animation (with Foundation Year)",
+      "status": "Official page + UCAS option",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-animation",
+      "secondary": "https://www.ucas.com/explore/courses/a1e5fcec-bf83-41c0-9a34-cea8ffc2a196/animation-with-foundation-year?studyYear=2027",
+      "secondary_label": "UCAS foundation option",
+      "advertised": "September 2027",
+      "note": "The UCAS option identifies a four-year foundation degree and links to this BNU page."
+    },
+    {
+      "id": "C_UK016_34",
+      "title": "BA (Hons) Fashion Design (with Foundation Year)",
+      "status": "Official page + UCAS option",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-fashion-design",
+      "secondary": "https://www.ucas.com/explore/courses/4491c031-d97a-4d3e-ba06-0bad2213fa12/fashion-design-with-foundation-year?studyYear=2027",
+      "secondary_label": "UCAS foundation option",
+      "advertised": "September 2027",
+      "note": "The UCAS option identifies a four-year foundation degree and links to this BNU page."
+    },
+    {
+      "id": "C_UK016_35",
+      "title": "BSc (Hons) Architectural Design and Technology (with Foundation Year)",
+      "status": "Official page + UCAS option",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-architectural-design-and-technology",
+      "secondary": "https://www.ucas.com/explore/courses/871be379-cdcb-416f-a561-3726b684de41/course?studyYear=2027",
+      "secondary_label": "UCAS foundation option",
+      "advertised": "September 2027",
+      "note": "The UCAS option identifies a four-year foundation degree and links to this BNU page."
+    },
+    {
+      "id": "C_UK016_36",
+      "title": "MA Advanced 3D Animation",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/ma-advanced-3d-animation",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, one year, High Wycombe."
+    },
+    {
+      "id": "C_UK016_37",
+      "title": "MA Advanced 3D Game Art",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/ma-advanced-3d-game-art",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, one year, High Wycombe."
+    },
+    {
+      "id": "C_UK016_38",
+      "title": "MA Filmmaking",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/ma-filmmaking",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, one year, High Wycombe."
+    },
+    {
+      "id": "C_UK016_39",
+      "title": "MA Music Business",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-music-business",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "The live BNU Music Business page is a BA. The stored record is an MA."
+    },
+    {
+      "id": "C_UK016_40",
+      "title": "MA Music and Audio Production",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/ma-music-and-audio-production",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, one year, High Wycombe."
+    },
+    {
+      "id": "C_UK016_41",
+      "title": "MA Design Innovation",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/sites/default/files/2023-01/MA%20Design%20Innovation.pdf",
+      "secondary_label": "BNU document",
+      "advertised": "",
+      "note": "BNU published a programme specification and a September 2025 welcome pack. No current admissions page was found."
+    },
+    {
+      "id": "C_UK016_42",
+      "title": "MA Special Effects for Film and TV",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/ma-special-effects-film-tv",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, one year, High Wycombe."
+    },
+    {
+      "id": "C_UK016_43",
+      "title": "MSc Hospitality Strategy and Governance",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.ucas.com/explore/courses/2a12d59b-eb23-4f53-a8f7-cc29623e265d/hospitality-strategy-and-governance?studyYear=2026",
+      "secondary_label": "UCAS listing",
+      "advertised": "",
+      "note": "The BNU course URL returned HTTP 403. The retrieved UCAS listing was for September 2026 at High Wycombe. The stored campus is Missenden Abbey."
+    },
+    {
+      "id": "C_UK016_44",
+      "title": "MSc Food Media and Marketing",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/sites/default/files/2024-10/MSc%20Food%20Media%20and%20Marketing%20Programme%20Specification.pdf",
+      "secondary_label": "BNU document",
+      "advertised": "",
+      "note": "BNU programme specification located. A current admissions page and intake were not established."
+    },
+    {
+      "id": "C_UK016_45",
+      "title": "MSc Construction Project Management",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-construction-project-management",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January, April and September 2027",
+      "note": "BNU lists full time, one year, High Wycombe."
+    },
+    {
+      "id": "C_UK016_46",
+      "title": "MSc Sustainable Electrical Power Engineering",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-sustainable-electrical-power-engineering",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January and September 2027",
+      "note": "BNU lists full time, one year, High Wycombe."
+    },
+    {
+      "id": "C_UK016_47",
+      "title": "MSc Child Protection and Adult Safeguarding",
+      "status": "Official page, route held",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-child-protection-and-adult-safeguarding",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January and September 2027",
+      "note": "BNU lists full time, one year, Distance Learning. Confirm the stored campus, mode or duration before treating the option as exact."
+    },
+    {
+      "id": "C_UK016_48",
+      "title": "MSc Aviation Security",
+      "status": "Official page, route held",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-aviation-security",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists part time, two years, Distance Learning. Confirm the stored campus, mode or duration before treating the option as exact."
+    },
+    {
+      "id": "C_UK016_49",
+      "title": "MA Interior and Spatial Design (Online)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/sites/default/files/2025-08/JI%20-%20MA%20Interior%20and%20Spatial%20Design%20%28part-time%2C%20distance%20learning%29%20-%20September%202025.pdf",
+      "secondary_label": "BNU document",
+      "advertised": "",
+      "note": "A historical BNU welcome pack identifies the part-time distance course. The UCAS full-time online listing is a separate route."
+    },
+    {
+      "id": "C_UK016_50",
+      "title": "MSc Engineering Management",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-engineering-management-ft",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January, April and September 2027",
+      "note": "BNU lists full time, one or two years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_51",
+      "title": "BSc (Hons) Paramedic Science",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-paramedic-science",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January and September 2027",
+      "note": "BNU lists full time, three or four years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_52",
+      "title": "BA (Hons) Acting (2 Year Accelerated)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.ucas.com/explore/courses/e2a20af8-5e2f-eaf8-889c-96bacf61ee2c/course?studyYear=2027",
+      "secondary_label": "Indexed UCAS lead",
+      "advertised": "",
+      "note": "An indexed UCAS result identifies a two-year accelerated Court Theatre Training Company partner route. Direct retrieval returned HTTP 404. Confirm the exact provider and campus."
+    },
+    {
+      "id": "C_UK016_53",
+      "title": "BA (Hons) Advertising",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-creative-advertising",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "The advertised award is Creative Advertising. Confirm the title mapping from the stored Advertising record."
+    },
+    {
+      "id": "C_UK016_54",
+      "title": "MSc Applied Forensic Psychology",
+      "status": "Official page, route held",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-applied-forensic-psychology",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, one year, Distance Learning. Confirm the stored campus, mode or duration before treating the option as exact."
+    },
+    {
+      "id": "C_UK016_55",
+      "title": "MSc Applied Positive Psychology",
+      "status": "Official page, route held",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-applied-positive-psychology-pt",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists part time, two or three years, Distance Learning. Confirm the stored campus, mode or duration before treating the option as exact. Two stored Applied Positive Psychology part-time rows appear to overlap."
+    },
+    {
+      "id": "C_UK016_56",
+      "title": "MSc Aviation Operations and Management (Distance Learning)",
+      "status": "Official page, route held",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-aviation-operations-and-management-online",
+      "secondary": "https://www.ucas.com/explore/courses/4d555cf5-2418-4856-b988-dad876d4a004/aviation-operations-and-management-distance-learning?optionId=154ff54a-d52e-4649-95eb-5c32416cd408",
+      "secondary_label": "UCAS",
+      "advertised": "September 2027",
+      "note": "BNU lists part time, two years, Distance Learning. Confirm the stored campus, mode or duration before treating the option as exact."
+    },
+    {
+      "id": "C_UK016_57",
+      "title": "MSc Advanced Clinical Practice",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-advanced-clinical-practice",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January and September 2027",
+      "note": "BNU lists part time, three years, Uxbridge. BNU requires employment in relevant clinical practice and access to a named consultant supervisor."
+    },
+    {
+      "id": "C_UK016_58",
+      "title": "BSc (Hons) Nursing (Top-Up)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-professional-nursing-practice-top",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "The related BSc Professional Nursing Practice top-up is two years by distance learning with a July 2027 start. The MSc Nursing top-up is a different award."
+    },
+    {
+      "id": "C_UK016_59",
+      "title": "MA Performance and Digital Media",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/sites/default/files/2025-07/MA%20Performance%20and%20Digital%20Media%20Programme%20Specification.pdf",
+      "secondary_label": "BNU document",
+      "advertised": "",
+      "note": "BNU published a programme specification. No current admissions page was established."
+    },
+    {
+      "id": "C_UK016_60",
+      "title": "MSc Engineering Design",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/beng-hons-engineering-design",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "The BNU Engineering Design page is for the BEng. The stored award is an MSc."
+    },
+    {
+      "id": "C_UK016_61",
+      "title": "MSc Human Performance Optimization",
+      "status": "Official page, route held",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-human-performance-optimisation",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists part time, two years, Blended Learning. Confirm the stored campus, mode or duration before treating the option as exact."
+    },
+    {
+      "id": "C_UK016_62",
+      "title": "MSc Hotel Innovation and Sustainability",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/sites/default/files/2025-06/MSc%20Hotel%20Innovation%20and%20Sustainability%20Programme%20Specification.pdf",
+      "secondary_label": "BNU document",
+      "advertised": "",
+      "note": "The BNU course URL returned HTTP 403. A programme specification does not establish current recruitment or the Missenden Abbey route."
+    },
+    {
+      "id": "C_UK016_63",
+      "title": "BA (Hons) International Hospitality Management",
+      "status": "Official page, route held",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-international-hospitality-management",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027, January and April 2028",
+      "note": "BNU lists full time, three years, High Wycombe. Confirm the stored campus, mode or duration before treating the option as exact."
+    },
+    {
+      "id": "C_UK016_64",
+      "title": "MSc Finance and Investment",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-finance-and-investment",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January, April and September 2027",
+      "note": "BNU lists full time, one or two years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_65",
+      "title": "MSc International Business Management",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-international-business-management",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January, April and September 2027",
+      "note": "BNU lists full time, one year, High Wycombe."
+    },
+    {
+      "id": "C_UK016_66",
+      "title": "MSc International Supply Chain Management",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-international-supply-chain-management",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January, April and September 2027",
+      "note": "BNU lists full time, one or two years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_67",
+      "title": "BA (Hons) Visual Effects",
+      "status": "UCAS listing, BNU page unavailable",
+      "official": null,
+      "secondary": "https://www.ucas.com/explore/courses/682e00f0-8538-4f0a-bb5b-53de8ead8a91/visual-effects?studyYear=2027",
+      "secondary_label": "UCAS",
+      "advertised": "September 2027",
+      "note": "UCAS identifies the award and duration. A working exact BNU course page was not established."
+    },
+    {
+      "id": "C_UK016_68",
+      "title": "BA (Hons) Post-Production",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-film-production",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "Post-production is covered within Film Production. A separately advertised BA Post-Production was not established."
+    },
+    {
+      "id": "C_UK016_69",
+      "title": "BA (Hons) Criminology and Law",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-criminology-and-law",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "BNU awards a BSc in Criminology and Law. The stored record specifies a BA."
+    },
+    {
+      "id": "C_UK016_70",
+      "title": "BSc (Hons) Health and Social Science (April Start)",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-health-and-social-science",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January, April and September 2027",
+      "note": "BNU lists full time, three or four years, High Wycombe / Uxbridge. Confirm the campus for the specific intake."
+    },
+    {
+      "id": "C_UK016_71",
+      "title": "BSc (Hons) Psychology with Counselling",
+      "status": "No exact page located",
+      "official": null,
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "",
+      "note": "The advertised degree is Counselling and Psychotherapy. A Psychology with Counselling award mapping was not established."
+    },
+    {
+      "id": "C_UK016_72",
+      "title": "BA (Hons) Education (Special Educational Needs and Disability)",
+      "status": "No exact page located",
+      "official": null,
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "",
+      "note": "Confirm the named award and its own advertised option. A nearby title or base route is insufficient."
+    },
+    {
+      "id": "C_UK016_73",
+      "title": "MSc Strategic Project Management",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/postgraduate/msc-construction-project-management",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "Construction Project Management is a different title. No exact BNU Strategic Project Management course page was established."
+    },
+    {
+      "id": "C_UK016_74",
+      "title": "BSc (Hons) Social Work",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-social-work",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, three or four years, High Wycombe."
+    },
+    {
+      "id": "C_UK016_75",
+      "title": "MEng (Hons) Computer Science",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-computer-science",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "The current BNU pages reviewed identify BSc and MSc Computer Science routes. Confirm the exact integrated MEng separately."
+    },
+    {
+      "id": "C_UK016_76",
+      "title": "BSc (Hons) Children's Nursing",
+      "status": "Official page, route held",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-childrens-nursing",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "September 2027",
+      "note": "BNU lists full time, three or four years, Uxbridge. Confirm the stored campus, mode or duration before treating the option as exact."
+    },
+    {
+      "id": "C_UK016_77",
+      "title": "BA (Hons) Creative Media Production",
+      "status": "No exact page located",
+      "official": null,
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "",
+      "note": "Confirm the named award and its own advertised option. A nearby title or base route is insufficient."
+    },
+    {
+      "id": "C_UK016_78",
+      "title": "BA (Hons) Creative Media Production (with Foundation Year)",
+      "status": "No exact page located",
+      "official": null,
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "",
+      "note": "Confirm the named award and its own advertised option. A nearby title or base route is insufficient."
+    },
+    {
+      "id": "C_UK016_79",
+      "title": "BA (Hons) Audio and Music Production (with Foundation Year)",
+      "status": "Official page + UCAS option",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-audio-and-music-production",
+      "secondary": "https://www.ucas.com/explore/courses/365f1d24-39f8-41cc-aa26-55f2121eb330/course?studyYear=2027",
+      "secondary_label": "UCAS foundation option",
+      "advertised": "September 2027",
+      "note": "The UCAS option identifies a four-year foundation degree and links to this BNU page."
+    },
+    {
+      "id": "C_UK016_80",
+      "title": "BA (Hons) Music Business (with Foundation Year)",
+      "status": "Official page + UCAS option",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-music-business",
+      "secondary": "https://www.ucas.com/explore/courses/55175c42-b002-43d5-99ed-d3d89b381ca5/music-business-with-foundation-year?studyYear=2027",
+      "secondary_label": "UCAS foundation option",
+      "advertised": "September 2027",
+      "note": "The UCAS option identifies a four-year foundation degree and links to this BNU page."
+    },
+    {
+      "id": "C_UK016_81",
+      "title": "BA (Hons) Acting for Stage and Screen (with Foundation Year)",
+      "status": "Official page + UCAS option",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-acting-stage-and-screen",
+      "secondary": "https://www.ucas.com/explore/courses/3c961587-8f90-4ef4-82a4-1a80c1bd2ac5/acting-for-stage-and-screen-with-foundation-year?studyYear=2027",
+      "secondary_label": "UCAS foundation option",
+      "advertised": "September 2027",
+      "note": "The UCAS option identifies a four-year foundation degree and links to this BNU page."
+    },
+    {
+      "id": "C_UK016_82",
+      "title": "BA (Hons) Interior and Spatial Design (with Foundation Year)",
+      "status": "Official page + UCAS option",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-interior-and-spatial-design",
+      "secondary": "https://www.ucas.com/explore/courses/a94ebcc6-b523-462b-81a4-d291d21733f0/interior-and-spatial-design-with-foundation-year?studyYear=2027",
+      "secondary_label": "UCAS foundation option",
+      "advertised": "September 2027",
+      "note": "The UCAS option identifies a four-year foundation degree and links to this BNU page."
+    },
+    {
+      "id": "C_UK016_83",
+      "title": "BSc (Hons) Psychology and Criminology",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-psychology",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "BNU’s programme specification documents Psychology and Criminology as a pathway. A current exact admissions course page was not established."
+    },
+    {
+      "id": "C_UK016_84",
+      "title": "BSc (Hons) Psychology with Counselling (with Foundation Year)",
+      "status": "No exact page located",
+      "official": null,
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "",
+      "note": "Confirm the Psychology with Counselling award and its own foundation-year route."
+    },
+    {
+      "id": "C_UK016_85",
+      "title": "BSc (Hons) Sport and Exercise Science (with Foundation Year)",
+      "status": "Official page + UCAS option",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-sport-and-exercise-science",
+      "secondary": "https://www.ucas.com/explore/courses/438a33bd-bd22-4ead-af76-94a01164f6e5/course?studyYear=2027",
+      "secondary_label": "UCAS foundation option",
+      "advertised": "September 2027",
+      "note": "The UCAS option identifies a four-year foundation degree and links to this BNU page."
+    },
+    {
+      "id": "C_UK016_86",
+      "title": "LLB (Hons) Law (with Foundation Year)",
+      "status": "Official page + UCAS option",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/llb-hons-law",
+      "secondary": "https://www.ucas.com/explore/courses/5a142810-3698-4900-a13e-d1ae2c11a9d3/law-with-foundation-year",
+      "secondary_label": "UCAS foundation option",
+      "advertised": "September 2027",
+      "note": "The UCAS option identifies a four-year foundation degree and links to this BNU page."
+    },
+    {
+      "id": "C_UK016_87",
+      "title": "BA (Hons) Event Management (with Foundation Year)",
+      "status": "Official page + UCAS option",
+      "official": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-events-management",
+      "secondary": "https://www.ucas.com/explore/courses/1b2e8799-fba7-441b-8658-d671373e778e/events-management-with-foundation-year?studyYear=2027",
+      "secondary_label": "UCAS foundation option",
+      "advertised": "September 2027",
+      "note": "The UCAS option identifies a four-year foundation degree and links to this BNU page."
+    },
+    {
+      "id": "C_UK016_88",
+      "title": "BA (Hons) Education (SEND) (with Foundation Year)",
+      "status": "No exact page located",
+      "official": null,
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "",
+      "note": "Confirm the named award and its own advertised option. A nearby title or base route is insufficient."
+    },
+    {
+      "id": "C_UK016_89",
+      "title": "PhD Aviation",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/research-degrees-environment-and-innovation",
+      "secondary_label": "Research guidance",
+      "advertised": "",
+      "note": "The Graduate School publishes the general research awards. Confirm the exact named subject, mode, supervisor and intake."
+    },
+    {
+      "id": "C_UK016_90",
+      "title": "PhD Nursing and Healthcare",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/research-degrees-health-and-wellbeing",
+      "secondary_label": "Research guidance",
+      "advertised": "",
+      "note": "The Graduate School publishes the general research awards. Confirm the exact named subject, mode, supervisor and intake."
+    },
+    {
+      "id": "C_UK016_91",
+      "title": "PhD Psychology",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/research-degrees-health-and-wellbeing",
+      "secondary_label": "Research guidance",
+      "advertised": "",
+      "note": "The Graduate School publishes the general research awards. Confirm the exact named subject, mode, supervisor and intake."
+    },
+    {
+      "id": "C_UK016_92",
+      "title": "PhD Design and Creative Industries",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/research-degrees-culture-and-identity",
+      "secondary_label": "Research guidance",
+      "advertised": "",
+      "note": "The Graduate School publishes the general research awards. Confirm the exact named subject, mode, supervisor and intake."
+    },
+    {
+      "id": "C_UK016_93",
+      "title": "PhD Management and Business",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/research/graduate-school",
+      "secondary_label": "Research guidance",
+      "advertised": "",
+      "note": "The Graduate School publishes the general research awards. Confirm the exact named subject, mode, supervisor and intake."
+    },
+    {
+      "id": "C_UK016_94",
+      "title": "PhD Sport and Performance",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/research-degrees-health-and-wellbeing",
+      "secondary_label": "Research guidance",
+      "advertised": "",
+      "note": "The Graduate School publishes the general research awards. Confirm the exact named subject, mode, supervisor and intake."
+    },
+    {
+      "id": "C_UK016_95",
+      "title": "MSc Cyber Security (Jan Start)",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-cyber-security",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January, April and September 2027",
+      "note": "BNU lists full time, one or two years, High Wycombe. BNU explicitly excludes the industrial-placement variant from January 2027. The one-year option is the relevant match."
+    },
+    {
+      "id": "C_UK016_96",
+      "title": "International MBA (Jan Start)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/sites/default/files/2021-12/IMBA%20for%20international%20students%20Programme%20Specification.pdf",
+      "secondary_label": "BNU historical document",
+      "advertised": "",
+      "note": "The previous BNU MBA page returned HTTP 404. The MBA is absent from the January 2027 shortlist. Historical and partner routes cannot establish this BNU-campus intake."
+    },
+    {
+      "id": "C_UK016_97",
+      "title": "MSc Computer Science (Conversion) (Jan Start)",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/msc-computer-science-conversion",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January, April and September 2027",
+      "note": "BNU lists full time, one year, High Wycombe."
+    },
+    {
+      "id": "C_UK016_98",
+      "title": "MPH Public Health (Jan Start)",
+      "status": "Official page",
+      "official": "https://www.bucks.ac.uk/courses/postgraduate/mph-public-health",
+      "secondary": null,
+      "secondary_label": null,
+      "advertised": "January, April and September 2027",
+      "note": "BNU lists full time, one year, High Wycombe."
+    },
+    {
+      "id": "C_UK016_99",
+      "title": "MSc Strategic Project Management (Jan Start)",
+      "status": "Related evidence only",
+      "official": null,
+      "secondary": "https://www.bucks.ac.uk/courses/postgraduate/msc-construction-project-management",
+      "secondary_label": "Related BNU page",
+      "advertised": "",
+      "note": "The January shortlist lists Construction Project Management. Confirm Strategic Project Management as a separate BNU award."
+    }
+  ],
+  "portal_reviewed_on": "2026-11-11",
+  "portal_records": [
+    {
+      "course_id": "C_BNU016_01",
+      "stored_title": "BA (Hons) Business Management (Top-up)",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-business-management-top",
+      "route": "topup",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_01",
+      "stored_title": "BSc (Hons) Aviation Management",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-aviation-management",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_03",
+      "stored_title": "BSc (Hons) Adult Nursing",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-adult-nursing",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_05",
+      "stored_title": "BA (Hons) 3D Game Art",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-3d-game-art",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_06",
+      "stored_title": "BA (Hons) Animation",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-animation",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_07",
+      "stored_title": "BSc (Hons) Computer Science",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-computer-science",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_08",
+      "stored_title": "BSc (Hons) Cyber Security",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-cyber-security",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_09",
+      "stored_title": "BSc (Hons) International Business Studies",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-international-business-studies",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_104",
+      "stored_title": "MSc Aviation Security (Part-time)",
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-aviation-security",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "selectable_postgraduate_2027_options_in_no_visa_or_online_application_route",
+      "portal_options": [
+        {
+          "year": 2027,
+          "month": "September",
+          "portal_academic_year": 2027,
+          "code": "MSASMTDP",
+          "name": "Aviation Security",
+          "aim": "MSc",
+          "portal_course_id": 80223,
+          "financial_quote_authority": false
+        }
+      ]
+    },
+    {
+      "course_id": "C_UK016_106",
+      "stored_title": "BSc (Hons) Aviation Management with Logistics",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-aviation-management-logistics",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_107",
+      "stored_title": "BSc (Hons) Aviation Management with Logistics (with Foundation Year)",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-aviation-management-logistics",
+      "route": "foundation",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_11",
+      "stored_title": "LLB (Hons) Law",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/llb-hons-law",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_110",
+      "stored_title": "BSc (Hons) Operating Department Practice",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-operating-department-practice",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_118",
+      "stored_title": "BA (Hons) Illustration",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-illustration",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_12",
+      "stored_title": "BSc (Hons) Psychology",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-psychology",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_120",
+      "stored_title": "BA (Hons) Graphic Design",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-graphic-design",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_122",
+      "stored_title": "BSc (Hons) Software Engineering",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-software-engineering",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_123",
+      "stored_title": "BSc (Hons) Software Engineering (with Foundation Year)",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-software-engineering",
+      "route": "foundation",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_13",
+      "stored_title": "BA (Hons) Fashion Design",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-fashion-design",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_138",
+      "stored_title": "BA (Hons) Costume Design and Making",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-costume-design-and-making",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_14",
+      "stored_title": "BSc (Hons) Architectural Design and Technology",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-architectural-design-and-technology",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_140",
+      "stored_title": "BA (Hons) Set Design for Stage and Screen",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-set-design-stage-and-screen",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_148",
+      "stored_title": "BA (Hons) Business Management (Top-Up)",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-business-management-top",
+      "route": "topup",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_151",
+      "stored_title": "BA (Hons) Costume Design and Making (Top-up)",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-costume-design-and-making-top",
+      "route": "topup",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_152",
+      "stored_title": "BA (Hons) Fashion Design (Top-up)",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-fashion-design-top",
+      "route": "topup",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_153",
+      "stored_title": "BA (Hons) Graphic Design (Top-up)",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-graphic-design-top",
+      "route": "topup",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_154",
+      "stored_title": "BA (Hons) Illustration (Top-up)",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-illustration-top",
+      "route": "topup",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_155",
+      "stored_title": "BA (Hons) Interior and Spatial Design (Top-up)",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-interior-and-spatial-design-top",
+      "route": "topup",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_156",
+      "stored_title": "BA (Hons) Textiles Design (Top-up)",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-textile-design-top",
+      "route": "topup",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_16",
+      "stored_title": "BSc (Hons) Sport and Exercise Science",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-sport-and-exercise-science",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_163",
+      "stored_title": "MSc Cyber Security (with Professional Placement)",
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-cyber-security",
+      "route": "placement",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "placement_variant_mapping_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_164",
+      "stored_title": "MSc Artificial Intelligence (with Professional Placement)",
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-artificial-intelligence",
+      "route": "placement",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "placement_variant_mapping_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_165",
+      "stored_title": "MSc Data Science (with Professional Placement)",
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-data-science",
+      "route": "placement",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "placement_variant_mapping_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_167",
+      "stored_title": "MSc Digital Marketing Leadership (with Professional Placement)",
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-digital-marketing-leadership",
+      "route": "placement",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "placement_variant_mapping_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_168",
+      "stored_title": "MSc Construction Project Management (with Professional Placement)",
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-construction-project-management",
+      "route": "placement",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "placement_variant_mapping_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_169",
+      "stored_title": "MSc Engineering Management (with Professional Placement)",
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-engineering-management-ft",
+      "route": "placement",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "placement_variant_mapping_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_172",
+      "stored_title": "MSc International Supply Chain Management (with Professional Placement)",
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-international-supply-chain-management",
+      "route": "placement",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "placement_variant_mapping_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_173",
+      "stored_title": "MSc Finance and Investment (with Professional Placement)",
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-finance-and-investment",
+      "route": "placement",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "placement_variant_mapping_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_178",
+      "stored_title": "BSc (Hons) International Business Studies (with Foundation Year)",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-international-business-studies",
+      "route": "foundation",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_18",
+      "stored_title": "MSc Computer Science (Conversion)",
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-computer-science-conversion",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "selectable_postgraduate_2027_options_in_no_visa_or_online_application_route",
+      "portal_options": [
+        {
+          "year": 2027,
+          "month": "April",
+          "portal_academic_year": 2026,
+          "code": "MSCSCIFT",
+          "name": "Computer Science (Conversion)",
+          "aim": "MSc",
+          "portal_course_id": 83644,
+          "financial_quote_authority": false
+        },
+        {
+          "year": 2027,
+          "month": "September",
+          "portal_academic_year": 2027,
+          "code": "MSCSCIFT",
+          "name": "Computer Science (Conversion)",
+          "aim": "MSc",
+          "portal_course_id": 83645,
+          "financial_quote_authority": false
+        }
+      ]
+    },
+    {
+      "course_id": "C_UK016_183",
+      "stored_title": "FDA Health and Social Care",
+      "course_url": "https://www.bucks.ac.uk/courses/foundation/fda-health-and-social-care",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_19",
+      "stored_title": "MSc Cyber Security",
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-cyber-security",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "selectable_postgraduate_2027_options_in_no_visa_or_online_application_route",
+      "portal_options": [
+        {
+          "year": 2027,
+          "month": "January",
+          "portal_academic_year": 2026,
+          "code": "MSCYBSFT",
+          "name": "Cyber Security",
+          "aim": "MSc",
+          "portal_course_id": 79913,
+          "financial_quote_authority": false
+        },
+        {
+          "year": 2027,
+          "month": "April",
+          "portal_academic_year": 2026,
+          "code": "MSCYBSFT",
+          "name": "Cyber Security",
+          "aim": "MSc",
+          "portal_course_id": 79913,
+          "financial_quote_authority": false
+        },
+        {
+          "year": 2027,
+          "month": "September",
+          "portal_academic_year": 2027,
+          "code": "MSCYBSFT",
+          "name": "Cyber Security",
+          "aim": "MSc",
+          "portal_course_id": 80273,
+          "financial_quote_authority": false
+        }
+      ]
+    },
+    {
+      "course_id": "C_UK016_193",
+      "stored_title": "MSc Computer Science (Conversion) (April Start)",
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-computer-science-conversion",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "selectable_postgraduate_2027_options_in_no_visa_or_online_application_route",
+      "portal_options": [
+        {
+          "year": 2027,
+          "month": "April",
+          "portal_academic_year": 2026,
+          "code": "MSCSCIFT",
+          "name": "Computer Science (Conversion)",
+          "aim": "MSc",
+          "portal_course_id": 83644,
+          "financial_quote_authority": false
+        },
+        {
+          "year": 2027,
+          "month": "September",
+          "portal_academic_year": 2027,
+          "code": "MSCSCIFT",
+          "name": "Computer Science (Conversion)",
+          "aim": "MSc",
+          "portal_course_id": 83645,
+          "financial_quote_authority": false
+        }
+      ]
+    },
+    {
+      "course_id": "C_UK016_195",
+      "stored_title": "MSc International Supply Chain Management (April Start)",
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-international-supply-chain-management",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "selectable_postgraduate_2027_options_in_no_visa_or_online_application_route",
+      "portal_options": [
+        {
+          "year": 2027,
+          "month": "April",
+          "portal_academic_year": 2026,
+          "code": "MSITSCFT",
+          "name": "International Supply Chain Management",
+          "aim": "MSc",
+          "portal_course_id": 80558,
+          "financial_quote_authority": false
+        },
+        {
+          "year": 2027,
+          "month": "September",
+          "portal_academic_year": 2027,
+          "code": "MSITSCFT",
+          "name": "International Supply Chain Management",
+          "aim": "MSc",
+          "portal_course_id": 80559,
+          "financial_quote_authority": false
+        }
+      ]
+    },
+    {
+      "course_id": "C_UK016_197",
+      "stored_title": "MPH Public Health (April Start)",
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/mph-public-health",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "selectable_postgraduate_2027_options_in_no_visa_or_online_application_route",
+      "portal_options": [
+        {
+          "year": 2027,
+          "month": "January",
+          "portal_academic_year": 2026,
+          "code": "MPPUBHFT",
+          "name": "Master of Public Health (MPH)",
+          "aim": "MPH",
+          "portal_course_id": 82691,
+          "financial_quote_authority": false
+        },
+        {
+          "year": 2027,
+          "month": "April",
+          "portal_academic_year": 2026,
+          "code": "MPPUBHFT",
+          "name": "Master of Public Health (MPH)",
+          "aim": "MPH",
+          "portal_course_id": 82691,
+          "financial_quote_authority": false
+        },
+        {
+          "year": 2027,
+          "month": "September",
+          "portal_academic_year": 2027,
+          "code": "MPPUBHFT",
+          "name": "Master of Public Health (MPH)",
+          "aim": "MPH",
+          "portal_course_id": 82692,
+          "financial_quote_authority": false
+        }
+      ]
+    },
+    {
+      "course_id": "C_UK016_198",
+      "stored_title": "MSc Artificial Intelligence (April Start)",
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-artificial-intelligence",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "selectable_postgraduate_2027_options_in_no_visa_or_online_application_route",
+      "portal_options": [
+        {
+          "year": 2027,
+          "month": "January",
+          "portal_academic_year": 2026,
+          "code": "MSARINFT",
+          "name": "Artificial Intelligence",
+          "aim": "MSc",
+          "portal_course_id": 79890,
+          "financial_quote_authority": false
+        },
+        {
+          "year": 2027,
+          "month": "April",
+          "portal_academic_year": 2026,
+          "code": "MSARINFT",
+          "name": "Artificial Intelligence",
+          "aim": "MSc",
+          "portal_course_id": 79890,
+          "financial_quote_authority": false
+        },
+        {
+          "year": 2027,
+          "month": "September",
+          "portal_academic_year": 2027,
+          "code": "MSARINFT",
+          "name": "Artificial Intelligence",
+          "aim": "MSc",
+          "portal_course_id": 80250,
+          "financial_quote_authority": false
+        }
+      ]
+    },
+    {
+      "course_id": "C_UK016_199",
+      "stored_title": "MSc Cyber Security (April Start)",
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-cyber-security",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "selectable_postgraduate_2027_options_in_no_visa_or_online_application_route",
+      "portal_options": [
+        {
+          "year": 2027,
+          "month": "January",
+          "portal_academic_year": 2026,
+          "code": "MSCYBSFT",
+          "name": "Cyber Security",
+          "aim": "MSc",
+          "portal_course_id": 79913,
+          "financial_quote_authority": false
+        },
+        {
+          "year": 2027,
+          "month": "April",
+          "portal_academic_year": 2026,
+          "code": "MSCYBSFT",
+          "name": "Cyber Security",
+          "aim": "MSc",
+          "portal_course_id": 79913,
+          "financial_quote_authority": false
+        },
+        {
+          "year": 2027,
+          "month": "September",
+          "portal_academic_year": 2027,
+          "code": "MSCYBSFT",
+          "name": "Cyber Security",
+          "aim": "MSc",
+          "portal_course_id": 80273,
+          "financial_quote_authority": false
+        }
+      ]
+    },
+    {
+      "course_id": "C_UK016_20",
+      "stored_title": "MSc Artificial Intelligence",
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-artificial-intelligence",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "selectable_postgraduate_2027_options_in_no_visa_or_online_application_route",
+      "portal_options": [
+        {
+          "year": 2027,
+          "month": "January",
+          "portal_academic_year": 2026,
+          "code": "MSARINFT",
+          "name": "Artificial Intelligence",
+          "aim": "MSc",
+          "portal_course_id": 79890,
+          "financial_quote_authority": false
+        },
+        {
+          "year": 2027,
+          "month": "April",
+          "portal_academic_year": 2026,
+          "code": "MSARINFT",
+          "name": "Artificial Intelligence",
+          "aim": "MSc",
+          "portal_course_id": 79890,
+          "financial_quote_authority": false
+        },
+        {
+          "year": 2027,
+          "month": "September",
+          "portal_academic_year": 2027,
+          "code": "MSARINFT",
+          "name": "Artificial Intelligence",
+          "aim": "MSc",
+          "portal_course_id": 80250,
+          "financial_quote_authority": false
+        }
+      ]
+    },
+    {
+      "course_id": "C_UK016_21",
+      "stored_title": "MSc Digital Marketing Leadership",
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-digital-marketing-leadership",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "selectable_postgraduate_2027_options_in_no_visa_or_online_application_route",
+      "portal_options": [
+        {
+          "year": 2027,
+          "month": "April",
+          "portal_academic_year": 2026,
+          "code": "MSDIGIFT",
+          "name": "Digital Marketing Leadership",
+          "aim": "MSc",
+          "portal_course_id": 80549,
+          "financial_quote_authority": false
+        },
+        {
+          "year": 2027,
+          "month": "September",
+          "portal_academic_year": 2027,
+          "code": "MSDIGIFT",
+          "name": "Digital Marketing Leadership",
+          "aim": "MSc",
+          "portal_course_id": 80550,
+          "financial_quote_authority": false
+        }
+      ]
+    },
+    {
+      "course_id": "C_UK016_23",
+      "stored_title": "MSc Data Science",
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-data-science",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "selectable_postgraduate_2027_options_in_no_visa_or_online_application_route",
+      "portal_options": [
+        {
+          "year": 2027,
+          "month": "January",
+          "portal_academic_year": 2026,
+          "code": "MSDATSFT",
+          "name": "Data Science",
+          "aim": "MSc",
+          "portal_course_id": 83456,
+          "financial_quote_authority": false
+        },
+        {
+          "year": 2027,
+          "month": "April",
+          "portal_academic_year": 2026,
+          "code": "MSDATSFT",
+          "name": "Data Science",
+          "aim": "MSc",
+          "portal_course_id": 83456,
+          "financial_quote_authority": false
+        },
+        {
+          "year": 2027,
+          "month": "September",
+          "portal_academic_year": 2027,
+          "code": "MSDATSFT",
+          "name": "Data Science",
+          "aim": "MSc",
+          "portal_course_id": 83457,
+          "financial_quote_authority": false
+        }
+      ]
+    },
+    {
+      "course_id": "C_UK016_24",
+      "stored_title": "MPH Public Health",
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/mph-public-health",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "selectable_postgraduate_2027_options_in_no_visa_or_online_application_route",
+      "portal_options": [
+        {
+          "year": 2027,
+          "month": "January",
+          "portal_academic_year": 2026,
+          "code": "MPPUBHFT",
+          "name": "Master of Public Health (MPH)",
+          "aim": "MPH",
+          "portal_course_id": 82691,
+          "financial_quote_authority": false
+        },
+        {
+          "year": 2027,
+          "month": "April",
+          "portal_academic_year": 2026,
+          "code": "MPPUBHFT",
+          "name": "Master of Public Health (MPH)",
+          "aim": "MPH",
+          "portal_course_id": 82691,
+          "financial_quote_authority": false
+        },
+        {
+          "year": 2027,
+          "month": "September",
+          "portal_academic_year": 2027,
+          "code": "MPPUBHFT",
+          "name": "Master of Public Health (MPH)",
+          "aim": "MPH",
+          "portal_course_id": 82692,
+          "financial_quote_authority": false
+        }
+      ]
+    },
+    {
+      "course_id": "C_UK016_25",
+      "stored_title": "MSc Social Work",
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-social-work",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "selectable_postgraduate_2027_options_in_no_visa_or_online_application_route",
+      "portal_options": [
+        {
+          "year": 2027,
+          "month": "September",
+          "portal_academic_year": 2027,
+          "code": "MSSOCWFT",
+          "name": "Social Work",
+          "aim": "MSc",
+          "portal_course_id": 80226,
+          "financial_quote_authority": false
+        }
+      ]
+    },
+    {
+      "course_id": "C_UK016_26",
+      "stored_title": "BA (Hons) Audio and Music Production",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-audio-and-music-production",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_27",
+      "stored_title": "BA (Hons) Music Business",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-music-business",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_28",
+      "stored_title": "BA (Hons) Interior and Spatial Design",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-interior-and-spatial-design",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_29",
+      "stored_title": "BA (Hons) Acting for Stage and Screen",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-acting-stage-and-screen",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_30",
+      "stored_title": "BA (Hons) Event Management",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-events-management",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_31",
+      "stored_title": "BSc (Hons) Aviation Management (with Foundation Year)",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-aviation-management",
+      "route": "foundation",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_32",
+      "stored_title": "BA (Hons) 3D Game Art (with Foundation Year)",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-3d-game-art",
+      "route": "foundation",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_33",
+      "stored_title": "BA (Hons) Animation (with Foundation Year)",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-animation",
+      "route": "foundation",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_34",
+      "stored_title": "BA (Hons) Fashion Design (with Foundation Year)",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-fashion-design",
+      "route": "foundation",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_35",
+      "stored_title": "BSc (Hons) Architectural Design and Technology (with Foundation Year)",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-architectural-design-and-technology",
+      "route": "foundation",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_36",
+      "stored_title": "MA Advanced 3D Animation",
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/ma-advanced-3d-animation",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "selectable_postgraduate_2027_options_in_no_visa_or_online_application_route",
+      "portal_options": [
+        {
+          "year": 2027,
+          "month": "September",
+          "portal_academic_year": 2027,
+          "code": "MAADVAFT",
+          "name": "Advanced 3D Animation",
+          "aim": "MA",
+          "portal_course_id": 80245,
+          "financial_quote_authority": false
+        }
+      ]
+    },
+    {
+      "course_id": "C_UK016_37",
+      "stored_title": "MA Advanced 3D Game Art",
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/ma-advanced-3d-game-art",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "selectable_postgraduate_2027_options_in_no_visa_or_online_application_route",
+      "portal_options": [
+        {
+          "year": 2027,
+          "month": "September",
+          "portal_academic_year": 2027,
+          "code": "MAADGAFT",
+          "name": "Advanced 3D Game Art",
+          "aim": "MA",
+          "portal_course_id": 80247,
+          "financial_quote_authority": false
+        }
+      ]
+    },
+    {
+      "course_id": "C_UK016_38",
+      "stored_title": "MA Filmmaking",
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/ma-filmmaking",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "selectable_postgraduate_2027_options_in_no_visa_or_online_application_route",
+      "portal_options": [
+        {
+          "year": 2027,
+          "month": "September",
+          "portal_academic_year": 2027,
+          "code": "MAFILMFT",
+          "name": "Filmmaking",
+          "aim": "MA",
+          "portal_course_id": 80283,
+          "financial_quote_authority": false
+        }
+      ]
+    },
+    {
+      "course_id": "C_UK016_40",
+      "stored_title": "MA Music and Audio Production",
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/ma-music-and-audio-production",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "selectable_postgraduate_2027_options_in_no_visa_or_online_application_route",
+      "portal_options": [
+        {
+          "year": 2027,
+          "month": "September",
+          "portal_academic_year": 2027,
+          "code": "MAMAAPFT",
+          "name": "Music and Audio Production (Full time)",
+          "aim": "MA",
+          "portal_course_id": 80255,
+          "financial_quote_authority": false
+        }
+      ]
+    },
+    {
+      "course_id": "C_UK016_42",
+      "stored_title": "MA Special Effects for Film and TV",
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/ma-special-effects-film-tv",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "selectable_postgraduate_2027_options_in_no_visa_or_online_application_route",
+      "portal_options": [
+        {
+          "year": 2027,
+          "month": "September",
+          "portal_academic_year": 2027,
+          "code": "MASFTVFT",
+          "name": "Special Effects for Film & TV",
+          "aim": "MA",
+          "portal_course_id": 80268,
+          "financial_quote_authority": false
+        }
+      ]
+    },
+    {
+      "course_id": "C_UK016_45",
+      "stored_title": "MSc Construction Project Management",
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-construction-project-management",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "selectable_postgraduate_2027_options_in_no_visa_or_online_application_route",
+      "portal_options": [
+        {
+          "year": 2027,
+          "month": "January",
+          "portal_academic_year": 2026,
+          "code": "MSCPMGFT",
+          "name": "Construction Project Management",
+          "aim": "MSc",
+          "portal_course_id": 80543,
+          "financial_quote_authority": false
+        },
+        {
+          "year": 2027,
+          "month": "April",
+          "portal_academic_year": 2026,
+          "code": "MSCPMGFT",
+          "name": "Construction Project Management",
+          "aim": "MSc",
+          "portal_course_id": 80543,
+          "financial_quote_authority": false
+        },
+        {
+          "year": 2027,
+          "month": "September",
+          "portal_academic_year": 2027,
+          "code": "MSCPMGFT",
+          "name": "Construction Project Management",
+          "aim": "MSc",
+          "portal_course_id": 80544,
+          "financial_quote_authority": false
+        }
+      ]
+    },
+    {
+      "course_id": "C_UK016_46",
+      "stored_title": "MSc Sustainable Electrical Power Engineering",
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-sustainable-electrical-power-engineering",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "selectable_postgraduate_2027_options_in_no_visa_or_online_application_route",
+      "portal_options": [
+        {
+          "year": 2027,
+          "month": "January",
+          "portal_academic_year": 2026,
+          "code": "MSSEPEFT",
+          "name": "Sustainable Electrical Power Engineering",
+          "aim": "MSc",
+          "portal_course_id": 80564,
+          "financial_quote_authority": false
+        },
+        {
+          "year": 2027,
+          "month": "September",
+          "portal_academic_year": 2027,
+          "code": "MSSEPEFT",
+          "name": "Sustainable Electrical Power Engineering",
+          "aim": "MSc",
+          "portal_course_id": 80563,
+          "financial_quote_authority": false
+        }
+      ]
+    },
+    {
+      "course_id": "C_UK016_50",
+      "stored_title": "MSc Engineering Management",
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-engineering-management-ft",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "selectable_postgraduate_2027_options_in_no_visa_or_online_application_route",
+      "portal_options": [
+        {
+          "year": 2027,
+          "month": "January",
+          "portal_academic_year": 2026,
+          "code": "MSENMAFT",
+          "name": "Engineering Management",
+          "aim": "MSc",
+          "portal_course_id": 79950,
+          "financial_quote_authority": false
+        },
+        {
+          "year": 2027,
+          "month": "April",
+          "portal_academic_year": 2026,
+          "code": "MSENMAFT",
+          "name": "Engineering Management",
+          "aim": "MSc",
+          "portal_course_id": 79950,
+          "financial_quote_authority": false
+        },
+        {
+          "year": 2027,
+          "month": "September",
+          "portal_academic_year": 2027,
+          "code": "MSENMAFT",
+          "name": "Engineering Management",
+          "aim": "MSc",
+          "portal_course_id": 80310,
+          "financial_quote_authority": false
+        }
+      ]
+    },
+    {
+      "course_id": "C_UK016_51",
+      "stored_title": "BSc (Hons) Paramedic Science",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-paramedic-science",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_64",
+      "stored_title": "MSc Finance and Investment",
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-finance-and-investment",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "selectable_postgraduate_2027_options_in_no_visa_or_online_application_route",
+      "portal_options": [
+        {
+          "year": 2027,
+          "month": "April",
+          "portal_academic_year": 2026,
+          "code": "MSFINVFT",
+          "name": "Finance and Investment",
+          "aim": "MSc",
+          "portal_course_id": 80551,
+          "financial_quote_authority": false
+        },
+        {
+          "year": 2027,
+          "month": "September",
+          "portal_academic_year": 2027,
+          "code": "MSFINVFT",
+          "name": "Finance and Investment",
+          "aim": "MSc",
+          "portal_course_id": 80553,
+          "financial_quote_authority": false
+        }
+      ]
+    },
+    {
+      "course_id": "C_UK016_65",
+      "stored_title": "MSc International Business Management",
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-international-business-management",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "selectable_postgraduate_2027_options_in_no_visa_or_online_application_route",
+      "portal_options": [
+        {
+          "year": 2027,
+          "month": "April",
+          "portal_academic_year": 2026,
+          "code": "MSINBMFT",
+          "name": "International Business Management",
+          "aim": "MSc",
+          "portal_course_id": 79939,
+          "financial_quote_authority": false
+        },
+        {
+          "year": 2027,
+          "month": "September",
+          "portal_academic_year": 2027,
+          "code": "MSINBMFT",
+          "name": "International Business Management",
+          "aim": "MSc",
+          "portal_course_id": 80299,
+          "financial_quote_authority": false
+        }
+      ]
+    },
+    {
+      "course_id": "C_UK016_66",
+      "stored_title": "MSc International Supply Chain Management",
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-international-supply-chain-management",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "selectable_postgraduate_2027_options_in_no_visa_or_online_application_route",
+      "portal_options": [
+        {
+          "year": 2027,
+          "month": "April",
+          "portal_academic_year": 2026,
+          "code": "MSITSCFT",
+          "name": "International Supply Chain Management",
+          "aim": "MSc",
+          "portal_course_id": 80558,
+          "financial_quote_authority": false
+        },
+        {
+          "year": 2027,
+          "month": "September",
+          "portal_academic_year": 2027,
+          "code": "MSITSCFT",
+          "name": "International Supply Chain Management",
+          "aim": "MSc",
+          "portal_course_id": 80559,
+          "financial_quote_authority": false
+        }
+      ]
+    },
+    {
+      "course_id": "C_UK016_70",
+      "stored_title": "BSc (Hons) Health and Social Science (April Start)",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-health-and-social-science",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_74",
+      "stored_title": "BSc (Hons) Social Work",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-social-work",
+      "route": "standard",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_79",
+      "stored_title": "BA (Hons) Audio and Music Production (with Foundation Year)",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-audio-and-music-production",
+      "route": "foundation",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_80",
+      "stored_title": "BA (Hons) Music Business (with Foundation Year)",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-music-business",
+      "route": "foundation",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_81",
+      "stored_title": "BA (Hons) Acting for Stage and Screen (with Foundation Year)",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-acting-stage-and-screen",
+      "route": "foundation",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_82",
+      "stored_title": "BA (Hons) Interior and Spatial Design (with Foundation Year)",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-interior-and-spatial-design",
+      "route": "foundation",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_85",
+      "stored_title": "BSc (Hons) Sport and Exercise Science (with Foundation Year)",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-sport-and-exercise-science",
+      "route": "foundation",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_86",
+      "stored_title": "LLB (Hons) Law (with Foundation Year)",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/llb-hons-law",
+      "route": "foundation",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    },
+    {
+      "course_id": "C_UK016_87",
+      "stored_title": "BA (Hons) Event Management (with Foundation Year)",
+      "course_url": "https://www.bucks.ac.uk/courses/undergraduate/ba-hons-events-management",
+      "route": "foundation",
+      "visa_required": "paused_by_application_gateway",
+      "no_visa": "ucas_exact_option_review_required",
+      "portal_options": []
+    }
+  ]
+}

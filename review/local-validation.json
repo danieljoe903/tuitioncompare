@@ -1,0 +1,11 @@
+{
+  "environment": "Isolated SQLite fixture with actual project models and comparison API; no live user DB access",
+  "api_scenarios_rerun_by_audit": 675,
+  "verified_fees": 63,
+  "pending_reasons_retained": 45,
+  "previous_eight_json_entries_preserved": true,
+  "repeat_single_bath_spa_markdown_section": true,
+  "database_changes": false,
+  "missing_bangor_entry_rejected": true,
+  "live_combined_register_updated": false
+}

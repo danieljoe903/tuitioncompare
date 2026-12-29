@@ -1,0 +1,907 @@
+{
+  "university_id": "UK018",
+  "reviewed_on": "2026-12-07",
+  "expires_on": "2026-12-14",
+  "records": [
+    {
+      "course_id": "C_UK018_11",
+      "before": {
+        "title": "BA (Hons) Accounting and Finance",
+        "level": "UG",
+        "location": "Llandaff Campus",
+        "duration": "3 Years",
+        "start_year": 2026,
+        "start_month": "September",
+        "work_placement": false
+      },
+      "after": {
+        "title": "BA (Hons) Accounting and Finance",
+        "level": "UG",
+        "location": "Llandaff Campus",
+        "duration": "3 Years",
+        "start_year": 2027,
+        "start_month": "September",
+        "work_placement": false,
+        "ucas_cao_code": "NN43",
+        "intake_months": "September",
+        "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/ba-accounting-and-finance/"
+      },
+      "exact_ucas_option": {
+        "url": "https://www.ucas.com/explore/courses/2198c9b3-b5ae-2204-b839-41c66ae2e730/accounting-and-finance?studyYear=2027",
+        "checked_at": "2026-12-07T16:11:53.022400+00:00",
+        "status": 200,
+        "final_url": "https://www.ucas.com/explore/courses/2198c9b3-b5ae-2204-b839-41c66ae2e730/accounting-and-finance?studyYear=2027",
+        "sha256": "b26a9f28a107f0fe49dbb690533ff97a1b5867e162106c0f93aaadbda1c22faf",
+        "title": "Accounting and Finance",
+        "award": "Bachelor of Arts (with Honours)",
+        "duration": "3 Years",
+        "mode": "Full-Time",
+        "start_date_observed": "21 September 2027",
+        "campus": "Cardiff Met - Llandaff",
+        "ucas_code": "NN43",
+        "international_fee_rows": [
+          [
+            "EU & International",
+            "£16000"
+          ]
+        ],
+        "academic_year": "2027/28",
+        "published_route": true,
+        "capacity_confirmed": false,
+        "equal_consideration_date": "2027-01-13",
+        "course_specific_closure_observed": false
+      },
+      "qualification": "BA (Hons)",
+      "study_mode": "full_time",
+      "delivery": "on_campus",
+      "prepared_fee": {
+        "residency": "INTL",
+        "academic_year": "2027/28",
+        "fee_basis": "annual_tuition",
+        "amount": "16000.00",
+        "currency": "GBP",
+        "first_year_entry_fee_only": true,
+        "whole_programme_total": null,
+        "future_year_fee_guaranteed": false
+      },
+      "fee_source_urls": [
+        "https://www.cardiffmet.ac.uk/courses/undergraduate/ba-accounting-and-finance/",
+        "https://www.ucas.com/explore/courses/2198c9b3-b5ae-2204-b839-41c66ae2e730/accounting-and-finance?studyYear=2027",
+        "https://www.cardiffmet.ac.uk/support/fees-and-finance/tuition-fees/academic-year-202728/",
+        "https://www.cardiffmet.ac.uk/international-students/important-dates/"
+      ],
+      "required_future_import_approvals": [
+        "intake_year_change"
+      ],
+      "application_status": "september2027_ucas_route_published_capacity_unconfirmed",
+      "exact_start_day_imported": false
+    },
+    {
+      "course_id": "C_UK018_17",
+      "before": {
+        "title": "BA (Hons) Media and Communications",
+        "level": "UG",
+        "location": "Llandaff Campus",
+        "duration": "3 Years",
+        "start_year": 2026,
+        "start_month": "September",
+        "work_placement": false
+      },
+      "after": {
+        "title": "BA (Hons) Media and Communications",
+        "level": "UG",
+        "location": "Cyncoed Campus",
+        "duration": "3 Years",
+        "start_year": 2027,
+        "start_month": "September",
+        "work_placement": false,
+        "ucas_cao_code": "P1M3",
+        "intake_months": "September",
+        "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/ba-media-and-communications/"
+      },
+      "exact_ucas_option": {
+        "url": "https://www.ucas.com/explore/courses/379adf1a-0d42-4d62-b6e4-79a8e0b37b5a/course?studyYear=2027",
+        "checked_at": "2026-12-07T16:11:53.025422+00:00",
+        "status": 200,
+        "final_url": "https://www.ucas.com/explore/courses/379adf1a-0d42-4d62-b6e4-79a8e0b37b5a/course?studyYear=2027",
+        "sha256": "ca5b369092b70ec9204af66975779d761a54d2fc5775cc5175da0227cf2914d9",
+        "title": "Media and Communications",
+        "award": "Bachelor of Arts (with Honours)",
+        "duration": "3 Years",
+        "mode": "Full-Time",
+        "start_date_observed": "21 September 2027",
+        "campus": "Cardiff Met - Cyncoed",
+        "ucas_code": "P1M3",
+        "international_fee_rows": [
+          [
+            "EU & International",
+            "£16000"
+          ]
+        ],
+        "academic_year": "2027/28",
+        "published_route": true,
+        "capacity_confirmed": false,
+        "equal_consideration_date": "2027-01-13",
+        "course_specific_closure_observed": false
+      },
+      "qualification": "BA (Hons)",
+      "study_mode": "full_time",
+      "delivery": "on_campus",
+      "prepared_fee": {
+        "residency": "INTL",
+        "academic_year": "2027/28",
+        "fee_basis": "annual_tuition",
+        "amount": "16000.00",
+        "currency": "GBP",
+        "first_year_entry_fee_only": true,
+        "whole_programme_total": null,
+        "future_year_fee_guaranteed": false
+      },
+      "fee_source_urls": [
+        "https://www.cardiffmet.ac.uk/courses/undergraduate/ba-media-and-communications/",
+        "https://www.ucas.com/explore/courses/379adf1a-0d42-4d62-b6e4-79a8e0b37b5a/course?studyYear=2027",
+        "https://www.cardiffmet.ac.uk/support/fees-and-finance/tuition-fees/academic-year-202728/",
+        "https://www.cardiffmet.ac.uk/international-students/important-dates/"
+      ],
+      "required_future_import_approvals": [
+        "intake_year_change",
+        "campus_correction_to_cyncoed"
+      ],
+      "application_status": "september2027_ucas_route_published_capacity_unconfirmed",
+      "exact_start_day_imported": false
+    },
+    {
+      "course_id": "C_UK018_26",
+      "before": {
+        "title": "BA (Hons) Product Design",
+        "level": "UG",
+        "location": "Llandaff Campus",
+        "duration": "3 Years",
+        "start_year": 2026,
+        "start_month": "September",
+        "work_placement": false
+      },
+      "after": {
+        "title": "BA (Hons) Product Design",
+        "level": "UG",
+        "location": "Llandaff Campus",
+        "duration": "3 Years",
+        "start_year": 2027,
+        "start_month": "September",
+        "work_placement": false,
+        "ucas_cao_code": "W240",
+        "intake_months": "September",
+        "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/ba--bsc-product-design/"
+      },
+      "exact_ucas_option": {
+        "url": "https://www.ucas.com/explore/courses/4b48b39e-ff65-d9b6-d13c-f9c213ca69e1/product-design?studyYear=2027",
+        "checked_at": "2026-12-07T16:11:53.024734+00:00",
+        "status": 200,
+        "final_url": "https://www.ucas.com/explore/courses/4b48b39e-ff65-d9b6-d13c-f9c213ca69e1/product-design?studyYear=2027",
+        "sha256": "1f075816630b8d48b6725f53b3b1c86140567b1e2472cef05a4d8be05bc20c6d",
+        "title": "Product Design",
+        "award": "Bachelor of Arts (with Honours)",
+        "duration": "3 Years",
+        "mode": "Full-Time",
+        "start_date_observed": "21 September 2027",
+        "campus": "Cardiff Met - Llandaff",
+        "ucas_code": "W240",
+        "international_fee_rows": [
+          [
+            "EU & International",
+            "£16000"
+          ]
+        ],
+        "academic_year": "2027/28",
+        "published_route": true,
+        "capacity_confirmed": false,
+        "equal_consideration_date": "2027-01-13",
+        "course_specific_closure_observed": false
+      },
+      "qualification": "BA (Hons)",
+      "study_mode": "full_time",
+      "delivery": "on_campus",
+      "prepared_fee": {
+        "residency": "INTL",
+        "academic_year": "2027/28",
+        "fee_basis": "annual_tuition",
+        "amount": "16000.00",
+        "currency": "GBP",
+        "first_year_entry_fee_only": true,
+        "whole_programme_total": null,
+        "future_year_fee_guaranteed": false
+      },
+      "fee_source_urls": [
+        "https://www.cardiffmet.ac.uk/courses/undergraduate/ba--bsc-product-design/",
+        "https://www.ucas.com/explore/courses/4b48b39e-ff65-d9b6-d13c-f9c213ca69e1/product-design?studyYear=2027",
+        "https://www.cardiffmet.ac.uk/support/fees-and-finance/tuition-fees/academic-year-202728/",
+        "https://www.cardiffmet.ac.uk/international-students/important-dates/"
+      ],
+      "required_future_import_approvals": [
+        "intake_year_change"
+      ],
+      "application_status": "september2027_ucas_route_published_capacity_unconfirmed",
+      "exact_start_day_imported": false
+    },
+    {
+      "course_id": "C_UK018_51",
+      "before": {
+        "title": "BA (Hons) Business & Management (Finance)",
+        "level": "UG",
+        "location": "Llandaff Campus",
+        "duration": "3 Years",
+        "start_year": 2026,
+        "start_month": "September",
+        "work_placement": false
+      },
+      "after": {
+        "title": "BA (Hons) Business & Management (Finance)",
+        "level": "UG",
+        "location": "Llandaff Campus",
+        "duration": "3 Years",
+        "start_year": 2027,
+        "start_month": "September",
+        "work_placement": false,
+        "ucas_cao_code": "M300",
+        "intake_months": "September",
+        "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/ba-business-and-management/"
+      },
+      "exact_ucas_option": {
+        "url": "https://www.ucas.com/explore/courses/e1e4a8e9-b8c2-4f47-ba90-795675bc5b67/course?studyYear=2027",
+        "checked_at": "2026-12-07T16:11:53.025837+00:00",
+        "status": 200,
+        "final_url": "https://www.ucas.com/explore/courses/e1e4a8e9-b8c2-4f47-ba90-795675bc5b67/course?studyYear=2027",
+        "sha256": "afa9cb68ba0a32d60ce27338f6d222c55b9f1c28b45f4de1e60c1ccfde0d90ff",
+        "title": "Business and Management (Finance)",
+        "award": "Bachelor of Arts (with Honours)",
+        "duration": "3 Years",
+        "mode": "Full-Time",
+        "start_date_observed": "21 September 2027",
+        "campus": "Cardiff Met - Llandaff",
+        "ucas_code": "M300",
+        "international_fee_rows": [
+          [
+            "EU & International",
+            "£16000"
+          ]
+        ],
+        "academic_year": "2027/28",
+        "published_route": true,
+        "capacity_confirmed": false,
+        "equal_consideration_date": "2027-01-13",
+        "course_specific_closure_observed": false
+      },
+      "qualification": "BA (Hons)",
+      "study_mode": "full_time",
+      "delivery": "on_campus",
+      "prepared_fee": {
+        "residency": "INTL",
+        "academic_year": "2027/28",
+        "fee_basis": "annual_tuition",
+        "amount": "16000.00",
+        "currency": "GBP",
+        "first_year_entry_fee_only": true,
+        "whole_programme_total": null,
+        "future_year_fee_guaranteed": false
+      },
+      "fee_source_urls": [
+        "https://www.cardiffmet.ac.uk/courses/undergraduate/ba-business-and-management/",
+        "https://www.ucas.com/explore/courses/e1e4a8e9-b8c2-4f47-ba90-795675bc5b67/course?studyYear=2027",
+        "https://www.cardiffmet.ac.uk/support/fees-and-finance/tuition-fees/academic-year-202728/",
+        "https://www.cardiffmet.ac.uk/international-students/important-dates/"
+      ],
+      "required_future_import_approvals": [
+        "intake_year_change"
+      ],
+      "application_status": "september2027_ucas_route_published_capacity_unconfirmed",
+      "exact_start_day_imported": false
+    },
+    {
+      "course_id": "C_UK018_52",
+      "before": {
+        "title": "BA (Hons) Business & Management (Marketing)",
+        "level": "UG",
+        "location": "Llandaff Campus",
+        "duration": "3 Years",
+        "start_year": 2026,
+        "start_month": "September",
+        "work_placement": false
+      },
+      "after": {
+        "title": "BA (Hons) Business & Management (Marketing)",
+        "level": "UG",
+        "location": "Llandaff Campus",
+        "duration": "3 Years",
+        "start_year": 2027,
+        "start_month": "September",
+        "work_placement": false,
+        "ucas_cao_code": "M400",
+        "intake_months": "September",
+        "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/ba-business-and-management/"
+      },
+      "exact_ucas_option": {
+        "url": "https://www.ucas.com/explore/courses/f3a4a53c-0f0c-4a84-8314-a5e7298db4da/business-and-management-marketing?studyYear=2027",
+        "checked_at": "2026-12-07T16:11:58.309392+00:00",
+        "status": 200,
+        "final_url": "https://www.ucas.com/explore/courses/f3a4a53c-0f0c-4a84-8314-a5e7298db4da/business-and-management-marketing?studyYear=2027",
+        "sha256": "8575faf949debade3b7a6632db935aaaf44793ab38ca65021ed8d775eba7e2a5",
+        "title": "Business and Management (Marketing)",
+        "award": "Bachelor of Arts (with Honours)",
+        "duration": "3 Years",
+        "mode": "Full-Time",
+        "start_date_observed": "21 September 2027",
+        "campus": "Cardiff Met - Llandaff",
+        "ucas_code": "M400",
+        "international_fee_rows": [
+          [
+            "EU & International",
+            "£16000"
+          ]
+        ],
+        "academic_year": "2027/28",
+        "published_route": true,
+        "capacity_confirmed": false,
+        "equal_consideration_date": "2027-01-13",
+        "course_specific_closure_observed": false
+      },
+      "qualification": "BA (Hons)",
+      "study_mode": "full_time",
+      "delivery": "on_campus",
+      "prepared_fee": {
+        "residency": "INTL",
+        "academic_year": "2027/28",
+        "fee_basis": "annual_tuition",
+        "amount": "16000.00",
+        "currency": "GBP",
+        "first_year_entry_fee_only": true,
+        "whole_programme_total": null,
+        "future_year_fee_guaranteed": false
+      },
+      "fee_source_urls": [
+        "https://www.cardiffmet.ac.uk/courses/undergraduate/ba-business-and-management/",
+        "https://www.ucas.com/explore/courses/f3a4a53c-0f0c-4a84-8314-a5e7298db4da/business-and-management-marketing?studyYear=2027",
+        "https://www.cardiffmet.ac.uk/support/fees-and-finance/tuition-fees/academic-year-202728/",
+        "https://www.cardiffmet.ac.uk/international-students/important-dates/"
+      ],
+      "required_future_import_approvals": [
+        "intake_year_change"
+      ],
+      "application_status": "september2027_ucas_route_published_capacity_unconfirmed",
+      "exact_start_day_imported": false
+    },
+    {
+      "course_id": "C_UK018_53",
+      "before": {
+        "title": "BA (Hons) Business & Management (Entrepreneurship)",
+        "level": "UG",
+        "location": "Llandaff Campus",
+        "duration": "3 Years",
+        "start_year": 2026,
+        "start_month": "September",
+        "work_placement": false
+      },
+      "after": {
+        "title": "BA (Hons) Business & Management (Entrepreneurship)",
+        "level": "UG",
+        "location": "Llandaff Campus",
+        "duration": "3 Years",
+        "start_year": 2027,
+        "start_month": "September",
+        "work_placement": false,
+        "ucas_cao_code": "N1NS",
+        "intake_months": "September",
+        "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/ba-business-and-management/"
+      },
+      "exact_ucas_option": {
+        "url": "https://www.ucas.com/explore/courses/9e2c3274-55e5-4a3d-bc5d-58a60e96607e/business-and-management-entrepreneurship?studyYear=2027",
+        "checked_at": "2026-12-07T16:11:58.312340+00:00",
+        "status": 200,
+        "final_url": "https://www.ucas.com/explore/courses/9e2c3274-55e5-4a3d-bc5d-58a60e96607e/business-and-management-entrepreneurship?studyYear=2027",
+        "sha256": "23948c2aa97de8e895f25b0a7d764a502fb1aa0dcfca1b4fa86ac6c0c189f7bf",
+        "title": "Business and Management (Entrepreneurship)",
+        "award": "Bachelor of Arts (with Honours)",
+        "duration": "3 Years",
+        "mode": "Full-Time",
+        "start_date_observed": "21 September 2027",
+        "campus": "Cardiff Met - Llandaff",
+        "ucas_code": "N1NS",
+        "international_fee_rows": [
+          [
+            "EU & International",
+            "£16000"
+          ]
+        ],
+        "academic_year": "2027/28",
+        "published_route": true,
+        "capacity_confirmed": false,
+        "equal_consideration_date": "2027-01-13",
+        "course_specific_closure_observed": false
+      },
+      "qualification": "BA (Hons)",
+      "study_mode": "full_time",
+      "delivery": "on_campus",
+      "prepared_fee": {
+        "residency": "INTL",
+        "academic_year": "2027/28",
+        "fee_basis": "annual_tuition",
+        "amount": "16000.00",
+        "currency": "GBP",
+        "first_year_entry_fee_only": true,
+        "whole_programme_total": null,
+        "future_year_fee_guaranteed": false
+      },
+      "fee_source_urls": [
+        "https://www.cardiffmet.ac.uk/courses/undergraduate/ba-business-and-management/",
+        "https://www.ucas.com/explore/courses/9e2c3274-55e5-4a3d-bc5d-58a60e96607e/business-and-management-entrepreneurship?studyYear=2027",
+        "https://www.cardiffmet.ac.uk/support/fees-and-finance/tuition-fees/academic-year-202728/",
+        "https://www.cardiffmet.ac.uk/international-students/important-dates/"
+      ],
+      "required_future_import_approvals": [
+        "intake_year_change"
+      ],
+      "application_status": "september2027_ucas_route_published_capacity_unconfirmed",
+      "exact_start_day_imported": false
+    },
+    {
+      "course_id": "C_UK018_56",
+      "before": {
+        "title": "BA (Hons) Artist Designer: Maker",
+        "level": "UG",
+        "location": "Llandaff Campus",
+        "duration": "3 Years",
+        "start_year": 2026,
+        "start_month": "September",
+        "work_placement": false
+      },
+      "after": {
+        "title": "BA (Hons) Artist Designer: Maker",
+        "level": "UG",
+        "location": "Llandaff Campus",
+        "duration": "3 Years",
+        "start_year": 2027,
+        "start_month": "September",
+        "work_placement": false,
+        "ucas_cao_code": "W291",
+        "intake_months": "September",
+        "course_url": "https://www.cardiffmet.ac.uk/courses/undergraduate/ba-artist-designer-maker/"
+      },
+      "exact_ucas_option": {
+        "url": "https://www.ucas.com/explore/courses/5578cb69-a0b6-5976-25ae-dba9f24721b8/artist-designer-maker?studyYear=2027",
+        "checked_at": "2026-12-07T16:11:58.313045+00:00",
+        "status": 200,
+        "final_url": "https://www.ucas.com/explore/courses/5578cb69-a0b6-5976-25ae-dba9f24721b8/artist-designer-maker?studyYear=2027",
+        "sha256": "cb2530475ad7537d65ac8f19813cc38974ff7c7b776d74b8b60fa54108848f9b",
+        "title": "Artist Designer: Maker",
+        "award": "Bachelor of Arts (with Honours)",
+        "duration": "3 Years",
+        "mode": "Full-Time",
+        "start_date_observed": "21 September 2027",
+        "campus": "Cardiff Met - Llandaff",
+        "ucas_code": "W291",
+        "international_fee_rows": [
+          [
+            "EU & International",
+            "£16000"
+          ]
+        ],
+        "academic_year": "2027/28",
+        "published_route": true,
+        "capacity_confirmed": false,
+        "equal_consideration_date": "2027-01-13",
+        "course_specific_closure_observed": false
+      },
+      "qualification": "BA (Hons)",
+      "study_mode": "full_time",
+      "delivery": "on_campus",
+      "prepared_fee": {
+        "residency": "INTL",
+        "academic_year": "2027/28",
+        "fee_basis": "annual_tuition",
+        "amount": "16000.00",
+        "currency": "GBP",
+        "first_year_entry_fee_only": true,
+        "whole_programme_total": null,
+        "future_year_fee_guaranteed": false
+      },
+      "fee_source_urls": [
+        "https://www.cardiffmet.ac.uk/courses/undergraduate/ba-artist-designer-maker/",
+        "https://www.ucas.com/explore/courses/5578cb69-a0b6-5976-25ae-dba9f24721b8/artist-designer-maker?studyYear=2027",
+        "https://www.cardiffmet.ac.uk/support/fees-and-finance/tuition-fees/academic-year-202728/",
+        "https://www.cardiffmet.ac.uk/international-students/important-dates/"
+      ],
+      "required_future_import_approvals": [
+        "intake_year_change"
+      ],
+      "application_status": "september2027_ucas_route_published_capacity_unconfirmed",
+      "exact_start_day_imported": false
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.cardiffmet.ac.uk/courses/undergraduate/ba--bsc-product-design/",
+      "kind": "course",
+      "reviewed_at": "2026-12-07T16:06:12.107694+00:00",
+      "expires_on": "2026-12-14",
+      "raw_capture_sha256": "46fc1fea936159db0e2df9002b313af90d4072ecf476c5dbb8ad80a43dda2ac3",
+      "projection": {
+        "title": "Product Design - BA / BSc (Hons) Degree",
+        "fields_2027": {
+          "UCAS Code": "W240 (3-year BA degree), W241 (3-year BSc degree)",
+          "Location": "Llandaff Campus",
+          "School": "Cardiff School of Art & Design",
+          "Duration": "3 years full time. 4 years full time if undertaking year-long sandwich placement."
+        },
+        "dated_links": []
+      }
+    },
+    {
+      "url": "https://www.cardiffmet.ac.uk/courses/undergraduate/ba-accounting-and-finance/",
+      "kind": "course",
+      "reviewed_at": "2026-12-07T16:06:12.297799+00:00",
+      "expires_on": "2026-12-14",
+      "raw_capture_sha256": "1feb301705baee37b4d07f3f221da0ebcb836259a3e85bbe4ac5743dd0b9c703",
+      "projection": {
+        "title": "Accounting & Finance - BA (Hons) Degree",
+        "fields_2027": {
+          "UCAS Code": "NN43 (3-year degree), NN4F (4-year degree including foundation year)",
+          "Location": "Llandaff Campus",
+          "School": "Cardiff School of Management",
+          "Duration": "3 years full time. 4 years full time if undertaking foundation year. 4 years full time if undertaking year-long industry placement. 5 years full time if undertaking foundation year and year-long industry placement."
+        },
+        "dated_links": []
+      }
+    },
+    {
+      "url": "https://www.cardiffmet.ac.uk/courses/undergraduate/ba-artist-designer-maker/",
+      "kind": "course",
+      "reviewed_at": "2026-12-07T16:06:12.298952+00:00",
+      "expires_on": "2026-12-14",
+      "raw_capture_sha256": "f6b3914bb0ff4df3b84d738c70be4336813058d645212d289bede014e79830f0",
+      "projection": {
+        "title": "Artist Designer: Maker - BA (Hons) Degree",
+        "fields_2027": {
+          "UCAS Code": "W291",
+          "Location": "Llandaff Campus",
+          "School": "Cardiff School of Art & Design",
+          "Duration": "3 years full time. 4 years full time if undertaking year-long sandwich placement."
+        },
+        "dated_links": []
+      }
+    },
+    {
+      "url": "https://www.cardiffmet.ac.uk/courses/undergraduate/ba-business-and-management/",
+      "kind": "course",
+      "reviewed_at": "2026-12-07T16:06:12.484926+00:00",
+      "expires_on": "2026-12-14",
+      "raw_capture_sha256": "179baeca68e3dca125e8795dabfcaa690fda96a6e82f6225c99440a83f578719",
+      "projection": {
+        "title": "Business & Management - BA (Hons) Degree",
+        "fields_2027": {
+          "UCAS Code": "See 'Entry Requirements & How to Apply'",
+          "Location": "Llandaff Campus",
+          "School": "Cardiff School of Management",
+          "Starting": "September and January intakes available. For students starting in January, the first year is condensed, with Year Two beginning in September of the same year.",
+          "Duration": "3 years full time. 4 years full time if undertaking foundation year. 4 years full time if undertaking year-long industry placement. 5 years full time if undertaking foundation year and year-long industry placement."
+        },
+        "dated_links": []
+      }
+    },
+    {
+      "url": "https://www.cardiffmet.ac.uk/courses/undergraduate/ba-media-and-communications/",
+      "kind": "course",
+      "reviewed_at": "2026-12-07T16:06:28.192235+00:00",
+      "expires_on": "2026-12-14",
+      "raw_capture_sha256": "80679e0bcc4352d6c642836aed0fc173d163e2e3b1305b4280c8738a8a2a9512",
+      "projection": {
+        "title": "Media & Communications - BA (Hons) Degree",
+        "fields_2027": {
+          "UCAS Code": "P1M3 (3-year degree), P1MF (4-year degree including foundation year)",
+          "Location": "Cyncoed Campus",
+          "School": "Cardiff School of Education & Social Policy",
+          "Duration": "3 years full time. 4 years full time if undertaking foundation year. 4 years full time if undertaking year-long industry placement. 5 years full time if undertaking foundation year and year-long industry placement. 6 years part time."
+        },
+        "dated_links": []
+      }
+    },
+    {
+      "url": "https://www.cardiffmet.ac.uk/international-students/fees-and-finance/international-scholarships/",
+      "kind": "funding",
+      "reviewed_at": "2026-12-07T16:06:51.303131+00:00",
+      "expires_on": "2026-12-14",
+      "raw_capture_sha256": "8c73eca72f4b96d1f920d6905f285d9244f4b8f973c38a6d3785c7b754fb5ec9",
+      "projection": {
+        "title": "International Scholarships",
+        "main_text_sha256": "d360f4a0bec9a05996fe92f7ee5cfa4cc46a6a71d3cdfc732cfc54579221993b"
+      }
+    },
+    {
+      "url": "https://www.cardiffmet.ac.uk/international-students/important-dates/",
+      "kind": "calendar",
+      "reviewed_at": "2026-12-07T16:06:51.419557+00:00",
+      "expires_on": "2026-12-14",
+      "raw_capture_sha256": "a7838fc2533e4991a39f24eda439d2eaba1f77b592a640431795956a05510047",
+      "projection": {
+        "title": "Deadlines for All International Applicants",
+        "main_text_sha256": "82913ff14f41b44bc1aa09a2bde8f66b931b84670f5bae73906f1bcbc176b090"
+      }
+    },
+    {
+      "url": "https://www.cardiffmet.ac.uk/support/fees-and-finance/payments/payment-deadlines/",
+      "kind": "deposit",
+      "reviewed_at": "2026-12-07T16:06:58.249609+00:00",
+      "expires_on": "2026-12-14",
+      "raw_capture_sha256": "6dd65d35da80b73467110d093af742b7a4c0162fdc3f14413898b4c5eb906cbd",
+      "projection": {
+        "title": "Payment Deadlines",
+        "main_text_sha256": "50cdef32f5d0e3ee33e39ab82bfed6cd423cceacf97d68aa59186e04f13a487d"
+      }
+    },
+    {
+      "url": "https://www.cardiffmet.ac.uk/support/fees-and-finance/tuition-fees/academic-year-202728/",
+      "kind": "fees",
+      "reviewed_at": "2026-12-07T16:06:58.552048+00:00",
+      "expires_on": "2026-12-14",
+      "raw_capture_sha256": "4080691e238c29d435d04473e50c7d3834a4a27f54e8b592b34930020b70b301",
+      "projection": {
+        "title": "Course Fees - Academic Year 2027/28",
+        "main_text_sha256": "4fec49910ade7d9a52a8b27cfdbbcae8c23912c291e903c184e1c29e0591c1cc"
+      }
+    },
+    {
+      "url": "https://www.ucas.com/explore/courses/2198c9b3-b5ae-2204-b839-41c66ae2e730/accounting-and-finance?studyYear=2027",
+      "kind": "ucas",
+      "reviewed_at": "2026-12-07T16:11:53.022400+00:00",
+      "expires_on": "2026-12-14",
+      "raw_capture_sha256": "b26a9f28a107f0fe49dbb690533ff97a1b5867e162106c0f93aaadbda1c22faf",
+      "projection": {
+        "title": "Accounting and Finance",
+        "award": "Bachelor of Arts (with Honours)",
+        "duration": "3 Years",
+        "mode": "Full-Time",
+        "start_date": "21 September 2027",
+        "campus": "Cardiff Met - Llandaff",
+        "ucas_code": "NN43",
+        "international_fee_rows": [
+          [
+            "EU & International",
+            "£16000"
+          ]
+        ],
+        "selected_year_links": [
+          "2027-2028"
+        ],
+        "international_closure_observed": false
+      }
+    },
+    {
+      "url": "https://www.ucas.com/explore/courses/379adf1a-0d42-4d62-b6e4-79a8e0b37b5a/course?studyYear=2027",
+      "kind": "ucas",
+      "reviewed_at": "2026-12-07T16:11:53.025422+00:00",
+      "expires_on": "2026-12-14",
+      "raw_capture_sha256": "ca5b369092b70ec9204af66975779d761a54d2fc5775cc5175da0227cf2914d9",
+      "projection": {
+        "title": "Media and Communications",
+        "award": "Bachelor of Arts (with Honours)",
+        "duration": "3 Years",
+        "mode": "Full-Time",
+        "start_date": "21 September 2027",
+        "campus": "Cardiff Met - Cyncoed",
+        "ucas_code": "P1M3",
+        "international_fee_rows": [
+          [
+            "EU & International",
+            "£16000"
+          ]
+        ],
+        "selected_year_links": [
+          "2027-2028"
+        ],
+        "international_closure_observed": false
+      }
+    },
+    {
+      "url": "https://www.ucas.com/explore/courses/4b48b39e-ff65-d9b6-d13c-f9c213ca69e1/product-design?studyYear=2027",
+      "kind": "ucas",
+      "reviewed_at": "2026-12-07T16:11:53.024734+00:00",
+      "expires_on": "2026-12-14",
+      "raw_capture_sha256": "1f075816630b8d48b6725f53b3b1c86140567b1e2472cef05a4d8be05bc20c6d",
+      "projection": {
+        "title": "Product Design",
+        "award": "Bachelor of Arts (with Honours)",
+        "duration": "3 Years",
+        "mode": "Full-Time",
+        "start_date": "21 September 2027",
+        "campus": "Cardiff Met - Llandaff",
+        "ucas_code": "W240",
+        "international_fee_rows": [
+          [
+            "EU & International",
+            "£16000"
+          ]
+        ],
+        "selected_year_links": [
+          "2027-2028"
+        ],
+        "international_closure_observed": false
+      }
+    },
+    {
+      "url": "https://www.ucas.com/explore/courses/5578cb69-a0b6-5976-25ae-dba9f24721b8/artist-designer-maker?studyYear=2027",
+      "kind": "ucas",
+      "reviewed_at": "2026-12-07T16:11:58.313045+00:00",
+      "expires_on": "2026-12-14",
+      "raw_capture_sha256": "cb2530475ad7537d65ac8f19813cc38974ff7c7b776d74b8b60fa54108848f9b",
+      "projection": {
+        "title": "Artist Designer: Maker",
+        "award": "Bachelor of Arts (with Honours)",
+        "duration": "3 Years",
+        "mode": "Full-Time",
+        "start_date": "21 September 2027",
+        "campus": "Cardiff Met - Llandaff",
+        "ucas_code": "W291",
+        "international_fee_rows": [
+          [
+            "EU & International",
+            "£16000"
+          ]
+        ],
+        "selected_year_links": [
+          "2027-2028"
+        ],
+        "international_closure_observed": false
+      }
+    },
+    {
+      "url": "https://www.ucas.com/explore/courses/9e2c3274-55e5-4a3d-bc5d-58a60e96607e/business-and-management-entrepreneurship?studyYear=2027",
+      "kind": "ucas",
+      "reviewed_at": "2026-12-07T16:11:58.312340+00:00",
+      "expires_on": "2026-12-14",
+      "raw_capture_sha256": "23948c2aa97de8e895f25b0a7d764a502fb1aa0dcfca1b4fa86ac6c0c189f7bf",
+      "projection": {
+        "title": "Business and Management (Entrepreneurship)",
+        "award": "Bachelor of Arts (with Honours)",
+        "duration": "3 Years",
+        "mode": "Full-Time",
+        "start_date": "21 September 2027",
+        "campus": "Cardiff Met - Llandaff",
+        "ucas_code": "N1NS",
+        "international_fee_rows": [
+          [
+            "EU & International",
+            "£16000"
+          ]
+        ],
+        "selected_year_links": [
+          "2027-2028"
+        ],
+        "international_closure_observed": false
+      }
+    },
+    {
+      "url": "https://www.ucas.com/explore/courses/e1e4a8e9-b8c2-4f47-ba90-795675bc5b67/course?studyYear=2027",
+      "kind": "ucas",
+      "reviewed_at": "2026-12-07T16:11:53.025837+00:00",
+      "expires_on": "2026-12-14",
+      "raw_capture_sha256": "afa9cb68ba0a32d60ce27338f6d222c55b9f1c28b45f4de1e60c1ccfde0d90ff",
+      "projection": {
+        "title": "Business and Management (Finance)",
+        "award": "Bachelor of Arts (with Honours)",
+        "duration": "3 Years",
+        "mode": "Full-Time",
+        "start_date": "21 September 2027",
+        "campus": "Cardiff Met - Llandaff",
+        "ucas_code": "M300",
+        "international_fee_rows": [
+          [
+            "EU & International",
+            "£16000"
+          ]
+        ],
+        "selected_year_links": [
+          "2027-2028"
+        ],
+        "international_closure_observed": false
+      }
+    },
+    {
+      "url": "https://www.ucas.com/explore/courses/f3a4a53c-0f0c-4a84-8314-a5e7298db4da/business-and-management-marketing?studyYear=2027",
+      "kind": "ucas",
+      "reviewed_at": "2026-12-07T16:11:58.309392+00:00",
+      "expires_on": "2026-12-14",
+      "raw_capture_sha256": "8575faf949debade3b7a6632db935aaaf44793ab38ca65021ed8d775eba7e2a5",
+      "projection": {
+        "title": "Business and Management (Marketing)",
+        "award": "Bachelor of Arts (with Honours)",
+        "duration": "3 Years",
+        "mode": "Full-Time",
+        "start_date": "21 September 2027",
+        "campus": "Cardiff Met - Llandaff",
+        "ucas_code": "M400",
+        "international_fee_rows": [
+          [
+            "EU & International",
+            "£16000"
+          ]
+        ],
+        "selected_year_links": [
+          "2027-2028"
+        ],
+        "international_closure_observed": false
+      }
+    }
+  ],
+  "funding_source_url": "https://www.cardiffmet.ac.uk/international-students/fees-and-finance/international-scholarships/",
+  "deposit_source_url": "https://www.cardiffmet.ac.uk/support/fees-and-finance/payments/payment-deadlines/",
+  "funding": {
+    "general_international_2500": {
+      "published_year": "2026/27",
+      "september2027_deduction_supported": false,
+      "amount_applied": null
+    },
+    "conditional_eu": {
+      "published_years": [
+        "2026/27",
+        "2027/28"
+      ],
+      "annual_reduction_gbp": "6210.00",
+      "example_net_gbp": "9790.00",
+      "confirmed_applicant_award": false,
+      "country_scope": [
+        "Austria",
+        "Belgium",
+        "Bulgaria",
+        "Croatia",
+        "Cyprus",
+        "Czechia",
+        "Denmark",
+        "Estonia",
+        "Finland",
+        "France",
+        "Germany",
+        "Greece",
+        "Hungary",
+        "Italy",
+        "Latvia",
+        "Lithuania",
+        "Luxembourg",
+        "Malta",
+        "Netherlands",
+        "Poland",
+        "Portugal",
+        "Romania",
+        "Slovakia",
+        "Slovenia",
+        "Spain",
+        "Sweden"
+      ],
+      "confirmation_needed": [
+        "Applicable selected-country scope and international fee status",
+        "Exact September 2027 full-time on-campus offer",
+        "Sponsor or credit-exemption exclusions",
+        "Application and offer acceptance by applicable deadline",
+        "No conflicting award; full-fee discount excluded for EU scholarship recipients"
+      ]
+    },
+    "undergraduate_alumni_discount_supported": false,
+    "pg_vc_or_mba_award_inherited": false,
+    "full_fee_discount_2027_28_supported": false,
+    "awards_must_not_stack": true,
+    "confirmed_applicant_deduction_gbp": null,
+    "confirmed_applicant_net_gbp": null
+  },
+  "deposit": {
+    "amount_gbp": null,
+    "deadline": null,
+    "status": "confirm_exact_amount_and_deadline_in_offer_letter",
+    "published_50_percent_schedule_scope": "September 2026, January 2027 and May 2027 observations; not adopted for September 2027",
+    "september2027_universal_percentage_confirmed": false,
+    "balance_after_deposit_gbp": null
+  },
+  "scholarship_page_questions": [
+    "What fee reduction does your exact Cardiff Met offer confirm?",
+    "What are your entry year, study mode, campus, fee status and applicable country scope?",
+    "Does the offer specify the deposit amount and deadline?",
+    "Does another scholarship or discount prevent combining the proposed award?"
+  ],
+  "imports_authorised": false
+}

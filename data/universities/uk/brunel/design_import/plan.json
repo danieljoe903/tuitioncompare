@@ -1,0 +1,89 @@
+{
+  "course_id": "C_UK015_72",
+  "assessment_date": "2026-11-09",
+  "expires_on": "2026-11-16",
+  "review_sha256": "020c8b406caf2326cb94e289c54f734b2de0bd28fd21985f5529ad659416dfb9",
+  "route": {
+    "course_id": "C_UK015_72",
+    "qualification": "Design Strategy and Innovation MA",
+    "start_month": "September",
+    "start_year": 2027,
+    "academic_year": "2027/28",
+    "duration": "1 year",
+    "mode": "full-time",
+    "work_placement": false,
+    "application_url": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=DESSTINNOFTD&code2=0001",
+    "application_title": "Apply Full-Time (September)",
+    "gross_annual_tuition_gbp": "25535.00",
+    "study_year": 1,
+    "source_key": "captures/design-strategy-and-innovation-ma",
+    "requires_explicit_month_change_approval": true,
+    "import_approved": false
+  },
+  "before": {
+    "course": {
+      "course_id": "C_UK015_72",
+      "university_id": "UK015",
+      "subject_id": 41,
+      "title": "MA Design Strategy and Innovation (Jan Start)",
+      "level": "PG",
+      "overview": "January intake focusing on creative leadership and strategic organizational innovation.",
+      "modules": "Design Thinking, Brand Strategy, Innovation Project, Thesis",
+      "entry_requirements": "2.2 Honours; Portfolio; IELTS 6.5 (6.0)",
+      "duration": "1 Year",
+      "location": "Uxbridge Campus",
+      "start_year": 2027,
+      "start_month": "January",
+      "is_active": true,
+      "ucas_cao_code": "",
+      "work_placement": false,
+      "intake_months": "January",
+      "course_url": "www.brunel.ac.uk",
+      "created_at": "2026-03-28T18:15:15.159445+00:00",
+      "updated_at": "2026-03-28T18:15:15.159471+00:00"
+    },
+    "tuition": {
+      "id": 7359,
+      "course_id": "C_UK015_72",
+      "residency": "INTL",
+      "tuition_fee": "21500.0",
+      "scholarship": "6000.0",
+      "tuition_deposit": "3000",
+      "currency": "GBP",
+      "scholarship_source_id": null
+    }
+  },
+  "proposed": {
+    "course": {
+      "course_id": "C_UK015_72",
+      "university_id": "UK015",
+      "subject_id": 41,
+      "title": "Design Strategy and Innovation MA",
+      "level": "PG",
+      "overview": "January intake focusing on creative leadership and strategic organizational innovation.",
+      "modules": "Design Thinking, Brand Strategy, Innovation Project, Thesis",
+      "entry_requirements": "2.2 Honours; Portfolio; IELTS 6.5 (6.0)",
+      "duration": "1 Year",
+      "location": "Uxbridge Campus",
+      "start_year": 2027,
+      "start_month": "September",
+      "is_active": true,
+      "ucas_cao_code": "",
+      "work_placement": false,
+      "intake_months": "September",
+      "course_url": "https://www.brunel.ac.uk/study/courses/design-strategy-and-innovation-ma",
+      "created_at": "2026-03-28T18:15:15.159445+00:00",
+      "updated_at": "2026-03-28T18:15:15.159471+00:00"
+    },
+    "tuition": {
+      "id": 7359,
+      "course_id": "C_UK015_72",
+      "residency": "INTL",
+      "tuition_fee": "25535.00",
+      "scholarship": "0.00",
+      "tuition_deposit": null,
+      "currency": "GBP",
+      "scholarship_source_id": null
+    }
+  }
+}

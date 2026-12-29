@@ -1,0 +1,246 @@
+{
+  "owner": "cardiff_met_may_mba_refresh_review_v1",
+  "university_id": "UK018",
+  "university_name": "Cardiff Metropolitan University",
+  "reviewed_on": "2026-12-09",
+  "scope": "Refresh review of the two May 2027 MBA pending fee cases",
+  "summary": {
+    "source_rechecked_on": "2026-12-09",
+    "course_page_findings": {
+      "campus": "Llandaff Campus",
+      "pathways_listed": [
+        "MBA (Business Analytics)",
+        "MBA (Project Management)"
+      ],
+      "program_family_intakes": [
+        "September",
+        "January",
+        "May"
+      ],
+      "duration_published": "12-16 months depending on start date",
+      "may_structure": "2 modules in semester 1; 4 modules in semester 2; final project and second optional/pathway modules in semester 3",
+      "exact_may_duration_by_pathway_confirmed": false,
+      "pathway_specific_may_application_option_or_capacity_confirmed": false
+    },
+    "fee_findings": {
+      "published_international_mba_fee_gbp": "19500.00",
+      "fee_year": "2026/27",
+      "official_table_length": "1 year",
+      "exact_12_to_16_month_may_pathway_total_fee_confirmed": false,
+      "2027/28_mba_international_amount_confirmed_for_these_routes": false,
+      "course_specific_fee_import_authorized": false,
+      "fee_years": [
+        "2026/27",
+        "2027/28"
+      ],
+      "official_2026_27_fee_table_length": "1 year",
+      "official_2027_28_fee_table_length": null,
+      "2027_28_mba_international_band_gbp": "19500.00"
+    },
+    "intake_and_deadlines": {
+      "intake": "May 2027",
+      "general_start_date": "2027-05-17",
+      "general_application_deadline": "2027-03-15 12:00 UK time",
+      "general_conditions_deadline": "2027-03-22 12:00 UK time",
+      "general_deposit_deadline": "2027-04-02 12:00 UK time",
+      "course_country_specific_capacity_confirmed": false
+    },
+    "scholarship_findings": {
+      "international_mba_award_2026_27": "up to GBP 4,000",
+      "basis": "academic and/or evidenced professional work experience",
+      "eligible_selected_eu_country_reduction_annual_gbp": "6500.00",
+      "full_fee_discount_maximum_gbp": "1000.00",
+      "award_confirmed_for_applicant": false,
+      "confirmed_deduction_gbp": null,
+      "confirmed_net_tuition_gbp": null,
+      "eligible_award_stacking_confirmed": false,
+      "note": "Terms state one scholarship only; individual eligibility and offer confirmation remain necessary."
+    },
+    "deposit_findings": {
+      "personal_deposit_amount_gbp": null,
+      "personal_deadline": null,
+      "general_may_schedule_on_application_percent": 50,
+      "personal_amount_varies_by_offer_letter": true,
+      "general_schedule_is_not_an_applicant_quote": true
+    },
+    "database_changes": false,
+    "course_fee_changes": false,
+    "actionable_import_proposals": 0,
+    "status": "reviewed_with_outstanding_cases",
+    "remaining_cardiff_met_active_fee_reviews": 160,
+    "december_intake_policy": "Treat December-start routes as closed and exclude them from collection. These two reviewed courses are May 2027 routes."
+  },
+  "cases": [
+    {
+      "course_id": "C_UK018_192",
+      "title": "MBA (Business Analytics) (May Start)",
+      "prior_recorded_duration": "1 Year",
+      "stored_start_year": 2026,
+      "stored_start_month": "May",
+      "course_pathway": "MBA (Business Analytics)",
+      "source_rechecked_on": "2026-12-09",
+      "course_page_findings": {
+        "campus": "Llandaff Campus",
+        "pathways_listed": [
+          "MBA (Business Analytics)",
+          "MBA (Project Management)"
+        ],
+        "program_family_intakes": [
+          "September",
+          "January",
+          "May"
+        ],
+        "duration_published": "12-16 months depending on start date",
+        "may_structure": "2 modules in semester 1; 4 modules in semester 2; final project and second optional/pathway modules in semester 3",
+        "exact_may_duration_by_pathway_confirmed": false,
+        "pathway_specific_may_application_option_or_capacity_confirmed": false
+      },
+      "fee_findings": {
+        "published_international_mba_fee_gbp": "19500.00",
+        "fee_year": "2026/27",
+        "official_table_length": "1 year",
+        "exact_12_to_16_month_may_pathway_total_fee_confirmed": false,
+        "2027/28_mba_international_amount_confirmed_for_these_routes": false,
+        "course_specific_fee_import_authorized": false,
+        "fee_years": [
+          "2026/27",
+          "2027/28"
+        ],
+        "official_2026_27_fee_table_length": "1 year",
+        "official_2027_28_fee_table_length": null,
+        "2027_28_mba_international_band_gbp": "19500.00"
+      },
+      "intake_and_deadlines": {
+        "intake": "May 2027",
+        "general_start_date": "2027-05-17",
+        "general_application_deadline": "2027-03-15 12:00 UK time",
+        "general_conditions_deadline": "2027-03-22 12:00 UK time",
+        "general_deposit_deadline": "2027-04-02 12:00 UK time",
+        "course_country_specific_capacity_confirmed": false
+      },
+      "scholarship_findings": {
+        "international_mba_award_2026_27": "up to GBP 4,000",
+        "basis": "academic and/or evidenced professional work experience",
+        "eligible_selected_eu_country_reduction_annual_gbp": "6500.00",
+        "full_fee_discount_maximum_gbp": "1000.00",
+        "award_confirmed_for_applicant": false,
+        "confirmed_deduction_gbp": null,
+        "confirmed_net_tuition_gbp": null,
+        "eligible_award_stacking_confirmed": false,
+        "note": "Terms state one scholarship only; individual eligibility and offer confirmation remain necessary."
+      },
+      "deposit_findings": {
+        "personal_deposit_amount_gbp": null,
+        "personal_deadline": null,
+        "general_may_schedule_on_application_percent": 50,
+        "personal_amount_varies_by_offer_letter": true,
+        "general_schedule_is_not_an_applicant_quote": true
+      },
+      "database_changes": false,
+      "course_fee_changes": false,
+      "actionable_import_proposals": 0,
+      "status": "reviewed_with_outstanding_cases",
+      "remaining_cardiff_met_active_fee_reviews": 160,
+      "december_intake_policy": "Treat December-start routes as closed and exclude them from collection. These two reviewed courses are May 2027 routes.",
+      "specific_finding": "The official Cardiff Met MBA page names this pathway and advertises May intake at programme-family level. It does not publish the exact duration or fee total for this pathway’s May route. Keep the record and fee pending; do not import the generic one-year MBA price as the 12–16 month route total.",
+      "official_sources": {
+        "mba_course_page": "https://www.cardiffmet.ac.uk/courses/postgraduate/mba---master-of-business-administration/",
+        "international_fees": "https://www.cardiffmet.ac.uk/international-students/fees-and-finance/",
+        "important_dates": "https://www.cardiffmet.ac.uk/international-students/important-dates/",
+        "payment_deadlines": "https://www.cardiffmet.ac.uk/support/fees-and-finance/payments/payment-deadlines/",
+        "international_scholarships": "https://www.cardiffmet.ac.uk/international-students/fees-and-finance/international-scholarships/",
+        "international_fees_2027_28": "https://www.cardiffmet.ac.uk/support/fees-and-finance/tuition-fees/academic-year-202728/"
+      }
+    },
+    {
+      "course_id": "C_UK018_193",
+      "title": "MBA (Project Management) (May Start)",
+      "prior_recorded_duration": "1 Year",
+      "stored_start_year": 2026,
+      "stored_start_month": "May",
+      "course_pathway": "MBA (Project Management)",
+      "source_rechecked_on": "2026-12-09",
+      "course_page_findings": {
+        "campus": "Llandaff Campus",
+        "pathways_listed": [
+          "MBA (Business Analytics)",
+          "MBA (Project Management)"
+        ],
+        "program_family_intakes": [
+          "September",
+          "January",
+          "May"
+        ],
+        "duration_published": "12-16 months depending on start date",
+        "may_structure": "2 modules in semester 1; 4 modules in semester 2; final project and second optional/pathway modules in semester 3",
+        "exact_may_duration_by_pathway_confirmed": false,
+        "pathway_specific_may_application_option_or_capacity_confirmed": false
+      },
+      "fee_findings": {
+        "published_international_mba_fee_gbp": "19500.00",
+        "fee_year": "2026/27",
+        "official_table_length": "1 year",
+        "exact_12_to_16_month_may_pathway_total_fee_confirmed": false,
+        "2027/28_mba_international_amount_confirmed_for_these_routes": false,
+        "course_specific_fee_import_authorized": false,
+        "fee_years": [
+          "2026/27",
+          "2027/28"
+        ],
+        "official_2026_27_fee_table_length": "1 year",
+        "official_2027_28_fee_table_length": null,
+        "2027_28_mba_international_band_gbp": "19500.00"
+      },
+      "intake_and_deadlines": {
+        "intake": "May 2027",
+        "general_start_date": "2027-05-17",
+        "general_application_deadline": "2027-03-15 12:00 UK time",
+        "general_conditions_deadline": "2027-03-22 12:00 UK time",
+        "general_deposit_deadline": "2027-04-02 12:00 UK time",
+        "course_country_specific_capacity_confirmed": false
+      },
+      "scholarship_findings": {
+        "international_mba_award_2026_27": "up to GBP 4,000",
+        "basis": "academic and/or evidenced professional work experience",
+        "eligible_selected_eu_country_reduction_annual_gbp": "6500.00",
+        "full_fee_discount_maximum_gbp": "1000.00",
+        "award_confirmed_for_applicant": false,
+        "confirmed_deduction_gbp": null,
+        "confirmed_net_tuition_gbp": null,
+        "eligible_award_stacking_confirmed": false,
+        "note": "Terms state one scholarship only; individual eligibility and offer confirmation remain necessary."
+      },
+      "deposit_findings": {
+        "personal_deposit_amount_gbp": null,
+        "personal_deadline": null,
+        "general_may_schedule_on_application_percent": 50,
+        "personal_amount_varies_by_offer_letter": true,
+        "general_schedule_is_not_an_applicant_quote": true
+      },
+      "database_changes": false,
+      "course_fee_changes": false,
+      "actionable_import_proposals": 0,
+      "status": "reviewed_with_outstanding_cases",
+      "remaining_cardiff_met_active_fee_reviews": 160,
+      "december_intake_policy": "Treat December-start routes as closed and exclude them from collection. These two reviewed courses are May 2027 routes.",
+      "specific_finding": "The official Cardiff Met MBA page names this pathway and advertises May intake at programme-family level. It does not publish the exact duration or fee total for this pathway’s May route. Keep the record and fee pending; do not import the generic one-year MBA price as the 12–16 month route total.",
+      "official_sources": {
+        "mba_course_page": "https://www.cardiffmet.ac.uk/courses/postgraduate/mba---master-of-business-administration/",
+        "international_fees": "https://www.cardiffmet.ac.uk/international-students/fees-and-finance/",
+        "important_dates": "https://www.cardiffmet.ac.uk/international-students/important-dates/",
+        "payment_deadlines": "https://www.cardiffmet.ac.uk/support/fees-and-finance/payments/payment-deadlines/",
+        "international_scholarships": "https://www.cardiffmet.ac.uk/international-students/fees-and-finance/international-scholarships/",
+        "international_fees_2027_28": "https://www.cardiffmet.ac.uk/support/fees-and-finance/tuition-fees/academic-year-202728/"
+      }
+    }
+  ],
+  "official_sources": {
+    "mba_course_page": "https://www.cardiffmet.ac.uk/courses/postgraduate/mba---master-of-business-administration/",
+    "international_fees": "https://www.cardiffmet.ac.uk/international-students/fees-and-finance/",
+    "important_dates": "https://www.cardiffmet.ac.uk/international-students/important-dates/",
+    "payment_deadlines": "https://www.cardiffmet.ac.uk/support/fees-and-finance/payments/payment-deadlines/",
+    "international_scholarships": "https://www.cardiffmet.ac.uk/international-students/fees-and-finance/international-scholarships/",
+    "international_fees_2027_28": "https://www.cardiffmet.ac.uk/support/fees-and-finance/tuition-fees/academic-year-202728/"
+  },
+  "decision": "Both May routes remain active for review. The current official sources confirm the MBA family, both named pathways, May availability, a general May date calendar, and a published 2026/27 MBA fee band. They do not confirm an exact pathway-specific May duration, application capacity, full-route tuition total, applicant scholarship award, or personal deposit amount. No database writes."
+}

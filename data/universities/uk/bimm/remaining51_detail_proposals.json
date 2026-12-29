@@ -1,0 +1,109 @@
+{
+  "C_UK010_29": {
+    "changes": {
+      "title": "BA (Hons) Screen Acting (Two-Year)",
+      "duration": "2 Years",
+      "start_year": 2027,
+      "course_url": "https://www.metfilmschool.ac.uk/courses/undergraduate/ba-screen-acting/",
+      "ucas_cao_code": "W410"
+    },
+    "metadata": {
+      "school": "MetFilm School",
+      "campus": "London",
+      "study_mode": "full_time",
+      "intake_month": "September",
+      "intake_year": 2027
+    },
+    "sources": [
+      "screen"
+    ],
+    "apply_condition": "Revalidate school identity/duration and exact linked full-time cohort; leave fee unverified until annual/programme conflict is resolved."
+  },
+  "C_UK010_46": {
+    "changes": {
+      "start_year": 2027,
+      "course_url": "https://performerscollege.ac.uk/courses/ma-choreography/"
+    },
+    "metadata": {
+      "school": "Performers College",
+      "campus": "Essex",
+      "study_mode": "full_time",
+      "intake_month": "September",
+      "intake_year": 2027,
+      "duration_months": 12
+    },
+    "sources": [
+      "choreo"
+    ],
+    "apply_condition": "Inspect related records before selecting a canonical course; do not retire or merge this duplicate pair yet. No international fee is approved."
+  },
+  "C_UK010_53": {
+    "changes": {
+      "start_year": 2027,
+      "course_url": "https://performerscollege.ac.uk/courses/ma-choreography/"
+    },
+    "metadata": {
+      "school": "Performers College",
+      "campus": "Essex",
+      "study_mode": "full_time",
+      "intake_month": "September",
+      "intake_year": 2027,
+      "duration_months": 12
+    },
+    "sources": [
+      "choreo"
+    ],
+    "apply_condition": "Inspect related records before selecting a canonical course; do not retire or merge this duplicate pair yet. No international fee is approved."
+  },
+  "C_UK010_91": {
+    "changes": {
+      "duration": "4 Years",
+      "course_url": "https://www.bimm.ie/courses/ba-hons-commercial-modern-music-songwriting/"
+    },
+    "metadata": {
+      "delivery_country": "IE",
+      "campus": "Dublin",
+      "study_mode": "full_time",
+      "duration_months": 48,
+      "awarding_institution": "Technological University Dublin"
+    },
+    "sources": [
+      "songwriting"
+    ],
+    "apply_condition": "Revalidate the exact course specification. Preserve stored intake until dated intake evidence is established. No numeric fee or deposit import."
+  },
+  "C_UK010_92": {
+    "changes": {
+      "duration": "4 Years",
+      "course_url": "https://www.bimm.ie/courses/ba-hons-commercial-modern-music/"
+    },
+    "metadata": {
+      "delivery_country": "IE",
+      "campus": "Dublin",
+      "study_mode": "full_time",
+      "duration_months": 48,
+      "awarding_institution": "Technological University Dublin"
+    },
+    "sources": [
+      "performance"
+    ],
+    "apply_condition": "Revalidate the exact course specification. Preserve stored intake until dated intake evidence is established. No numeric fee or deposit import."
+  },
+  "C_UK010_93": {
+    "changes": {
+      "duration": "4 Years",
+      "course_url": "https://www.bimm.ie/courses/ba-hons-commercial-modern-music-production/"
+    },
+    "metadata": {
+      "delivery_country": "IE",
+      "campus": "Dublin",
+      "study_mode": "full_time",
+      "duration_months": 48,
+      "awarding_institution": "Technological University Dublin"
+    },
+    "sources": [
+      "production"
+    ],
+    "apply_condition": "Revalidate the exact course specification. Preserve stored intake until dated intake evidence is established. No numeric fee or deposit import."
+  }
+}

@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="en-gb" class="static">
+<head>
+    <meta charset="utf-8" />
+    <title>AppHub - Paperless Connector</title>
+
+    <link href="/Modules/App.Resources/styles/css/bootstrap.bsu.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="panel panel-danger" style="width: 350px">
+            <div class="panel-heading">
+                <h4 class="panel-title">
+                    <span class="glyphicon glyphicon-ban-circle"></span> Course not found
+                </h4>
+            </div>
+            <div class="panel-body center-block">
+                <p>A problem has occurred while redirecting you to the application form for this course. We apologise for the inconvenience.</p>
+<p>Please contact <a href="mailto:admissions@bathspa.ac.uk">admissions@bathspa.ac.uk</a> for more information on how to apply to this course.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            var height = document.getElementsByTagName("html")[0].scrollHeight;
+            window.parent.postMessage(["setHeight", height], "*");
+        });
+    </script>
+</body>
+</html>
+

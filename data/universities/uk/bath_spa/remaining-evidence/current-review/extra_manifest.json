@@ -1,0 +1,39 @@
+[
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pg-psychology-conversion/index.php",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/new-courses/index.php",
+    "final_url": "https://www.bathspa.ac.uk/courses/new-courses/index.php",
+    "file": "extra-001.html",
+    "sha256": "b64767f3d73d716ee3fa19bf5c4cd3c5a45c02f919ce3cd4c5f228578fa88f30",
+    "h1": [
+      "New courses"
+    ],
+    "facts": {},
+    "connectors": []
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/how-to-apply/research-degrees/choose-a-research-degree/",
+    "final_url": "https://www.bathspa.ac.uk/how-to-apply/research-degrees/choose-a-research-degree/",
+    "file": "extra-002.html",
+    "sha256": "18c1f2d6501329ff770820a4f71db92042782293a9583cffc0376ce658d51a12",
+    "h1": [
+      "Choose a research degree"
+    ],
+    "facts": {},
+    "connectors": []
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/how-to-apply/research-degrees/fees-and-funding/",
+    "final_url": "https://www.bathspa.ac.uk/how-to-apply/research-degrees/fees-and-funding/",
+    "file": "extra-003.html",
+    "sha256": "9eb344826edf15cc875c943c7d886b504ce2dc83fa4f3767d61eeabb9a2aac43",
+    "h1": [
+      "Research degree fees and funding"
+    ],
+    "facts": {},
+    "connectors": []
+  }
+]

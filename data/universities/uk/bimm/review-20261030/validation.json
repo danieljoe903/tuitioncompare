@@ -1,0 +1,11 @@
+{
+  "all_102_unique_records_present": true,
+  "status_counts_sum_to_102": true,
+  "every_record_has_verification_fields_and_specific_issues": true,
+  "international_rows": 101,
+  "missing_tuition_record": "C_BIM010_02",
+  "duplicate_pairs": 3,
+  "database_changes": false,
+  "fee_import_approved": false,
+  "synthetic_api_tests": "not applicable; no application code or fee imports changed"
+}

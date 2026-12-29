@@ -1,0 +1,14 @@
+{
+  "status": "design_requirements_not_implemented",
+  "changes_required_before_overseas_fee_display": [
+    "Introduce course-level delivery country, campus, school and awarding-body scope (or an equivalent normalized delivery-route model). Keep parent BIMM University UK identity unchanged.",
+    "Apply destination filtering to course delivery country before comparison selection. A metadata label added after filtering alone cannot make IE/DE routes appear under their correct destination.",
+    "Extend supported destination validation to DE only with a country-scoped fee adapter. Preserve current UK/IE behaviour and all previous university defaults.",
+    "Use direct published EUR fees for exact overseas routes. Do not convert old GBP figures into EUR or alter unrelated EU fee rows.",
+    "Preserve provisional fee flags, annual vs programme-total periods, diploma vs degree qualifications, top-up status and FT/PT scope.",
+    "Duplicate retirement requires a reference audit and explicit canonical mapping. Do not delete course records, application links or scholarship answers.",
+    "Guard import of 16 UK proposals against original remaining-record snapshots, with separate campus/intake/classification change acceptance and atomic rollback. Keep the existing 35 guarded scopes valid.",
+    "No scheduler is implemented now. Save source URLs, structured scopes and review reasons for the scheduler after UK reviews are complete."
+  ],
+  "no_existing_university_country_reassignment": true
+}

@@ -1,0 +1,3997 @@
+{
+  "university_id": "UK017",
+  "intake": "September 2027",
+  "assessed": 52,
+  "checked_at": "2026-11-12T14:56:34.316801+00:00",
+  "classification_counts": {
+    "ucas_international_vacancies_listed": 39,
+    "application_source_recheck_required": 3,
+    "direct_form_matched_international_window_unconfirmed": 8,
+    "no_exact_application_link_published": 2
+  },
+  "course_details_matched": 52,
+  "ucas_international_fee_observation_count": 22,
+  "other_active_records_outside_preview": 157,
+  "database_changes": false,
+  "comparison_changes": false,
+  "combined_register_changed": false,
+  "actionable_import_proposals": 0,
+  "records": [
+    {
+      "course_id": "C_UK017_01",
+      "stored": {
+        "course_id": "C_UK017_01",
+        "title": "BSc (Hons) Business Management",
+        "level": "UG",
+        "duration": "3 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/business-management",
+      "application_url": "https://www.ucas.com/explore/courses/7622bbbd-6a86-fe9f-ea11-60a275d74050/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 3,
+        "duration_label": "3 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "N200",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/7622bbbd-6a86-fe9f-ea11-60a275d74050/course?studyYear=2027",
+        "title": "Business Management",
+        "awards": [
+          "BSc"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/business-management"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "N200"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/7622bbbd-6a86-fe9f-ea11-60a275d74050/course?studyYear=2027&optionId=8c2b538e-1f18-423e-b982-155771850e00",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": [
+          {
+            "amount": 17750,
+            "currency_label": "\u00a3",
+            "basis": "Per year",
+            "state": "Set",
+            "import_authorised": false
+          }
+        ]
+      }
+    },
+    {
+      "course_id": "C_UK017_02",
+      "stored": {
+        "course_id": "C_UK017_02",
+        "title": "BSc (Hons) Accounting and Finance",
+        "level": "UG",
+        "duration": "3 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/accounting-and-finance",
+      "application_url": "https://www.ucas.com/explore/courses/58e73a1d-7923-40c5-affe-b7485dfeebaa/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 3,
+        "duration_label": "3 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "N405",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/58e73a1d-7923-40c5-affe-b7485dfeebaa/course?studyYear=2027",
+        "title": "Accounting & Finance",
+        "awards": [
+          "BSc"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/accounting-and-finance"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "N405"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/58e73a1d-7923-40c5-affe-b7485dfeebaa/course?studyYear=2027&optionId=fd5cf571-eadf-4071-b8d6-94cf13f367e3",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": [
+          {
+            "amount": 17750,
+            "currency_label": "\u00a3",
+            "basis": "Per year",
+            "state": "Set",
+            "import_authorised": false
+          }
+        ]
+      }
+    },
+    {
+      "course_id": "C_UK017_04",
+      "stored": {
+        "course_id": "C_UK017_04",
+        "title": "BSc (Hons) Computer Science",
+        "level": "UG",
+        "duration": "3 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/computer-science",
+      "application_url": "https://www.ucas.com/explore/courses/2ed2d5b5-8446-4913-8405-9eb703e744c3/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 3,
+        "duration_label": "3 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "I104",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/2ed2d5b5-8446-4913-8405-9eb703e744c3/course?studyYear=2027",
+        "title": "Computer Science",
+        "awards": [
+          "BSc"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/computer-science"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "I104"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/2ed2d5b5-8446-4913-8405-9eb703e744c3/course?studyYear=2027&optionId=4f1f2e21-cf27-4363-82d7-497246dd3bbf",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": [
+          {
+            "amount": 17750,
+            "currency_label": "\u00a3",
+            "basis": "Per year",
+            "state": "Set",
+            "import_authorised": false
+          }
+        ]
+      }
+    },
+    {
+      "course_id": "C_UK017_06",
+      "stored": {
+        "course_id": "C_UK017_06",
+        "title": "BEng (Hons) Biomedical Engineering",
+        "level": "UG",
+        "duration": "3 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/biomedical-engineering-beng",
+      "application_url": "https://www.ucas.com/explore/courses/5e28be76-5b62-4d62-b1ec-5077341c39cc/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 3,
+        "duration_label": "3 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "H104",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/5e28be76-5b62-4d62-b1ec-5077341c39cc/course?studyYear=2027",
+        "title": "Biomedical Engineering",
+        "awards": [
+          "BEng"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/biomedical-engineering-beng"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "H104"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/5e28be76-5b62-4d62-b1ec-5077341c39cc/course?studyYear=2027&optionId=5d4abe1b-4d02-4f2a-95a1-026efbecf008",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": [
+          {
+            "amount": 17750,
+            "currency_label": "\u00a3",
+            "basis": "Per year",
+            "state": "Set",
+            "import_authorised": false
+          }
+        ]
+      }
+    },
+    {
+      "course_id": "C_UK017_07",
+      "stored": {
+        "course_id": "C_UK017_07",
+        "title": "BEng (Hons) Software Engineering",
+        "level": "UG",
+        "duration": "3 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/software-engineering",
+      "application_url": "https://www.ucas.com/explore/courses/759eacae-1874-4eeb-85f9-90c8a3d7c4b9/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 3,
+        "duration_label": "3 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "I302",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/759eacae-1874-4eeb-85f9-90c8a3d7c4b9/course?studyYear=2027",
+        "title": "Software Engineering",
+        "awards": [
+          "BEng"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/software-engineering"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "I302"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/759eacae-1874-4eeb-85f9-90c8a3d7c4b9/course?studyYear=2027&optionId=dd2cb742-f5d6-4519-9b06-785af8f4d1a7",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": [
+          {
+            "amount": 17750,
+            "currency_label": "\u00a3",
+            "basis": "Per year",
+            "state": "Set",
+            "import_authorised": false
+          }
+        ]
+      }
+    },
+    {
+      "course_id": "C_UK017_127",
+      "stored": {
+        "course_id": "C_UK017_127",
+        "title": "BSc (Hons) Professional Policing (with Foundation Year)",
+        "level": "UG",
+        "duration": "4 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/professional-policing-with-foundation-year",
+      "application_url": "https://www.ucas.com/explore/courses/919554a4-73f2-4bea-af06-843bf297b6be/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 4,
+        "duration_label": "4 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "L430",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/919554a4-73f2-4bea-af06-843bf297b6be/course?studyYear=2027",
+        "title": "Professional Policing with Foundation Year",
+        "awards": [
+          "BSc"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/professional-policing-with-foundation-year"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "L430"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/919554a4-73f2-4bea-af06-843bf297b6be/course?studyYear=2027&optionId=c22e7f7c-fbff-47ba-937d-385865337776",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": []
+      }
+    },
+    {
+      "course_id": "C_UK017_144",
+      "stored": {
+        "course_id": "C_UK017_144",
+        "title": "BEng (Hons) Software Engineering (with Foundation Year)",
+        "level": "UG",
+        "duration": "4 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/software-engineering-with-foundation-year",
+      "application_url": "https://www.ucas.com/explore/courses/a1d29924-fa1a-4438-9ecb-6a7c99c17006/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 4,
+        "duration_label": "4 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "I301",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/a1d29924-fa1a-4438-9ecb-6a7c99c17006/course?studyYear=2027",
+        "title": "Software Engineering with Foundation Year",
+        "awards": [
+          "BEng"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/software-engineering-with-foundation-year"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "I301"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/a1d29924-fa1a-4438-9ecb-6a7c99c17006/course?studyYear=2027&optionId=b513fed3-727b-41f5-b34b-ea66c8dbb4bc",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": []
+      }
+    },
+    {
+      "course_id": "C_UK017_145",
+      "stored": {
+        "course_id": "C_UK017_145",
+        "title": "BSc (Hons) Operating Department Practice",
+        "level": "UG",
+        "duration": "3 Years",
+        "location": "Medway Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/operating-department-practice",
+      "application_url": "https://www.ucas.com/explore/courses/6fa3c79b-ece7-8634-2111-c5f0f7fe0a09/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 3,
+        "duration_label": "3 years",
+        "campuses": [
+          "Medway"
+        ],
+        "ucas_code": "B991",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/6fa3c79b-ece7-8634-2111-c5f0f7fe0a09/course?studyYear=2027",
+        "title": "Operating Department Practice",
+        "awards": [
+          "BSc"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/operating-department-practice"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "B991"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/6fa3c79b-ece7-8634-2111-c5f0f7fe0a09/course?studyYear=2027&optionId=76fdf356-6945-4962-8e97-ed274c25619c",
+        "campus": "Medway Campus",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": [
+          {
+            "amount": 17750,
+            "currency_label": "\u00a3",
+            "basis": "Per year",
+            "state": "Set",
+            "import_authorised": false
+          }
+        ]
+      }
+    },
+    {
+      "course_id": "C_UK017_15",
+      "stored": {
+        "course_id": "C_UK017_15",
+        "title": "BSc (Hons) Adult Nursing",
+        "level": "UG",
+        "duration": "3 Years",
+        "location": "Canterbury/Medway Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/adult-nursing",
+      "application_url": "https://www.ucas.com/explore/courses/657057d6-ec00-1412-ce00-8eb243f88427/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 3,
+        "duration_label": "3 years",
+        "campuses": [
+          "Canterbury",
+          "Medway"
+        ],
+        "ucas_code": "B740",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/657057d6-ec00-1412-ce00-8eb243f88427/course?studyYear=2027",
+        "title": "Nursing (Adult)",
+        "awards": [
+          "BSc"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/adult-nursing"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "B740"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "application_source_recheck_required",
+      "reason": "Multiple matching UCAS options require campus selection: Main Site, Medway Campus"
+    },
+    {
+      "course_id": "C_UK017_151",
+      "stored": {
+        "course_id": "C_UK017_151",
+        "title": "BSc (Hons) Animal Science",
+        "level": "UG",
+        "duration": "3 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/animal-science",
+      "application_url": "https://www.ucas.com/explore/courses/53969f51-d2f3-4af4-acce-908a1063d840/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 3,
+        "duration_label": "3 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "C300",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/53969f51-d2f3-4af4-acce-908a1063d840/course?studyYear=2027",
+        "title": "Animal Science",
+        "awards": [
+          "BSc"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/animal-science"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "C300"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/53969f51-d2f3-4af4-acce-908a1063d840/course?studyYear=2027&optionId=642d3e8e-8a50-4802-8929-d0c48ef6423c",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": [
+          {
+            "amount": 17750,
+            "currency_label": "\u00a3",
+            "basis": "Per year",
+            "state": "Set",
+            "import_authorised": false
+          }
+        ]
+      }
+    },
+    {
+      "course_id": "C_UK017_152",
+      "stored": {
+        "course_id": "C_UK017_152",
+        "title": "BSc (Hons) Animal Science (with Foundation Year)",
+        "level": "UG",
+        "duration": "4 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/animal-science-with-foundation-year",
+      "application_url": "https://www.ucas.com/explore/courses/2033ef6f-ee14-4119-a8be-0040af737a97/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 4,
+        "duration_label": "4 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "C301",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/2033ef6f-ee14-4119-a8be-0040af737a97/course?studyYear=2027",
+        "title": "Animal Science with Foundation Year",
+        "awards": [
+          "BSc"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/animal-science-with-foundation-year"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "C301"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/2033ef6f-ee14-4119-a8be-0040af737a97/course?studyYear=2027&optionId=4bb3b0ae-1082-4029-acdf-daebbab46503",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": []
+      }
+    },
+    {
+      "course_id": "C_UK017_16",
+      "stored": {
+        "course_id": "C_UK017_16",
+        "title": "BSc (Hons) Physiotherapy",
+        "level": "UG",
+        "duration": "3 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/physiotherapy",
+      "application_url": "https://www.ucas.com/explore/courses/6bfc26a9-d6d5-40f1-ac8c-a78aa381b43c/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 3,
+        "duration_label": "3 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "B160",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/6bfc26a9-d6d5-40f1-ac8c-a78aa381b43c/course?studyYear=2027",
+        "title": "Physiotherapy",
+        "awards": [
+          "BSc"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/physiotherapy"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "B160"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/6bfc26a9-d6d5-40f1-ac8c-a78aa381b43c/course?studyYear=2027&optionId=1a6f65fd-059b-431c-b660-84529e2f7276",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": [
+          {
+            "amount": 17750,
+            "currency_label": "\u00a3",
+            "basis": "Per year",
+            "state": "Set",
+            "import_authorised": false
+          }
+        ]
+      }
+    },
+    {
+      "course_id": "C_UK017_161",
+      "stored": {
+        "course_id": "C_UK017_161",
+        "title": "BSc (Hons) Business Economics",
+        "level": "UG",
+        "duration": "3 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/business-economics",
+      "application_url": "https://www.ucas.com/explore/courses/e8daff2e-a310-4413-8c28-7a7f223ae1ee/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 3,
+        "duration_label": "3 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "NC20",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/e8daff2e-a310-4413-8c28-7a7f223ae1ee/course?studyYear=2027",
+        "title": "Business Economics",
+        "awards": [
+          "BSc"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/business-economics"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "NC20"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/e8daff2e-a310-4413-8c28-7a7f223ae1ee/course?studyYear=2027&optionId=5b37c9a6-ed23-4d93-bba4-197786a28ff6",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": [
+          {
+            "amount": 17750,
+            "currency_label": "\u00a3",
+            "basis": "Per year",
+            "state": "Set",
+            "import_authorised": false
+          }
+        ]
+      }
+    },
+    {
+      "course_id": "C_UK017_165",
+      "stored": {
+        "course_id": "C_UK017_165",
+        "title": "BEng (Hons) Building Services Engineering",
+        "level": "UG",
+        "duration": "3 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/building-services-engineering",
+      "application_url": "https://www.ucas.com/explore/courses/c5d2d45e-216b-41fa-bd5f-eaea310f2774/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 3,
+        "duration_label": "3 years",
+        "campuses": [
+          "Canterbury Campus"
+        ],
+        "ucas_code": "H108",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/c5d2d45e-216b-41fa-bd5f-eaea310f2774/course?studyYear=2027",
+        "title": "Building Services Engineering",
+        "awards": [
+          "BEng"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/building-services-engineering"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "H108"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/c5d2d45e-216b-41fa-bd5f-eaea310f2774/course?studyYear=2027&optionId=842e7369-fc7a-4373-b54e-771a4afdf133",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": [
+          {
+            "amount": 17750,
+            "currency_label": "\u00a3",
+            "basis": "Per year",
+            "state": "Set",
+            "import_authorised": false
+          }
+        ]
+      }
+    },
+    {
+      "course_id": "C_UK017_166",
+      "stored": {
+        "course_id": "C_UK017_166",
+        "title": "BEng (Hons) Building Services Engineering (with Foundation Year)",
+        "level": "UG",
+        "duration": "4 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/building-services-engineering-with-foundation-year",
+      "application_url": "https://www.ucas.com/explore/courses/91f6dcc4-e756-4cd2-b8c4-d70b1b3ffb31/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 4,
+        "duration_label": "4 years",
+        "campuses": [
+          "Canterbury Campus"
+        ],
+        "ucas_code": "H138",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/91f6dcc4-e756-4cd2-b8c4-d70b1b3ffb31/course?studyYear=2027",
+        "title": "Building Services Engineering with Foundation Year",
+        "awards": [
+          "BEng"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/building-services-engineering-with-foundation-year"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "H138"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/91f6dcc4-e756-4cd2-b8c4-d70b1b3ffb31/course?studyYear=2027&optionId=51b3e51c-43e4-4267-8a77-50a0defa0217",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": []
+      }
+    },
+    {
+      "course_id": "C_UK017_169",
+      "stored": {
+        "course_id": "C_UK017_169",
+        "title": "BA (Hons) Archaeology with Foundation Year",
+        "level": "UG",
+        "duration": "4 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/archaeology-with-foundation-year",
+      "application_url": "https://www.ucas.com/explore/courses/0b6c1dff-0bfa-434a-b3be-60ed64be96f7/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 4,
+        "duration_label": "4 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "V402",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/0b6c1dff-0bfa-434a-b3be-60ed64be96f7/course?studyYear=2027",
+        "title": "Archaeology with Foundation Year",
+        "awards": [
+          "BA"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/archaeology-with-foundation-year"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "V402"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/0b6c1dff-0bfa-434a-b3be-60ed64be96f7/course?studyYear=2027&optionId=d77540e9-8e82-4317-ac0f-780e21b54136",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": []
+      }
+    },
+    {
+      "course_id": "C_UK017_17",
+      "stored": {
+        "course_id": "C_UK017_17",
+        "title": "BSc (Hons) Sport and Exercise Science",
+        "level": "UG",
+        "duration": "3 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/sport-and-exercise-science",
+      "application_url": "https://www.ucas.com/explore/courses/978790f8-9502-5bea-2a40-29a972e87e3a/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 3,
+        "duration_label": "3 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "C600",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/978790f8-9502-5bea-2a40-29a972e87e3a/course?studyYear=2027",
+        "title": "Sport & Exercise Science",
+        "awards": [
+          "BSc"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/sport-and-exercise-science"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "C600"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/978790f8-9502-5bea-2a40-29a972e87e3a/course?studyYear=2027&optionId=1d1fabc2-d764-40c6-bb4f-77b0fdf9edd5",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": [
+          {
+            "amount": 17750,
+            "currency_label": "\u00a3",
+            "basis": "Per year",
+            "state": "Set",
+            "import_authorised": false
+          }
+        ]
+      }
+    },
+    {
+      "course_id": "C_UK017_170",
+      "stored": {
+        "course_id": "C_UK017_170",
+        "title": "MSc Advanced Manufacturing Systems and Technology",
+        "level": "PG",
+        "duration": "1 Year",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/postgraduate/advanced-manufacturing-systems-and-technology",
+      "application_url": "https://studentrecords.canterbury.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D09PFCENGN002&code2=0002",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": null,
+        "duration_years": 1,
+        "duration_label": "1 year",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": null,
+        "variant": null,
+        "application_url": "https://studentrecords.canterbury.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D09PFCENGN002&code2=0002",
+        "title": "Advanced Manufacturing Systems & Technology",
+        "awards": [
+          "MSc"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/postgraduate/advanced-manufacturing-systems-and-technology"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "direct_form_matched_international_window_unconfirmed",
+      "application": {
+        "status": "direct_form_matched_international_window_unconfirmed",
+        "start_date": "2027-09-13",
+        "student_visa_sponsorship_confirmed": false
+      }
+    },
+    {
+      "course_id": "C_UK017_171",
+      "stored": {
+        "course_id": "C_UK017_171",
+        "title": "MSc Applied Clinical Psychology",
+        "level": "PG",
+        "duration": "1 Year",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/postgraduate/applied-clinical-psychology",
+      "application_url": null,
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": null,
+        "duration_years": 1,
+        "duration_label": "1 year",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": null,
+        "variant": null,
+        "application_url": null,
+        "title": "Applied Clinical Psychology",
+        "awards": [
+          "MSc"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/postgraduate/applied-clinical-psychology"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "no_exact_application_link_published",
+      "reason": "The reviewed university option has no supported application link."
+    },
+    {
+      "course_id": "C_UK017_172",
+      "stored": {
+        "course_id": "C_UK017_172",
+        "title": "MSc Applied Physical Activity and Health",
+        "level": "PG",
+        "duration": "1 Year",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/postgraduate/applied-physical-activity-health",
+      "application_url": "https://studentrecords.canterbury.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D09PFCSPES002&code2=0002",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": null,
+        "duration_years": 1,
+        "duration_label": "1 year",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": null,
+        "variant": null,
+        "application_url": "https://studentrecords.canterbury.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D09PFCSPES002&code2=0002",
+        "title": "Applied Physical Activity & Health",
+        "awards": [
+          "MSc"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/postgraduate/applied-physical-activity-health"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "direct_form_matched_international_window_unconfirmed",
+      "application": {
+        "status": "direct_form_matched_international_window_unconfirmed",
+        "start_date": "2027-09-13",
+        "student_visa_sponsorship_confirmed": false
+      }
+    },
+    {
+      "course_id": "C_UK017_173",
+      "stored": {
+        "course_id": "C_UK017_173",
+        "title": "MSc Clinical Education",
+        "level": "PG",
+        "duration": "1 Year",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/postgraduate/clinical-education",
+      "application_url": "https://studentrecords.canterbury.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D09PFCNURS005&code2=0002",
+      "course_details": {
+        "mode": "Full-time Intercalation Medical Students",
+        "delivery": "On campus",
+        "duration_years": 1,
+        "duration_label": "1 year",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": null,
+        "variant": null,
+        "application_url": "https://studentrecords.canterbury.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D09PFCNURS005&code2=0002",
+        "title": "Clinical Education",
+        "awards": [
+          "MSc"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/postgraduate/clinical-education"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "direct_form_matched_international_window_unconfirmed",
+      "application": {
+        "status": "direct_form_matched_international_window_unconfirmed",
+        "start_date": "2027-09-13",
+        "student_visa_sponsorship_confirmed": false
+      }
+    },
+    {
+      "course_id": "C_UK017_175",
+      "stored": {
+        "course_id": "C_UK017_175",
+        "title": "MSc Construction Engineering Project Management",
+        "level": "PG",
+        "duration": "1 Year",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/construction-engineering-project-management",
+      "application_url": "https://studentrecords.canterbury.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D09PFCENGN003&code2=0002",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": null,
+        "duration_years": 1,
+        "duration_label": "1 year",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": null,
+        "variant": null,
+        "application_url": "https://studentrecords.canterbury.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D09PFCENGN003&code2=0002",
+        "title": "Construction Engineering Project Management",
+        "awards": [
+          "MSc"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/construction-engineering-project-management"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "direct_form_matched_international_window_unconfirmed",
+      "application": {
+        "status": "direct_form_matched_international_window_unconfirmed",
+        "start_date": "2027-09-13",
+        "student_visa_sponsorship_confirmed": false
+      }
+    },
+    {
+      "course_id": "C_UK017_179",
+      "stored": {
+        "course_id": "C_UK017_179",
+        "title": "MSc Psychology (Conversion)",
+        "level": "PG",
+        "duration": "1 Year",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/postgraduate/psychology-conversion",
+      "application_url": null,
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 1,
+        "duration_label": "1 year",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": null,
+        "variant": null,
+        "application_url": null,
+        "title": "Psychology (Conversion)",
+        "awards": [
+          "MSc"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/postgraduate/psychology-conversion"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "no_exact_application_link_published",
+      "reason": "The reviewed university option has no supported application link."
+    },
+    {
+      "course_id": "C_UK017_18",
+      "stored": {
+        "course_id": "C_UK017_18",
+        "title": "BA (Hons) Film Production",
+        "level": "UG",
+        "duration": "3 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/film-production",
+      "application_url": "https://www.ucas.com/explore/courses/0f88a145-7ef2-4489-bda5-3026e252a8ea/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 3,
+        "duration_label": "3 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "P313",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/0f88a145-7ef2-4489-bda5-3026e252a8ea/course?studyYear=2027",
+        "title": "Film Production",
+        "awards": [
+          "BA"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/film-production"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "P313"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/0f88a145-7ef2-4489-bda5-3026e252a8ea/course?studyYear=2027&optionId=ff4ece1b-ca29-40ee-bbfb-389449c3794d",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": [
+          {
+            "amount": 17750,
+            "currency_label": "\u00a3",
+            "basis": "Per year",
+            "state": "Set",
+            "import_authorised": false
+          }
+        ]
+      }
+    },
+    {
+      "course_id": "C_UK017_188",
+      "stored": {
+        "course_id": "C_UK017_188",
+        "title": "BSc (Hons) Business Information Technology",
+        "level": "UG",
+        "duration": "3 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/business-information-technology",
+      "application_url": "https://www.ucas.com/explore/courses/58ef7c61-a75c-9d39-f85d-63b80b454c3e/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 3,
+        "duration_label": "3 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "GN41",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/58ef7c61-a75c-9d39-f85d-63b80b454c3e/course?studyYear=2027",
+        "title": "Business Information Technology",
+        "awards": [
+          "BSc"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/business-information-technology"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "GN41"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/58ef7c61-a75c-9d39-f85d-63b80b454c3e/course?studyYear=2027&optionId=5ce7e38d-1f74-4eb5-b942-a27c4c7fd491",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": [
+          {
+            "amount": 17750,
+            "currency_label": "\u00a3",
+            "basis": "Per year",
+            "state": "Set",
+            "import_authorised": false
+          }
+        ]
+      }
+    },
+    {
+      "course_id": "C_UK017_189",
+      "stored": {
+        "course_id": "C_UK017_189",
+        "title": "BSc (Hons) Business Information Technology (with Foundation Year)",
+        "level": "UG",
+        "duration": "4 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/business-information-technology-with-foundation-year",
+      "application_url": "https://www.ucas.com/explore/courses/1e76f9da-9002-468a-9677-c3a1a06e9999/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 4,
+        "duration_label": "4 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "GN4F",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/1e76f9da-9002-468a-9677-c3a1a06e9999/course?studyYear=2027",
+        "title": "Business Information Technology with Foundation Year",
+        "awards": [
+          "BSc"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/business-information-technology-with-foundation-year"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "GN4F"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/1e76f9da-9002-468a-9677-c3a1a06e9999/course?studyYear=2027&optionId=0a46e00c-af37-4aa7-ade5-b233cef25e4f",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": []
+      }
+    },
+    {
+      "course_id": "C_UK017_196",
+      "stored": {
+        "course_id": "C_UK017_196",
+        "title": "BEng (Hons) Chemical Engineering",
+        "level": "UG",
+        "duration": "3 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/chemical-engineering-beng",
+      "application_url": "https://www.ucas.com/explore/courses/1e7ad9fe-8f1e-4ecb-9a06-64c970a5a4a9/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 3,
+        "duration_label": "3 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "H103",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/1e7ad9fe-8f1e-4ecb-9a06-64c970a5a4a9/course?studyYear=2027",
+        "title": "Chemical Engineering",
+        "awards": [
+          "BEng"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/chemical-engineering-beng"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "H103"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/1e7ad9fe-8f1e-4ecb-9a06-64c970a5a4a9/course?studyYear=2027&optionId=ef04ec25-a1f2-4234-9133-9a3090abc354",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": [
+          {
+            "amount": 17750,
+            "currency_label": "\u00a3",
+            "basis": "Per year",
+            "state": "Set",
+            "import_authorised": false
+          }
+        ]
+      }
+    },
+    {
+      "course_id": "C_UK017_197",
+      "stored": {
+        "course_id": "C_UK017_197",
+        "title": "BEng (Hons) Chemical Engineering (with Foundation Year)",
+        "level": "UG",
+        "duration": "4 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/chemical-engineering-with-foundation-year",
+      "application_url": "https://www.ucas.com/explore/courses/9d5d2122-4347-44c0-8e8b-85f0ad3c7b79/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 4,
+        "duration_label": "4 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "H101",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/9d5d2122-4347-44c0-8e8b-85f0ad3c7b79/course?studyYear=2027",
+        "title": "Chemical Engineering with Foundation Year",
+        "awards": [
+          "BEng"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/chemical-engineering-with-foundation-year"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "H101"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/9d5d2122-4347-44c0-8e8b-85f0ad3c7b79/course?studyYear=2027&optionId=2df6da03-e789-4287-839e-c4101f158291",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": []
+      }
+    },
+    {
+      "course_id": "C_UK017_23",
+      "stored": {
+        "course_id": "C_UK017_23",
+        "title": "MSc Cyber Security",
+        "level": "PG",
+        "duration": "1 Year",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/postgraduate/cybersecurity",
+      "application_url": "https://studentrecords.canterbury.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D09PFCCOMP001&code2=0002",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": null,
+        "duration_years": 1,
+        "duration_label": "1 year",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": null,
+        "variant": null,
+        "application_url": "https://studentrecords.canterbury.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D09PFCCOMP001&code2=0002",
+        "title": "Cybersecurity",
+        "awards": [
+          "MSc"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/postgraduate/cybersecurity"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "direct_form_matched_international_window_unconfirmed",
+      "application": {
+        "status": "direct_form_matched_international_window_unconfirmed",
+        "start_date": "2027-09-13",
+        "student_visa_sponsorship_confirmed": false
+      }
+    },
+    {
+      "course_id": "C_UK017_25",
+      "stored": {
+        "course_id": "C_UK017_25",
+        "title": "MA Education",
+        "level": "PG",
+        "duration": "1 Year",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/postgraduate/education",
+      "application_url": "https://studentrecords.canterbury.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D09PFCEDUC001&code2=0002",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 1,
+        "duration_label": "1 year",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": null,
+        "variant": null,
+        "application_url": "https://studentrecords.canterbury.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D09PFCEDUC001&code2=0002",
+        "title": "Education",
+        "awards": [
+          "MA"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/postgraduate/education"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "direct_form_matched_international_window_unconfirmed",
+      "application": {
+        "status": "direct_form_matched_international_window_unconfirmed",
+        "start_date": "2027-09-13",
+        "student_visa_sponsorship_confirmed": false
+      }
+    },
+    {
+      "course_id": "C_UK017_29",
+      "stored": {
+        "course_id": "C_UK017_29",
+        "title": "BA (Hons) History",
+        "level": "UG",
+        "duration": "3 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/history",
+      "application_url": "https://www.ucas.com/explore/courses/303018aa-1761-0fb0-bc8d-fbfc2b4289a8/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 3,
+        "duration_label": "3 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "V100",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/303018aa-1761-0fb0-bc8d-fbfc2b4289a8/course?studyYear=2027",
+        "title": "History",
+        "awards": [
+          "BA"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/history"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "V100"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/303018aa-1761-0fb0-bc8d-fbfc2b4289a8/course?studyYear=2027&optionId=fa3417fd-ed65-4d2d-bd79-e43f744e8c73",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": [
+          {
+            "amount": 17750,
+            "currency_label": "\u00a3",
+            "basis": "Per year",
+            "state": "Set",
+            "import_authorised": false
+          }
+        ]
+      }
+    },
+    {
+      "course_id": "C_UK017_32",
+      "stored": {
+        "course_id": "C_UK017_32",
+        "title": "BSc (Hons) Business Management (with Foundation Year)",
+        "level": "UG",
+        "duration": "4 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/business-management-with-foundation-year",
+      "application_url": "https://www.ucas.com/explore/courses/5fe2368a-298d-4086-b6df-142dd6301227/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 4,
+        "duration_label": "4 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "N205",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/5fe2368a-298d-4086-b6df-142dd6301227/course?studyYear=2027",
+        "title": "Business Management with Foundation Year",
+        "awards": [
+          "BSc"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/business-management-with-foundation-year"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "N205"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/5fe2368a-298d-4086-b6df-142dd6301227/course?studyYear=2027&optionId=12283d92-406b-4357-8526-c0e8e0faeaac",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": []
+      }
+    },
+    {
+      "course_id": "C_UK017_33",
+      "stored": {
+        "course_id": "C_UK017_33",
+        "title": "BSc (Hons) Computer Science (with Foundation Year)",
+        "level": "UG",
+        "duration": "4 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/computer-science-with-foundation-year",
+      "application_url": "https://www.ucas.com/explore/courses/36ad060d-60db-48e6-86d4-4bf0f1b507d4/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 4,
+        "duration_label": "4 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "I10F",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/36ad060d-60db-48e6-86d4-4bf0f1b507d4/course?studyYear=2027",
+        "title": "Computer Science with Foundation Year",
+        "awards": [
+          "BSc"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/computer-science-with-foundation-year"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "I10F"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/36ad060d-60db-48e6-86d4-4bf0f1b507d4/course?studyYear=2027&optionId=2169c228-ef6b-49d4-856b-fe49cd71d94a",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": []
+      }
+    },
+    {
+      "course_id": "C_UK017_34",
+      "stored": {
+        "course_id": "C_UK017_34",
+        "title": "BSc (Hons) Nursing (Child)",
+        "level": "UG",
+        "duration": "3 Years",
+        "location": "Canterbury/Medway Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/child-nursing",
+      "application_url": "https://www.ucas.com/explore/courses/51d86cb5-4b7d-5808-c901-4609c1d5be2e/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 3,
+        "duration_label": "3 years",
+        "campuses": [
+          "Canterbury",
+          "Medway"
+        ],
+        "ucas_code": "B730",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/51d86cb5-4b7d-5808-c901-4609c1d5be2e/course?studyYear=2027",
+        "title": "Nursing (Child)",
+        "awards": [
+          "BSc"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/child-nursing"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "B730"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "application_source_recheck_required",
+      "reason": "Multiple matching UCAS options require campus selection: Main Site, Medway Campus"
+    },
+    {
+      "course_id": "C_UK017_35",
+      "stored": {
+        "course_id": "C_UK017_35",
+        "title": "BSc (Hons) Nursing (Mental Health)",
+        "level": "UG",
+        "duration": "3 Years",
+        "location": "Canterbury/Medway Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/mental-health-nursing",
+      "application_url": "https://www.ucas.com/explore/courses/980b6732-c51f-cd88-8cba-ba69c1eff08a/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 3,
+        "duration_label": "3 years",
+        "campuses": [
+          "Canterbury",
+          "Medway"
+        ],
+        "ucas_code": "B760",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/980b6732-c51f-cd88-8cba-ba69c1eff08a/course?studyYear=2027",
+        "title": "Nursing (Mental Health)",
+        "awards": [
+          "BSc"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/mental-health-nursing"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "B760"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "application_source_recheck_required",
+      "reason": "Multiple matching UCAS options require campus selection: Main Site, Medway Campus"
+    },
+    {
+      "course_id": "C_UK017_36",
+      "stored": {
+        "course_id": "C_UK017_36",
+        "title": "LLB (Hons) Law (with Foundation Year)",
+        "level": "UG",
+        "duration": "4 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/law-with-foundation-year",
+      "application_url": "https://www.ucas.com/explore/courses/56f5f79f-883c-4d2f-8a62-fa3b0be9aed0/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 4,
+        "duration_label": "4 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "M10F",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/56f5f79f-883c-4d2f-8a62-fa3b0be9aed0/course?studyYear=2027",
+        "title": "Law with Foundation Year",
+        "awards": [
+          "LL.B."
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/law-with-foundation-year"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "M10F"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/56f5f79f-883c-4d2f-8a62-fa3b0be9aed0/course?studyYear=2027&optionId=f4b34c1c-1670-4032-91d5-30fc21f06650",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": []
+      }
+    },
+    {
+      "course_id": "C_UK017_41",
+      "stored": {
+        "course_id": "C_UK017_41",
+        "title": "LLM International Law",
+        "level": "PG",
+        "duration": "1 Year",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/postgraduate/international-law",
+      "application_url": "https://studentrecords.canterbury.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D09PFCLAWS001&code2=0002",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": null,
+        "duration_years": 1,
+        "duration_label": "1 year",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": null,
+        "variant": null,
+        "application_url": "https://studentrecords.canterbury.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D09PFCLAWS001&code2=0002",
+        "title": "International Law",
+        "awards": [
+          "LLM"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/postgraduate/international-law"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "direct_form_matched_international_window_unconfirmed",
+      "application": {
+        "status": "direct_form_matched_international_window_unconfirmed",
+        "start_date": "2027-09-13",
+        "student_visa_sponsorship_confirmed": false
+      }
+    },
+    {
+      "course_id": "C_UK017_45",
+      "stored": {
+        "course_id": "C_UK017_45",
+        "title": "MA Media and Communications",
+        "level": "PG",
+        "duration": "1 Year",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/postgraduate/media-communications",
+      "application_url": "https://studentrecords.canterbury.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D09PFCMDIA001&code2=0002",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 1,
+        "duration_label": "1 year",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": null,
+        "variant": null,
+        "application_url": "https://studentrecords.canterbury.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D09PFCMDIA001&code2=0002",
+        "title": "Media & Communications",
+        "awards": [
+          "MA"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/postgraduate/media-communications"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "direct_form_matched_international_window_unconfirmed",
+      "application": {
+        "status": "direct_form_matched_international_window_unconfirmed",
+        "start_date": "2027-09-13",
+        "student_visa_sponsorship_confirmed": false
+      }
+    },
+    {
+      "course_id": "C_UK017_52",
+      "stored": {
+        "course_id": "C_UK017_52",
+        "title": "BSc (Hons) Adult Nursing (with Foundation Year)",
+        "level": "UG",
+        "duration": "4 Years",
+        "location": "Medway Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/nursing-adult-foundation-year",
+      "application_url": "https://www.ucas.com/explore/courses/60ee8e46-8b08-4491-aefd-983bc268d582/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time Medway",
+        "delivery": "On campus",
+        "duration_years": 4,
+        "duration_label": "4 years",
+        "campuses": [
+          "Medway"
+        ],
+        "ucas_code": "B741",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/60ee8e46-8b08-4491-aefd-983bc268d582/course?studyYear=2027",
+        "title": "Nursing (Adult) with Foundation Year",
+        "awards": [
+          "BSc"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/nursing-adult-foundation-year"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "B741"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/60ee8e46-8b08-4491-aefd-983bc268d582/course?studyYear=2027&optionId=afbd51e8-dfe9-42e4-a7d3-c44a3ee9da31",
+        "campus": "Medway Campus",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": []
+      }
+    },
+    {
+      "course_id": "C_UK017_56",
+      "stored": {
+        "course_id": "C_UK017_56",
+        "title": "LLB (Hons) Law with Criminology",
+        "level": "UG",
+        "duration": "3 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/law-with-criminology",
+      "application_url": "https://www.ucas.com/explore/courses/d9c4e899-45d9-6e34-52f1-aa6b887a5e9f/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 3,
+        "duration_label": "3 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "ML13",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/d9c4e899-45d9-6e34-52f1-aa6b887a5e9f/course?studyYear=2027",
+        "title": "Law with Criminology",
+        "awards": [
+          "LL.B."
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/law-with-criminology"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "ML13"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/d9c4e899-45d9-6e34-52f1-aa6b887a5e9f/course?studyYear=2027&optionId=a82ac11a-4d5d-4d62-85ef-449ec507668a",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": [
+          {
+            "amount": 17750,
+            "currency_label": "\u00a3",
+            "basis": "Per year",
+            "state": "Set",
+            "import_authorised": false
+          }
+        ]
+      }
+    },
+    {
+      "course_id": "C_UK017_65",
+      "stored": {
+        "course_id": "C_UK017_65",
+        "title": "BA (Hons) Early Childhood Studies",
+        "level": "UG",
+        "duration": "3 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/early-childhood-studies",
+      "application_url": "https://www.ucas.com/explore/courses/92301807-2023-8eb6-cdb9-e453da8404e2/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 3,
+        "duration_label": "3 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "X310",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/92301807-2023-8eb6-cdb9-e453da8404e2/course?studyYear=2027",
+        "title": "Early Childhood Studies",
+        "awards": [
+          "BA"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/early-childhood-studies"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "X310"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/92301807-2023-8eb6-cdb9-e453da8404e2/course?studyYear=2027&optionId=6750f9ad-1d5d-4782-a3b8-708eb84fb32d",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": [
+          {
+            "amount": 17750,
+            "currency_label": "\u00a3",
+            "basis": "Per year",
+            "state": "Set",
+            "import_authorised": false
+          }
+        ]
+      }
+    },
+    {
+      "course_id": "C_UK017_67",
+      "stored": {
+        "course_id": "C_UK017_67",
+        "title": "BSc (Hons) Diagnostic Radiography",
+        "level": "UG",
+        "duration": "3 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/diagnostic-radiography",
+      "application_url": "https://www.ucas.com/explore/courses/5e20191f-41dd-db03-a579-5e46c6571446/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 3,
+        "duration_label": "3 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "B821",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/5e20191f-41dd-db03-a579-5e46c6571446/course?studyYear=2027",
+        "title": "Diagnostic Radiography",
+        "awards": [
+          "BSc"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/diagnostic-radiography"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "B821"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/5e20191f-41dd-db03-a579-5e46c6571446/course?studyYear=2027&optionId=cf2c9e81-29dc-4d00-a778-af8989ecb95f",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": [
+          {
+            "amount": 17750,
+            "currency_label": "\u00a3",
+            "basis": "Per year",
+            "state": "Set",
+            "import_authorised": false
+          }
+        ]
+      }
+    },
+    {
+      "course_id": "C_UK017_68",
+      "stored": {
+        "course_id": "C_UK017_68",
+        "title": "BSc (Hons) Occupational Therapy",
+        "level": "UG",
+        "duration": "3 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/occupational-therapy",
+      "application_url": "https://www.ucas.com/explore/courses/b0f31872-02ff-2488-a783-cf3291518160/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 3,
+        "duration_label": "3 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "B920",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/b0f31872-02ff-2488-a783-cf3291518160/course?studyYear=2027",
+        "title": "Occupational Therapy",
+        "awards": [
+          "BSc"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/occupational-therapy"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "B920"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/b0f31872-02ff-2488-a783-cf3291518160/course?studyYear=2027&optionId=d82c033b-57e9-4206-a1f3-916584ec3708",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": [
+          {
+            "amount": 17750,
+            "currency_label": "\u00a3",
+            "basis": "Per year",
+            "state": "Set",
+            "import_authorised": false
+          }
+        ]
+      }
+    },
+    {
+      "course_id": "C_UK017_76",
+      "stored": {
+        "course_id": "C_UK017_76",
+        "title": "BSc (Hons) Biomedical Science",
+        "level": "UG",
+        "duration": "3 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/biomedical-science",
+      "application_url": "https://www.ucas.com/explore/courses/c8668681-31d8-4eff-a02a-95ac8ae77ba4/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 3,
+        "duration_label": "3 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "B102",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/c8668681-31d8-4eff-a02a-95ac8ae77ba4/course?studyYear=2027",
+        "title": "Biomedical Science",
+        "awards": [
+          "BSc"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/biomedical-science"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "B102"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/c8668681-31d8-4eff-a02a-95ac8ae77ba4/course?studyYear=2027&optionId=d142b428-fdda-4869-884e-4e7b9826b698",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": [
+          {
+            "amount": 17750,
+            "currency_label": "\u00a3",
+            "basis": "Per year",
+            "state": "Set",
+            "import_authorised": false
+          }
+        ]
+      }
+    },
+    {
+      "course_id": "C_UK017_77",
+      "stored": {
+        "course_id": "C_UK017_77",
+        "title": "BSc (Hons) Biomedical Science (with Foundation Year)",
+        "level": "UG",
+        "duration": "4 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/biomedical-science-with-foundation-year",
+      "application_url": "https://www.ucas.com/explore/courses/c2aa5a0b-bdbb-411b-beaf-0043c98787e3/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 4,
+        "duration_label": "4 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "B10F",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/c2aa5a0b-bdbb-411b-beaf-0043c98787e3/course?studyYear=2027",
+        "title": "Biomedical Science with Foundation Year",
+        "awards": [
+          "BSc"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/biomedical-science-with-foundation-year"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "B10F"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/c2aa5a0b-bdbb-411b-beaf-0043c98787e3/course?studyYear=2027&optionId=d939fe39-570f-48af-b167-31326d61704d",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": []
+      }
+    },
+    {
+      "course_id": "C_UK017_82",
+      "stored": {
+        "course_id": "C_UK017_82",
+        "title": "BA (Hons) History (with Foundation Year)",
+        "level": "UG",
+        "duration": "4 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/history-with-foundation-year",
+      "application_url": "https://www.ucas.com/explore/courses/6354257a-9b8c-8e52-ef00-5a7b116ee847/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 4,
+        "duration_label": "4 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "V103",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/6354257a-9b8c-8e52-ef00-5a7b116ee847/course?studyYear=2027",
+        "title": "History with Foundation Year",
+        "awards": [
+          "BA"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/history-with-foundation-year"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "V103"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/6354257a-9b8c-8e52-ef00-5a7b116ee847/course?studyYear=2027&optionId=ec2db86e-0178-4a48-9052-da66c55e5464",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": []
+      }
+    },
+    {
+      "course_id": "C_UK017_84",
+      "stored": {
+        "course_id": "C_UK017_84",
+        "title": "BA (Hons) Film Production (with Foundation Year)",
+        "level": "UG",
+        "duration": "4 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/film-production-with-foundation-year",
+      "application_url": "https://www.ucas.com/explore/courses/304bcd68-616f-40fc-96e7-c4ed838695c4/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 4,
+        "duration_label": "4 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "P302",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/304bcd68-616f-40fc-96e7-c4ed838695c4/course?studyYear=2027",
+        "title": "Film Production with Foundation Year",
+        "awards": [
+          "BA"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/film-production-with-foundation-year"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "P302"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/304bcd68-616f-40fc-96e7-c4ed838695c4/course?studyYear=2027&optionId=c08401ef-673f-4f18-bb5f-81a5e404f95e",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": []
+      }
+    },
+    {
+      "course_id": "C_UK017_85",
+      "stored": {
+        "course_id": "C_UK017_85",
+        "title": "BEng (Hons) Biomedical Engineering (with Foundation Year)",
+        "level": "UG",
+        "duration": "4 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/biomedical-engineering-with-foundation-year",
+      "application_url": "https://www.ucas.com/explore/courses/d395de38-0f4b-4067-bb91-b69440d3ec7e/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 4,
+        "duration_label": "4 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "H100",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/d395de38-0f4b-4067-bb91-b69440d3ec7e/course?studyYear=2027",
+        "title": "Biomedical Engineering with Foundation Year",
+        "awards": [
+          "BEng"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/biomedical-engineering-with-foundation-year"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "H100"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/d395de38-0f4b-4067-bb91-b69440d3ec7e/course?studyYear=2027&optionId=3badcb21-b06a-4187-80a8-5ad75a1721e2",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": []
+      }
+    },
+    {
+      "course_id": "C_UK017_86",
+      "stored": {
+        "course_id": "C_UK017_86",
+        "title": "BSc (Hons) Sport and Exercise Science (with Foundation Year)",
+        "level": "UG",
+        "duration": "4 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/sport-and-exercise-science-with-foundation-year",
+      "application_url": "https://www.ucas.com/explore/courses/b75d3a6e-4061-d8f9-3015-3eb23639aa39/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 4,
+        "duration_label": "4 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "C608",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/b75d3a6e-4061-d8f9-3015-3eb23639aa39/course?studyYear=2027",
+        "title": "Sport & Exercise Science with Foundation Year",
+        "awards": [
+          "BSc"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/sport-and-exercise-science-with-foundation-year"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "C608"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/b75d3a6e-4061-d8f9-3015-3eb23639aa39/course?studyYear=2027&optionId=2f8d7e6f-8666-4175-ab0e-578b154b510d",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": []
+      }
+    },
+    {
+      "course_id": "C_UK017_87",
+      "stored": {
+        "course_id": "C_UK017_87",
+        "title": "BSc (Hons) Public Health",
+        "level": "UG",
+        "duration": "3 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/public-health",
+      "application_url": "https://www.ucas.com/explore/courses/e0306ff0-47de-455a-8f7d-711ff8633e44/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 3,
+        "duration_label": "3 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "B910",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/e0306ff0-47de-455a-8f7d-711ff8633e44/course?studyYear=2027",
+        "title": "Public Health",
+        "awards": [
+          "BSc"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/public-health"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "B910"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/e0306ff0-47de-455a-8f7d-711ff8633e44/course?studyYear=2027&optionId=56c011a9-5d36-4f48-b4f3-0d15b8440277",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": [
+          {
+            "amount": 17750,
+            "currency_label": "\u00a3",
+            "basis": "Per year",
+            "state": "Set",
+            "import_authorised": false
+          }
+        ]
+      }
+    },
+    {
+      "course_id": "C_UK017_88",
+      "stored": {
+        "course_id": "C_UK017_88",
+        "title": "BSc (Hons) Public Health (with Foundation Year)",
+        "level": "UG",
+        "duration": "4 Years",
+        "location": "Canterbury Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/public-health-with-foundation-year",
+      "application_url": "https://www.ucas.com/explore/courses/a8d42bfd-4967-4b53-9d03-2bd44b565cf1/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 4,
+        "duration_label": "4 years",
+        "campuses": [
+          "Canterbury"
+        ],
+        "ucas_code": "B911",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/a8d42bfd-4967-4b53-9d03-2bd44b565cf1/course?studyYear=2027",
+        "title": "Public Health with Foundation Year",
+        "awards": [
+          "BSc"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/public-health-with-foundation-year"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "B911"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/a8d42bfd-4967-4b53-9d03-2bd44b565cf1/course?studyYear=2027&optionId=8101c8c9-528e-4b6e-b134-6f0d1d96f35a",
+        "campus": "Main Site",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": []
+      }
+    },
+    {
+      "course_id": "C_UK017_96",
+      "stored": {
+        "course_id": "C_UK017_96",
+        "title": "BSc (Hons) Paramedic Science",
+        "level": "UG",
+        "duration": "3 Years",
+        "location": "Medway Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "intake_months": "September",
+        "course_url": "www.canterbury.ac.uk",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "course_url": "https://www.canterbury.ac.uk/study-here/courses/paramedic-science",
+      "application_url": "https://www.ucas.com/explore/courses/653a189f-ec5d-58a5-320f-1ea427b0d5b9/course?studyYear=2027",
+      "course_details": {
+        "mode": "Full-time",
+        "delivery": "On campus",
+        "duration_years": 3,
+        "duration_label": "3 years",
+        "campuses": [
+          "Medway"
+        ],
+        "ucas_code": "B780",
+        "variant": null,
+        "application_url": "https://www.ucas.com/explore/courses/653a189f-ec5d-58a5-320f-1ea427b0d5b9/course?studyYear=2027",
+        "title": "Paramedic Science",
+        "awards": [
+          "BSc"
+        ],
+        "intake": "September 2027",
+        "university_fee_status": "2027_28_fees_not_finalised"
+      },
+      "proposed_course_changes": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.canterbury.ac.uk",
+          "after": "https://www.canterbury.ac.uk/study-here/courses/paramedic-science"
+        },
+        "ucas_cao_code": {
+          "before": "",
+          "after": "B780"
+        }
+      },
+      "fee_import_authorised": false,
+      "scholarship_deduction": null,
+      "net_tuition": null,
+      "deposit": null,
+      "status": "ucas_international_vacancies_listed",
+      "application": {
+        "status": "ucas_international_vacancies_listed",
+        "exact_url": "https://www.ucas.com/explore/courses/653a189f-ec5d-58a5-320f-1ea427b0d5b9/course?studyYear=2027&optionId=8a2e73f5-4cdf-4fad-b404-f4ec81518779",
+        "campus": "Medway Campus",
+        "deadline": "2027-01-13T18:00:00+00:00",
+        "deadline_kind": "UCAS equal consideration",
+        "ucas_international_vacancy_flags": [
+          true
+        ],
+        "student_visa_sponsorship_confirmed": false,
+        "ucas_fee_observations": [
+          {
+            "amount": 17750,
+            "currency_label": "\u00a3",
+            "basis": "Per year",
+            "state": "Set",
+            "import_authorised": false
+          }
+        ]
+      }
+    }
+  ],
+  "source_checks": {
+    "https://studentrecords.canterbury.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D09PFCCOMP001&code2=0002": {
+      "error": null,
+      "sha256": "edebcabba573b2db8fff6ac99991a6821e616d07c92d72744d20461ab01eef8f"
+    },
+    "https://studentrecords.canterbury.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D09PFCEDUC001&code2=0002": {
+      "error": null,
+      "sha256": "492e3f68c4d104cf1836a569fa9e68d36057624abe52fbc0179c4d8baeff918b"
+    },
+    "https://studentrecords.canterbury.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D09PFCENGN002&code2=0002": {
+      "error": null,
+      "sha256": "f353f18cf6479c12d308e100ed84ef07d9a6d958bddbbcdc3ffef8413b0852e9"
+    },
+    "https://studentrecords.canterbury.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D09PFCENGN003&code2=0002": {
+      "error": null,
+      "sha256": "57bf417c0d772c7cd773949115549603ae33e3de4703c95c217e9153dbd04c10"
+    },
+    "https://studentrecords.canterbury.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D09PFCLAWS001&code2=0002": {
+      "error": null,
+      "sha256": "99d880d45b44c82cd831fdc4ed9f3e8c30ca990cc2bb2c309c5aad47744fefbc"
+    },
+    "https://studentrecords.canterbury.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D09PFCMDIA001&code2=0002": {
+      "error": null,
+      "sha256": "6e304eab668e5dc7c15b68ca7bcc42788572f53aee43ad778722373169e3a2ed"
+    },
+    "https://studentrecords.canterbury.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D09PFCNURS005&code2=0002": {
+      "error": null,
+      "sha256": "a22911917905b71ae9a477c12829fb9b39f3e98e9ad9be0003ab2d2d41749383"
+    },
+    "https://studentrecords.canterbury.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D09PFCSPES002&code2=0002": {
+      "error": null,
+      "sha256": "f2204afe59c7512c153e6e1fd59c59b07bd9580ee6b756f3121319e10a0014b8"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/accounting-and-finance": {
+      "error": null,
+      "sha256": "dfe350f499bea9ac87de3d8ddc8b9b6b59817d83c2bc260b6e6f8d8948c60466"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/adult-nursing": {
+      "error": null,
+      "sha256": "aae4f9fb7b4e4b218c3ca8d92e4a062f1454a899078da53524b8f6c43f7b09a5"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/animal-science": {
+      "error": null,
+      "sha256": "34a2bdfacb35a0d8e44600734a8eb64d1dba4a59742de7f7062b7f2473356f34"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/animal-science-with-foundation-year": {
+      "error": null,
+      "sha256": "b947298dc238c2245372d156a03acdfe0f700d3387ead046c14c4f075e415db2"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/archaeology-with-foundation-year": {
+      "error": null,
+      "sha256": "4a267a3263ede7a049de849ec03c528b23960ec895b6e7bbc29cd64034f6ee1d"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/biomedical-engineering-beng": {
+      "error": null,
+      "sha256": "b6807f43795cd03207211886855e8faadb67e63d7bdcfa77509707b47d953d83"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/biomedical-engineering-with-foundation-year": {
+      "error": null,
+      "sha256": "7acea472f071ea427679fb9f4d0867df9bc9fb9242e42fee53d9e9ecac9cef3b"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/biomedical-science": {
+      "error": null,
+      "sha256": "8d77e9f35d074f26f6dc0cb12af69455a02ec7806408744e6a8faed66c7cf437"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/biomedical-science-with-foundation-year": {
+      "error": null,
+      "sha256": "8cd57ce7769dadbaee28ed603264dbe1c387421f57a7cc2965ebf943a095458c"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/building-services-engineering": {
+      "error": null,
+      "sha256": "b61b1b9f2258fa6d35be200f3bcca93b804ed27561a42af6c0bd04e26a092c62"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/building-services-engineering-with-foundation-year": {
+      "error": null,
+      "sha256": "e9649c023f4880309ed11e692db91b68efe4e8c9c45afc084145aad8938c8d06"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/business-economics": {
+      "error": null,
+      "sha256": "74248b766569863e8a37c40ed4a80548801bbdfc61d63b1c10b1854e3c16820e"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/business-information-technology": {
+      "error": null,
+      "sha256": "f248bd5bd6b7f2e23fb5cd8772734fc2383a20871f0c7d68529fbe02e9674927"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/business-information-technology-with-foundation-year": {
+      "error": null,
+      "sha256": "07ebe922f59e3fe5f5b8dff0f526dd52963b651f8ebe22b5e972f0305539eb0f"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/business-management": {
+      "error": null,
+      "sha256": "2b8e096d4982f9291b8cba40a39130cfd60f305dccbdad1fff16548cf49f34d1"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/business-management-with-foundation-year": {
+      "error": null,
+      "sha256": "35ccba27410c4a4e0ef0ec358317b03218d1794d7ad305c18917de52aaf897d1"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/chemical-engineering-beng": {
+      "error": null,
+      "sha256": "e0a479e32188793c15e91a725f10192dbda0a3c73c3296a6328715b12b669be1"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/chemical-engineering-with-foundation-year": {
+      "error": null,
+      "sha256": "1bc3567f8d43d1d8e7c2448fd09595cb57cd325c40df86ebbd212bb8ba80c662"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/child-nursing": {
+      "error": null,
+      "sha256": "ddf5609cbb2de5260f5e461e15f6f46ffce99bd2632ee4c72a1f671ec9e5bba5"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/computer-science": {
+      "error": null,
+      "sha256": "84f44077b7cdc3a5410e9953895c216365473fb9f11d433a7ca1a6cac61e7dbb"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/computer-science-with-foundation-year": {
+      "error": null,
+      "sha256": "04e894e1323844125749254d7729ee9ff3d862f4793cbd4bb5b861e9227a9116"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/construction-engineering-project-management": {
+      "error": null,
+      "sha256": "0a787171d9150d4c5cd8a91913b3f4b848d5d1931637a9856bc9d17897fe2fbf"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/diagnostic-radiography": {
+      "error": null,
+      "sha256": "e475044693f8cdc23f2823e018864fad2f5b82d311a5e97ea17da23756565048"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/early-childhood-studies": {
+      "error": null,
+      "sha256": "a3a8cf264033711ea39cabb95e32b184f1eb2a1c4acae2aba030b99dcab01486"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/film-production": {
+      "error": null,
+      "sha256": "6e1eeaec07010f8ff2f363369ffce6ed46a3d8102b9d5872cffd7bd4b8b8cbb8"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/film-production-with-foundation-year": {
+      "error": null,
+      "sha256": "2c856e1a6c6ee71dfd25ed7e26457f3648f128133acd3e0082bcca9074b48165"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/history": {
+      "error": null,
+      "sha256": "2765f6e65c9915a38e260d5d92caf7bc2d30ed975b9fbf865fc356552a88497b"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/history-with-foundation-year": {
+      "error": null,
+      "sha256": "0ec53fefc59a8c7da429627d75b929b89d36fed4c8d757968d5c582c76a1fc70"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/law-with-criminology": {
+      "error": null,
+      "sha256": "680ae873cc08b4f0b1774f500ecfd285f0883a0c40d97d28f4d4fddfb837629d"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/law-with-foundation-year": {
+      "error": null,
+      "sha256": "7dcb9ad47549f75ac741cdd26fb67916760455fdfc159884fb3a5af36653649d"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/mental-health-nursing": {
+      "error": null,
+      "sha256": "0342380ad5ff5a834a84cfa26910120f1d629ea0e868b8ecae4fa6fa23d09377"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/nursing-adult-foundation-year": {
+      "error": null,
+      "sha256": "560e2ae325c991747b71b352a2585cf573e098b016fae3db0b140f2cc8a045b6"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/occupational-therapy": {
+      "error": null,
+      "sha256": "36cbf0677487382b3ccd1fd447092efc6817cfac814076dae302a003e734be67"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/operating-department-practice": {
+      "error": null,
+      "sha256": "1c90870d589303ce8e29f8043862eeeaead77fedb1564f1dd7bc4e499fc550f4"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/paramedic-science": {
+      "error": null,
+      "sha256": "ad537e4c95c506d6482fa7a8e49fb61d7077a83e4a9699bae22d0cfc9c929f65"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/physiotherapy": {
+      "error": null,
+      "sha256": "c2021073225eac05fb96aa8e5bff2d4264d5200e8a2dae2e636f9e8fb1ffe8c0"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/postgraduate/advanced-manufacturing-systems-and-technology": {
+      "error": null,
+      "sha256": "c820faca88759a7995e191c43b4fa83214a1f00319d1187b51f7d2069cac7263"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/postgraduate/applied-clinical-psychology": {
+      "error": null,
+      "sha256": "61e10b7ab14dbe0649376a684820dc58241db57275e6b2ea2b459f8f630a6bf1"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/postgraduate/applied-physical-activity-health": {
+      "error": null,
+      "sha256": "948aa6e9e0c8e629e9fbefb084717cf6e5c7d968ff313ff58891c145891ced6a"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/postgraduate/clinical-education": {
+      "error": null,
+      "sha256": "c12a30ba95516eeea4174c882d183880d43ea901a6ee0b3050605617290028fd"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/postgraduate/cybersecurity": {
+      "error": null,
+      "sha256": "1eda682daea29a341e9a76de9af93d551399625afe2a5a4314855a2fa6d2ac95"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/postgraduate/education": {
+      "error": null,
+      "sha256": "7697d1e47208f6609aa4f959ec28faf2a586ee852fb99c5a9adbe3950ebc419e"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/postgraduate/international-law": {
+      "error": null,
+      "sha256": "30760dd28d59e459dd56a0cffb072529c8f49de7f899c085085c985ce0ac744e"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/postgraduate/media-communications": {
+      "error": null,
+      "sha256": "c37b688da0f5b3d4879144e2356d2ba1b917b03aad67201f19743eb5a5be05c3"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/postgraduate/psychology-conversion": {
+      "error": null,
+      "sha256": "9d8a5222c35ac3c3e23b0799073c4e50312740759fba92c2cb40af424f7c97a3"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/professional-policing-with-foundation-year": {
+      "error": null,
+      "sha256": "fe817b0a6b555178379922a379a6d0227934e38cfd1d50ddbe1f9f1de8442ce4"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/public-health": {
+      "error": null,
+      "sha256": "c286fa651be4bb7a3e00d29f2905ebe641550c3fb73eb7c0ae81e0dd06928095"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/public-health-with-foundation-year": {
+      "error": null,
+      "sha256": "8047f7ba54d5a004c4ac98c57b24145824c53479dc34910830f1b395c9902d62"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/software-engineering": {
+      "error": null,
+      "sha256": "7751c08623b952777998540531b161d7d5e641aa24dd1c9893e151f6fcbda94a"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/software-engineering-with-foundation-year": {
+      "error": null,
+      "sha256": "67ea3dd020ad8edd197be472f80b8c188d4570d7619c4790801ac16a51f28ad8"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/sport-and-exercise-science": {
+      "error": null,
+      "sha256": "812ea4732ec4dfd791140eb7d583b002d509353cfc9b4e21f29f65edae8f9289"
+    },
+    "https://www.canterbury.ac.uk/study-here/courses/sport-and-exercise-science-with-foundation-year": {
+      "error": null,
+      "sha256": "1c787a9af2e81f385966ff7e2db68866d3b87fc07a997d342f33bb3c79033fd3"
+    },
+    "https://www.ucas.com/explore/courses/0b6c1dff-0bfa-434a-b3be-60ed64be96f7/course?studyYear=2027": {
+      "error": null,
+      "sha256": "05e9d3563e71860d439b3150176ab0a27e1c1c18eb13c2981550ec94270445c8"
+    },
+    "https://www.ucas.com/explore/courses/0f88a145-7ef2-4489-bda5-3026e252a8ea/course?studyYear=2027": {
+      "error": null,
+      "sha256": "180bd73a8db91487770f8bda7ad58733458bb6d0cf4c8f3dd2fbc125450c1fcd"
+    },
+    "https://www.ucas.com/explore/courses/1e76f9da-9002-468a-9677-c3a1a06e9999/course?studyYear=2027": {
+      "error": null,
+      "sha256": "7691320cef5a65875fe129d5aec236e8cf2aedc348c6362364d9ff76fb8129b5"
+    },
+    "https://www.ucas.com/explore/courses/1e7ad9fe-8f1e-4ecb-9a06-64c970a5a4a9/course?studyYear=2027": {
+      "error": null,
+      "sha256": "6ca4e4187778976a0224f967b66604dfd12e28a40f7e69babbae2a7711b37657"
+    },
+    "https://www.ucas.com/explore/courses/2033ef6f-ee14-4119-a8be-0040af737a97/course?studyYear=2027": {
+      "error": null,
+      "sha256": "c5f279fc1cc60e57231f86390dccc621d49b477f836cc311ee2f16779ee08f54"
+    },
+    "https://www.ucas.com/explore/courses/2ed2d5b5-8446-4913-8405-9eb703e744c3/course?studyYear=2027": {
+      "error": null,
+      "sha256": "6dce6e96de4d418d7b4d615b2edf7a1cda16741c3fe171e7df97cca19bf22b04"
+    },
+    "https://www.ucas.com/explore/courses/303018aa-1761-0fb0-bc8d-fbfc2b4289a8/course?studyYear=2027": {
+      "error": null,
+      "sha256": "116ea2d8a4cf825c03776d48bb3d06eddd7f12cc0d68cab9d95ae80c8b711b12"
+    },
+    "https://www.ucas.com/explore/courses/304bcd68-616f-40fc-96e7-c4ed838695c4/course?studyYear=2027": {
+      "error": null,
+      "sha256": "28a2512d57fa244ab9822c4abf1c85e0af26bbbdefe18cd7fa7b9a86caa1956f"
+    },
+    "https://www.ucas.com/explore/courses/36ad060d-60db-48e6-86d4-4bf0f1b507d4/course?studyYear=2027": {
+      "error": null,
+      "sha256": "20bdd8550ff95cda367b428fa6a9122450e4b6a167ef5c851ecc93c3c90b1c12"
+    },
+    "https://www.ucas.com/explore/courses/51d86cb5-4b7d-5808-c901-4609c1d5be2e/course?studyYear=2027": {
+      "error": null,
+      "sha256": "4cf2a2d91b5ebac8dd3a08dc4f36bdd4e86f92fb5f9b3dd99301bbc2962328a2"
+    },
+    "https://www.ucas.com/explore/courses/53969f51-d2f3-4af4-acce-908a1063d840/course?studyYear=2027": {
+      "error": null,
+      "sha256": "843861e78fb87ffe22864b1b1d54004af32cd3465d8437b4964035c72668d6f7"
+    },
+    "https://www.ucas.com/explore/courses/56f5f79f-883c-4d2f-8a62-fa3b0be9aed0/course?studyYear=2027": {
+      "error": null,
+      "sha256": "fd5f046203344bb9c96c518ae2c8f652511358657858539ba3210b2f291114e0"
+    },
+    "https://www.ucas.com/explore/courses/58e73a1d-7923-40c5-affe-b7485dfeebaa/course?studyYear=2027": {
+      "error": null,
+      "sha256": "35805517049732ebdd831b880e387eeb0b7ebb44e58c2a2c32234ae96eef8ae0"
+    },
+    "https://www.ucas.com/explore/courses/58ef7c61-a75c-9d39-f85d-63b80b454c3e/course?studyYear=2027": {
+      "error": null,
+      "sha256": "00efeb11a0d9d5e46fbdce173b5071ddbce24a85e2a3385f673cb01e792322cc"
+    },
+    "https://www.ucas.com/explore/courses/5e20191f-41dd-db03-a579-5e46c6571446/course?studyYear=2027": {
+      "error": null,
+      "sha256": "4025053a9f0a2f11e46adc4737d8ec87ce53c0065744aa8d283c7a0b273f52ce"
+    },
+    "https://www.ucas.com/explore/courses/5e28be76-5b62-4d62-b1ec-5077341c39cc/course?studyYear=2027": {
+      "error": null,
+      "sha256": "0411b01c31e427d1d22e5bd43048a256eae4527fff93dc4106da221c78958c7d"
+    },
+    "https://www.ucas.com/explore/courses/5fe2368a-298d-4086-b6df-142dd6301227/course?studyYear=2027": {
+      "error": null,
+      "sha256": "9ae3cd559feec424a0a4bde5756e9dec23a9f1c8f693fdf8a39467188cf93f53"
+    },
+    "https://www.ucas.com/explore/courses/60ee8e46-8b08-4491-aefd-983bc268d582/course?studyYear=2027": {
+      "error": null,
+      "sha256": "b085d7bf30afd39910c61ca9d8d012e5188ea33968aaafceb066b9189c814393"
+    },
+    "https://www.ucas.com/explore/courses/6354257a-9b8c-8e52-ef00-5a7b116ee847/course?studyYear=2027": {
+      "error": null,
+      "sha256": "4ecfd04883d17627da86fd9e3547cbd1172b56fe93049e568ba9a0901052f5c0"
+    },
+    "https://www.ucas.com/explore/courses/653a189f-ec5d-58a5-320f-1ea427b0d5b9/course?studyYear=2027": {
+      "error": null,
+      "sha256": "486b8485beeb25e8aacaac119f647de3602e72cee09f14657e42f240ca9ab2ea"
+    },
+    "https://www.ucas.com/explore/courses/657057d6-ec00-1412-ce00-8eb243f88427/course?studyYear=2027": {
+      "error": null,
+      "sha256": "62e12ea3117e5e8dccb855bc8a6ad850065a6e1b34ccc2ca4809a324fada4d2c"
+    },
+    "https://www.ucas.com/explore/courses/6bfc26a9-d6d5-40f1-ac8c-a78aa381b43c/course?studyYear=2027": {
+      "error": null,
+      "sha256": "af2cff179d10070ed9e29e8a2b23de6310d7637e178e7bfae20a1542e8e842be"
+    },
+    "https://www.ucas.com/explore/courses/6fa3c79b-ece7-8634-2111-c5f0f7fe0a09/course?studyYear=2027": {
+      "error": null,
+      "sha256": "e405369812727a0d699757d995375b49d98d77f842031e20f2c6b1d29b08d896"
+    },
+    "https://www.ucas.com/explore/courses/759eacae-1874-4eeb-85f9-90c8a3d7c4b9/course?studyYear=2027": {
+      "error": null,
+      "sha256": "001228b41e9b66eb837e667767bf16e52963c301169e3416882ed10f37d2460f"
+    },
+    "https://www.ucas.com/explore/courses/7622bbbd-6a86-fe9f-ea11-60a275d74050/course?studyYear=2027": {
+      "error": null,
+      "sha256": "89f1881a838dd6346339475b203c990b98722eb0a3835a87b6c6971ecb525bd0"
+    },
+    "https://www.ucas.com/explore/courses/919554a4-73f2-4bea-af06-843bf297b6be/course?studyYear=2027": {
+      "error": null,
+      "sha256": "8825578801fdf9a4611679ed2302b565ec611c70ec0e5d6069df920d76ff6e16"
+    },
+    "https://www.ucas.com/explore/courses/91f6dcc4-e756-4cd2-b8c4-d70b1b3ffb31/course?studyYear=2027": {
+      "error": null,
+      "sha256": "43f83cb3eeeb512e2713431a777afa04e0d363e71c94c8a6aad52f8fa7cd63c6"
+    },
+    "https://www.ucas.com/explore/courses/92301807-2023-8eb6-cdb9-e453da8404e2/course?studyYear=2027": {
+      "error": null,
+      "sha256": "d3a7709a53b792b7f865089250501228f0e098a4107de7b9215e2ec198d0c983"
+    },
+    "https://www.ucas.com/explore/courses/978790f8-9502-5bea-2a40-29a972e87e3a/course?studyYear=2027": {
+      "error": null,
+      "sha256": "b2a43117595c1a9494426bdbc2947014693b29c4871da41e877bddb7d3237cbc"
+    },
+    "https://www.ucas.com/explore/courses/980b6732-c51f-cd88-8cba-ba69c1eff08a/course?studyYear=2027": {
+      "error": null,
+      "sha256": "b837d61bccd2a0662f7a582a38ec8ced6332caa314b20d8610e7d196b573999f"
+    },
+    "https://www.ucas.com/explore/courses/9d5d2122-4347-44c0-8e8b-85f0ad3c7b79/course?studyYear=2027": {
+      "error": null,
+      "sha256": "5142cf6ce4f8ba83806457c9738cd72d85e6310fe58a6a3f52b8ff0eac4b64d1"
+    },
+    "https://www.ucas.com/explore/courses/a1d29924-fa1a-4438-9ecb-6a7c99c17006/course?studyYear=2027": {
+      "error": null,
+      "sha256": "2d18d571022087c2cbe7432c39139ef9000b59007ea8142b024eac9778dafe09"
+    },
+    "https://www.ucas.com/explore/courses/a8d42bfd-4967-4b53-9d03-2bd44b565cf1/course?studyYear=2027": {
+      "error": null,
+      "sha256": "6ef76278f002ed42321102307ba27c012e46ec3f4f7ef6374ded2f9727b06c2a"
+    },
+    "https://www.ucas.com/explore/courses/b0f31872-02ff-2488-a783-cf3291518160/course?studyYear=2027": {
+      "error": null,
+      "sha256": "f16bee73af8b44739399f434e8299c994bf570400ea8531aa566b00e84cac8cd"
+    },
+    "https://www.ucas.com/explore/courses/b75d3a6e-4061-d8f9-3015-3eb23639aa39/course?studyYear=2027": {
+      "error": null,
+      "sha256": "0a43b431977a18c035170126d625c6457f073dc5f7a8b45118b68adc8c5ceb70"
+    },
+    "https://www.ucas.com/explore/courses/c2aa5a0b-bdbb-411b-beaf-0043c98787e3/course?studyYear=2027": {
+      "error": null,
+      "sha256": "e130a443236e4c02c7d7a5b5c71104daf8c0f9ce3988477f626ed72edc95bab7"
+    },
+    "https://www.ucas.com/explore/courses/c5d2d45e-216b-41fa-bd5f-eaea310f2774/course?studyYear=2027": {
+      "error": null,
+      "sha256": "0e24ac962b4d28a128323b37eb3c655eae8617690f4913bc4c32fed53ce81c47"
+    },
+    "https://www.ucas.com/explore/courses/c8668681-31d8-4eff-a02a-95ac8ae77ba4/course?studyYear=2027": {
+      "error": null,
+      "sha256": "1ec9f2a53c44c9f7863560341fd1d332d883d7b178c25a39962a5e47dfa416fd"
+    },
+    "https://www.ucas.com/explore/courses/d395de38-0f4b-4067-bb91-b69440d3ec7e/course?studyYear=2027": {
+      "error": null,
+      "sha256": "d37110eb424984da45e05c799a50c72f438d7c4e01f7241fd2365341b1915ea4"
+    },
+    "https://www.ucas.com/explore/courses/d9c4e899-45d9-6e34-52f1-aa6b887a5e9f/course?studyYear=2027": {
+      "error": null,
+      "sha256": "af102f2bec5bb6484471d3f2ea7755ed3dacc5209d34d4e4c3c2785ebf932b2d"
+    },
+    "https://www.ucas.com/explore/courses/e0306ff0-47de-455a-8f7d-711ff8633e44/course?studyYear=2027": {
+      "error": null,
+      "sha256": "14493508634f193765363c70f0f55804f657e7f3c47c7a7c6b2c77a890ec4e44"
+    },
+    "https://www.ucas.com/explore/courses/e8daff2e-a310-4413-8c28-7a7f223ae1ee/course?studyYear=2027": {
+      "error": null,
+      "sha256": "818e351449db7112175d404e1ea9915c93fd9d2f889d441603c73a80ee66ab86"
+    }
+  },
+  "database_scope_matches_export": null,
+  "database_check": "Offline export used for selection. Run the Django command to compare the local database."
+}

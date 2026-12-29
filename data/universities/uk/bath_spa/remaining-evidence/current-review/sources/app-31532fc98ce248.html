@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en-gb" class="static">
+<head>
+    <meta charset="utf-8" />
+    <title>AppHub - Paperless Connector</title>
+
+    <link href="/Modules/App.Resources/styles/css/bsu.integration.css" rel="stylesheet" type="text/css" />
+
+    <style>
+        .container {
+            display: inline-block;
+        }
+
+        .pull-right {
+            float: right;
+        }
+
+        .back-button {
+            font-size: 14px;
+            font-weight: 800;
+            text-transform: uppercase;
+        }
+
+        a > p {
+            display: inline;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <input id="StraightToUcas" name="StraightToUcas" type="hidden" value="False" />
+        <input id="HasOption" name="HasOption" type="hidden" value="False" />
+        <div>
+
+            <div class="container" id="applyViaUcas" style="display: none;">
+
+                <div id="fullTimeIntro" style="display: none;"><p>Thank you for your interest in Bath Spa University. We are delighted that you are thinking about joining us.</p>
+<p>As a home applicant looking to study on a full-time basis, you should apply through UCAS.</p></div>
+
+                <ul class="course-cta" id="ucasSendButton">
+                    <li>
+                        <a id="homeUcas" href="https://www.ucas.com/ucas/undergraduate/register" target="_top"><p>Apply Through UCAS</p></a>
+                    </li>
+                    <li>
+                        <a id="backButtonUcas" style="display: none;" href="#">Back</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div id="courseDates" class="container" style="display: none;">
+                <h4>Course start dates</h4>
+                <p>Click a start date below to be taken to the application page.</p>
+
+                <ul class="course-dates">
+                        <li>
+                            <a href="https://evision.bathspa.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&amp;code1=MADNVCOM&amp;code2=0005" target="_top">
+                                13 September 2027
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://evision.bathspa.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&amp;code1=MADNVCOM&amp;code2=0006" target="_top">
+                                13 September 2027 (Part time)
+                            </a>
+                        </li>
+                </ul>
+                <ul class="course-cta">
+                    <li>
+                        <a id="backButtonToApplicantType" href="#" style="display: none;">Back</a>
+                    </li>
+                    <li>
+                        <a id="backButtonToModeOfStudy" href="#" style="display: none;">Back</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="/Modules/Orchard.Resources/scripts/jquery.js" type="text/javascript"></script>
+
+    <script>
+        $(function () {
+            var hasOptions = $("#HasOption").val();
+            var straightToUcas = $("#StraightToUcas").val();
+            if (hasOptions !== "True") {
+                if (straightToUcas !== "True") {
+                    $("#backButtonToApplicantType").hide();
+                    $("#courseDates").show();
+                }
+                else {
+                    $("#applyViaUcas").show();
+                }
+            }
+            else {
+                $("#home").on("click", function () {
+                    $("#applicantTypeOptionButtons").fadeOut(400).promise().done(function () {
+                        $("#modeOfStudyOptions").fadeIn(400);
+                        window.parent.postMessage(["pushData", { 'event': 'Home or EU applicant' }], "*");
+                        notifyHeight();
+                    });
+                });
+
+                $("#nonHome").on("click", function () {
+                    $("#applicantTypeOptionButtons").fadeOut(400).promise().done(function () {
+                        $("#backButtonToApplicantType").show();
+                        $("#courseDates").fadeIn(400);
+                        $("#backButtonToApplicantType").fadeIn(400);
+                        $("#backButtonToModeOfStudy").hide();
+
+                        window.parent.postMessage(["pushData", { 'event': 'international (non-EU) applicant' }], "*");
+                        notifyHeight();
+                    });
+                });
+
+                $("#fullTime").on("click", function () {
+                    $("#modeOfStudyOptions").fadeOut(400).promise().done(function () {
+                        $("#applyViaUcas").fadeIn(400);
+                        $("#backButtonUcas").show();
+                        $("#fullTimeIntro").fadeIn(400);
+
+                        window.parent.postMessage(["pushData", { 'event': 'looking to study on a full-time basis' }], "*");
+                        notifyHeight();
+                    });
+                });
+
+                $("#partTime").on("click", function () {
+                    $("#modeOfStudyOptions").fadeOut(400).promise().done(function () {
+                        $("#backButtonToModeOfStudy").show();
+                        $("#courseDates").fadeIn(400);
+
+                        window.parent.postMessage(["pushData", { 'event': 'looking to study on a part-time basis' }], "*");
+                        notifyHeight();
+                    });
+                });
+
+                $("#backButtonToApplicantType").on("click", function () {
+                    $("#courseDates").fadeOut(400).promise().done(function () {
+                        $("#backButtonToApplicantType").hide();
+                        $("#applicantTypeOptionButtons").fadeIn(400);
+
+                        window.parent.postMessage(["pushData", { 'event': 'back to applicant type' }], "*");
+                        notifyHeight();
+                    });
+                });
+
+                $("#backButtonToModeOfStudy").on("click", function () {
+                    $("#courseDates").fadeOut(400).promise().done(function () {
+                        $("#backButtonToApplicantType").hide();
+                        $("#modeOfStudyOptions").fadeIn(400);
+
+                        window.parent.postMessage(["pushData", { 'event': 'back to full-time/part-time choice' }], "*");
+                        notifyHeight();
+                    });
+                });
+
+                $("#backButtonStudy").on("click", function () {
+                    $("#modeOfStudyOptions").fadeOut(400).promise().done(function () {
+                        $("#applicantTypeOptionButtons").fadeIn(400);
+
+                        window.parent.postMessage(["pushData", { 'event': 'back to applicant type' }], "*");
+                        notifyHeight();
+                    });
+                });
+
+                $("#backButtonUcas").on("click", function () {
+                    $("#applyViaUcas").fadeOut(400).promise().done(function () {
+                        $("#backButtonUcas").hide();
+                        $("#fullTimeIntro").hide();
+                        $("#modeOfStudyOptions").fadeIn(400);
+
+                        window.parent.postMessage(["pushData", { 'event': 'back to full-time/part-time choice' }], "*");
+                        notifyHeight();
+                    });
+                });
+
+                $("#homeUcas").on("click", function () {
+                    window.parent.postMessage(["pushData", { 'event': 'apply via ucas' }], "*");
+                });
+
+                $("#courseDates a").on("click", function (e) {
+                    window.parent.postMessage(["pushData",
+                        { 'event': 'apply via evision: ' + $(this.innerText).selector }], "*");
+                });
+            }
+
+            notifyHeight();
+        });
+
+        function notifyHeight()
+        {
+            var height = $("html")[0].scrollHeight;
+            window.parent.postMessage(["setHeight", height], "*");
+        }
+    </script>
+</body>
+</html>

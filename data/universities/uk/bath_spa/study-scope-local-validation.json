@@ -1,0 +1,11 @@
+{
+  "checks_passed": 2245,
+  "sqlite_fixture": true,
+  "live_project_database_accessed": false,
+  "live_project_api_executed": false,
+  "projected_verified": 57,
+  "projected_pending": 51,
+  "actual_model_sqlite": true,
+  "actual_comparison_endpoint_scenarios_passed": 621,
+  "installer_preview_apply_repeat_passed": true
+}

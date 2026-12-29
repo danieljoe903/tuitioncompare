@@ -1,0 +1,115 @@
+{
+  "assessment_date": "2026-11-05",
+  "source_url": "https://newman.ac.uk/international-students/international-tuition-fees-and-scholarships/",
+  "academic_year": "2026/27",
+  "automatic_excellence_scholarship": {
+    "postgraduate_taught": {
+      "gross_policy_fee": "13500.00",
+      "award": "5500.00",
+      "published_net_if_eligible": "8000.00"
+    },
+    "undergraduate_taught": {
+      "gross_policy_fee": "12500.00",
+      "award": "1500.00",
+      "published_net_if_eligible": "11000.00"
+    },
+    "currency": "GBP",
+    "eligibility": [
+      "Full-time international student",
+      "Application within the published 2026/27 scheme scope",
+      "Exact course/entry stage falls within the published undergraduate/postgraduate taught category"
+    ],
+    "award_method": "Automatic tuition reduction recorded on offer; no separate scholarship selection inferred.",
+    "not_verified_for": [
+      "2027/28",
+      "part-time",
+      "research",
+      "unconfirmed mappings/entry stages"
+    ],
+    "stacking": "No stacking permission inferred; establish any other award and reconcile the exact offer."
+  },
+  "GREAT": {
+    "cohort": "January 2027",
+    "named_courses": [
+      "MSc International Business Management",
+      "MA Education",
+      "Master of Public Health"
+    ],
+    "published_amount_minimum": "10000.00",
+    "currency": "GBP",
+    "country_wording_conflict": "Heading mentions Ghana; cohort/eligibility text refers to Ghana and Nigeria. Preserve this discrepancy for clarification.",
+    "eligibility_milestone": "2026-11-01",
+    "milestone_status": "passed on assessment date",
+    "milestone_scope": "Offer accepted and all conditions met by that date; a separate scholarship application deadline is not clearly established.",
+    "other_funding_excluded": true,
+    "applicant_award_inferred": false,
+    "exact_course_intake_conflict": "The current MPH page exposes September 2027 only; GREAT wording does not create a January MPH route."
+  },
+  "Chevening": {
+    "status": "Institution lists partnership; individually selected external award and exact current scheme terms require separate review; no amount deducted."
+  },
+  "legacy_scholarship_review": {
+    "id": 106,
+    "name": "International Student Scholarship",
+    "status": "scheme_identity_source_conflict",
+    "reason": "The linked Sanctuary page concerns forced-migrant undergraduate applicants without access to statutory finance, not a general international merit award of GBP1,000–3,000.",
+    "action": "Preserve the existing row and all links; prepare a separate guarded source/scheme reconciliation before use."
+  },
+  "Sanctuary": {
+    "source_url": "https://newman.ac.uk/student-life-and-support/student-finance/sanctuary-scholarship/",
+    "target": "Eligible forced-migrant undergraduate applicants unable to access statutory student finance",
+    "tuition": "Conditional fee waiver",
+    "study_travel_support": "1200.00",
+    "study_travel_support_is_tuition_deduction": false,
+    "status_2026": "closed",
+    "status_2027": "applications expected to open January 2027; not open on assessment date"
+  },
+  "deposit": {
+    "source_url": "https://newman.ac.uk/international-students/entry-requirements-and-visa-information/",
+    "amount_source": "Individual offer letter",
+    "numeric_amount_approved": null,
+    "enrolment_minimum_percent": 50,
+    "enrolment_minimum_is_universal_CAS_deposit": false,
+    "remaining_instalments_percent": [
+      25,
+      25
+    ],
+    "january_instalment_months": [
+      "February",
+      "May"
+    ],
+    "institutional_deposits_and_conditions_due": {
+      "November 2026": "2026-09-25",
+      "January 2027": "2026-11-30"
+    },
+    "November2026_deadline_status": "passed",
+    "application_submission_cutoff_is_separately_confirmed": false,
+    "deposit_is_tuition_credit": true
+  },
+  "saved_scholarship_page_questions": [
+    "What exact course, award, intake, study mode, delivery/site and study year does the offer cover?",
+    "Does the offer confirm international fee status and the applicable 2026/27 automatic Excellence reduction?",
+    "Does the applicant have other funding, and are any combination terms explicitly confirmed?",
+    "For a selected GREAT award, are nationality/residence, the historical conditions milestone and individual selection confirmed?",
+    "What deposit amount, deadline and credited payments does the current offer specify?",
+    "Do the exact course and applicant circumstances satisfy the university’s current admissions/sponsorship conditions?"
+  ],
+  "display_messages": {
+    "scholarship": "Apply the published automatic reduction only after exact-scope eligibility/offer confirmation. An unconfirmed deduction is not evidence that no scholarship exists.",
+    "deposit": "Confirm the offer deposit amount and deadline with Birmingham Newman; unknown is not GBP0.",
+    "net": "Gross tuition minus a confirmed applicable tuition award; maintenance/travel support is separate."
+  },
+  "scholarship_questions_location": "scholarship_page",
+  "comparison_questions_added": false,
+  "sponsorship_notice": {
+    "source_url": "https://newman.ac.uk/international-students/entry-requirements-and-visa-information/",
+    "university_page_restricts_sponsorship_for": [
+      "Cameroon",
+      "Sudan",
+      "Myanmar",
+      "Afghanistan"
+    ],
+    "university_page_warns_about_work_and_Graduate_Route": true,
+    "scope": "University-published notice, not independently established immigration entitlement. Check the current university and official government position for the exact applicant before advice/quoting."
+  }
+}

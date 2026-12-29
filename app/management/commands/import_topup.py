@@ -6,11 +6,17 @@ from app.models import University, Subject, Course, Tuition
 class Command(BaseCommand):
     help = "Import Top-up and MRes programme data from CSV files (courses_tp.csv, tuition_tp.csv, courses_mres.csv, tuition_mres.csv)"
 
+    # Guarded Top-up/MRes legacy import v1
     def handle(self, *args, **kwargs):
+        from app.topup_import_guard import guarded_inputs
+        with guarded_inputs():
+            return self._import_checked(*args, **kwargs)
+
+    def _import_checked(self, *args, **kwargs):
         # Import Top-up Courses
         courses_file = 'data/courses_tp.csv'
         if os.path.exists(courses_file):
-            with open(courses_file, newline='', encoding='utf-8') as f:
+            with open(courses_file, newline='', encoding='utf-8-sig') as f:
                 reader = csv.DictReader(f)
                 courses_imported = 0
                 courses_skipped = 0
@@ -58,7 +64,7 @@ class Command(BaseCommand):
         # Import Top-up Tuition
         tuition_file = 'data/tuition_tp.csv'
         if os.path.exists(tuition_file):
-            with open(tuition_file, newline='', encoding='utf-8') as f:
+            with open(tuition_file, newline='', encoding='utf-8-sig') as f:
                 reader = csv.DictReader(f)
                 tuition_imported = 0
                 tuition_skipped = 0
@@ -91,7 +97,7 @@ class Command(BaseCommand):
         # Import MRes Courses
         courses_mres_file = 'data/courses_mres.csv'
         if os.path.exists(courses_mres_file):
-            with open(courses_mres_file, newline='', encoding='utf-8') as f:
+            with open(courses_mres_file, newline='', encoding='utf-8-sig') as f:
                 reader = csv.DictReader(f)
                 courses_imported = 0
                 courses_skipped = 0
@@ -134,7 +140,7 @@ class Command(BaseCommand):
         # Import MRes Tuition
         tuition_mres_file = 'data/tuition_mres.csv'
         if os.path.exists(tuition_mres_file):
-            with open(tuition_mres_file, newline='', encoding='utf-8') as f:
+            with open(tuition_mres_file, newline='', encoding='utf-8-sig') as f:
                 reader = csv.DictReader(f)
                 tuition_imported = 0
                 tuition_skipped = 0

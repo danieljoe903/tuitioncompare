@@ -1,6 +1,6 @@
 # University Tuition Compare — Scraping Progress Register
 
-Updated: 23 October 2026 (Africa/Lagos)
+Updated: 16 December 2026 (Africa/Lagos)
 Owner: Daniel Chukwuemeka
 Scope: UK universities first, Ireland (IE; user label IR) afterward. International tuition, scholarship rules and deposit policies. EU fee rows are outside the agreed current scope.
 
@@ -20,10 +20,19 @@ This register records the user's supplied command outputs and accepted decisions
 
 | Country | Inventory | Universities worked on in current UK workflow | Not started in current workflow | Status |
 |---|---:|---:|---:|---|
-| UK | 146, confirmed by user database export | 4 | 142 | Abertay, Aberystwyth, ARU and Arden reviewed with outstanding cases retained |
+| UK | 146, confirmed by user database export | 19 reviewed/pending; 1 in progress | 126 | UK001–UK019 reviewed or pending with outstanding cases; UK020 is active |
 | Ireland / IE (IR) | Not yet audited | No completed university reconciliation established | Not yet audited | Scheduled after UK; Trinity College Dublin has earlier preview work |
 
-The 142 UK universities are a pending queue, not a list of verified/unverified fees. The complete named inventory has not been supplied in the available material. Do not invent names or assume which school is next.
+The 126 not-started UK universities are a pending queue, not a list of verified/unverified fees. The complete named inventory has not been supplied in the available material. Do not invent names or assume which school is next.
+
+
+
+## User-confirmed university sequence — 14 December 2026
+
+UK020 City St George’s remains the active university. Complete its remaining scraping and review; retain routes with unconfirmed evidence as pending. After UK020 scraping is finished, set up its automatic data-update scheduler. Then move to Irish universities. Do not begin UK021 or later UK universities in this phase unless Daniel changes this instruction. The 14 December live database listing has 188 records: 175 core courses and 13 research courses. The 200-row core CSV contains the same 175 distinct core IDs; IDs C_UK020_101–125 and C_UK020_201–225 are absent from both the database and CSV and remain pending. Source IDs C_UK020_52–75 have unresolved title collisions; grouped official route reviews now cover all 24 IDs, but the title/tuition assignments remain pending because official route pages cannot resolve duplicate source IDs; C_UK020_51 is a duplicate source row with the same title. The 13 research routes have now been reviewed as a group: two exact MRes route/fee matches are confirmed; general guidance says most postgraduate applications are rolling until full, registration has a general 21-day limit after official start, and deposit terms are in offer letters. No fixed course-specific application deadline was published for the three January routes reviewed on 14 December; general policy is rolling admissions and registration within 21 days after start. The LLM CAS cutoff is 4 January but is not an application/registration deadline. The current LLM title mappings, January 2027 intake, duration and 2026/27 fees are confirmed for C_UK020_152 and 154; C_UK020_167’s January intake, duration and 2026/27 fees are also confirmed. Conditional discounts are not personal awards. All three remain pending for applicant study mode/discount eligibility and offer-letter-specific deposit amounts. Details: `uk020_financial_match_C152_C154_C167_20261214.md`. See `data/universities/uk/city_st_georges/uk020_research_records_group_review_20261214.md` and the updated verification ledger.
+
+Final follow-up on 16 December 2026: C_UK020_177 remains pending because the current PhD Journalism page lists only the past September 2026 intake and 2026/27 fees; C_UK020_185 remains pending because September 2027 applications are not open and all 2027/28 fees are TBC; C_UK020_187 remains pending for an exact application/registration cutoff and offer-specific deposit, while 4 January is only a CAS cutoff. C_UK020_192 is confirmed Home-only for September 2027; user-provided batch 13 output confirms its saved £10,050 Home row, zero deduction, £10,050 net, NULL deposit, and no EU/International rows. Batch 13 is already applied. Full details: `data/universities/uk/city_st_georges/uk020_pending_official_refresh_C177_C185_C187_C192_20261216.md`.
+
 
 ## UK — Abertay University (UK001)
 
@@ -350,7 +359,7 @@ Official starting sources reviewed: https://arden.ac.uk/international-students/f
 | UK017 | Canterbury Christ Church University | Not started |
 | UK018 | Cardiff Metropolitan University | Not started |
 | UK019 | Cardiff University | Not started |
-| UK020 | City St George's, University of London | Not started |
+| UK020 | City St George's, University of London | Final inventory reconciled; weekly UK001–UK020 source watcher prepared; outstanding/missing cases retained |
 | UK021 | Coventry University | Not started |
 | UK022 | Cranfield University | Not started |
 | UK023 | De Montfort University | Not started |
@@ -572,3 +581,30 @@ Campus offers: selected campus/intake, visa requirement, qualifying Arden UK ble
 
 Next UK university should be confirmed from the live inventory export. The saved named queue lists UK005 Arts University Bournemouth next; this is queue information, not a new audit of that university.
 <!-- university-audit:UK004:end -->
+
+## UK020 final reconciliation and scheduler handoff — 16 December 2026
+
+The source ledger contains 200 core rows representing 175 distinct core IDs, plus 13 research IDs. The latest full user-provided live course listing (14 December) reported 188 existing records (175 core + 13 research); no later full live listing was supplied. The user's successful import outputs and repeat checks cover 13 guarded batches: batches 1–11 cover 64 distinct course IDs and 128 fee-row upserts; batch 12 covers 4 courses / 6 verified fee rows and passed its post-import Django-shell audit; batch 13 covers C_UK020_192 with one Home row and a successful already-applied repeat check. Total user-reported coverage is **69 course IDs and 135 verified fee-row upserts**, with cleanup records separately noted (6 guarded legacy rows in batch 12; 2 in batch 13). This is not a live query of the user's database or a current total fee-row count.
+
+Within the 188-record inventory, 69 course IDs have user-reported imported status and 119 remain unimported/pending in the ledger (106 of 175 core IDs plus all 13 research IDs). Separately, 50 requested ID placeholders—C_UK020_101–125 and C_UK020_201–225—were absent from both source and the 14 December listing and remain pending; these are not additional records in the 188-item inventory. Keep the 24 duplicate-title cases C_UK020_52–75 pending with tuition ownership unassigned; C_UK020_51 is a duplicate source row. C_UK020_177, 185 and 187 remain pending for future intake/fee, not-open/TBC fee, and exact deadline/deposit facts respectively. Missing IDs remain pending. Full record dispositions are in `data/universities/uk/city_st_georges/uk020_final_reconciliation_20261216.md` and the 16 December ledger.
+
+**Scheduler scope confirmed by Daniel:** after UK020 review, the automatic update scheduler should cover UK universities already scraped/reviewed, UK001–UK020, including outstanding cases. It should update course/fee data from live university sources in the project database without routine manual review. Unresolved records remain untouched until a supported exact-route source is available. Ireland follows the UK-wide scheduler. Do not start UK021 in this phase.
+
+### UK020 batch 11 financial review — 15 December 2026
+
+C_UK020_126, 127, 128, 130 and 131 now have matched September 2027 routes, 2027/28 fees, 12-month full-time duration and £2,000 deposits. Bayes admissions are rolling, with registration at least five days before the September induction; these requirements are outside the 10 January cutoff. Conditional scholarships remain scenarios only, with no personal award confirmed; baseline net equals gross. Batch 11 is user-reported applied (5 courses, 10 fee rows), and the repeat dry run passed. Keep C_UK020_129 pending and review C_UK020_132–133 separately as February 2027 online routes. See `data/universities/uk/city_st_georges/uk020_financial_followup_C126_C131_20261215.md`.
+
+
+Batch 11 status update, 15 December 2026: user supplied successful `import_uk020_verified_batch11 --apply` output for C_UK020_126, 127, 128, 130, 131, plus a passing post-import dry run. These records are marked user-reported imported. Aggregate UK020 batch total is 64 course records / 128 tuition rows across eleven batches; live database not independently queried.
+
+
+### UK020 online-route follow-up: C_UK020_132–133 — 15 December 2026
+
+Official pages confirm Global Finance online MSc February 2027 (24 months, £18,500 whole-course price, £1,000 deposit, apply by 29 January) and Global MBA Online February 2027 (24 months, £29,000 whole-course price, £3,000 deposit, final application deadline 17 January). Both deadlines are outside 10 January. Scholarship rules are conditional; no personal award is confirmed, so net stays gross. Both remain pending because the tuition model does not distinguish whole-course from annual pricing; Global Finance’s exact registration date is not published, and the Global MBA page lists August/December 2026 payments needing admissions clarification. No import. Report: `data/universities/uk/city_st_georges/uk020_online_routes_followup_C132_C133_20261215.md`.
+
+
+## UK-wide scheduler prepared — 16 December 2026
+
+A weekly automatic database refresh is prepared for exactly UK001–UK020. The runner calls `update_uk_database`, which applies live scrapes for institutions with an implemented adapter, records per-run reports, and leaves unsupported or pending records unchanged. Current live adapter coverage is **UK001 Abertay only**: its course/fee workflow and 2026/27 deposit policy run with `--apply`. Individual unmatched or failed course pages are skipped so they cannot block other exact mapped routes. Its fee-year parser is fixed to 2026/27 and its scholarship page advertises a conditional maximum, so future-year Abertay fees and scholarship deductions are not yet safely auto-updated. UK002–UK020 have no reusable live refresh adapters yet; their one-off reviewed import scripts are not scheduled. This means automatic updates are working only for the explicitly listed supported fields/institution, not the full UK scope. The Windows installer is prepared but has not been run, so no scheduled task has been registered from this workspace. Details and current limits: `scraper_scheduler/UK_REFRESH_README.md`.
+
+**Run schedule:** Mondays at 02:00 local time. `scraper_scheduler/run_uk_refresh.py` performs a one-time check. `scraper_scheduler/install_uk_weekly_task.ps1` registers the recurring task and refuses to overwrite an existing task with the same name. UK021+ are rejected by the configured scope.

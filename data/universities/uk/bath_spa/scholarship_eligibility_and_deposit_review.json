@@ -1,0 +1,109 @@
+{
+  "university_id": "UK009",
+  "status": "source_review_only_not_active_rules",
+  "source": "https://www.bathspa.ac.uk/students/student-finance/scholarships-and-bursaries/international-recruitment-office-scholarship/",
+  "published_amounts_gbp": {
+    "bath_based_eligible_programmes": 2000,
+    "mba_london": 4000
+  },
+  "publication_note": "Eligible applicants are automatically considered/awarded under the published scheme; this is distinct from a confirmed individual award. Course/intake and payment scope must be established before activation.",
+  "published_scope": [
+    "Full-time study",
+    "Three-year undergraduate programme at a Bath campus, or one-year postgraduate programme at a Bath campus, or the MBA programme at London",
+    "Accepted offer",
+    "Paying full international fees",
+    "Institute for Education bursaries covering tuition excluded"
+  ],
+  "unresolved_scope": [
+    "No explicit academic-year/cohort scope established on captured scheme page.",
+    "UG payment duration and benefit basis require confirmation before annual deductions are represented.",
+    "Foundation, top-up, research, part-time, online, MArch and other lengths must not inherit standard three-year UG/one-year PG eligibility.",
+    "Do not equate automatically considered with independently verified individual award."
+  ],
+  "eligibility_questions": [
+    {
+      "key": "bath_spa_offer_accepted",
+      "type": "boolean",
+      "question": "Have you accepted your offer for this exact course and intake?",
+      "true_effect": "Pass the accepted-offer criterion.",
+      "false_or_missing_effect": "Do not deduct a scholarship."
+    },
+    {
+      "key": "bath_spa_full_international_fee_status",
+      "type": "boolean",
+      "question": "Has Bath Spa confirmed that you pay full international tuition fees?",
+      "true_effect": "Pass the international-fee criterion.",
+      "false_or_missing_effect": "Eligibility unresolved; no deduction."
+    },
+    {
+      "key": "bath_spa_full_time",
+      "type": "boolean",
+      "question": "Is your confirmed programme full-time?",
+      "true_effect": "Check exact route, campus and programme length next.",
+      "false_or_missing_effect": "Published automatic scheme not established for this mode."
+    },
+    {
+      "key": "bath_spa_confirmed_route_campus",
+      "type": "choice",
+      "question": "Which exact campus and route are stated on your offer?",
+      "answers": [
+        "Bath-based three-year undergraduate degree",
+        "Bath-based one-year postgraduate programme",
+        "London MBA",
+        "Other or not confirmed"
+      ],
+      "effects": [
+        "Potential GBP 2,000 scope; exact course/cohort still required",
+        "Potential GBP 2,000 scope; exact course/cohort still required",
+        "Potential GBP 4,000 scope; exact course/cohort still required",
+        "No automatic scope inferred"
+      ]
+    },
+    {
+      "key": "bath_spa_education_bursary_covers_tuition",
+      "type": "boolean",
+      "question": "Are you receiving an Institute for Education bursary covering your tuition?",
+      "true_effect": "Excluded from the published automatic scheme.",
+      "false_effect": "Continue other eligibility checks.",
+      "missing_effect": "Eligibility unresolved."
+    },
+    {
+      "key": "bath_spa_exact_award_confirmed",
+      "type": "boolean",
+      "question": "Has Bath Spa confirmed the scholarship, amount and applicable study year for this exact course and intake?",
+      "true_effect": "Use only the confirmed applicable amount after fee/rule validation.",
+      "false_or_missing_effect": "Keep the published scheme informational until cohort and benefit scope are validated."
+    },
+    {
+      "key": "bath_spa_confirmed_award_amount",
+      "type": "money",
+      "currency": "GBP",
+      "question": "What tuition reduction does Bath Spa confirm for the comparison year?",
+      "validation": "Positive finite GBP, at most verified tuition; benefit/cohort/year scope must match."
+    }
+  ],
+  "messages": {
+    "missing_facts": "Bath Spa publishes an International Recruitment Office Scholarship, but your exact course, campus, mode, intake and eligibility must match before a tuition reduction is calculated.",
+    "legacy_5000": "The stored GBP 5,000 reduction has no verified scholarship rule in this export and must not be treated as an award.",
+    "undergraduate_cash_award": "The legacy UG scholarship URL currently describes a one-off GBP 500 cash payment for September 2026, paid through BACS. It is not evidence for the stored Global Citizen tuition-reduction record.",
+    "application_page": "The PG application page supplies application instructions, not proof of the stored Global Citizen name, amount, deadline or award."
+  },
+  "deposit_review": {
+    "source": "https://www.bathspa.ac.uk/students/student-finance/how-to-pay/",
+    "published_minimum_gbp": 3000,
+    "published_upper_limit": "100% of tuition",
+    "before_cas": true,
+    "balance_due": "Before arrival/commencement under published policy; confirm intake-specific deadlines.",
+    "exact_numeric_calculation_available": false,
+    "stored_amounts_not_approved": true,
+    "question": "What deposit amount and deadline does Bath Spa confirm on your offer/CAS instructions for this course and intake?",
+    "message": "The published GBP 3,000 is a minimum, not every applicant’s exact deposit. Confirm the required amount; the remaining first-year tuition balance is due before commencement.",
+    "followup": "Public pages and the dated finance handbook show different deadline wording. Establish the correct academic-year/intake source before storing dates."
+  },
+  "frontend_plan": {
+    "questions_and_messages_destination": "scholarship page, after UK scraping workflow",
+    "net_tuition_destination": "compare_tuition",
+    "active_frontend_changes": false,
+    "database_rule_changes": false
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "status": "future_Scholarship_page_contract_no_UI_changes",
+  "default_confirmations": {},
+  "scope_fields": {
+    "university": "UK011",
+    "course_id": "exact imported course",
+    "academic_year": "2027/28",
+    "currency": "GBP",
+    "study_mode": "full_time",
+    "intake_year": 2027,
+    "intake_month": "exact September/October month",
+    "comparison_period": "annual",
+    "study_year": 1,
+    "qualification": "exact BA/BSc/LLB/MA/MSc/LLM/MRes"
+  },
+  "award_conditions": [
+    "individual_offer award_key only; no inherited alumni percentage",
+    "offer_scope_confirmed",
+    "international_fee_status_confirmed",
+    "award_confirmed",
+    "tuition_reduction_confirmed",
+    "eligibility_confirmed",
+    "scheme_terms_confirmed_for_intake",
+    "comparison_period_confirmed",
+    "other_discount_or_scholarship must be False",
+    "confirmed_award_amount positive, finite, no larger than tuition",
+    "nonempty award_letter_reference and HTTPS Birkbeck confirmation source",
+    "award_verified_on/award_valid_until must cover today; maximum 14-day confirmation interval"
+  ],
+  "deposit_conditions": [
+    "same exact saved scope",
+    "student_visa_required",
+    "deposit_confirmed_for_offer",
+    "deposit_terms_confirmed_for_intake",
+    "deposit_deadline_confirmed",
+    "full_funding_exemption_confirmed must be False",
+    "confirmed_deposit_amount must match current reviewed general GBP5000 policy",
+    "confirmed_deposit_deadline not passed",
+    "full-tuition confirmed award blocks a contradictory deposit quote pending exemption review"
+  ],
+  "calculation": "net tuition = annual tuition minus confirmed tuition award; deposit is shown separately and credited toward tuition, never subtracted from net tuition",
+  "notes": [
+    "No applicant confirmations are created by this import.",
+    "Confirmation flags are saved facts from reviewed evidence; they must not be defaulted from scholarship advertising or GET parameters.",
+    "No questions added to compare_tuition; later Scholarship page workflow remains deferred."
+  ]
+}

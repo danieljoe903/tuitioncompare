@@ -1,0 +1,116 @@
+{
+  "status": "saved_for_future_frontend_not_asked_on_comparison",
+  "location": "scholarship_page",
+  "questions": [
+    {
+      "key": "exact_school_award_campus_country",
+      "question": "Does the confirmed offer match this exact school, named award/pathway, campus and country?",
+      "answers": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "answer_effects": {
+        "yes": "Pass only this condition.",
+        "no": "Do not transfer the award or deposit to this route.",
+        "unknown": "Keep benefit unconfirmed."
+      }
+    },
+    {
+      "key": "cohort_mode_period",
+      "question": "Does the offer and award match this intake, study mode, currency and annual/programme-total comparison period?",
+      "answers": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "answer_effects": {
+        "yes": "Pass only this condition.",
+        "no": "No deduction for the mismatched period.",
+        "unknown": "No deduction yet."
+      }
+    },
+    {
+      "key": "award_confirmed",
+      "question": "Has the institution confirmed the specific tuition reduction and its exact amount for you?",
+      "answers": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "answer_effects": {
+        "yes": "Use only the reviewed matching amount and policy after all criteria pass.",
+        "no": "No deduction.",
+        "unknown": "No deduction; do not report unknown award as zero entitlement."
+      }
+    },
+    {
+      "key": "other_award",
+      "question": "Are you receiving another discount, bursary or scholarship?",
+      "answers": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "answer_effects": {
+        "yes": "Exclusive benefits cannot stack.",
+        "no": "Pass the no-stacking condition.",
+        "unknown": "Keep deduction unconfirmed."
+      }
+    },
+    {
+      "key": "timely_2026_acceptance",
+      "question": "Were the offer accepted and applicable deposit requirement satisfied by 6 August 2026 without deferral?",
+      "answers": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "answer_effects": {
+        "yes": "Historical 2026 rule may be evaluated with matching award confirmation.",
+        "no": "No 2026 early-acceptance deduction.",
+        "unknown": "No deduction. This deadline is never reused for 2027."
+      }
+    },
+    {
+      "key": "alumni_award_and_awarding_body",
+      "question": "Does the institution confirm that your completed qualification and awarding institution satisfy this alumni rule?",
+      "answers": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "answer_effects": {
+        "yes": "Pass the exact alumni condition.",
+        "no": "Do not treat a related/TU Dublin award as automatically eligible.",
+        "unknown": "No alumni deduction yet."
+      }
+    },
+    {
+      "key": "already_discounted_price",
+      "question": "Does the selected published fee already include this regional waiver?",
+      "answers": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "answer_effects": {
+        "yes": "Do not subtract it again.",
+        "no": "Evaluate the separately confirmed matching award.",
+        "unknown": "Do not infer a further deduction."
+      }
+    },
+    {
+      "key": "deposit_offer_confirmation",
+      "question": "What exact deposit amount, currency, fee/funding category and deadline does the institution confirm for this offer?",
+      "answers": [
+        "confirmed_details",
+        "unknown"
+      ],
+      "answer_effects": {
+        "confirmed_details": "Quote only within an independently reviewed matching policy scope; credit deposit toward tuition.",
+        "unknown": "Show confirmation guidance; amount remains null."
+      }
+    }
+  ]
+}

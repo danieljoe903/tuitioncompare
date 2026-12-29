@@ -1,0 +1,23 @@
+{
+  "validated_on": "2026-10-30",
+  "database": "isolated SQLite using actual project Django models; user MySQL not accessed",
+  "api": "actual patched compare_tuition endpoint",
+  "synthetic_api_scenarios_passed": 766,
+  "additional_funding_guard_checks_passed": 89,
+  "supported_proposals": 35,
+  "retained_reviews": 67,
+  "preview_no_database_changes": true,
+  "apply_transaction_tested": true,
+  "injected_mid_write_failure_rolls_back": true,
+  "repeat_apply_no_changes": true,
+  "manual_drift_refused": true,
+  "eu_overseas_pending_previous_university_records_preserved": true,
+  "connector_exact_anchors_idempotent_crlf_tested": true,
+  "data_checksums_semantic_crlf_safe": true,
+  "http403_requires_explicit_dated_review_fallback": true,
+  "http404_no_fallback": true,
+  "changed_source_facts_block": true,
+  "tampered_review_data_block": true,
+  "real_applicant_awards_independently_verified": 0,
+  "production_database_changes": false
+}

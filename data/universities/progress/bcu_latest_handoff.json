@@ -1,0 +1,38 @@
+{
+  "university_id": "UK012",
+  "status": "reviewed_with_outstanding_cases",
+  "audit_path": "C:\\Users\\DELL\\Downloads\\academy-main\\academy-main\\logs\\scraping-progress\\bcu-handoff-20261104T231128743485Z\\bcu-final-audit.json",
+  "generated_at": "2026-11-04T23:28:56.329836+00:00",
+  "summary": {
+    "total_course_records": 184,
+    "active_courses": 181,
+    "inactive_courses": 3,
+    "retired_duplicate_courses": 3,
+    "verified_international_fees": 5,
+    "outstanding_active_fee_reviews": 176,
+    "all_fee_unverified_records": 179,
+    "eligible_for_current_comparison_without_applicant_confirmation": 0,
+    "verified_needs_applicant_confirmation_or_recheck": 5,
+    "active_records_with_candidate_international_unavailability": 35,
+    "active_records_with_candidate_banner_panel_conflict": 1,
+    "restriction_classifications_applied_by_handoff": 0,
+    "verified_fee_years": {
+      "2026/27": 5
+    },
+    "verified_fee_bases": {
+      "annual_tuition": 5
+    },
+    "verified_study_modes": {
+      "full_time": 5
+    },
+    "verified_delivery": {
+      "on_campus": 5
+    },
+    "confirmed_applicant_awards_inferred": 0,
+    "numeric_deposit_quotes_inferred": 0,
+    "database_changes": false,
+    "status": "reviewed_with_outstanding_cases"
+  },
+  "register_update_journal": "C:\\Users\\DELL\\Downloads\\academy-main\\academy-main\\logs\\scraping-progress\\bcu-handoff-20261104T231128743485Z\\register-update.json",
+  "database_changes": false
+}

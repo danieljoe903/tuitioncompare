@@ -1,0 +1,955 @@
+{
+  "university_id": "UK018",
+  "reviewed_on": "2026-12-08",
+  "expires_on": "2026-12-15",
+  "records": [
+    {
+      "course_id": "C_UK018_192",
+      "stored_snapshot": {
+        "title": "MBA (Business Analytics) (May Start)",
+        "level": "PG",
+        "location": "Llandaff Campus",
+        "duration": "1 Year",
+        "start_year": 2026,
+        "start_month": "May",
+        "work_placement": false
+      },
+      "prior_finding": "The 2027 family page advertises May. Bind the exact international option, the May duration and applicant window before preparing an import; the stored one-year duration is insufficient.",
+      "course_page": "https://www.cardiffmet.ac.uk/courses/postgraduate/mba---master-of-business-administration/",
+      "intake_month": "May",
+      "intake_year": 2027,
+      "academic_year": "2026/27",
+      "qualification": "MBA",
+      "campus": "Llandaff Campus",
+      "study_mode": "full_time",
+      "work_placement": false,
+      "ucas_option_url": "https://www.ucas.com/explore/courses/200ff338-ab6f-40a1-8010-318ad32f51bd/business-administration?optionId=a2350cb8-9dc9-48d3-99b8-deab16d55590&studyYear=2026",
+      "ucas_option_id": "a2350cb8-9dc9-48d3-99b8-deab16d55590",
+      "documentary_duration_months": 16,
+      "duration_binding": "generic_may_mba_option_not_separately_bound_to_pathway",
+      "intake_start_observation": "21 May 2027",
+      "general_calendar_start_observation": "17 May 2027",
+      "exact_start_day_import_authorised": false,
+      "documentary_gross_fee_band_gbp": "19500.00",
+      "fee_source_url": "https://www.cardiffmet.ac.uk/support/fees-and-finance/tuition-fees/academic-year-202627/",
+      "fee_basis_status": "sixteen_month_specialist_course_fee_period_confirmation_required",
+      "pathway_named_on_course_page": true,
+      "pathway_specific_may_application_binding_confirmed": false,
+      "application_route_status": "international_iooa_route_published_exact_may_option_behind_login_unconfirmed",
+      "application_open_confirmed": false,
+      "capacity_confirmed": false,
+      "classification": "generic_may_mba_documented_pathway_and_fee_period_binding_pending",
+      "documentary_preparation_candidate": false,
+      "outstanding_requirements": [
+        "Bind the named MBA pathway to the May international application route",
+        "Confirm 16-month pathway duration and total fee-period scope",
+        "Approve intake-year and supported duration changes separately"
+      ],
+      "funding": {
+        "eu": {
+          "deduction_gbp": "6500.00",
+          "example_net_gbp": "13000.00",
+          "confirmed_applicant_award": false,
+          "country_scope_confirmation_required": true,
+          "other_terms_confirmation_required": true
+        },
+        "general_international": {
+          "scheme": "MBA",
+          "published_maximum_gbp": "4000.00",
+          "guaranteed_deduction_gbp": null,
+          "maximum_example_net_gbp": "15500.00",
+          "applicant_evidence_and_offer_required": true
+        },
+        "alumni": {
+          "published_2026_27_table_observes_20_percent": true,
+          "dedicated_current_page_starts": "September 2027",
+          "may2027_application_confirmed": false,
+          "deduction_gbp": null,
+          "stacking_authority": false
+        },
+        "full_fee_discount": {
+          "published_2026_27_maximum_gbp": "1000.00",
+          "eu_scholarship_recipients_excluded": true,
+          "full_payment_and_offer_deadline_confirmation_required": true,
+          "deduction_applied_gbp": null
+        },
+        "confirmed_applicant_deduction_gbp": null,
+        "confirmed_applicant_net_gbp": null
+      },
+      "deposit": {
+        "amount_gbp": null,
+        "personal_deadline": null,
+        "published_may_payment_percentage": 50,
+        "percentage_is_personal_quote": false,
+        "published_general_may_deposit_deadline_uk": "2027-04-02T12:00:00+01:00",
+        "balance_gbp": null,
+        "instruction": "Check your Cardiff Met offer letter for the deposit amount and payment deadline."
+      },
+      "actionable_import_proposals": 0,
+      "quote_authority_granted": false
+    },
+    {
+      "course_id": "C_UK018_193",
+      "stored_snapshot": {
+        "title": "MBA (Project Management) (May Start)",
+        "level": "PG",
+        "location": "Llandaff Campus",
+        "duration": "1 Year",
+        "start_year": 2026,
+        "start_month": "May",
+        "work_placement": false
+      },
+      "prior_finding": "The 2027 family page advertises May. Bind the exact international option, the May duration and applicant window before preparing an import; the stored one-year duration is insufficient. This is MBA Project Management, not MSc Project Management; its documentary MBA band is GBP19,500 for 2026/27.",
+      "course_page": "https://www.cardiffmet.ac.uk/courses/postgraduate/mba---master-of-business-administration/",
+      "intake_month": "May",
+      "intake_year": 2027,
+      "academic_year": "2026/27",
+      "qualification": "MBA",
+      "campus": "Llandaff Campus",
+      "study_mode": "full_time",
+      "work_placement": false,
+      "ucas_option_url": "https://www.ucas.com/explore/courses/200ff338-ab6f-40a1-8010-318ad32f51bd/business-administration?optionId=a2350cb8-9dc9-48d3-99b8-deab16d55590&studyYear=2026",
+      "ucas_option_id": "a2350cb8-9dc9-48d3-99b8-deab16d55590",
+      "documentary_duration_months": 16,
+      "duration_binding": "generic_may_mba_option_not_separately_bound_to_pathway",
+      "intake_start_observation": "21 May 2027",
+      "general_calendar_start_observation": "17 May 2027",
+      "exact_start_day_import_authorised": false,
+      "documentary_gross_fee_band_gbp": "19500.00",
+      "fee_source_url": "https://www.cardiffmet.ac.uk/support/fees-and-finance/tuition-fees/academic-year-202627/",
+      "fee_basis_status": "sixteen_month_specialist_course_fee_period_confirmation_required",
+      "pathway_named_on_course_page": true,
+      "pathway_specific_may_application_binding_confirmed": false,
+      "application_route_status": "international_iooa_route_published_exact_may_option_behind_login_unconfirmed",
+      "application_open_confirmed": false,
+      "capacity_confirmed": false,
+      "classification": "generic_may_mba_documented_pathway_and_fee_period_binding_pending",
+      "documentary_preparation_candidate": false,
+      "outstanding_requirements": [
+        "Bind the named MBA pathway to the May international application route",
+        "Confirm 16-month pathway duration and total fee-period scope",
+        "Approve intake-year and supported duration changes separately"
+      ],
+      "funding": {
+        "eu": {
+          "deduction_gbp": "6500.00",
+          "example_net_gbp": "13000.00",
+          "confirmed_applicant_award": false,
+          "country_scope_confirmation_required": true,
+          "other_terms_confirmation_required": true
+        },
+        "general_international": {
+          "scheme": "MBA",
+          "published_maximum_gbp": "4000.00",
+          "guaranteed_deduction_gbp": null,
+          "maximum_example_net_gbp": "15500.00",
+          "applicant_evidence_and_offer_required": true
+        },
+        "alumni": {
+          "published_2026_27_table_observes_20_percent": true,
+          "dedicated_current_page_starts": "September 2027",
+          "may2027_application_confirmed": false,
+          "deduction_gbp": null,
+          "stacking_authority": false
+        },
+        "full_fee_discount": {
+          "published_2026_27_maximum_gbp": "1000.00",
+          "eu_scholarship_recipients_excluded": true,
+          "full_payment_and_offer_deadline_confirmation_required": true,
+          "deduction_applied_gbp": null
+        },
+        "confirmed_applicant_deduction_gbp": null,
+        "confirmed_applicant_net_gbp": null
+      },
+      "deposit": {
+        "amount_gbp": null,
+        "personal_deadline": null,
+        "published_may_payment_percentage": 50,
+        "percentage_is_personal_quote": false,
+        "published_general_may_deposit_deadline_uk": "2027-04-02T12:00:00+01:00",
+        "balance_gbp": null,
+        "instruction": "Check your Cardiff Met offer letter for the deposit amount and payment deadline."
+      },
+      "actionable_import_proposals": 0,
+      "quote_authority_granted": false
+    },
+    {
+      "course_id": "C_UK018_93",
+      "stored_snapshot": {
+        "title": "MSc Advanced Computer Science (May Start)",
+        "level": "PG",
+        "location": "Llandaff Campus",
+        "duration": "1 Year",
+        "start_year": 2026,
+        "start_month": "May",
+        "work_placement": false
+      },
+      "prior_finding": "The 2027 family page advertises May. Bind the exact international option, the May duration and applicant window before preparing an import; the stored one-year duration is insufficient.",
+      "course_page": "https://www.cardiffmet.ac.uk/courses/postgraduate/msc-advanced-computer-science/",
+      "intake_month": "May",
+      "intake_year": 2027,
+      "academic_year": "2026/27",
+      "qualification": "MSc",
+      "campus": "Llandaff Campus",
+      "study_mode": "full_time",
+      "work_placement": false,
+      "ucas_option_url": "https://www.ucas.com/explore/courses/8458ac9f-9ea5-2d86-9727-70016e5ba3a0/advanced-computer-science?optionId=bd09cfa5-0a7b-4e49-895d-54b5b9c1cd15&studyYear=2026",
+      "ucas_option_id": "bd09cfa5-0a7b-4e49-895d-54b5b9c1cd15",
+      "documentary_duration_months": 12,
+      "duration_binding": "exact_named_may_msc_option",
+      "intake_start_observation": "May 2027",
+      "general_calendar_start_observation": "17 May 2027",
+      "exact_start_day_import_authorised": false,
+      "documentary_gross_fee_band_gbp": "17600.00",
+      "fee_source_url": "https://www.cardiffmet.ac.uk/support/fees-and-finance/tuition-fees/academic-year-202627/",
+      "fee_basis_status": "twelve_month_full_time_masters_band_for_separate_preparation",
+      "pathway_named_on_course_page": false,
+      "pathway_specific_may_application_binding_confirmed": false,
+      "application_route_status": "international_iooa_route_published_exact_may_option_behind_login_unconfirmed",
+      "application_open_confirmed": false,
+      "capacity_confirmed": false,
+      "classification": "exact_may_msc_documented_separate_guarded_preparation_candidate",
+      "documentary_preparation_candidate": true,
+      "outstanding_requirements": [
+        "Separate guarded fee preparation and current source checks",
+        "Approve intake year from 2026 to 2027",
+        "Exact international portal May option/capacity remains unconfirmed"
+      ],
+      "funding": {
+        "eu": {
+          "deduction_gbp": "6600.00",
+          "example_net_gbp": "11000.00",
+          "confirmed_applicant_award": false,
+          "country_scope_confirmation_required": true,
+          "other_terms_confirmation_required": true
+        },
+        "general_international": {
+          "scheme": "Vice Chancellor",
+          "published_maximum_gbp": "3500.00",
+          "guaranteed_deduction_gbp": null,
+          "maximum_example_net_gbp": "14100.00",
+          "applicant_evidence_and_offer_required": true
+        },
+        "alumni": {
+          "published_2026_27_table_observes_20_percent": true,
+          "dedicated_current_page_starts": "September 2027",
+          "may2027_application_confirmed": false,
+          "deduction_gbp": null,
+          "stacking_authority": false
+        },
+        "full_fee_discount": {
+          "published_2026_27_maximum_gbp": "1000.00",
+          "eu_scholarship_recipients_excluded": true,
+          "full_payment_and_offer_deadline_confirmation_required": true,
+          "deduction_applied_gbp": null
+        },
+        "confirmed_applicant_deduction_gbp": null,
+        "confirmed_applicant_net_gbp": null
+      },
+      "deposit": {
+        "amount_gbp": null,
+        "personal_deadline": null,
+        "published_may_payment_percentage": 50,
+        "percentage_is_personal_quote": false,
+        "published_general_may_deposit_deadline_uk": "2027-04-02T12:00:00+01:00",
+        "balance_gbp": null,
+        "instruction": "Check your Cardiff Met offer letter for the deposit amount and payment deadline."
+      },
+      "actionable_import_proposals": 0,
+      "quote_authority_granted": false
+    }
+  ],
+  "source_captures": [
+    {
+      "url": "https://www.cardiffmet.ac.uk/international-students/how-to-apply/",
+      "status": "ok",
+      "final_url": "https://www.cardiffmet.ac.uk/international-students/how-to-apply/",
+      "checked_at": "2026-12-07T23:34:34.113926+00:00",
+      "sha256": "df953f718ee5ea88bc8abcc648282ec2cdaa8c5090be2bca32e9d40f17dda4dd",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": 200
+        }
+      ],
+      "page_title": "How to Apply - International Students",
+      "main_text_sha256": "d4cfd7525201a1e5248ec1ed50abf505338b3e7d87d8eca3c3738e2e1e02b835"
+    },
+    {
+      "url": "https://www.cardiffmet.ac.uk/courses/postgraduate/msc-advanced-computer-science/",
+      "status": "ok",
+      "final_url": "https://www.cardiffmet.ac.uk/courses/postgraduate/msc-advanced-computer-science/",
+      "checked_at": "2026-12-07T23:32:58.005967+00:00",
+      "sha256": "38966e5d46e5d894a61f3e98fd9cee5a6aa4a35fc67c806ab673b66f6066721a",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": 200
+        }
+      ],
+      "page_title": "Advanced Computer Science Master's Degree - MSc/PgD/PgC",
+      "main_text_sha256": "7b68fe4dd4413724cbc9c56646134f883bd35171de10085037b8240b4f41550f",
+      "year_sections": [
+        {
+          "display_year": "2027",
+          "fields": {
+            "Location": "Llandaff Campus",
+            "School": "Cardiff School of Technologies",
+            "Starting": "September, January and May intakes available",
+            "Duration": "3 years part time. 12-18 months full time, depending on start date."
+          }
+        }
+      ]
+    },
+    {
+      "url": "https://www.cardiffmet.ac.uk/support/fees-and-finance/tuition-fees/academic-year-202627/",
+      "status": "ok",
+      "final_url": "https://www.cardiffmet.ac.uk/support/fees-and-finance/tuition-fees/academic-year-202627/",
+      "checked_at": "2026-12-07T23:32:58.004994+00:00",
+      "sha256": "f55b9d69248bbfe6f4484d8fb169657cf293b69732e2b7f258e7a8163201ee5d",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": 200
+        }
+      ],
+      "page_title": "Course Fees - Academic Year 2026/27",
+      "main_text_sha256": "076ac3ebbadf17a257189c995aa342470447f2755ff1d93119090823b5344552"
+    },
+    {
+      "url": "https://www.cardiffmet.ac.uk/international-students/important-dates/",
+      "status": "ok",
+      "final_url": "https://www.cardiffmet.ac.uk/international-students/important-dates/",
+      "checked_at": "2026-12-07T23:32:58.159374+00:00",
+      "sha256": "a7838fc2533e4991a39f24eda439d2eaba1f77b592a640431795956a05510047",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": 200
+        }
+      ],
+      "page_title": "Deadlines for All International Applicants",
+      "main_text_sha256": "82913ff14f41b44bc1aa09a2bde8f66b931b84670f5bae73906f1bcbc176b090"
+    },
+    {
+      "url": "https://cis.cardiffmet.ac.uk/IOOA/Account/Login?ReturnUrl=%2fIOOA",
+      "status": "ok",
+      "final_url": "https://cis.cardiffmet.ac.uk/IOOA/Account/Login?ReturnUrl=%2fIOOA",
+      "checked_at": "2026-12-07T23:36:29.182000+00:00",
+      "sha256": "c36c10bc21471adaaa00b3008a75346861bc757265c1592a57f6419b7ada31e3",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": 200
+        }
+      ],
+      "public_projection": {
+        "title": "Login - International Office Online Applications",
+        "headings": [],
+        "form_actions": [],
+        "input_names": []
+      }
+    },
+    {
+      "url": "https://www.cardiffmet.ac.uk/support/fees-and-finance/bursaries-and-scholarships/alumni-discount/",
+      "status": "ok",
+      "final_url": "https://www.cardiffmet.ac.uk/support/fees-and-finance/bursaries-and-scholarships/alumni-discount/",
+      "checked_at": "2026-12-07T23:33:51.882981+00:00",
+      "sha256": "5951e7a58ae2b091bcf4a691948258ddb26afb23a8aafa8dddab17221bc17543",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": 200
+        }
+      ],
+      "page_title": "Alumni Discount",
+      "main_text_sha256": "19231605968f07feae18ada154c7ddb7a109b4dafbee834d0c2867c45a5737bd"
+    },
+    {
+      "url": "https://www.ucas.com/explore/courses/200ff338-ab6f-40a1-8010-318ad32f51bd/business-administration?optionId=a42183d5-6579-41b2-9289-0cad4476dcc8&studyYear=2026",
+      "status": "ok",
+      "final_url": "https://www.ucas.com/explore/courses/200ff338-ab6f-40a1-8010-318ad32f51bd/business-administration?optionId=a42183d5-6579-41b2-9289-0cad4476dcc8&studyYear=2026",
+      "checked_at": "2026-12-07T23:33:03.022024+00:00",
+      "sha256": "b4a85ffbef77e67e2719588ccf8fc4ea16407ae81068855989f5d83d490ae6cb",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": 200
+        }
+      ],
+      "page_title": "Business Administration (Taught)",
+      "main_text_sha256": "bd338e5336bb0fba225b9936ae7d75175c59e79d681be66ca04e64022f572dc1",
+      "projection": {
+        "title": "Business Administration (Taught)",
+        "facts": [
+          "MBA",
+          "16 Months",
+          "Full-time",
+          "21 September 2026",
+          "Postgraduate"
+        ],
+        "campus": "Cardiff Met - Llandaff",
+        "year_links_marked_current_by_site": [
+          "2026-2027",
+          "2027-2028"
+        ],
+        "requested_academic_cycle": [
+          "2026"
+        ],
+        "selectors": [
+          {
+            "label": "1 campus",
+            "choices": [
+              {
+                "value": "Cardiff Met - Llandaff",
+                "text": "Cardiff Met - Llandaff",
+                "selected": true
+              }
+            ]
+          },
+          {
+            "label": "1 study option",
+            "choices": [
+              {
+                "value": "a42183d5-6579-41b2-9289-0cad4476dcc8",
+                "text": "MBA • Full-time • 16 Months",
+                "selected": true
+              }
+            ]
+          },
+          {
+            "label": "Starting date",
+            "choices": [
+              {
+                "value": "_none",
+                "text": "- Select an option -",
+                "selected": false
+              },
+              {
+                "value": "a42183d5-6579-41b2-9289-0cad4476dcc8",
+                "text": "21 September 2026",
+                "selected": true
+              },
+              {
+                "value": "d988ddcc-94b1-4ea7-b4c7-2380ef04f9a8",
+                "text": "21 January 2027",
+                "selected": false
+              },
+              {
+                "value": "a2350cb8-9dc9-48d3-99b8-deab16d55590",
+                "text": "21 May 2027",
+                "selected": false
+              }
+            ]
+          }
+        ],
+        "international_fee_rows": []
+      }
+    },
+    {
+      "url": "https://www.cardiffmet.ac.uk/selfservice",
+      "status": "http_error",
+      "http_status": 301,
+      "checked_at": "2026-12-07T23:33:56.718301+00:00",
+      "attempts": [
+        {
+          "attempt": 1,
+          "http_status": 301
+        }
+      ]
+    },
+    {
+      "url": "https://www.cardiffmet.ac.uk/support/fees-and-finance/payments/payment-deadlines/",
+      "status": "ok",
+      "final_url": "https://www.cardiffmet.ac.uk/support/fees-and-finance/payments/payment-deadlines/",
+      "checked_at": "2026-12-07T23:33:03.018069+00:00",
+      "sha256": "6dd65d35da80b73467110d093af742b7a4c0162fdc3f14413898b4c5eb906cbd",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": 200
+        }
+      ],
+      "page_title": "Payment Deadlines",
+      "main_text_sha256": "50cdef32f5d0e3ee33e39ab82bfed6cd423cceacf97d68aa59186e04f13a487d"
+    },
+    {
+      "url": "https://www.ucas.com/explore/courses/8458ac9f-9ea5-2d86-9727-70016e5ba3a0/advanced-computer-science?optionId=098750b6-d65e-43e3-a50d-7eb677432e66&studyYear=2026",
+      "status": "ok",
+      "final_url": "https://www.ucas.com/explore/courses/8458ac9f-9ea5-2d86-9727-70016e5ba3a0/advanced-computer-science?optionId=098750b6-d65e-43e3-a50d-7eb677432e66&studyYear=2026",
+      "checked_at": "2026-12-07T23:33:51.735434+00:00",
+      "sha256": "b42e0f602cf245209fbe0c63063a81f14b11c9fdfe3a52d168cf1597e1f0c45b",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": 200
+        }
+      ],
+      "page_title": "Advanced Computer Science (Taught)",
+      "main_text_sha256": "ed36ad729c937cca7f7a980ecdbadee4ab743fab43e7cc5358da49e65107a550",
+      "projection": {
+        "title": "Advanced Computer Science (Taught)",
+        "facts": [
+          "MSc",
+          "1 Years",
+          "Full-time",
+          "21 September 2026",
+          "Postgraduate"
+        ],
+        "campus": "Cardiff Met - Llandaff",
+        "year_links_marked_current_by_site": [
+          "2026-2027",
+          "2027-2028"
+        ],
+        "requested_academic_cycle": [
+          "2026"
+        ],
+        "selectors": [
+          {
+            "label": "1 campus",
+            "choices": [
+              {
+                "value": "Cardiff Met - Llandaff",
+                "text": "Cardiff Met - Llandaff",
+                "selected": true
+              }
+            ]
+          },
+          {
+            "label": "2 study options",
+            "choices": [
+              {
+                "value": "_none",
+                "text": "- Select an option -",
+                "selected": false
+              },
+              {
+                "value": "098750b6-d65e-43e3-a50d-7eb677432e66",
+                "text": "MSc • Full-time • 1 Years",
+                "selected": true
+              },
+              {
+                "value": "d8c2428e-e202-40d9-900d-595b7eda6faa",
+                "text": "MSc • Part-time • 3 Years",
+                "selected": false
+              }
+            ]
+          },
+          {
+            "label": "Starting date",
+            "choices": [
+              {
+                "value": "_none",
+                "text": "- Select an option -",
+                "selected": false
+              },
+              {
+                "value": "098750b6-d65e-43e3-a50d-7eb677432e66",
+                "text": "21 September 2026",
+                "selected": true
+              },
+              {
+                "value": "48a0f55b-ae50-422a-8aa4-ea822a353aeb",
+                "text": "January 2027",
+                "selected": false
+              },
+              {
+                "value": "bd09cfa5-0a7b-4e49-895d-54b5b9c1cd15",
+                "text": "May 2027",
+                "selected": false
+              }
+            ]
+          }
+        ],
+        "international_fee_rows": []
+      }
+    },
+    {
+      "url": "https://www.ucas.com/explore/courses/8458ac9f-9ea5-2d86-9727-70016e5ba3a0/advanced-computer-science?studyYear=2026",
+      "status": "ok",
+      "final_url": "https://www.ucas.com/explore/courses/8458ac9f-9ea5-2d86-9727-70016e5ba3a0/advanced-computer-science?studyYear=2026",
+      "checked_at": "2026-12-07T23:33:01.622122+00:00",
+      "sha256": "f5e8ae3ad2ffce1ca32f14d272d83c1a4373859859db0bfb4ae64627649ec987",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": 200
+        }
+      ],
+      "page_title": "Advanced Computer Science (Taught)",
+      "main_text_sha256": "5fd5d60685eebf9af07ceddc81b48d0f30a6797627274fc174f8b371d845f77e",
+      "projection": {
+        "title": "Advanced Computer Science (Taught)",
+        "facts": [
+          "2 Study options",
+          "Postgraduate"
+        ],
+        "campus": "Cardiff Met - Llandaff",
+        "year_links_marked_current_by_site": [
+          "2026-2027",
+          "2027-2028"
+        ],
+        "requested_academic_cycle": [
+          "2026"
+        ],
+        "selectors": [
+          {
+            "label": "1 campus",
+            "choices": [
+              {
+                "value": "Cardiff Met - Llandaff",
+                "text": "Cardiff Met - Llandaff",
+                "selected": true
+              }
+            ]
+          },
+          {
+            "label": "2 study options",
+            "choices": [
+              {
+                "value": "_none",
+                "text": "- Select an option -",
+                "selected": true
+              },
+              {
+                "value": "098750b6-d65e-43e3-a50d-7eb677432e66",
+                "text": "MSc • Full-time • 1 Years",
+                "selected": false
+              },
+              {
+                "value": "d8c2428e-e202-40d9-900d-595b7eda6faa",
+                "text": "MSc • Part-time • 3 Years",
+                "selected": false
+              }
+            ]
+          },
+          {
+            "label": "Starting date",
+            "choices": [
+              {
+                "value": "_none",
+                "text": "- Select an option -",
+                "selected": true
+              }
+            ]
+          }
+        ],
+        "international_fee_rows": []
+      }
+    },
+    {
+      "url": "https://www.ucas.com/explore/courses/8458ac9f-9ea5-2d86-9727-70016e5ba3a0/advanced-computer-science?optionId=bd09cfa5-0a7b-4e49-895d-54b5b9c1cd15&studyYear=2026",
+      "status": "ok",
+      "final_url": "https://www.ucas.com/explore/courses/8458ac9f-9ea5-2d86-9727-70016e5ba3a0/advanced-computer-science?optionId=bd09cfa5-0a7b-4e49-895d-54b5b9c1cd15&studyYear=2026",
+      "checked_at": "2026-12-07T23:34:35.991129+00:00",
+      "sha256": "46e64097b78630bf8e189165c7f074997ce57e80f260633e7d601cf8c0d30f2b",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": 200
+        }
+      ],
+      "page_title": "Advanced Computer Science (Taught)",
+      "main_text_sha256": "6d5c1ee173c5af9bdb6fcbe9c2a6f682e851b23d757d50ac4a2d29ee85fe4c07",
+      "projection": {
+        "title": "Advanced Computer Science (Taught)",
+        "facts": [
+          "MSc",
+          "1 Years",
+          "Full-time",
+          "May 2027",
+          "Postgraduate"
+        ],
+        "campus": "Cardiff Met - Llandaff",
+        "year_links_marked_current_by_site": [
+          "2026-2027",
+          "2027-2028"
+        ],
+        "requested_academic_cycle": [
+          "2026"
+        ],
+        "selectors": [
+          {
+            "label": "1 campus",
+            "choices": [
+              {
+                "value": "Cardiff Met - Llandaff",
+                "text": "Cardiff Met - Llandaff",
+                "selected": true
+              }
+            ]
+          },
+          {
+            "label": "2 study options",
+            "choices": [
+              {
+                "value": "_none",
+                "text": "- Select an option -",
+                "selected": false
+              },
+              {
+                "value": "bd09cfa5-0a7b-4e49-895d-54b5b9c1cd15",
+                "text": "MSc • Full-time • 1 Years",
+                "selected": true
+              },
+              {
+                "value": "d8c2428e-e202-40d9-900d-595b7eda6faa",
+                "text": "MSc • Part-time • 3 Years",
+                "selected": false
+              }
+            ]
+          },
+          {
+            "label": "Starting date",
+            "choices": [
+              {
+                "value": "_none",
+                "text": "- Select an option -",
+                "selected": false
+              },
+              {
+                "value": "098750b6-d65e-43e3-a50d-7eb677432e66",
+                "text": "21 September 2026",
+                "selected": false
+              },
+              {
+                "value": "48a0f55b-ae50-422a-8aa4-ea822a353aeb",
+                "text": "January 2027",
+                "selected": false
+              },
+              {
+                "value": "bd09cfa5-0a7b-4e49-895d-54b5b9c1cd15",
+                "text": "May 2027",
+                "selected": true
+              }
+            ]
+          }
+        ],
+        "international_fee_rows": []
+      }
+    },
+    {
+      "url": "https://www.cardiffmet.ac.uk/international-students/fees-and-finance/international-fees-calculator/",
+      "status": "ok",
+      "final_url": "https://www.cardiffmet.ac.uk/international-students/fees-and-finance/international-fees-calculator/",
+      "checked_at": "2026-12-07T23:37:31.022431+00:00",
+      "sha256": "21f33660a0f929b135fabd98786deaed049e43b7f63c5e8475a70ed3a89804ca",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": 200
+        }
+      ],
+      "page_title": "International Fees Calculator",
+      "main_text_sha256": "801843696f15a25c43e781c0fdc349ecc3f823c922a965181d244d85976ba496"
+    },
+    {
+      "url": "https://www.ucas.com/explore/courses/200ff338-ab6f-40a1-8010-318ad32f51bd/business-administration?optionId=a2350cb8-9dc9-48d3-99b8-deab16d55590&studyYear=2026",
+      "status": "ok",
+      "final_url": "https://www.ucas.com/explore/courses/200ff338-ab6f-40a1-8010-318ad32f51bd/business-administration?optionId=a2350cb8-9dc9-48d3-99b8-deab16d55590&studyYear=2026",
+      "checked_at": "2026-12-07T23:33:51.551029+00:00",
+      "sha256": "8c5ca29156d2a74c3ebc01031276d2053867a40cde855896167e4def22c08888",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": 200
+        }
+      ],
+      "page_title": "Business Administration (Taught)",
+      "main_text_sha256": "cacc8d9e1482b70ea7df0b0ae14c9cc0e7662e4db4d2bd0cb327547c79b0673a",
+      "projection": {
+        "title": "Business Administration (Taught)",
+        "facts": [
+          "MBA",
+          "16 Months",
+          "Full-time",
+          "21 May 2027",
+          "Postgraduate"
+        ],
+        "campus": "Cardiff Met - Llandaff",
+        "year_links_marked_current_by_site": [
+          "2026-2027",
+          "2027-2028"
+        ],
+        "requested_academic_cycle": [
+          "2026"
+        ],
+        "selectors": [
+          {
+            "label": "1 campus",
+            "choices": [
+              {
+                "value": "Cardiff Met - Llandaff",
+                "text": "Cardiff Met - Llandaff",
+                "selected": true
+              }
+            ]
+          },
+          {
+            "label": "1 study option",
+            "choices": [
+              {
+                "value": "a2350cb8-9dc9-48d3-99b8-deab16d55590",
+                "text": "MBA • Full-time • 16 Months",
+                "selected": true
+              }
+            ]
+          },
+          {
+            "label": "Starting date",
+            "choices": [
+              {
+                "value": "_none",
+                "text": "- Select an option -",
+                "selected": false
+              },
+              {
+                "value": "a42183d5-6579-41b2-9289-0cad4476dcc8",
+                "text": "21 September 2026",
+                "selected": false
+              },
+              {
+                "value": "d988ddcc-94b1-4ea7-b4c7-2380ef04f9a8",
+                "text": "21 January 2027",
+                "selected": false
+              },
+              {
+                "value": "a2350cb8-9dc9-48d3-99b8-deab16d55590",
+                "text": "21 May 2027",
+                "selected": true
+              }
+            ]
+          }
+        ],
+        "international_fee_rows": []
+      }
+    },
+    {
+      "url": "https://www.cardiffmet.ac.uk/courses/postgraduate/mba---master-of-business-administration/",
+      "status": "ok",
+      "final_url": "https://www.cardiffmet.ac.uk/courses/postgraduate/mba---master-of-business-administration/",
+      "checked_at": "2026-12-07T23:32:57.846026+00:00",
+      "sha256": "d8d687780aaab3c18babcf6c30ed464e408346c0a03905840853baec808ac391",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": 200
+        }
+      ],
+      "page_title": "MBA - Master of Business Administration",
+      "main_text_sha256": "aa2f31e99e07e0abbcd8a85cee21edaad49e9566b4937d016fa6195b96f58974",
+      "year_sections": [
+        {
+          "display_year": "2027",
+          "fields": {
+            "Location": "Llandaff Campus",
+            "School": "Cardiff School of Management",
+            "Starting": "September, January and May intakes available",
+            "Duration": "12-16 months, depending on start date."
+          }
+        }
+      ]
+    },
+    {
+      "url": "https://www.cardiffmet.ac.uk/international-students/fees-and-finance/international-scholarships/",
+      "status": "ok",
+      "final_url": "https://www.cardiffmet.ac.uk/international-students/fees-and-finance/international-scholarships/",
+      "checked_at": "2026-12-07T23:33:02.882127+00:00",
+      "sha256": "8c73eca72f4b96d1f920d6905f285d9244f4b8f973c38a6d3785c7b754fb5ec9",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": 200
+        }
+      ],
+      "page_title": "International Scholarships",
+      "main_text_sha256": "d360f4a0bec9a05996fe92f7ee5cfa4cc46a6a71d3cdfc732cfc54579221993b"
+    },
+    {
+      "url": "https://www.cardiffmet.ac.uk/study/advice-for-applicants/how-to-apply/",
+      "status": "ok",
+      "final_url": "https://www.cardiffmet.ac.uk/study/advice-for-applicants/how-to-apply/",
+      "checked_at": "2026-12-07T23:33:51.882321+00:00",
+      "sha256": "004a079893bd741c52ba076abd7587cb2a55627c8e12a0dc88ad842538d087a0",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": 200
+        }
+      ],
+      "page_title": "How to Apply",
+      "main_text_sha256": "05155bf20fbb9322c626d6fe8b59b721f6cb029a3c2ed92ddce048774d298026"
+    }
+  ],
+  "source_refresh_by_command": false,
+  "public_international_route": "https://cis.cardiffmet.ac.uk/IOOA/Account/Login?ReturnUrl=%2fIOOA",
+  "public_applicant_login_url": "https://cis.cardiffmet.ac.uk/IOOA/Account/UserLogin?userType=Applicant",
+  "international_how_to_apply_url": "https://www.cardiffmet.ac.uk/international-students/how-to-apply/",
+  "home_uk_selfservice_is_not_exact_international_intake_proof": true,
+  "application_location_vs_nationality_wording_requires_applicant_scope_confirmation": true,
+  "login_does_not_confirm_course_intake_availability": true,
+  "calendar": {
+    "source_url": "https://www.cardiffmet.ac.uk/international-students/important-dates/",
+    "application_deadline_uk": "2027-03-15T12:00:00+00:00",
+    "conditions_deadline_uk": "2027-03-22T12:00:00+00:00",
+    "deposit_deadline_uk": "2027-04-02T12:00:00+01:00",
+    "general_start_date": "2027-05-17",
+    "capacity_can_close_before_general_deadline": true
+  },
+  "funding_source_url": "https://www.cardiffmet.ac.uk/international-students/fees-and-finance/international-scholarships/",
+  "funding_eligibility": {
+    "selected_eu_countries": [
+      "Austria",
+      "Belgium",
+      "Bulgaria",
+      "Croatia",
+      "Cyprus",
+      "Czechia",
+      "Denmark",
+      "Estonia",
+      "Finland",
+      "France",
+      "Germany",
+      "Greece",
+      "Hungary",
+      "Italy",
+      "Latvia",
+      "Lithuania",
+      "Luxembourg",
+      "Malta",
+      "Netherlands",
+      "Poland",
+      "Portugal",
+      "Romania",
+      "Slovakia",
+      "Slovenia",
+      "Spain",
+      "Sweden"
+    ],
+    "offer_confirmation_required": true,
+    "vice_chancellor_requires_eligible_17600_pgt_scope": true,
+    "standard_awards_do_not_stack": true,
+    "sponsorship_credit_exemption_and_short_course_exceptions_require_check": true,
+    "automatic_consideration_is_not_a_confirmed_award": true
+  },
+  "alumni_source_url": "https://www.cardiffmet.ac.uk/support/fees-and-finance/bursaries-and-scholarships/alumni-discount/",
+  "deposit_source_url": "https://www.cardiffmet.ac.uk/support/fees-and-finance/payments/payment-deadlines/",
+  "calculator": {
+    "source_url": "https://www.cardiffmet.ac.uk/international-students/fees-and-finance/international-fees-calculator/",
+    "requires_user_supplied_total_fee": true,
+    "cannot_establish_course_tuition_or_scholarship": true
+  },
+  "scholarship_page_questions": [
+    "Does your exact May 2027 offer confirm a scholarship or EU fee reduction?",
+    "What country/fee status and sponsor/credit-exemption conditions apply?",
+    "Does the offer allow the selected award and any full-fee discount to combine?",
+    "Is alumni eligibility specifically confirmed for May 2027 despite the current dedicated September 2027 terms?",
+    "What deposit amount and deadline are specified in your offer?"
+  ],
+  "actionable_import_proposals": 0,
+  "imports_authorised": false,
+  "database_changes": false,
+  "comparison_changes": false,
+  "combined_register_changed": false,
+  "existing_47_receipt_dates_renewed": false
+}

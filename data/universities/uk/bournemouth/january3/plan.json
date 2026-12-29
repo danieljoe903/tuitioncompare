@@ -1,0 +1,227 @@
+{
+  "university_id": "UK014",
+  "assessment_date": "2026-11-06",
+  "records": [
+    {
+      "course_id": "C_UK014_95",
+      "course_url": "https://www.bournemouth.ac.uk/study/courses/msc-data-science-artificial-intelligence",
+      "source_heading": "MSc Data Science & Artificial Intelligence",
+      "source_snapshot": {
+        "url": "https://www.bournemouth.ac.uk/study/courses/msc-data-science-artificial-intelligence",
+        "checked_on": "2026-11-06",
+        "status": 200,
+        "final_url": "https://www.bournemouth.ac.uk/study/courses/msc-data-science-artificial-intelligence",
+        "sha256": "21348693c0f1e0afd0980f73f4b836c9a4209a2216e4782f0ade45b29653ce53"
+      },
+      "application_option": {
+        "intake": "January, 2027",
+        "mode": "Full time according to Funding Council definitions",
+        "duration": "16 MONTHS",
+        "apply": "https://evision.bournemouth.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D_MSDSAIF_01&code2=0008"
+      },
+      "advertised_location": "Bournemouth University, Talbot Campus",
+      "documentary_fee": {
+        "amount_gbp": 19688,
+        "academic_year": "2026/27",
+        "fee_card": "January 2027",
+        "basis": "published_full_time_pgt_fee_basis_to_confirm",
+        "approved_for_import": false
+      },
+      "before_course": {
+        "course_id": "C_UK014_95",
+        "university_id": "UK014",
+        "subject_id": 39,
+        "title": "MSc Data Science and AI (Jan Start)",
+        "level": "PG",
+        "overview": "January intake for the conversion master's focusing on machine learning for business intelligence.",
+        "modules": "Machine Learning, SQL, Big Data Tools, Statistical Modelling",
+        "entry_requirements": "2.2 Honours; IELTS 6.0 (5.5)",
+        "duration": "1 Year",
+        "location": "Talbot Campus",
+        "start_year": 2026,
+        "start_month": "January",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "January",
+        "course_url": "www.bournemouth.ac.uk",
+        "created_at": "2026-03-28T18:15:13.024208+00:00",
+        "updated_at": "2026-03-28T18:15:13.024243+00:00"
+      },
+      "after_fields": {
+        "start_year": 2027,
+        "duration": "16 Months"
+      },
+      "legacy_tuition_rows": [
+        {
+          "id": 7205,
+          "course_id": "C_UK014_95",
+          "residency": "INTL",
+          "tuition_fee": "21000.0",
+          "scholarship": "4500.0",
+          "tuition_deposit": "5000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 7206,
+          "course_id": "C_UK014_95",
+          "residency": "EU",
+          "tuition_fee": "21000.0",
+          "scholarship": "4500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ]
+    },
+    {
+      "course_id": "C_UK014_97",
+      "course_url": "https://www.bournemouth.ac.uk/study/courses/msc-international-management",
+      "source_heading": "MSc International Management",
+      "source_snapshot": {
+        "url": "https://www.bournemouth.ac.uk/study/courses/msc-international-management",
+        "checked_on": "2026-11-06",
+        "status": 200,
+        "final_url": "https://www.bournemouth.ac.uk/study/courses/msc-international-management",
+        "sha256": "584e56bace3120d04d8d80cbc0acfa55d0088a9dde978f12db5a8ce75249d1e5"
+      },
+      "application_option": {
+        "intake": "January, 2027",
+        "mode": "Full time according to Funding Council definitions",
+        "duration": "16 MONTHS",
+        "apply": "https://evision.bournemouth.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D_MSIMF_02&code2=0012"
+      },
+      "advertised_location": "Bournemouth University, Lansdowne Campus (with additional activities on Talbot Campus)",
+      "documentary_fee": {
+        "amount_gbp": 19950,
+        "academic_year": "2026/27",
+        "fee_card": "January 2027",
+        "basis": "published_full_time_pgt_fee_basis_to_confirm",
+        "approved_for_import": false
+      },
+      "before_course": {
+        "course_id": "C_UK014_97",
+        "university_id": "UK014",
+        "subject_id": 23,
+        "title": "MSc International Management (Jan Start)",
+        "level": "PG",
+        "overview": "January intake for global leadership training with a focus on sustainable corporate strategy.",
+        "modules": "Global Strategy, Leadership, Financial Management, Marketing",
+        "entry_requirements": "2.2 Honours; IELTS 6.0 (5.5)",
+        "duration": "1 Year",
+        "location": "Talbot Campus",
+        "start_year": 2026,
+        "start_month": "January",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "January",
+        "course_url": "www.bournemouth.ac.uk",
+        "created_at": "2026-03-28T18:15:13.075474+00:00",
+        "updated_at": "2026-03-28T18:15:13.075498+00:00"
+      },
+      "after_fields": {
+        "start_year": 2027,
+        "duration": "16 Months"
+      },
+      "legacy_tuition_rows": [
+        {
+          "id": 7209,
+          "course_id": "C_UK014_97",
+          "residency": "INTL",
+          "tuition_fee": "18900.0",
+          "scholarship": "4500.0",
+          "tuition_deposit": "5000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 7210,
+          "course_id": "C_UK014_97",
+          "residency": "EU",
+          "tuition_fee": "18900.0",
+          "scholarship": "4500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ]
+    },
+    {
+      "course_id": "C_UK014_98",
+      "course_url": "https://www.bournemouth.ac.uk/study/courses/msc-marketing-management",
+      "source_heading": "MSc Marketing Management",
+      "source_snapshot": {
+        "url": "https://www.bournemouth.ac.uk/study/courses/msc-marketing-management",
+        "checked_on": "2026-11-06",
+        "status": 200,
+        "final_url": "https://www.bournemouth.ac.uk/study/courses/msc-marketing-management",
+        "sha256": "b7c3ad728dcc421604ecad3b853d7b1ae1165c9c90019aae691e075e316f172b"
+      },
+      "application_option": {
+        "intake": "January, 2027",
+        "mode": "Full time according to Funding Council definitions",
+        "duration": "16 MONTHS",
+        "apply": "https://evision.bournemouth.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=D_MSMKMF_02&code2=0013"
+      },
+      "advertised_location": "Bournemouth University, Lansdowne Campus (with additional activities on Talbot Campus)",
+      "documentary_fee": {
+        "amount_gbp": 19950,
+        "academic_year": "2026/27",
+        "fee_card": "January 2027 entry",
+        "basis": "published_full_time_pgt_fee_basis_to_confirm",
+        "approved_for_import": false
+      },
+      "before_course": {
+        "course_id": "C_UK014_98",
+        "university_id": "UK014",
+        "subject_id": 84,
+        "title": "MSc Marketing Management (Jan Start)",
+        "level": "PG",
+        "overview": "January intake focusing on brand communication and data-driven marketing decision making.",
+        "modules": "Brand Strategy, Digital Marketing, Market Research, Consumer Behavior",
+        "entry_requirements": "2.2 Honours; IELTS 6.0 (5.5)",
+        "duration": "1 Year",
+        "location": "Talbot Campus",
+        "start_year": 2026,
+        "start_month": "January",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "January",
+        "course_url": "www.bournemouth.ac.uk",
+        "created_at": "2026-03-28T18:15:13.106764+00:00",
+        "updated_at": "2026-03-28T18:15:13.106788+00:00"
+      },
+      "after_fields": {
+        "start_year": 2027,
+        "duration": "16 Months"
+      },
+      "legacy_tuition_rows": [
+        {
+          "id": 7211,
+          "course_id": "C_UK014_98",
+          "residency": "INTL",
+          "tuition_fee": "18900.0",
+          "scholarship": "4500.0",
+          "tuition_deposit": "5000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 7212,
+          "course_id": "C_UK014_98",
+          "residency": "EU",
+          "tuition_fee": "18900.0",
+          "scholarship": "4500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ]
+    }
+  ],
+  "fee_import_approved": false,
+  "baseline_sha256": "d4e5b05a92668738a1dfc509f04fafb00ebc641b160625bb35dd0bb3bc79515b"
+}

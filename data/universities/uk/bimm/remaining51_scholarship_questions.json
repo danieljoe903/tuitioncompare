@@ -1,0 +1,58 @@
+{
+  "status": "saved_drafts_for_later_scholarship_page_only",
+  "activate_rules": false,
+  "questions": [
+    {
+      "id": "exact_offer_scope",
+      "question": "Does your offer identify this exact award, campus, delivery country, mode and intake?",
+      "answers": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "missing_message": "Confirm your exact programme and intake before applying an award."
+    },
+    {
+      "id": "tuition_award_confirmation",
+      "question": "Has the university confirmed the amount, currency and tuition period of your award?",
+      "answers": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "missing_message": "Scholarship applicability awaiting confirmation; no deduction calculated."
+    },
+    {
+      "id": "prior_bimm_qualification",
+      "question": "Which eligible BIMM qualification have you successfully completed?",
+      "answers": [
+        "eligible_undergraduate",
+        "eligible_postgraduate_including_certificate_or_diploma",
+        "none",
+        "unknown"
+      ],
+      "message": "An alumni criterion alone does not prove a confirmed personal award."
+    },
+    {
+      "id": "berlin_launch_2026",
+      "question": "For the Berlin 2026 full-time Music for Film, Media and Games launch scholarship, does your award letter confirm the percentage and tuition period?",
+      "answers": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "message": "Do not transfer this 2026-only scholarship to another intake."
+    },
+    {
+      "id": "discount_stacking",
+      "question": "Does the university confirm that your selected award can be used with any other discount you hold?",
+      "answers": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "message": "Do not stack discounts without explicit permission."
+    }
+  ],
+  "deposit_message": "Confirm your exact deposit amount and payment deadline with the institution. A published example is not automatically your individual quote."
+}

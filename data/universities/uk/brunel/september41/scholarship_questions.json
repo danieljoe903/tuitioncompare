@@ -1,0 +1,102 @@
+{
+  "purpose": "Saved for the future Scholarship page; not installed on compare_tuition. Answers require the listed evidence checks before a deduction is confirmed.",
+  "course_binding": [
+    "course_id",
+    "academic_year",
+    "start_month",
+    "start_year",
+    "qualification",
+    "duration",
+    "study_mode",
+    "delivery",
+    "study_year",
+    "fee_status"
+  ],
+  "unknown_behaviour": {
+    "scholarship": "Scholarship applicability awaiting confirmation; no deduction applied yet.",
+    "net": "Retain gross tuition until confirmed eligible scope/award.",
+    "deposit": "Confirm the amount and deadline in the offer; unknown is not zero."
+  },
+  "questions": [
+    {
+      "id": "fee_status",
+      "question": "Has Brunel confirmed your Overseas fee status?",
+      "options": [
+        "confirmed_overseas",
+        "home",
+        "unresolved"
+      ],
+      "evidence": "University fee-status/offer decision"
+    },
+    {
+      "id": "funding",
+      "question": "Are your tuition fees fully self-funded?",
+      "options": [
+        "fully_self_funded",
+        "sponsored_in_full_or_part",
+        "unknown"
+      ],
+      "evidence": "Offer, sponsor records and scheme-specific funding rules"
+    },
+    {
+      "id": "academic_equivalence",
+      "applies_to": "PG",
+      "question": "Which academic eligibility route has Brunel Admissions verified?",
+      "options": [
+        "excellence_requirement",
+        "bursary_requirement_or_approved_alternative",
+        "not_confirmed"
+      ],
+      "evidence": "Admissions equivalence assessment; do not infer a UK degree class from a local grade"
+    },
+    {
+      "id": "eu_bursary",
+      "applies_to": "UG",
+      "question": "Are you an EU national currently living in the UK/EU who requires a visa?",
+      "options": [
+        "all_confirmed",
+        "does_not_match",
+        "unknown"
+      ],
+      "evidence": "Nationality, current residence, visa need and university offer assessment"
+    },
+    {
+      "id": "beaconhouse",
+      "applies_to": "UG",
+      "question": "Are you a current Beaconhouse student in Pakistan entering directly into year one?",
+      "options": [
+        "all_confirmed",
+        "does_not_match",
+        "unknown"
+      ],
+      "evidence": "School status and exact university offer; no Pathway substitution"
+    },
+    {
+      "id": "other_awards",
+      "question": "Have any other university awards or alumni discounts been confirmed?",
+      "evidence": "Award documents. No combined projections; alumni/PG award conflict requires university clarification."
+    },
+    {
+      "id": "deposit_received",
+      "applies_to": "PG awards",
+      "question": "Has Brunel received the qualifying deposit, and on what date?",
+      "evidence": "Actual received amount, receipt reference and timeliness; the promise to pay is insufficient"
+    },
+    {
+      "id": "award_confirmation",
+      "question": "Has Brunel confirmed the exact reduction for this course, intake and study year?",
+      "evidence": "Verified university evidence reference, amount, currency, exact scope and validity dates"
+    },
+    {
+      "id": "offer_deposit",
+      "question": "What deposit amount and deadline does your offer specify, and what have you already paid?",
+      "evidence": "Current exact offer and cleared payment records; do not infer a personal balance from a generic minimum"
+    }
+  ],
+  "known_holds": [
+    "Seven22445-gross EU net amounts conflict with the table arithmetic.",
+    "Alumni stacking conflicts across current policy pages.",
+    "Family discount September2027 timing/scope not established.",
+    "GREAT eligible-course list contains none of these41 exact awards."
+  ]
+}

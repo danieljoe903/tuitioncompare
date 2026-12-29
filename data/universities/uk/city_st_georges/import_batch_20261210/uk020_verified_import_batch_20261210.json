@@ -1,0 +1,143 @@
+{
+  "university_id": "UK020",
+  "university": "City St George’s, University of London",
+  "review_date": "2026-12-09",
+  "applied_to_source_csv_date": "2026-12-10",
+  "import_scope": "2027/28 matched current September route title, intake, duration and Home/International annual tuition only",
+  "database_write_performed": false,
+  "automatic_scholarship_deduction": "None; eligibility-based awards are not imported as default discounts.",
+  "deposit_handling": "Only confirmed course-specific amounts carried into fee rows; otherwise blank.",
+  "application_deadlines": "Not represented in the core course/tuition CSV schema; preserved in the verification ledger.",
+  "included_course_ids": [
+    "C_UK020_01",
+    "C_UK020_02",
+    "C_UK020_03",
+    "C_UK020_04",
+    "C_UK020_05",
+    "C_UK020_07",
+    "C_UK020_08",
+    "C_UK020_09",
+    "C_UK020_11",
+    "C_UK020_12",
+    "C_UK020_17",
+    "C_UK020_18",
+    "C_UK020_20",
+    "C_UK020_21",
+    "C_UK020_24",
+    "C_UK020_27",
+    "C_UK020_29",
+    "C_UK020_31",
+    "C_UK020_32",
+    "C_UK020_33",
+    "C_UK020_34"
+  ],
+  "included_course_count": 21,
+  "tuition_rows_added": 42,
+  "excluded": [
+    {
+      "course_id": "C_UK020_06",
+      "reason": [
+        "application_deadline_already_passed"
+      ]
+    },
+    {
+      "course_id": "C_UK020_10",
+      "reason": [
+        "current_intake_not_confirmed_september_2027",
+        "route_not_confirmed"
+      ]
+    },
+    {
+      "course_id": "C_UK020_13",
+      "reason": [
+        "route_not_confirmed"
+      ]
+    },
+    {
+      "course_id": "C_UK020_14",
+      "reason": [
+        "approval_pending"
+      ]
+    },
+    {
+      "course_id": "C_UK020_15",
+      "reason": [
+        "current_intake_not_confirmed_september_2027",
+        "route_not_confirmed"
+      ]
+    },
+    {
+      "course_id": "C_UK020_16",
+      "reason": [
+        "application_deadline_in_exclusion_window"
+      ]
+    },
+    {
+      "course_id": "C_UK020_19",
+      "reason": [
+        "current_intake_not_confirmed_september_2027",
+        "route_not_confirmed"
+      ]
+    },
+    {
+      "course_id": "C_UK020_22",
+      "reason": [
+        "currently_closed_or_not_open"
+      ]
+    },
+    {
+      "course_id": "C_UK020_23",
+      "reason": [
+        "currently_closed_or_not_open"
+      ]
+    },
+    {
+      "course_id": "C_UK020_25",
+      "reason": [
+        "approval_pending",
+        "current_intake_not_confirmed_september_2027",
+        "route_not_confirmed"
+      ]
+    },
+    {
+      "course_id": "C_UK020_26",
+      "reason": [
+        "route_not_confirmed"
+      ]
+    },
+    {
+      "course_id": "C_UK020_28",
+      "reason": [
+        "route_not_confirmed"
+      ]
+    },
+    {
+      "course_id": "C_UK020_30",
+      "reason": [
+        "route_not_confirmed"
+      ]
+    },
+    {
+      "course_id": "C_UK020_35",
+      "reason": [
+        "route_not_confirmed"
+      ]
+    }
+  ],
+  "deadline_exclusion": "Exclude application or registration deadlines from 2026-12-10 through 2027-01-10 inclusive; also exclude already-passed deadlines and currently closed routes.",
+  "backup_files": [
+    "data/universities/uk/city_st_georges/source_backups_20261210/courses.csv.pre_import.bak",
+    "data/universities/uk/city_st_georges/source_backups_20261210/tuition_fees.csv.pre_import.bak"
+  ],
+  "source_ledger": "data/universities/uk/city_st_georges/uk020_course_verification_ledger_20261209.csv",
+  "batch_files": {
+    "courses": "uk020_courses_import.csv",
+    "tuition": "uk020_tuition_import.csv",
+    "verification_ledger": "uk020_course_verification_ledger_20261209.csv"
+  },
+  "course_batch_sha256": "0b214265eddccb80c050cd1ce1e3da263eb69f7a2891d3194200da96e13257f5",
+  "tuition_batch_sha256": "820b50e9f4d070d2b02f658e4280127eb2bfa14349d6c40ad8047c8a2f03245b",
+  "verification_ledger_sha256": "8fa8a09c3785999be99802f766d5bed54282238a65c7e1fcadbc03fee7f7e8ab",
+  "database_import_command": "python manage.py import_uk020_verified_batch [--apply]",
+  "importer_revision": "duration_field_50_character_guard"
+}

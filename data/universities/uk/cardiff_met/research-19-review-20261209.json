@@ -1,0 +1,908 @@
+{
+  "owner": "cardiff_met_research_19_evidence_review_v1",
+  "university_id": "UK018",
+  "university_name": "Cardiff Metropolitan University",
+  "reviewed_on": "2026-12-09",
+  "status": "reviewed_with_outstanding_cases",
+  "scope": {
+    "case_count": 19,
+    "course_ids": [
+      "C_CMU018_RES_01",
+      "C_CMU018_RES_02",
+      "C_CMU018_RES_03",
+      "C_CMU018_RES_04",
+      "C_CMU018_RES_05",
+      "C_CMU018_RES_06",
+      "C_UK018_117",
+      "C_UK018_118",
+      "C_UK018_119",
+      "C_UK018_120",
+      "C_UK018_143",
+      "C_UK018_166",
+      "C_UK018_167",
+      "C_UK018_168",
+      "C_UK018_169",
+      "C_UK018_47",
+      "C_UK018_48",
+      "C_UK018_49",
+      "C_UK018_50"
+    ],
+    "records_total": 209,
+    "active_courses": 208,
+    "verified_fee_receipts": 48,
+    "active_fee_reviews_outstanding": 160
+  },
+  "database_changes": false,
+  "course_or_fee_changes": false,
+  "summary": {
+    "mres_cases": 5,
+    "mphil_cases": 8,
+    "phd_cases": 6,
+    "named_supervisors_confirmed": 0,
+    "case_specific_future_intakes_confirmed": 0,
+    "case_specific_duration_values_importable": 0,
+    "fee_or_scholarship_imports_supported": 0,
+    "current_mres_family_duration": "18–24 months full time; 36–48 months part time",
+    "current_mphil_duration": "1–2 years full time; 3–4 years part time",
+    "current_phd_duration": "3–4 years full time; 6–8 years part time"
+  },
+  "cross_case_findings": {
+    "awards": "Cardiff Met lists school-level MPhil/PhD families for Art & Design, Education & Social Policy, Sport & Health Sciences, Management and Technologies. MRes pages are subject-family awards. Several saved titles do not exactly match the currently published family/exit-award names; see each case.",
+    "supervision": "No named supervisor can be bound to any of the 19 records from the public catalogue. MRes pages describe team allocation at programme outset. MPhil/PhD guidance requires a research proposal and approach to the relevant group/supervisor; a proposed director of studies and secondary supervisor follow endorsement.",
+    "duration": "Use published ranges by award and study mode only. Current records do not bind mode; all 2026 starts are in the past. The stored one-year MRes values conflict with the current published 18–24 month full-time family range.",
+    "future_intake": "Official international calendar publishes a general September 2027 MRes and Research start (20 September; application 1 June, conditions 9 July, deposit 16 July). Research guidance separately describes school-dependent entry points and generic October/May PhD deadlines, warning that routes are not available at every date. None of the 19 exact records has course-specific 2027 availability/capacity confirmation.",
+    "tuition_and_funding": "2027/28 international tables publish £17,600 for full-time Postgraduate Masters including MRes and £17,600 for MPhil/PhD/DMan Research intake. This is general schedule evidence only; course, mode and fee basis are not bound at record level. No applicant-specific award, net tuition or numeric deposit is approved."
+  },
+  "source_urls": {
+    "research_degrees": "https://www.cardiffmet.ac.uk/research/research-degrees/2/",
+    "research_programmes": "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+    "important_dates": "https://www.cardiffmet.ac.uk/international-students/important-dates/",
+    "fees_2027_28": "https://www.cardiffmet.ac.uk/support/fees-and-finance/tuition-fees/academic-year-202728/",
+    "mres_sport": "https://www.cardiffmet.ac.uk/courses/research/mres-sport/",
+    "mres_health": "https://www.cardiffmet.ac.uk/courses/research/mres-health-sciences/",
+    "mres_art": "https://www.cardiffmet.ac.uk/courses/research/mres-art-and-design/",
+    "mres_education": "https://www.cardiffmet.ac.uk/courses/research/mres-education/",
+    "mres_management": "https://www.cardiffmet.ac.uk/courses/research/mres-management/",
+    "mres_technologies": "https://www.cardiffmet.ac.uk/courses/research/mres-technologies/",
+    "mres_social_policy": "https://www.cardiffmet.ac.uk/courses/research/mres-social-policy/"
+  },
+  "cases": [
+    {
+      "course_id": "C_CMU018_RES_01",
+      "stored_title": "MRes Sport and Exercise Science",
+      "stored_award_level": "MRes",
+      "stored_intake": "September 2026",
+      "award_route_review": {
+        "official_route_or_award_family": "MRes Sport",
+        "status": "published_family_evidence_exact_record_title_or_project_binding_pending",
+        "finding": "MRes in Sport family confirmed; exact stored label “Sport and Exercise Science” is not the current course title and is not listed as a named exit award. The page lists MRes in Sport and subject-specific exit awards.",
+        "source_url": "https://www.cardiffmet.ac.uk/courses/research/mres-sport/",
+        "exact_stored_title_verified_as_current_course_title": false,
+        "award_level_supported": true
+      },
+      "supervisor_review": {
+        "named_supervisor_confirmed": false,
+        "finding": "The MRes course page says a supervisory team is allocated at the outset; it does not name the person/team for this record. Ask the school contact to confirm the team for the chosen research topic.",
+        "school": "Cardiff School of Sport & Health Sciences",
+        "next_contact": "ESSHResearchDegrees@cardiffmet.ac.uk",
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+          "https://www.cardiffmet.ac.uk/courses/research/mres-sport/"
+        ]
+      },
+      "duration_review": {
+        "published_duration": "18–24 months full time; 36–48 months part time",
+        "status": "published_family_range; mode_and_record_binding_pending",
+        "finding": "Official duration is a mode-specific family/award range. The stored record has no verified mode and no case-specific duration commitment, so do not replace its duration field from a generic range. The old stored 2026 intake is past.",
+        "source_url": "https://www.cardiffmet.ac.uk/courses/research/mres-sport/"
+      },
+      "future_intake_review": {
+        "calendar_evidence": "The international applicant calendar publishes a general “MRes and Research courses” September 2027 option: application 1 June 2027, conditions 9 July 2027, deposit 16 July 2027, start 20 September 2027. It warns courses may close early. This does not confirm this exact stored title is open or has capacity. The general research guidance says Sport & Health Sciences has September and April intakes, while exact route availability must be confirmed.",
+        "future_start_confirmed_for_exact_record": false,
+        "application_capacity_confirmed": false,
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/international-students/important-dates/",
+          "https://www.cardiffmet.ac.uk/courses/research/mres-sport/",
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/"
+        ]
+      },
+      "database_changes": false,
+      "fee_or_award_import": false,
+      "fee_status_remains_pending": true,
+      "scholarship_and_deposit": "No applicant-specific scholarship award or numeric deposit is confirmed for this case. General policy data must not be converted to applicant quotes; eligibility questions remain on the Scholarship page."
+    },
+    {
+      "course_id": "C_CMU018_RES_02",
+      "stored_title": "MPhil Biomedical Sciences",
+      "stored_award_level": "MPhil",
+      "stored_intake": "September 2026",
+      "award_route_review": {
+        "official_route_or_award_family": "Sport & Health Sciences – MPhil/PhD; separate MRes Health Sciences named exit award",
+        "status": "published_family_evidence_exact_record_title_or_project_binding_pending",
+        "finding": "The MPhil/PhD route is listed at Sport & Health Sciences school level. Biomedical Sciences appears as a named MRes Health Sciences exit award, not as an exact MPhil title; do not conflate the awards.",
+        "source_url": "https://www.cardiffmet.ac.uk/research/research-degrees/2/",
+        "exact_stored_title_verified_as_current_course_title": false,
+        "award_level_supported": true
+      },
+      "supervisor_review": {
+        "named_supervisor_confirmed": false,
+        "finding": "A named supervisor is not tied to this record publicly. Cardiff Met instructs research applicants to contact the aligned research group/supervisor with a draft proposal; a group endorsement and proposed Director of Studies/secondary supervisor are established through that process.",
+        "school": "Cardiff School of Sport & Health Sciences",
+        "next_contact": "ESSHResearchDegrees@cardiffmet.ac.uk",
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+          "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+        ]
+      },
+      "duration_review": {
+        "published_duration": "1–2 years full time; 3–4 years part time",
+        "status": "published_award_range; exact_specialism_and_mode_pending",
+        "finding": "Official duration is a mode-specific MPhil/PhD award range. Stored duration is only consistent with the full-time range (for MPhil, 1–2 years; for PhD, 3–4 years); study mode and case-specific duration are not confirmed, so do not import an exact duration.",
+        "source_url": "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+      },
+      "future_intake_review": {
+        "calendar_evidence": "Research guidance describes two annual entry points with generic PhD/Professional Doctorate application deadlines: 30 April for October commencement and 31 December for May commencement. It explicitly says not all courses are available on every date and applicants should confirm with the relevant Graduate Studies Coordinator. The international 2027 calendar separately publishes a general MRes/Research start of 20 September 2027. No exact intake/capacity is bound to this stored subject record. School guidance says Sport & Health Sciences offers September and April, with route availability still to be checked.",
+        "future_start_confirmed_for_exact_record": false,
+        "application_capacity_confirmed": false,
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+          "https://www.cardiffmet.ac.uk/international-students/important-dates/",
+          "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+        ]
+      },
+      "database_changes": false,
+      "fee_or_award_import": false,
+      "fee_status_remains_pending": true,
+      "scholarship_and_deposit": "No applicant-specific scholarship award or numeric deposit is confirmed for this case. General policy data must not be converted to applicant quotes; eligibility questions remain on the Scholarship page."
+    },
+    {
+      "course_id": "C_CMU018_RES_03",
+      "stored_title": "MPhil Management",
+      "stored_award_level": "MPhil",
+      "stored_intake": "September 2026",
+      "award_route_review": {
+        "official_route_or_award_family": "Management – MPhil/PhD",
+        "status": "published_family_evidence_exact_record_title_or_project_binding_pending",
+        "finding": "Management – MPhil/PhD is explicitly listed as a research subject family. MPhil award family is supported; exact project/supervisor and mode remain proposal-dependent.",
+        "source_url": "https://www.cardiffmet.ac.uk/research/research-degrees/2/",
+        "exact_stored_title_verified_as_current_course_title": false,
+        "award_level_supported": true
+      },
+      "supervisor_review": {
+        "named_supervisor_confirmed": false,
+        "finding": "A named supervisor is not tied to this record publicly. Cardiff Met instructs research applicants to contact the aligned research group/supervisor with a draft proposal; a group endorsement and proposed Director of Studies/secondary supervisor are established through that process.",
+        "school": "Cardiff School of Management",
+        "next_contact": "csmresearch@cardiffmet.ac.uk",
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+          "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+        ]
+      },
+      "duration_review": {
+        "published_duration": "1–2 years full time; 3–4 years part time",
+        "status": "published_award_range; exact_project_and_mode_pending",
+        "finding": "Official duration is a mode-specific MPhil/PhD award range. Stored duration is only consistent with the full-time range (for MPhil, 1–2 years; for PhD, 3–4 years); study mode and case-specific duration are not confirmed, so do not import an exact duration.",
+        "source_url": "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+      },
+      "future_intake_review": {
+        "calendar_evidence": "Research guidance describes two annual entry points with generic PhD/Professional Doctorate application deadlines: 30 April for October commencement and 31 December for May commencement. It explicitly says not all courses are available on every date and applicants should confirm with the relevant Graduate Studies Coordinator. The international 2027 calendar separately publishes a general MRes/Research start of 20 September 2027. No exact intake/capacity is bound to this stored subject record.",
+        "future_start_confirmed_for_exact_record": false,
+        "application_capacity_confirmed": false,
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+          "https://www.cardiffmet.ac.uk/international-students/important-dates/",
+          "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+        ]
+      },
+      "database_changes": false,
+      "fee_or_award_import": false,
+      "fee_status_remains_pending": true,
+      "scholarship_and_deposit": "No applicant-specific scholarship award or numeric deposit is confirmed for this case. General policy data must not be converted to applicant quotes; eligibility questions remain on the Scholarship page."
+    },
+    {
+      "course_id": "C_CMU018_RES_04",
+      "stored_title": "MPhil Health and Social Policy",
+      "stored_award_level": "MPhil",
+      "stored_intake": "September 2026",
+      "award_route_review": {
+        "official_route_or_award_family": "Education & Social Policy – MPhil/PhD; separate Social Policy MRes",
+        "status": "published_family_evidence_exact_record_title_or_project_binding_pending",
+        "finding": "The listed MPhil/PhD family is Education & Social Policy. “Health and Social Policy” is not an exact current named route; the separate MRes Social Policy is not proof of an MPhil award.",
+        "source_url": "https://www.cardiffmet.ac.uk/research/research-degrees/2/",
+        "exact_stored_title_verified_as_current_course_title": false,
+        "award_level_supported": true
+      },
+      "supervisor_review": {
+        "named_supervisor_confirmed": false,
+        "finding": "A named supervisor is not tied to this record publicly. Cardiff Met instructs research applicants to contact the aligned research group/supervisor with a draft proposal; a group endorsement and proposed Director of Studies/secondary supervisor are established through that process.",
+        "school": "Cardiff School of Education & Social Policy",
+        "next_contact": "ESSHResearchDegrees@cardiffmet.ac.uk",
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+          "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+        ]
+      },
+      "duration_review": {
+        "published_duration": "1–2 years full time; 3–4 years part time",
+        "status": "published_award_range; exact_subject_and_mode_pending",
+        "finding": "Official duration is a mode-specific MPhil/PhD award range. Stored duration is only consistent with the full-time range (for MPhil, 1–2 years; for PhD, 3–4 years); study mode and case-specific duration are not confirmed, so do not import an exact duration.",
+        "source_url": "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+      },
+      "future_intake_review": {
+        "calendar_evidence": "Research guidance describes two annual entry points with generic PhD/Professional Doctorate application deadlines: 30 April for October commencement and 31 December for May commencement. It explicitly says not all courses are available on every date and applicants should confirm with the relevant Graduate Studies Coordinator. The international 2027 calendar separately publishes a general MRes/Research start of 20 September 2027. No exact intake/capacity is bound to this stored subject record.",
+        "future_start_confirmed_for_exact_record": false,
+        "application_capacity_confirmed": false,
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+          "https://www.cardiffmet.ac.uk/international-students/important-dates/",
+          "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+        ]
+      },
+      "database_changes": false,
+      "fee_or_award_import": false,
+      "fee_status_remains_pending": true,
+      "scholarship_and_deposit": "No applicant-specific scholarship award or numeric deposit is confirmed for this case. General policy data must not be converted to applicant quotes; eligibility questions remain on the Scholarship page."
+    },
+    {
+      "course_id": "C_CMU018_RES_05",
+      "stored_title": "MRes Art and Design",
+      "stored_award_level": "MRes",
+      "stored_intake": "September 2026",
+      "award_route_review": {
+        "official_route_or_award_family": "Art & Design – Master by Research (MRes)",
+        "status": "published_family_evidence_exact_record_title_or_project_binding_pending",
+        "finding": "Current Art & Design MRes family directly supports the stored award and subject (punctuation/capitalisation varies). No retirement or duplicate inference from the second record.",
+        "source_url": "https://www.cardiffmet.ac.uk/courses/research/mres-art-and-design/",
+        "exact_stored_title_verified_as_current_course_title": true,
+        "award_level_supported": true
+      },
+      "supervisor_review": {
+        "named_supervisor_confirmed": false,
+        "finding": "The MRes course page says a supervisory team is allocated at the outset; it does not name the person/team for this record. Ask the school contact to confirm the team for the chosen research topic.",
+        "school": "Cardiff School of Art & Design",
+        "next_contact": "csadresdegrees@cardiffmet.ac.uk",
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+          "https://www.cardiffmet.ac.uk/courses/research/mres-art-and-design/"
+        ]
+      },
+      "duration_review": {
+        "published_duration": "18–24 months full time; 36–48 months part time",
+        "status": "published_family_range; mode_and_record_binding_pending",
+        "finding": "Official duration is a mode-specific family/award range. The stored record has no verified mode and no case-specific duration commitment, so do not replace its duration field from a generic range. The old stored 2026 intake is past.",
+        "source_url": "https://www.cardiffmet.ac.uk/courses/research/mres-art-and-design/"
+      },
+      "future_intake_review": {
+        "calendar_evidence": "The international applicant calendar publishes a general “MRes and Research courses” September 2027 option: application 1 June 2027, conditions 9 July 2027, deposit 16 July 2027, start 20 September 2027. It warns courses may close early. This does not confirm this exact stored title is open or has capacity. The general research guidance says Art & Design has one entry point, September.",
+        "future_start_confirmed_for_exact_record": false,
+        "application_capacity_confirmed": false,
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/international-students/important-dates/",
+          "https://www.cardiffmet.ac.uk/courses/research/mres-art-and-design/",
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/"
+        ]
+      },
+      "database_changes": false,
+      "fee_or_award_import": false,
+      "fee_status_remains_pending": true,
+      "scholarship_and_deposit": "No applicant-specific scholarship award or numeric deposit is confirmed for this case. General policy data must not be converted to applicant quotes; eligibility questions remain on the Scholarship page."
+    },
+    {
+      "course_id": "C_CMU018_RES_06",
+      "stored_title": "MPhil Education",
+      "stored_award_level": "MPhil",
+      "stored_intake": "September 2026",
+      "award_route_review": {
+        "official_route_or_award_family": "Education & Social Policy – MPhil/PhD",
+        "status": "published_family_evidence_exact_record_title_or_project_binding_pending",
+        "finding": "The official MPhil/PhD subject family is Education & Social Policy. MPhil award family and broad subject are supported; exact proposal/supervisor and mode remain unconfirmed.",
+        "source_url": "https://www.cardiffmet.ac.uk/research/research-degrees/2/",
+        "exact_stored_title_verified_as_current_course_title": false,
+        "award_level_supported": true
+      },
+      "supervisor_review": {
+        "named_supervisor_confirmed": false,
+        "finding": "A named supervisor is not tied to this record publicly. Cardiff Met instructs research applicants to contact the aligned research group/supervisor with a draft proposal; a group endorsement and proposed Director of Studies/secondary supervisor are established through that process.",
+        "school": "Cardiff School of Education & Social Policy",
+        "next_contact": "ESSHResearchDegrees@cardiffmet.ac.uk",
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+          "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+        ]
+      },
+      "duration_review": {
+        "published_duration": "1–2 years full time; 3–4 years part time",
+        "status": "published_award_range; exact_project_and_mode_pending",
+        "finding": "Official duration is a mode-specific MPhil/PhD award range. Stored duration is only consistent with the full-time range (for MPhil, 1–2 years; for PhD, 3–4 years); study mode and case-specific duration are not confirmed, so do not import an exact duration.",
+        "source_url": "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+      },
+      "future_intake_review": {
+        "calendar_evidence": "Research guidance describes two annual entry points with generic PhD/Professional Doctorate application deadlines: 30 April for October commencement and 31 December for May commencement. It explicitly says not all courses are available on every date and applicants should confirm with the relevant Graduate Studies Coordinator. The international 2027 calendar separately publishes a general MRes/Research start of 20 September 2027. No exact intake/capacity is bound to this stored subject record.",
+        "future_start_confirmed_for_exact_record": false,
+        "application_capacity_confirmed": false,
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+          "https://www.cardiffmet.ac.uk/international-students/important-dates/",
+          "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+        ]
+      },
+      "database_changes": false,
+      "fee_or_award_import": false,
+      "fee_status_remains_pending": true,
+      "scholarship_and_deposit": "No applicant-specific scholarship award or numeric deposit is confirmed for this case. General policy data must not be converted to applicant quotes; eligibility questions remain on the Scholarship page."
+    },
+    {
+      "course_id": "C_UK018_117",
+      "stored_title": "MPhil Health & Wellbeing",
+      "stored_award_level": "MPhil",
+      "stored_intake": "October 2026",
+      "award_route_review": {
+        "official_route_or_award_family": "Sport & Health Sciences – MPhil/PhD",
+        "status": "published_family_evidence_exact_record_title_or_project_binding_pending",
+        "finding": "MPhil/PhD is listed for Sport & Health Sciences. “Health & Wellbeing” is a research topic, not an individually confirmed course route or supervisor match.",
+        "source_url": "https://www.cardiffmet.ac.uk/research/research-degrees/2/",
+        "exact_stored_title_verified_as_current_course_title": false,
+        "award_level_supported": true
+      },
+      "supervisor_review": {
+        "named_supervisor_confirmed": false,
+        "finding": "A named supervisor is not tied to this record publicly. Cardiff Met instructs research applicants to contact the aligned research group/supervisor with a draft proposal; a group endorsement and proposed Director of Studies/secondary supervisor are established through that process.",
+        "school": "Cardiff School of Sport & Health Sciences",
+        "next_contact": "ESSHResearchDegrees@cardiffmet.ac.uk",
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+          "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+        ]
+      },
+      "duration_review": {
+        "published_duration": "1–2 years full time; 3–4 years part time",
+        "status": "published_award_range; exact_project_and_mode_pending",
+        "finding": "Official duration is a mode-specific MPhil/PhD award range. Stored duration is only consistent with the full-time range (for MPhil, 1–2 years; for PhD, 3–4 years); study mode and case-specific duration are not confirmed, so do not import an exact duration.",
+        "source_url": "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+      },
+      "future_intake_review": {
+        "calendar_evidence": "Research guidance describes two annual entry points with generic PhD/Professional Doctorate application deadlines: 30 April for October commencement and 31 December for May commencement. It explicitly says not all courses are available on every date and applicants should confirm with the relevant Graduate Studies Coordinator. The international 2027 calendar separately publishes a general MRes/Research start of 20 September 2027. No exact intake/capacity is bound to this stored subject record. School guidance says Sport & Health Sciences offers September and April, with route availability still to be checked.",
+        "future_start_confirmed_for_exact_record": false,
+        "application_capacity_confirmed": false,
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+          "https://www.cardiffmet.ac.uk/international-students/important-dates/",
+          "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+        ]
+      },
+      "database_changes": false,
+      "fee_or_award_import": false,
+      "fee_status_remains_pending": true,
+      "scholarship_and_deposit": "No applicant-specific scholarship award or numeric deposit is confirmed for this case. General policy data must not be converted to applicant quotes; eligibility questions remain on the Scholarship page."
+    },
+    {
+      "course_id": "C_UK018_118",
+      "stored_title": "MPhil Sport & Performance",
+      "stored_award_level": "MPhil",
+      "stored_intake": "October 2026",
+      "award_route_review": {
+        "official_route_or_award_family": "Sport & Health Sciences – MPhil/PhD",
+        "status": "published_family_evidence_exact_record_title_or_project_binding_pending",
+        "finding": "MPhil/PhD is listed for Sport & Health Sciences. “Sport & Performance” is not separately listed as a current named MPhil route; research proposal and subject fit must be agreed.",
+        "source_url": "https://www.cardiffmet.ac.uk/research/research-degrees/2/",
+        "exact_stored_title_verified_as_current_course_title": false,
+        "award_level_supported": true
+      },
+      "supervisor_review": {
+        "named_supervisor_confirmed": false,
+        "finding": "A named supervisor is not tied to this record publicly. Cardiff Met instructs research applicants to contact the aligned research group/supervisor with a draft proposal; a group endorsement and proposed Director of Studies/secondary supervisor are established through that process.",
+        "school": "Cardiff School of Sport & Health Sciences",
+        "next_contact": "ESSHResearchDegrees@cardiffmet.ac.uk",
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+          "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+        ]
+      },
+      "duration_review": {
+        "published_duration": "1–2 years full time; 3–4 years part time",
+        "status": "published_award_range; exact_project_and_mode_pending",
+        "finding": "Official duration is a mode-specific MPhil/PhD award range. Stored duration is only consistent with the full-time range (for MPhil, 1–2 years; for PhD, 3–4 years); study mode and case-specific duration are not confirmed, so do not import an exact duration.",
+        "source_url": "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+      },
+      "future_intake_review": {
+        "calendar_evidence": "Research guidance describes two annual entry points with generic PhD/Professional Doctorate application deadlines: 30 April for October commencement and 31 December for May commencement. It explicitly says not all courses are available on every date and applicants should confirm with the relevant Graduate Studies Coordinator. The international 2027 calendar separately publishes a general MRes/Research start of 20 September 2027. No exact intake/capacity is bound to this stored subject record. School guidance says Sport & Health Sciences offers September and April, with route availability still to be checked.",
+        "future_start_confirmed_for_exact_record": false,
+        "application_capacity_confirmed": false,
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+          "https://www.cardiffmet.ac.uk/international-students/important-dates/",
+          "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+        ]
+      },
+      "database_changes": false,
+      "fee_or_award_import": false,
+      "fee_status_remains_pending": true,
+      "scholarship_and_deposit": "No applicant-specific scholarship award or numeric deposit is confirmed for this case. General policy data must not be converted to applicant quotes; eligibility questions remain on the Scholarship page."
+    },
+    {
+      "course_id": "C_UK018_119",
+      "stored_title": "MPhil Design & Creative Arts",
+      "stored_award_level": "MPhil",
+      "stored_intake": "October 2026",
+      "award_route_review": {
+        "official_route_or_award_family": "Art & Design – MPhil/PhD",
+        "status": "published_family_evidence_exact_record_title_or_project_binding_pending",
+        "finding": "Art & Design – MPhil/PhD is listed. Exact “Design & Creative Arts” route/project remains to be confirmed with the school.",
+        "source_url": "https://www.cardiffmet.ac.uk/research/research-degrees/2/",
+        "exact_stored_title_verified_as_current_course_title": false,
+        "award_level_supported": true
+      },
+      "supervisor_review": {
+        "named_supervisor_confirmed": false,
+        "finding": "A named supervisor is not tied to this record publicly. Cardiff Met instructs research applicants to contact the aligned research group/supervisor with a draft proposal; a group endorsement and proposed Director of Studies/secondary supervisor are established through that process.",
+        "school": "Cardiff School of Art & Design",
+        "next_contact": "csadresdegrees@cardiffmet.ac.uk",
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+          "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+        ]
+      },
+      "duration_review": {
+        "published_duration": "1–2 years full time; 3–4 years part time",
+        "status": "published_award_range; exact_project_and_mode_pending",
+        "finding": "Official duration is a mode-specific MPhil/PhD award range. Stored duration is only consistent with the full-time range (for MPhil, 1–2 years; for PhD, 3–4 years); study mode and case-specific duration are not confirmed, so do not import an exact duration.",
+        "source_url": "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+      },
+      "future_intake_review": {
+        "calendar_evidence": "Research guidance describes two annual entry points with generic PhD/Professional Doctorate application deadlines: 30 April for October commencement and 31 December for May commencement. It explicitly says not all courses are available on every date and applicants should confirm with the relevant Graduate Studies Coordinator. The international 2027 calendar separately publishes a general MRes/Research start of 20 September 2027. No exact intake/capacity is bound to this stored subject record. School guidance says Art & Design offers September only.",
+        "future_start_confirmed_for_exact_record": false,
+        "application_capacity_confirmed": false,
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+          "https://www.cardiffmet.ac.uk/international-students/important-dates/",
+          "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+        ]
+      },
+      "database_changes": false,
+      "fee_or_award_import": false,
+      "fee_status_remains_pending": true,
+      "scholarship_and_deposit": "No applicant-specific scholarship award or numeric deposit is confirmed for this case. General policy data must not be converted to applicant quotes; eligibility questions remain on the Scholarship page."
+    },
+    {
+      "course_id": "C_UK018_120",
+      "stored_title": "MPhil Management & Business",
+      "stored_award_level": "MPhil",
+      "stored_intake": "October 2026",
+      "award_route_review": {
+        "official_route_or_award_family": "Management – MPhil/PhD",
+        "status": "published_family_evidence_exact_record_title_or_project_binding_pending",
+        "finding": "Management – MPhil/PhD is listed at school level. The added “& Business” wording is not established as a distinct award; exact topic/project needs school confirmation.",
+        "source_url": "https://www.cardiffmet.ac.uk/research/research-degrees/2/",
+        "exact_stored_title_verified_as_current_course_title": false,
+        "award_level_supported": true
+      },
+      "supervisor_review": {
+        "named_supervisor_confirmed": false,
+        "finding": "A named supervisor is not tied to this record publicly. Cardiff Met instructs research applicants to contact the aligned research group/supervisor with a draft proposal; a group endorsement and proposed Director of Studies/secondary supervisor are established through that process.",
+        "school": "Cardiff School of Management",
+        "next_contact": "csmresearch@cardiffmet.ac.uk",
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+          "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+        ]
+      },
+      "duration_review": {
+        "published_duration": "1–2 years full time; 3–4 years part time",
+        "status": "published_award_range; exact_project_and_mode_pending",
+        "finding": "Official duration is a mode-specific MPhil/PhD award range. Stored duration is only consistent with the full-time range (for MPhil, 1–2 years; for PhD, 3–4 years); study mode and case-specific duration are not confirmed, so do not import an exact duration.",
+        "source_url": "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+      },
+      "future_intake_review": {
+        "calendar_evidence": "Research guidance describes two annual entry points with generic PhD/Professional Doctorate application deadlines: 30 April for October commencement and 31 December for May commencement. It explicitly says not all courses are available on every date and applicants should confirm with the relevant Graduate Studies Coordinator. The international 2027 calendar separately publishes a general MRes/Research start of 20 September 2027. No exact intake/capacity is bound to this stored subject record.",
+        "future_start_confirmed_for_exact_record": false,
+        "application_capacity_confirmed": false,
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+          "https://www.cardiffmet.ac.uk/international-students/important-dates/",
+          "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+        ]
+      },
+      "database_changes": false,
+      "fee_or_award_import": false,
+      "fee_status_remains_pending": true,
+      "scholarship_and_deposit": "No applicant-specific scholarship award or numeric deposit is confirmed for this case. General policy data must not be converted to applicant quotes; eligibility questions remain on the Scholarship page."
+    },
+    {
+      "course_id": "C_UK018_143",
+      "stored_title": "MRes Sport & Exercise Science",
+      "stored_award_level": "MRes",
+      "stored_intake": "September 2026",
+      "award_route_review": {
+        "official_route_or_award_family": "Sport – Master by Research (MRes)",
+        "status": "published_family_evidence_exact_record_title_or_project_binding_pending",
+        "finding": "MRes Sport family is confirmed; exact stored label “Sport & Exercise Science” is not the current course title or listed named exit award. The page lists MRes in Sport with subject-specific exit awards.",
+        "source_url": "https://www.cardiffmet.ac.uk/courses/research/mres-sport/",
+        "exact_stored_title_verified_as_current_course_title": false,
+        "award_level_supported": true
+      },
+      "supervisor_review": {
+        "named_supervisor_confirmed": false,
+        "finding": "The MRes course page says a supervisory team is allocated at the outset; it does not name the person/team for this record. Ask the school contact to confirm the team for the chosen research topic.",
+        "school": "Cardiff School of Sport & Health Sciences",
+        "next_contact": "ESSHResearchDegrees@cardiffmet.ac.uk",
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+          "https://www.cardiffmet.ac.uk/courses/research/mres-sport/"
+        ]
+      },
+      "duration_review": {
+        "published_duration": "18–24 months full time; 36–48 months part time",
+        "status": "published_family_range; mode_and_record_binding_pending",
+        "finding": "Official duration is a mode-specific family/award range. The stored record has no verified mode and no case-specific duration commitment, so do not replace its duration field from a generic range. The old stored 2026 intake is past.",
+        "source_url": "https://www.cardiffmet.ac.uk/courses/research/mres-sport/"
+      },
+      "future_intake_review": {
+        "calendar_evidence": "The international applicant calendar publishes a general “MRes and Research courses” September 2027 option: application 1 June 2027, conditions 9 July 2027, deposit 16 July 2027, start 20 September 2027. It warns courses may close early. This does not confirm this exact stored title is open or has capacity. The general research guidance says Sport & Health Sciences has September and April intakes, while exact route availability must be confirmed.",
+        "future_start_confirmed_for_exact_record": false,
+        "application_capacity_confirmed": false,
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/international-students/important-dates/",
+          "https://www.cardiffmet.ac.uk/courses/research/mres-sport/",
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/"
+        ]
+      },
+      "database_changes": false,
+      "fee_or_award_import": false,
+      "fee_status_remains_pending": true,
+      "scholarship_and_deposit": "No applicant-specific scholarship award or numeric deposit is confirmed for this case. General policy data must not be converted to applicant quotes; eligibility questions remain on the Scholarship page."
+    },
+    {
+      "course_id": "C_UK018_166",
+      "stored_title": "PhD Sport Management",
+      "stored_award_level": "PhD",
+      "stored_intake": "October 2026",
+      "award_route_review": {
+        "official_route_or_award_family": "Sport & Health Sciences – MPhil/PhD",
+        "status": "published_family_evidence_exact_record_title_or_project_binding_pending",
+        "finding": "PhD award and Sport & Health Sciences research family are supported at school level; the exact “Sport Management” project route and capacity are not confirmed.",
+        "source_url": "https://www.cardiffmet.ac.uk/research/research-degrees/2/",
+        "exact_stored_title_verified_as_current_course_title": false,
+        "award_level_supported": true
+      },
+      "supervisor_review": {
+        "named_supervisor_confirmed": false,
+        "finding": "A named supervisor is not tied to this record publicly. Cardiff Met instructs research applicants to contact the aligned research group/supervisor with a draft proposal; a group endorsement and proposed Director of Studies/secondary supervisor are established through that process.",
+        "school": "Cardiff School of Sport & Health Sciences",
+        "next_contact": "ESSHResearchDegrees@cardiffmet.ac.uk",
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+          "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+        ]
+      },
+      "duration_review": {
+        "published_duration": "3–4 years full time; 6–8 years part time",
+        "status": "published_award_range; exact_project_and_mode_pending",
+        "finding": "Official duration is a mode-specific MPhil/PhD award range. Stored duration is only consistent with the full-time range (for MPhil, 1–2 years; for PhD, 3–4 years); study mode and case-specific duration are not confirmed, so do not import an exact duration.",
+        "source_url": "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+      },
+      "future_intake_review": {
+        "calendar_evidence": "Research guidance describes two annual entry points with generic PhD/Professional Doctorate application deadlines: 30 April for October commencement and 31 December for May commencement. It explicitly says not all courses are available on every date and applicants should confirm with the relevant Graduate Studies Coordinator. The international 2027 calendar separately publishes a general MRes/Research start of 20 September 2027. No exact intake/capacity is bound to this stored subject record. School guidance says Sport & Health Sciences offers September and April, with route availability still to be checked.",
+        "future_start_confirmed_for_exact_record": false,
+        "application_capacity_confirmed": false,
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+          "https://www.cardiffmet.ac.uk/international-students/important-dates/",
+          "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+        ]
+      },
+      "database_changes": false,
+      "fee_or_award_import": false,
+      "fee_status_remains_pending": true,
+      "scholarship_and_deposit": "No applicant-specific scholarship award or numeric deposit is confirmed for this case. General policy data must not be converted to applicant quotes; eligibility questions remain on the Scholarship page."
+    },
+    {
+      "course_id": "C_UK018_167",
+      "stored_title": "PhD Public Health & Wellbeing",
+      "stored_award_level": "PhD",
+      "stored_intake": "October 2026",
+      "award_route_review": {
+        "official_route_or_award_family": "Sport & Health Sciences – MPhil/PhD",
+        "status": "published_family_evidence_exact_record_title_or_project_binding_pending",
+        "finding": "PhD award and Sport & Health Sciences research family are supported at school level. Public Health appears among separate MRes Health Sciences exit awards; that does not establish this exact PhD title.",
+        "source_url": "https://www.cardiffmet.ac.uk/research/research-degrees/2/",
+        "exact_stored_title_verified_as_current_course_title": false,
+        "award_level_supported": true
+      },
+      "supervisor_review": {
+        "named_supervisor_confirmed": false,
+        "finding": "A named supervisor is not tied to this record publicly. Cardiff Met instructs research applicants to contact the aligned research group/supervisor with a draft proposal; a group endorsement and proposed Director of Studies/secondary supervisor are established through that process.",
+        "school": "Cardiff School of Sport & Health Sciences",
+        "next_contact": "ESSHResearchDegrees@cardiffmet.ac.uk",
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+          "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+        ]
+      },
+      "duration_review": {
+        "published_duration": "3–4 years full time; 6–8 years part time",
+        "status": "published_award_range; exact_project_and_mode_pending",
+        "finding": "Official duration is a mode-specific MPhil/PhD award range. Stored duration is only consistent with the full-time range (for MPhil, 1–2 years; for PhD, 3–4 years); study mode and case-specific duration are not confirmed, so do not import an exact duration.",
+        "source_url": "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+      },
+      "future_intake_review": {
+        "calendar_evidence": "Research guidance describes two annual entry points with generic PhD/Professional Doctorate application deadlines: 30 April for October commencement and 31 December for May commencement. It explicitly says not all courses are available on every date and applicants should confirm with the relevant Graduate Studies Coordinator. The international 2027 calendar separately publishes a general MRes/Research start of 20 September 2027. No exact intake/capacity is bound to this stored subject record. School guidance says Sport & Health Sciences offers September and April, with route availability still to be checked.",
+        "future_start_confirmed_for_exact_record": false,
+        "application_capacity_confirmed": false,
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+          "https://www.cardiffmet.ac.uk/international-students/important-dates/",
+          "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+        ]
+      },
+      "database_changes": false,
+      "fee_or_award_import": false,
+      "fee_status_remains_pending": true,
+      "scholarship_and_deposit": "No applicant-specific scholarship award or numeric deposit is confirmed for this case. General policy data must not be converted to applicant quotes; eligibility questions remain on the Scholarship page."
+    },
+    {
+      "course_id": "C_UK018_168",
+      "stored_title": "PhD Data Science & AI",
+      "stored_award_level": "PhD",
+      "stored_intake": "October 2026",
+      "award_route_review": {
+        "official_route_or_award_family": "Technologies – MPhil/PhD",
+        "status": "published_family_evidence_exact_record_title_or_project_binding_pending",
+        "finding": "Technologies – MPhil/PhD is listed. Data Science appears as an MRes Technologies exit award, but that is not proof of a PhD in Data Science & AI; a matching proposal and supervisor are required.",
+        "source_url": "https://www.cardiffmet.ac.uk/research/research-degrees/2/",
+        "exact_stored_title_verified_as_current_course_title": false,
+        "award_level_supported": true
+      },
+      "supervisor_review": {
+        "named_supervisor_confirmed": false,
+        "finding": "A named supervisor is not tied to this record publicly. Cardiff Met instructs research applicants to contact the aligned research group/supervisor with a draft proposal; a group endorsement and proposed Director of Studies/secondary supervisor are established through that process.",
+        "school": "Cardiff School of Technologies",
+        "next_contact": "cstresearch@cardiffmet.ac.uk",
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+          "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+        ]
+      },
+      "duration_review": {
+        "published_duration": "3–4 years full time; 6–8 years part time",
+        "status": "published_award_range; exact_project_and_mode_pending",
+        "finding": "Official duration is a mode-specific MPhil/PhD award range. Stored duration is only consistent with the full-time range (for MPhil, 1–2 years; for PhD, 3–4 years); study mode and case-specific duration are not confirmed, so do not import an exact duration.",
+        "source_url": "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+      },
+      "future_intake_review": {
+        "calendar_evidence": "Research guidance describes two annual entry points with generic PhD/Professional Doctorate application deadlines: 30 April for October commencement and 31 December for May commencement. It explicitly says not all courses are available on every date and applicants should confirm with the relevant Graduate Studies Coordinator. The international 2027 calendar separately publishes a general MRes/Research start of 20 September 2027. No exact intake/capacity is bound to this stored subject record.",
+        "future_start_confirmed_for_exact_record": false,
+        "application_capacity_confirmed": false,
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+          "https://www.cardiffmet.ac.uk/international-students/important-dates/",
+          "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+        ]
+      },
+      "database_changes": false,
+      "fee_or_award_import": false,
+      "fee_status_remains_pending": true,
+      "scholarship_and_deposit": "No applicant-specific scholarship award or numeric deposit is confirmed for this case. General policy data must not be converted to applicant quotes; eligibility questions remain on the Scholarship page."
+    },
+    {
+      "course_id": "C_UK018_169",
+      "stored_title": "MRes Art & Design",
+      "stored_award_level": "MRes",
+      "stored_intake": "September 2026",
+      "award_route_review": {
+        "official_route_or_award_family": "Art & Design – Master by Research (MRes)",
+        "status": "published_family_evidence_exact_record_title_or_project_binding_pending",
+        "finding": "Current Art & Design MRes family directly supports the stored award and subject (punctuation/capitalisation varies). It shares a family page with C_CMU018_RES_05; assess both records independently and do not infer a duplicate retirement.",
+        "source_url": "https://www.cardiffmet.ac.uk/courses/research/mres-art-and-design/",
+        "exact_stored_title_verified_as_current_course_title": true,
+        "award_level_supported": true
+      },
+      "supervisor_review": {
+        "named_supervisor_confirmed": false,
+        "finding": "The MRes course page says a supervisory team is allocated at the outset; it does not name the person/team for this record. Ask the school contact to confirm the team for the chosen research topic.",
+        "school": "Cardiff School of Art & Design",
+        "next_contact": "csadresdegrees@cardiffmet.ac.uk",
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+          "https://www.cardiffmet.ac.uk/courses/research/mres-art-and-design/"
+        ]
+      },
+      "duration_review": {
+        "published_duration": "18–24 months full time; 36–48 months part time",
+        "status": "published_family_range; mode_and_record_binding_pending",
+        "finding": "Official duration is a mode-specific family/award range. The stored record has no verified mode and no case-specific duration commitment, so do not replace its duration field from a generic range. The old stored 2026 intake is past.",
+        "source_url": "https://www.cardiffmet.ac.uk/courses/research/mres-art-and-design/"
+      },
+      "future_intake_review": {
+        "calendar_evidence": "The international applicant calendar publishes a general “MRes and Research courses” September 2027 option: application 1 June 2027, conditions 9 July 2027, deposit 16 July 2027, start 20 September 2027. It warns courses may close early. This does not confirm this exact stored title is open or has capacity. The general research guidance says Art & Design has one entry point, September.",
+        "future_start_confirmed_for_exact_record": false,
+        "application_capacity_confirmed": false,
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/international-students/important-dates/",
+          "https://www.cardiffmet.ac.uk/courses/research/mres-art-and-design/",
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/"
+        ]
+      },
+      "database_changes": false,
+      "fee_or_award_import": false,
+      "fee_status_remains_pending": true,
+      "scholarship_and_deposit": "No applicant-specific scholarship award or numeric deposit is confirmed for this case. General policy data must not be converted to applicant quotes; eligibility questions remain on the Scholarship page."
+    },
+    {
+      "course_id": "C_UK018_47",
+      "stored_title": "PhD Sport and Exercise Science",
+      "stored_award_level": "PhD",
+      "stored_intake": "October 2026",
+      "award_route_review": {
+        "official_route_or_award_family": "Sport & Health Sciences – MPhil/PhD",
+        "status": "published_family_evidence_exact_record_title_or_project_binding_pending",
+        "finding": "PhD award and Sport & Health Sciences research family are supported at school level; the exact named research project and supervisor match remain unconfirmed.",
+        "source_url": "https://www.cardiffmet.ac.uk/research/research-degrees/2/",
+        "exact_stored_title_verified_as_current_course_title": false,
+        "award_level_supported": true
+      },
+      "supervisor_review": {
+        "named_supervisor_confirmed": false,
+        "finding": "A named supervisor is not tied to this record publicly. Cardiff Met instructs research applicants to contact the aligned research group/supervisor with a draft proposal; a group endorsement and proposed Director of Studies/secondary supervisor are established through that process.",
+        "school": "Cardiff School of Sport & Health Sciences",
+        "next_contact": "ESSHResearchDegrees@cardiffmet.ac.uk",
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+          "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+        ]
+      },
+      "duration_review": {
+        "published_duration": "3–4 years full time; 6–8 years part time",
+        "status": "published_award_range; exact_project_and_mode_pending",
+        "finding": "Official duration is a mode-specific MPhil/PhD award range. Stored duration is only consistent with the full-time range (for MPhil, 1–2 years; for PhD, 3–4 years); study mode and case-specific duration are not confirmed, so do not import an exact duration.",
+        "source_url": "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+      },
+      "future_intake_review": {
+        "calendar_evidence": "Research guidance describes two annual entry points with generic PhD/Professional Doctorate application deadlines: 30 April for October commencement and 31 December for May commencement. It explicitly says not all courses are available on every date and applicants should confirm with the relevant Graduate Studies Coordinator. The international 2027 calendar separately publishes a general MRes/Research start of 20 September 2027. No exact intake/capacity is bound to this stored subject record. School guidance says Sport & Health Sciences offers September and April, with route availability still to be checked.",
+        "future_start_confirmed_for_exact_record": false,
+        "application_capacity_confirmed": false,
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+          "https://www.cardiffmet.ac.uk/international-students/important-dates/",
+          "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+        ]
+      },
+      "database_changes": false,
+      "fee_or_award_import": false,
+      "fee_status_remains_pending": true,
+      "scholarship_and_deposit": "No applicant-specific scholarship award or numeric deposit is confirmed for this case. General policy data must not be converted to applicant quotes; eligibility questions remain on the Scholarship page."
+    },
+    {
+      "course_id": "C_UK018_48",
+      "stored_title": "PhD Management",
+      "stored_award_level": "PhD",
+      "stored_intake": "October 2026",
+      "award_route_review": {
+        "official_route_or_award_family": "Management – MPhil/PhD",
+        "status": "published_family_evidence_exact_record_title_or_project_binding_pending",
+        "finding": "Management – MPhil/PhD is explicitly listed as a subject family; PhD award family is supported. Exact project, named supervisor and mode remain proposal-dependent.",
+        "source_url": "https://www.cardiffmet.ac.uk/research/research-degrees/2/",
+        "exact_stored_title_verified_as_current_course_title": false,
+        "award_level_supported": true
+      },
+      "supervisor_review": {
+        "named_supervisor_confirmed": false,
+        "finding": "A named supervisor is not tied to this record publicly. Cardiff Met instructs research applicants to contact the aligned research group/supervisor with a draft proposal; a group endorsement and proposed Director of Studies/secondary supervisor are established through that process.",
+        "school": "Cardiff School of Management",
+        "next_contact": "csmresearch@cardiffmet.ac.uk",
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+          "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+        ]
+      },
+      "duration_review": {
+        "published_duration": "3–4 years full time; 6–8 years part time",
+        "status": "published_award_range; exact_project_and_mode_pending",
+        "finding": "Official duration is a mode-specific MPhil/PhD award range. Stored duration is only consistent with the full-time range (for MPhil, 1–2 years; for PhD, 3–4 years); study mode and case-specific duration are not confirmed, so do not import an exact duration.",
+        "source_url": "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+      },
+      "future_intake_review": {
+        "calendar_evidence": "Research guidance describes two annual entry points with generic PhD/Professional Doctorate application deadlines: 30 April for October commencement and 31 December for May commencement. It explicitly says not all courses are available on every date and applicants should confirm with the relevant Graduate Studies Coordinator. The international 2027 calendar separately publishes a general MRes/Research start of 20 September 2027. No exact intake/capacity is bound to this stored subject record.",
+        "future_start_confirmed_for_exact_record": false,
+        "application_capacity_confirmed": false,
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+          "https://www.cardiffmet.ac.uk/international-students/important-dates/",
+          "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+        ]
+      },
+      "database_changes": false,
+      "fee_or_award_import": false,
+      "fee_status_remains_pending": true,
+      "scholarship_and_deposit": "No applicant-specific scholarship award or numeric deposit is confirmed for this case. General policy data must not be converted to applicant quotes; eligibility questions remain on the Scholarship page."
+    },
+    {
+      "course_id": "C_UK018_49",
+      "stored_title": "PhD Design",
+      "stored_award_level": "PhD",
+      "stored_intake": "October 2026",
+      "award_route_review": {
+        "official_route_or_award_family": "Art & Design – MPhil/PhD",
+        "status": "published_family_evidence_exact_record_title_or_project_binding_pending",
+        "finding": "Art & Design – MPhil/PhD is explicitly listed; PhD award family is supported. Exact Design project and named supervisor require the school’s proposal and matching process.",
+        "source_url": "https://www.cardiffmet.ac.uk/research/research-degrees/2/",
+        "exact_stored_title_verified_as_current_course_title": false,
+        "award_level_supported": true
+      },
+      "supervisor_review": {
+        "named_supervisor_confirmed": false,
+        "finding": "A named supervisor is not tied to this record publicly. Cardiff Met instructs research applicants to contact the aligned research group/supervisor with a draft proposal; a group endorsement and proposed Director of Studies/secondary supervisor are established through that process.",
+        "school": "Cardiff School of Art & Design",
+        "next_contact": "csadresdegrees@cardiffmet.ac.uk",
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+          "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+        ]
+      },
+      "duration_review": {
+        "published_duration": "3–4 years full time; 6–8 years part time",
+        "status": "published_award_range; exact_project_and_mode_pending",
+        "finding": "Official duration is a mode-specific MPhil/PhD award range. Stored duration is only consistent with the full-time range (for MPhil, 1–2 years; for PhD, 3–4 years); study mode and case-specific duration are not confirmed, so do not import an exact duration.",
+        "source_url": "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+      },
+      "future_intake_review": {
+        "calendar_evidence": "Research guidance describes two annual entry points with generic PhD/Professional Doctorate application deadlines: 30 April for October commencement and 31 December for May commencement. It explicitly says not all courses are available on every date and applicants should confirm with the relevant Graduate Studies Coordinator. The international 2027 calendar separately publishes a general MRes/Research start of 20 September 2027. No exact intake/capacity is bound to this stored subject record. School guidance says Art & Design offers September only.",
+        "future_start_confirmed_for_exact_record": false,
+        "application_capacity_confirmed": false,
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+          "https://www.cardiffmet.ac.uk/international-students/important-dates/",
+          "https://www.cardiffmet.ac.uk/research/research-degrees/2/"
+        ]
+      },
+      "database_changes": false,
+      "fee_or_award_import": false,
+      "fee_status_remains_pending": true,
+      "scholarship_and_deposit": "No applicant-specific scholarship award or numeric deposit is confirmed for this case. General policy data must not be converted to applicant quotes; eligibility questions remain on the Scholarship page."
+    },
+    {
+      "course_id": "C_UK018_50",
+      "stored_title": "MRes Biomedical Science",
+      "stored_award_level": "MRes",
+      "stored_intake": "September 2026",
+      "award_route_review": {
+        "official_route_or_award_family": "MRes Health Sciences (Biomedical Sciences) named exit award",
+        "status": "published_family_evidence_exact_record_title_or_project_binding_pending",
+        "finding": "A named exit award, “MRes in Health Sciences (Biomedical Sciences),” is published. It is an MRes Health Sciences pathway specialization that depends on subject modules and project; it is not a separately named “MRes Biomedical Science” course.",
+        "source_url": "https://www.cardiffmet.ac.uk/courses/research/mres-health-sciences/",
+        "exact_stored_title_verified_as_current_course_title": false,
+        "award_level_supported": true
+      },
+      "supervisor_review": {
+        "named_supervisor_confirmed": false,
+        "finding": "The MRes course page says a supervisory team is allocated at the outset; it does not name the person/team for this record. Ask the school contact to confirm the team for the chosen research topic.",
+        "school": "Cardiff School of Sport & Health Sciences",
+        "next_contact": "ESSHResearchDegrees@cardiffmet.ac.uk",
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/",
+          "https://www.cardiffmet.ac.uk/courses/research/mres-health-sciences/"
+        ]
+      },
+      "duration_review": {
+        "published_duration": "18–24 months full time; 36–48 months part time",
+        "status": "published_family_range; named_exit_award_conditional; mode_pending",
+        "finding": "Official duration is a mode-specific family/award range. The stored record has no verified mode and no case-specific duration commitment, so do not replace its duration field from a generic range. The old stored 2026 intake is past.",
+        "source_url": "https://www.cardiffmet.ac.uk/courses/research/mres-health-sciences/"
+      },
+      "future_intake_review": {
+        "calendar_evidence": "The international applicant calendar publishes a general “MRes and Research courses” September 2027 option: application 1 June 2027, conditions 9 July 2027, deposit 16 July 2027, start 20 September 2027. It warns courses may close early. This does not confirm this exact stored title is open or has capacity. The general research guidance says Sport & Health Sciences has September and April intakes, while exact route availability must be confirmed.",
+        "future_start_confirmed_for_exact_record": false,
+        "application_capacity_confirmed": false,
+        "source_urls": [
+          "https://www.cardiffmet.ac.uk/international-students/important-dates/",
+          "https://www.cardiffmet.ac.uk/courses/research/mres-health-sciences/",
+          "https://www.cardiffmet.ac.uk/study/advice-for-applicants/part-time-apprenticeship-postgraduate-and-professional-courses/research-programmes/"
+        ]
+      },
+      "database_changes": false,
+      "fee_or_award_import": false,
+      "fee_status_remains_pending": true,
+      "scholarship_and_deposit": "No applicant-specific scholarship award or numeric deposit is confirmed for this case. General policy data must not be converted to applicant quotes; eligibility questions remain on the Scholarship page."
+    }
+  ],
+  "decision": "Keep all 19 in the active fee-review queue. No database or register data correction is made. Request written confirmation from the relevant school for exact award/title, proposed supervisor, mode/duration, and next available intake before preparing any guarded course or fee import."
+}

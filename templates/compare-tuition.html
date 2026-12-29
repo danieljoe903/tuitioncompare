@@ -391,6 +391,13 @@
         font-size: 15px;
     }
 
+    #comparison-verification-note {
+        margin: 8px 0 0;
+        color: #64748b;
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
     .tuition-results-controls {
         display: flex;
         flex-wrap: wrap;
@@ -402,9 +409,22 @@
         min-width: 140px;
     }
 
+    .tuition-pagination {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 16px;
+        margin-top: 24px;
+    }
+
+    .tuition-pagination[hidden] {
+        display: none;
+    }
+
     #comparison-grid {
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-auto-rows: 1fr;
         align-items: stretch;
         gap: 24px;
     }
@@ -415,6 +435,9 @@
     }
 
     .tuition-card {
+        display: flex;
+        height: 100%;
+        flex-direction: column;
         padding: 24px;
         border: 1px solid #dce6ef;
         border-radius: 14px;
@@ -477,6 +500,10 @@
         font-weight: 700;
     }
 
+    .tuition-card > .tuition-card-link {
+        margin-top: auto;
+    }
+
     .tuition-card a:hover {
         text-decoration: underline;
     }
@@ -516,7 +543,8 @@
     .dark .tuition-form-heading p,
     .dark .tuition-help,
     .dark .tuition-card-note,
-    .dark #comparison-count {
+    .dark #comparison-count,
+    .dark #comparison-verification-note {
         color: #cbd5e1;
     }
 
@@ -883,141 +911,21 @@
                             </div>
                         </fieldset>
 
-                        <fieldset class="tuition-fields tuition-fieldset">
-                            <legend>Scholarship eligibility (optional)</legend>
-
-                            <p class="tuition-help">
-                                These self-reported answers produce estimates,
-                                not confirmation of an award.
-                                Leave unknown answers unconfirmed.
-                            </p>
-                            <div class="tuition-field">
-                                <label for="offer-received">
-                                    Have you received an offer for this course?
-                                </label>
-                                <select id="offer-received" name="offer_received">
-                                    <option value="">Not confirmed</option>
-                                    <option value="yes">Yes</option>
-                                    <option value="no">No</option>
-                                </select>
-                            </div>
-
-                            <div class="tuition-field">
-                                <label for="applied-by-deadline">
-                                    For Aberystwyth September 2027 entry:
-                                    did you apply by 1 August 2027?
-                                </label>
-                                <select id="applied-by-deadline" name="applied_by_deadline">
-                                    <option value="">Not confirmed / not applicable</option>
-                                    <option value="yes">Yes</option>
-                                    <option value="no">No</option>
-                                </select>
-                            </div>
-
-                            <div class="tuition-field">
-                                <label for="external-funding">
-                                    Will you receive any external scholarship, funding or bursary?
-                                </label>
-                                <select id="external-funding" name="external_funding">
-                                    <option value="">Not confirmed</option>
-                                    <option value="yes">Yes</option>
-                                    <option value="no">No</option>
-                                </select>
-                            </div>
-                            <div class="tuition-field">
-                                <label for="eligibility-new_entrant">
-                                    Are you a new entrant?
-                                </label>
-                                <select id="eligibility-new_entrant" name="new_entrant">
-                                    <option value="">Not confirmed</option>
-                                    <option value="yes">Yes</option>
-                                    <option value="no">No</option>
-                                </select>
-                            </div>
-
-                            <div class="tuition-field">
-                                <label for="pg_2_1_equivalent_met">
-                                    For postgraduate scholarships: do you meet
-                                    the UK 2:1 degree-equivalent requirement?
-                                </label>
-                                <select
-                                    id="pg_2_1_equivalent_met"
-                                    name="pg_2_1_equivalent_met"
-                                >
-                                    <option value="">Not confirmed / not applicable</option>
-                                    <option value="yes">Yes</option>
-                                    <option value="no">No</option>
-                                </select>
-                            </div>
-
-                            <div class="tuition-field">
-                                <label for="eligibility-full_time">
-                                    Will you study full-time?
-                                </label>
-                                <select id="eligibility-full_time" name="full_time">
-                                    <option value="">Not confirmed</option>
-                                    <option value="yes">Yes</option>
-                                    <option value="no">No</option>
-                                </select>
-                            </div>
-
-                            <div class="tuition-field">
-                                <label for="eligibility-on_campus_dundee">
-                                    Will you study on campus in Dundee? (Abertay only)
-                                </label>
-                                <select
-                                    id="eligibility-on_campus_dundee"
-                                    name="on_campus_dundee"
-                                >
-                                    <option value="">Not confirmed</option>
-                                    <option value="yes">Yes</option>
-                                    <option value="no">No</option>
-                                </select>
-                            </div>
-
-                            <div class="tuition-field">
-                                <label for="eligibility-academic_conditions_met">
-                                    Have you met all academic conditions of your offer?
-                                </label>
-                                <select
-                                    id="eligibility-academic_conditions_met"
-                                    name="academic_conditions_met"
-                                >
-                                    <option value="">Not confirmed</option>
-                                    <option value="yes">Yes</option>
-                                    <option value="no">No</option>
-                                </select>
-                            </div>
-
-                            <div class="tuition-field">
-                                <label for="eligibility-partner_discount">
-                                    Will you receive a partner-institution tuition discount?
-                                </label>
-                                <select
-                                    id="eligibility-partner_discount"
-                                    name="partner_discount"
-                                >
-                                    <option value="">Not confirmed</option>
-                                    <option value="yes">Yes</option>
-                                    <option value="no">No</option>
-                                </select>
-                            </div>
-
-                            <div class="tuition-field">
-                                <label for="eligibility-repeat_year">
-                                    Is this a repeat year of study?
-                                </label>
-                                <select id="eligibility-repeat_year" name="repeat_year">
-                                    <option value="">Not confirmed</option>
-                                    <option value="yes">Yes</option>
-                                    <option value="no">No</option>
-                                </select>
-                            </div>
-                        </fieldset>
-
                         <button type="submit" class="tuition-button tuition-submit">
                             Compare Fees
                         </button>
+                        <button
+                            type="button"
+                            id="browse-all-verified-uk"
+                            class="tuition-button"
+                        >
+                            Browse all verified UK courses
+                        </button>
+                        <p class="tuition-help">
+                            Browse verified international-fee courses across
+                            UK001–UK020. Routes without verified tuition stay
+                            out of the catalogue and remain in review logs.
+                        </p>
                     </form>
                 </div>
             </div>
@@ -1034,9 +942,16 @@
                 <div>
                     <h2 id="tuition-results-heading">Tuition Fee Comparison</h2>
                     <p id="comparison-count" role="status">0 course options found</p>
+                    <p id="comparison-verification-note" hidden></p>
                 </div>
 
                 <div class="tuition-results-controls">
+                    <div id="verified-uk-university-filter" hidden>
+                        <label for="verified-uk-university">UK university</label>
+                        <select id="verified-uk-university">
+                            <option value="">All UK universities</option>
+                        </select>
+                    </div>
                     <div>
                         <label for="level-filter">Additional Level Filter</label>
                         <select id="level-filter">
@@ -1065,13 +980,27 @@
             </div>
 
             <div id="comparison-grid"></div>
+            <nav
+                id="verified-uk-catalog-pagination"
+                class="tuition-pagination hidden"
+                aria-label="Verified UK courses pages"
+                hidden
+            >
+                <button type="button" id="verified-uk-previous" class="tuition-button">
+                    Previous
+                </button>
+                <span id="verified-uk-page-status" role="status"></span>
+                <button type="button" id="verified-uk-next" class="tuition-button">
+                    Next
+                </button>
+            </nav>
         </div>
     </section>
 </div>
 {% endblock %}
 
 {% block extra_js %}
-<script src="{% static 'js/compare-tuition.js' %}?v=deposit-2"></script>
+<script src="{% static 'js/compare-tuition.js' %}?v=verified-uk-tcd-ug-2027-28"></script>
 
 <script>
     (() => {

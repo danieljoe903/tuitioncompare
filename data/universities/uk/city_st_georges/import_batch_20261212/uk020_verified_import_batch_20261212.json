@@ -1,0 +1,30 @@
+{
+  "university_id": "UK020",
+  "university": "City St George’s, University of London",
+  "review_date": "2026-12-12",
+  "batch": "2",
+  "database_write_performed": false,
+  "included_course_ids": [
+    "C_UK020_37",
+    "C_UK020_38",
+    "C_UK020_39"
+  ],
+  "included_course_count": 3,
+  "tuition_rows_added": 6,
+  "application_deadline_exclusion": "2026-12-12 through 2027-01-10 inclusive; the three included courses are rolling and do not publish an application or registration cutoff in this window. Registration is at least five days before induction (published induction starts 2027-09-20); the specific 2027-09-15 date is inferred, not represented as applicant-specific.",
+  "course_batch_sha256": "6393ed568627da89eeb485236605364f697714c949eb3e1215f7fa7f193cf9b5",
+  "tuition_batch_sha256": "5926b16460186fde8b4fbe6a0acf5aa428db3ed573de7d4ef80e6202a4ae9b12",
+  "verification_ledger_sha256": "bfe238f5f894445ee8e7f2c4a912ee2bedec0ada36d2e42f657395ce0f608c94",
+  "batch_files": {
+    "courses": "uk020_courses_import.csv",
+    "tuition": "uk020_tuition_import.csv",
+    "verification_ledger": "uk020_course_verification_ledger_20261212.csv"
+  },
+  "excluded_or_pending": [
+    "C_UK020_36: executive MBA format ambiguous; keep pending",
+    "C_UK020_40: current route is 3 years vs 2 years stored, applications closed, visa restriction, no international fee"
+  ],
+  "scholarships": "No default deductions. Conditional scholarships and eligibility are retained in evidence ledger.",
+  "deposits": "£2,000 course-specific offer deposit recorded for each included MSc route; offer deadline remains applicant-specific.",
+  "database_import_command": "python manage.py import_uk020_verified_batch2 [--apply]"
+}

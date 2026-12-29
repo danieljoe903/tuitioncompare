@@ -1,0 +1,311 @@
+{
+  "university_id": "UK018",
+  "course_id": "C_UK018_93",
+  "reviewed_on": "2026-12-08",
+  "expires_on": "2026-12-15",
+  "before": {
+    "title": "MSc Advanced Computer Science (May Start)",
+    "level": "PG",
+    "location": "Llandaff Campus",
+    "duration": "1 Year",
+    "start_year": 2026,
+    "start_month": "May",
+    "work_placement": false
+  },
+  "after": {
+    "title": "MSc Advanced Computer Science (May Start)",
+    "level": "PG",
+    "location": "Llandaff Campus",
+    "duration": "1 Year",
+    "start_year": 2027,
+    "start_month": "May",
+    "work_placement": false,
+    "course_url": "https://www.cardiffmet.ac.uk/courses/postgraduate/msc-advanced-computer-science/",
+    "intake_months": "May"
+  },
+  "prepared_fee": {
+    "residency": "INTL",
+    "academic_year": "2026/27",
+    "amount": "17600.00",
+    "currency": "GBP",
+    "fee_basis": "full_time_course_fee",
+    "duration_months": 12,
+    "study_mode": "full_time",
+    "intake_year": 2027,
+    "intake_month": "May",
+    "qualification": "MSc",
+    "campus": "Llandaff Campus"
+  },
+  "sources": [
+    {
+      "url": "https://www.cardiffmet.ac.uk/support/fees-and-finance/tuition-fees/academic-year-202627/",
+      "kind": "fees",
+      "captured_at": "2026-12-07T23:56:42.802172+00:00",
+      "captured_status": "ok",
+      "captured_sha256": "f55b9d69248bbfe6f4484d8fb169657cf293b69732e2b7f258e7a8163201ee5d",
+      "reviewed_on": "2026-12-08",
+      "expires_on": "2026-12-15",
+      "projection": {
+        "title": "Course Fees - Academic Year 2026/27",
+        "main_text_sha256": "076ac3ebbadf17a257189c995aa342470447f2755ff1d93119090823b5344552",
+        "international_masters_rows": [
+          [
+            "Postgraduate Masters (including MRes & DMan)",
+            "17,600"
+          ]
+        ],
+        "international_full_time_heading_present": true
+      }
+    },
+    {
+      "url": "https://www.cardiffmet.ac.uk/support/fees-and-finance/bursaries-and-scholarships/alumni-discount/",
+      "kind": "alumni",
+      "captured_at": "2026-12-07T23:56:46.342046+00:00",
+      "captured_status": "ok",
+      "captured_sha256": "5951e7a58ae2b091bcf4a691948258ddb26afb23a8aafa8dddab17221bc17543",
+      "reviewed_on": "2026-12-08",
+      "expires_on": "2026-12-15",
+      "projection": {
+        "title": "Alumni Discount",
+        "main_text_sha256": "19231605968f07feae18ada154c7ddb7a109b4dafbee834d0c2867c45a5737bd"
+      }
+    },
+    {
+      "url": "https://cis.cardiffmet.ac.uk/IOOA/Account/Login?ReturnUrl=%2fIOOA",
+      "kind": "public_portal",
+      "captured_at": "2026-12-07T23:56:47.131824+00:00",
+      "captured_status": "ok",
+      "captured_sha256": "c36c10bc21471adaaa00b3008a75346861bc757265c1592a57f6419b7ada31e3",
+      "reviewed_on": "2026-12-08",
+      "expires_on": "2026-12-15",
+      "projection": {
+        "title": "Login - International Office Online Applications",
+        "applicant_links": [
+          "/IOOA/Account/UserLogin?userType=Applicant"
+        ]
+      }
+    },
+    {
+      "url": "https://www.ucas.com/explore/courses/8458ac9f-9ea5-2d86-9727-70016e5ba3a0/advanced-computer-science?optionId=bd09cfa5-0a7b-4e49-895d-54b5b9c1cd15&studyYear=2026",
+      "kind": "ucas",
+      "captured_at": "2026-12-07T23:56:41.810319+00:00",
+      "captured_status": "ok",
+      "captured_sha256": "46e64097b78630bf8e189165c7f074997ce57e80f260633e7d601cf8c0d30f2b",
+      "reviewed_on": "2026-12-08",
+      "expires_on": "2026-12-15",
+      "projection": {
+        "title": "Advanced Computer Science (Taught)",
+        "award": "MSc",
+        "duration": "1 Years",
+        "mode": "Full-time",
+        "start_date": "May 2027",
+        "campus": "Cardiff Met - Llandaff",
+        "selected_options": [
+          {
+            "label": "1 campus",
+            "selected": [
+              {
+                "value": "Cardiff Met - Llandaff",
+                "text": "Cardiff Met - Llandaff"
+              }
+            ]
+          },
+          {
+            "label": "2 study options",
+            "selected": [
+              {
+                "value": "bd09cfa5-0a7b-4e49-895d-54b5b9c1cd15",
+                "text": "MSc • Full-time • 1 Years"
+              }
+            ]
+          },
+          {
+            "label": "Starting date",
+            "selected": [
+              {
+                "value": "bd09cfa5-0a7b-4e49-895d-54b5b9c1cd15",
+                "text": "May 2027"
+              }
+            ]
+          }
+        ],
+        "international_fee_rows": [],
+        "international_closure_observed": false
+      }
+    },
+    {
+      "url": "https://www.cardiffmet.ac.uk/support/fees-and-finance/payments/payment-deadlines/",
+      "kind": "deposit",
+      "captured_at": "2026-12-07T23:56:46.318237+00:00",
+      "captured_status": "ok",
+      "captured_sha256": "6dd65d35da80b73467110d093af742b7a4c0162fdc3f14413898b4c5eb906cbd",
+      "reviewed_on": "2026-12-08",
+      "expires_on": "2026-12-15",
+      "projection": {
+        "title": "Payment Deadlines",
+        "main_text_sha256": "50cdef32f5d0e3ee33e39ab82bfed6cd423cceacf97d68aa59186e04f13a487d"
+      }
+    },
+    {
+      "url": "https://www.cardiffmet.ac.uk/courses/postgraduate/msc-advanced-computer-science/",
+      "kind": "course",
+      "captured_at": "2026-12-07T23:56:42.806466+00:00",
+      "captured_status": "ok",
+      "captured_sha256": "38966e5d46e5d894a61f3e98fd9cee5a6aa4a35fc67c806ab673b66f6066721a",
+      "reviewed_on": "2026-12-08",
+      "expires_on": "2026-12-15",
+      "projection": {
+        "title": "Advanced Computer Science Master's Degree - MSc/PgD/PgC",
+        "fields_2027": {
+          "Location": "Llandaff Campus",
+          "School": "Cardiff School of Technologies",
+          "Starting": "September, January and May intakes available",
+          "Duration": "3 years part time. 12-18 months full time, depending on start date."
+        },
+        "dated_links": [],
+        "main_text_sha256": "7b68fe4dd4413724cbc9c56646134f883bd35171de10085037b8240b4f41550f",
+        "msc_180_credits_stated": true
+      }
+    },
+    {
+      "url": "https://www.cardiffmet.ac.uk/international-students/fees-and-finance/international-scholarships/",
+      "kind": "funding",
+      "captured_at": "2026-12-07T23:56:42.778061+00:00",
+      "captured_status": "ok",
+      "captured_sha256": "8c73eca72f4b96d1f920d6905f285d9244f4b8f973c38a6d3785c7b754fb5ec9",
+      "reviewed_on": "2026-12-08",
+      "expires_on": "2026-12-15",
+      "projection": {
+        "title": "International Scholarships",
+        "main_text_sha256": "d360f4a0bec9a05996fe92f7ee5cfa4cc46a6a71d3cdfc732cfc54579221993b"
+      }
+    },
+    {
+      "url": "https://www.cardiffmet.ac.uk/international-students/important-dates/",
+      "kind": "calendar",
+      "captured_at": "2026-12-07T23:56:42.782100+00:00",
+      "captured_status": "ok",
+      "captured_sha256": "a7838fc2533e4991a39f24eda439d2eaba1f77b592a640431795956a05510047",
+      "reviewed_on": "2026-12-08",
+      "expires_on": "2026-12-15",
+      "projection": {
+        "title": "Deadlines for All International Applicants",
+        "main_text_sha256": "82913ff14f41b44bc1aa09a2bde8f66b931b84670f5bae73906f1bcbc176b090"
+      }
+    },
+    {
+      "url": "https://www.cardiffmet.ac.uk/international-students/how-to-apply/",
+      "kind": "international_guide",
+      "captured_at": "2026-12-07T23:56:46.322023+00:00",
+      "captured_status": "ok",
+      "captured_sha256": "df953f718ee5ea88bc8abcc648282ec2cdaa8c5090be2bca32e9d40f17dda4dd",
+      "reviewed_on": "2026-12-08",
+      "expires_on": "2026-12-15",
+      "projection": {
+        "title": "How to Apply - International Students",
+        "main_text_sha256": "d4cfd7525201a1e5248ec1ed50abf505338b3e7d87d8eca3c3738e2e1e02b835",
+        "iooa_links": [
+          "https://cis.cardiffmet.ac.uk/IOOA/Account/Login?ReturnUrl=%2fIOOA"
+        ]
+      }
+    }
+  ],
+  "funding": {
+    "eu": {
+      "deduction_gbp": "6600.00",
+      "example_net_gbp": "11000.00",
+      "confirmed_applicant_award": false,
+      "country_scope_confirmation_required": true,
+      "other_terms_confirmation_required": true
+    },
+    "general_international": {
+      "scheme": "Vice Chancellor",
+      "published_maximum_gbp": "3500.00",
+      "guaranteed_deduction_gbp": null,
+      "maximum_example_net_gbp": "14100.00",
+      "applicant_evidence_and_offer_required": true
+    },
+    "alumni": {
+      "published_2026_27_table_observes_20_percent": true,
+      "dedicated_current_page_starts": "September 2027",
+      "may2027_application_confirmed": false,
+      "deduction_gbp": null,
+      "stacking_authority": false
+    },
+    "full_fee_discount": {
+      "published_2026_27_maximum_gbp": "1000.00",
+      "eu_scholarship_recipients_excluded": true,
+      "full_payment_and_offer_deadline_confirmation_required": true,
+      "deduction_applied_gbp": null
+    },
+    "confirmed_applicant_deduction_gbp": null,
+    "confirmed_applicant_net_gbp": null
+  },
+  "deposit": {
+    "amount_gbp": null,
+    "personal_deadline": null,
+    "published_may_payment_percentage": 50,
+    "percentage_is_personal_quote": false,
+    "published_general_may_deposit_deadline_uk": "2027-04-02T12:00:00+01:00",
+    "balance_gbp": null,
+    "instruction": "Check your Cardiff Met offer letter for the deposit amount and payment deadline."
+  },
+  "calendar": {
+    "source_url": "https://www.cardiffmet.ac.uk/international-students/important-dates/",
+    "application_deadline_uk": "2027-03-15T12:00:00+00:00",
+    "conditions_deadline_uk": "2027-03-22T12:00:00+00:00",
+    "deposit_deadline_uk": "2027-04-02T12:00:00+01:00",
+    "general_start_date": "2027-05-17",
+    "capacity_can_close_before_general_deadline": true
+  },
+  "funding_eligibility": {
+    "selected_eu_countries": [
+      "Austria",
+      "Belgium",
+      "Bulgaria",
+      "Croatia",
+      "Cyprus",
+      "Czechia",
+      "Denmark",
+      "Estonia",
+      "Finland",
+      "France",
+      "Germany",
+      "Greece",
+      "Hungary",
+      "Italy",
+      "Latvia",
+      "Lithuania",
+      "Luxembourg",
+      "Malta",
+      "Netherlands",
+      "Poland",
+      "Portugal",
+      "Romania",
+      "Slovakia",
+      "Slovenia",
+      "Spain",
+      "Sweden"
+    ],
+    "offer_confirmation_required": true,
+    "vice_chancellor_requires_eligible_17600_pgt_scope": true,
+    "standard_awards_do_not_stack": true,
+    "sponsorship_credit_exemption_and_short_course_exceptions_require_check": true,
+    "automatic_consideration_is_not_a_confirmed_award": true
+  },
+  "scholarship_page_questions": [
+    "Does your exact May 2027 offer confirm a scholarship or EU fee reduction?",
+    "What country/fee status and sponsor/credit-exemption conditions apply?",
+    "Does the offer allow the selected award and any full-fee discount to combine?",
+    "Is alumni eligibility specifically confirmed for May 2027 despite the current dedicated September 2027 terms?",
+    "What deposit amount and deadline are specified in your offer?"
+  ],
+  "application_open_confirmed": false,
+  "capacity_confirmed": false,
+  "exact_start_day_approved": false,
+  "receipt_dates_renewed": false,
+  "imports_authorised": false,
+  "database_changes": false,
+  "comparison_changes": false,
+  "combined_register_changed": false
+}

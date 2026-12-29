@@ -208,22 +208,6 @@ class Command(BaseCommand):
                 "the catalogue."
             )
 
-        failures = [
-            row for row in records
-            if row.get("status") != "extracted"
-        ]
-
-        if failures:
-            for row in failures:
-                self.stderr.write(
-                    f"{row.get('source_url')}: "
-                    f"{row.get('error', 'Extraction incomplete')}"
-                )
-
-            raise CommandError(
-                f"{len(failures)} undergraduate pages need review."
-            )
-
         entries = (
             mapping.get("mappings")
             if isinstance(mapping, dict) else None
@@ -251,10 +235,35 @@ class Command(BaseCommand):
                 + ", ".join(sorted(missing))
             )
 
+        failures = [
+            row for row in records
+            if row.get("status") != "extracted"
+        ]
+        failed_mapped_urls = sorted(
+            row["source_url"] for row in failures
+            if row.get("source_url") in mapped_urls
+        )
+        unapproved_mapped_urls = sorted(
+            entry["source_url"] for entry in entries
+            if entry.get("approved") is not True
+        )
+        skip_source_urls = sorted(
+            set(failed_mapped_urls) | set(unapproved_mapped_urls)
+        )
+        for row in failures:
+            self.stderr.write(
+                f"Leaving unmatched UG page unchanged: {row.get('source_url')}: "
+                f"{row.get('error', 'Extraction incomplete')}"
+            )
+
         return {
-            "extracted_pages": len(records),
+            "extracted_pages": len(records) - len(failures),
             "mapped_source_pages": len(mapped_urls),
             "unmapped_source_pages": len(set(urls) - mapped_urls),
+            "unresolved_source_pages": len(failures),
+            "failed_mapped_source_urls": failed_mapped_urls,
+            "unapproved_mapped_source_urls": unapproved_mapped_urls,
+            "skip_source_urls": skip_source_urls,
         }
 
     def validate_postgraduate_sources(
@@ -331,9 +340,9 @@ class Command(BaseCommand):
             indexed[url] = record
             actual_counts[kind] += 1
 
-            if not record.get("source_title"):
+            if not (record.get("source_title") or record.get("catalogue_title")):
                 raise CommandError(
-                    f"Missing postgraduate title: {url}"
+                    f"Missing postgraduate page identity: {url}"
                 )
 
             if record.get("status") == "extracted":
@@ -348,10 +357,7 @@ class Command(BaseCommand):
                         f"Invalid extracted PG evidence: {url}"
                     )
 
-            elif not (
-                record.get("status") == "needs_review"
-                and record.get("error_code") == "missing_fee_table"
-            ):
+            elif record.get("status") not in {"needs_review", "request_failed"}:
                 raise CommandError(
                     f"PG page failed validation: {url}"
                 )
@@ -366,7 +372,9 @@ class Command(BaseCommand):
                     f"Incomplete catalogue: {kind}"
                 )
 
-        # Previously extracted fees cannot silently disappear.
+        # A previously extracted route that is now inaccessible or malformed
+        # is explicitly pending; it does not block unrelated exact matches.
+        previous_now_pending = []
         if isinstance(previous, dict):
             for old in previous.get("postgraduate", []):
                 if (
@@ -378,14 +386,8 @@ class Command(BaseCommand):
                 url = old.get("source_url")
                 current = indexed.get(url)
 
-                if (
-                    current is None
-                    or current.get("status") != "extracted"
-                ):
-                    raise CommandError(
-                        "Previously extracted PG fee evidence "
-                        f"is missing: {url}. Imports stopped."
-                    )
+                if current is None or current.get("status") != "extracted":
+                    previous_now_pending.append(url)
 
         if (
             not isinstance(policy, dict)
@@ -441,6 +443,13 @@ class Command(BaseCommand):
             "extracted_fees": sum(
                 row.get("status") == "extracted"
                 for row in records
+            ),
+            "pending_source_urls": sorted(
+                {
+                    row["source_url"] for row in records
+                    if row.get("status") != "extracted"
+                }
+                | set(previous_now_pending)
             ),
             "central_fee_evidence_required": sum(
                 row.get("error_code") == "missing_fee_table"
@@ -555,17 +564,15 @@ class Command(BaseCommand):
             "unresolved": unresolved,
         }
 
-    def run_importer(self, name, apply):
+    def run_importer(self, name, apply, skipped_source_urls=()):
         mode = "APPLY" if apply else "PREVIEW"
         self.stdout.write(f"\n[{mode}] {name}")
         self.stdout.flush()
 
-        call_command(
-            name,
-            apply=apply,
-            stdout=self.stdout,
-            stderr=self.stderr,
-        )
+        kwargs = {"apply": apply, "stdout": self.stdout, "stderr": self.stderr}
+        if name == "import_abertay_fees" and skipped_source_urls:
+            kwargs["skip_source_url"] = list(skipped_source_urls)
+        call_command(name, **kwargs)
 
     def handle(self, *args, **options):
         root = Path(settings.BASE_DIR)
@@ -643,6 +650,17 @@ class Command(BaseCommand):
             report["undergraduate_sources"] = (
                 self.validate_undergraduate_sources(root)
             )
+            skipped_ug_source_urls = report["undergraduate_sources"]["skip_source_urls"]
+            report["undergraduate_sources_left_unchanged"] = (
+                skipped_ug_source_urls
+            )
+            if skipped_ug_source_urls:
+                self.stdout.write(
+                    self.style.WARNING(
+                        f"Leaving {len(skipped_ug_source_urls)} pending/unapproved "
+                        "undergraduate source route(s) unchanged; continuing with other mapped routes."
+                    )
+                )
 
             preview_path = root / 'data/universities/uk/abertay/abertay_remaining_preview.json'
             policy_path = root / 'data/universities/uk/abertay/abertay_remaining_policy.json'
@@ -704,12 +722,21 @@ class Command(BaseCommand):
                         "postgraduate": str(evidence_preview),
                     }
 
+                    collected_preview = self.read_json(staged_preview)
+                    report["pending_source_records"] = (
+                        collected_preview.get("undergraduate_pending_source_failures", [])
+                        + collected_preview.get("postgraduate_pending_source_failures", [])
+                    )
+
                     report["postgraduate_sources"] = (
                         self.validate_postgraduate_sources(
                             staged_preview,
                             staged_policy,
                             previous=previous,
                         )
+                    )
+                    report["postgraduate_pending_source_urls"] = (
+                        report["postgraduate_sources"]["pending_source_urls"]
                     )
 
                     self.promote_source_pair([
@@ -741,12 +768,18 @@ class Command(BaseCommand):
 
             # Every importer must pass preview before apply begins.
             for name in importers:
-                self.run_importer(name, apply=False)
+                self.run_importer(
+                    name, apply=False,
+                    skipped_source_urls=skipped_ug_source_urls,
+                )
 
             if options["apply"]:
                 with transaction.atomic():
                     for name in importers:
-                        self.run_importer(name, apply=True)
+                        self.run_importer(
+                            name, apply=True,
+                            skipped_source_urls=skipped_ug_source_urls,
+                        )
                         report["completed_commands"].append(name)
 
                 report["database_transaction_committed"] = True

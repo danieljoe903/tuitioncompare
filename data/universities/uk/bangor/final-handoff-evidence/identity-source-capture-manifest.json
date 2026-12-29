@@ -1,0 +1,234 @@
+[
+  {
+    "url": "https://www.bangor.ac.uk/courses?term=data%20science",
+    "checked_at": "2026-10-28T23:48:20.186940+00:00",
+    "status": 200,
+    "final_url": "https://www.bangor.ac.uk/courses?term=data%20science",
+    "file": "source-000.html",
+    "sha256": "87098d7cdd7002fff4aa97a65619cec048cb2d3277f0133baa325c71deed9648",
+    "text_file": "source-000.txt"
+  },
+  {
+    "url": "https://www.bangor.ac.uk/courses?term=healthcare%20science",
+    "checked_at": "2026-10-28T23:48:20.187774+00:00",
+    "status": 200,
+    "final_url": "https://www.bangor.ac.uk/courses?term=healthcare%20science",
+    "file": "source-001.html",
+    "sha256": "6499d7055dad9a8fc447729bd55b99b2bdc8bdca5793c48f2a6fcf8f89628af5",
+    "text_file": "source-001.txt"
+  },
+  {
+    "url": "https://www.bangor.ac.uk/courses?term=physical%20geography",
+    "checked_at": "2026-10-28T23:48:20.188401+00:00",
+    "status": 200,
+    "final_url": "https://www.bangor.ac.uk/courses?term=physical%20geography",
+    "file": "source-002.html",
+    "sha256": "2f9af1b8bdf147e404160beddce44622f584e325b2307fac043d969b609d9f9f",
+    "text_file": "source-002.txt"
+  },
+  {
+    "url": "https://www.bangor.ac.uk/courses?term=cognitive%20neuroscience",
+    "checked_at": "2026-10-28T23:48:20.188876+00:00",
+    "status": 200,
+    "final_url": "https://www.bangor.ac.uk/courses?term=cognitive%20neuroscience",
+    "file": "source-003.html",
+    "sha256": "5da6347f03354d995b03363fb33bef42c3d3ee324e732006e10594332bf58bff",
+    "text_file": "source-003.txt"
+  },
+  {
+    "url": "https://www.bangor.ac.uk/courses?term=environmental%20management",
+    "checked_at": "2026-10-28T23:48:20.189783+00:00",
+    "status": 200,
+    "final_url": "https://www.bangor.ac.uk/courses?term=environmental%20management",
+    "file": "source-004.html",
+    "sha256": "863cf39ccc172c723e8d86fdc227b6352c5e3f700acf928a396ede9a3c5385e8",
+    "text_file": "source-004.txt"
+  },
+  {
+    "url": "https://www.bangor.ac.uk/courses?term=international%20criminal%20law",
+    "checked_at": "2026-10-28T23:48:20.191002+00:00",
+    "status": 200,
+    "final_url": "https://www.bangor.ac.uk/courses?term=international%20criminal%20law",
+    "file": "source-005.html",
+    "sha256": "979e04292fd6cb3ec26cb4a42aac113daad3f5f27e3feed0a2aa117523c9f610",
+    "text_file": "source-005.txt"
+  },
+  {
+    "url": "https://www.bangor.ac.uk/courses?term=linguistics",
+    "checked_at": "2026-10-28T23:48:26.686020+00:00",
+    "status": 200,
+    "final_url": "https://www.bangor.ac.uk/courses?term=linguistics",
+    "file": "source-006.html",
+    "sha256": "7983608ad812a751750e3318d145b91074e426e43eb79a45887579bc1cb294fe",
+    "text_file": "source-006.txt"
+  },
+  {
+    "url": "https://www.bangor.ac.uk/courses?term=genomics",
+    "checked_at": "2026-10-28T23:48:26.700857+00:00",
+    "status": 200,
+    "final_url": "https://www.bangor.ac.uk/courses?term=genomics",
+    "file": "source-007.html",
+    "sha256": "562f5c17f465762d097b0dce0d10c31a1b376718fc88c1e626aa2ec525a64a41",
+    "text_file": "source-007.txt"
+  },
+  {
+    "url": "https://www.bangor.ac.uk/courses?term=translation%20studies",
+    "checked_at": "2026-10-28T23:48:26.738507+00:00",
+    "status": 200,
+    "final_url": "https://www.bangor.ac.uk/courses?term=translation%20studies",
+    "file": "source-008.html",
+    "sha256": "31c52d63f6cba2d8434c903b666bfe313ddfc11d9cc21ab85eac5b4ba2816f85",
+    "text_file": "source-008.txt"
+  },
+  {
+    "url": "https://www.bangor.ac.uk/courses?term=philosophy%20and%20religion",
+    "checked_at": "2026-10-28T23:48:26.790186+00:00",
+    "status": 200,
+    "final_url": "https://www.bangor.ac.uk/courses?term=philosophy%20and%20religion",
+    "file": "source-009.html",
+    "sha256": "45a61cb5d582822bde917ac104a90bc2ca3bf3e074aadc8835a4c6c118057ee2",
+    "text_file": "source-009.txt"
+  },
+  {
+    "url": "https://www.bangor.ac.uk/courses?term=business%20top%20up",
+    "checked_at": "2026-10-28T23:48:26.837184+00:00",
+    "status": 200,
+    "final_url": "https://www.bangor.ac.uk/courses?term=business%20top%20up",
+    "file": "source-010.html",
+    "sha256": "29d435d2433d71d4a8f74d70a116c04ccb9354034e10b8771cd954e3404b8cb7",
+    "text_file": "source-010.txt"
+  },
+  {
+    "url": "https://www.bangor.ac.uk/study/undergraduate/business-management",
+    "checked_at": "2026-10-28T23:48:26.938294+00:00",
+    "status": 200,
+    "final_url": "https://www.bangor.ac.uk/study/undergraduate/business-management",
+    "file": "source-011.html",
+    "sha256": "983d2643e406aa099c7d38818c09179bf8be9099889eef130eee3d71b8e1ca34",
+    "text_file": "source-011.txt"
+  },
+  {
+    "url": "https://www.bangor.ac.uk/study/undergraduate/geography",
+    "checked_at": "2026-10-28T23:48:31.513277+00:00",
+    "status": 200,
+    "final_url": "https://www.bangor.ac.uk/study/undergraduate/geography",
+    "file": "source-012.html",
+    "sha256": "4d30e41fcb895956f417b4e7ed0f7de7ede2e76074854e2bd5d6d9419950e343",
+    "text_file": "source-012.txt"
+  },
+  {
+    "url": "https://www.bangor.ac.uk/study/undergraduate/linguistics",
+    "checked_at": "2026-10-28T23:48:31.584934+00:00",
+    "status": 200,
+    "final_url": "https://www.bangor.ac.uk/study/undergraduate/linguistics",
+    "file": "source-013.html",
+    "sha256": "b452b59eb34ee8982523dbdd4fd8ade1754a1bdb0d03a05b8d2ef207e023f06c",
+    "text_file": "source-013.txt"
+  },
+  {
+    "url": "https://www.bangor.ac.uk/study/postgraduate/neuroscience",
+    "checked_at": "2026-10-28T23:48:32.844137+00:00",
+    "status": 200,
+    "final_url": "https://www.bangor.ac.uk/study/postgraduate/neuroscience",
+    "file": "source-014.html",
+    "sha256": "8f358f4c12727efd5e861a82ed8341e864c2db880adeeabefc3ed03b50a4a59f",
+    "text_file": "source-014.txt"
+  },
+  {
+    "url": "https://www.bangor.ac.uk/study/postgraduate/medical-sciences",
+    "checked_at": "2026-10-28T23:48:32.905298+00:00",
+    "status": 200,
+    "final_url": "https://www.bangor.ac.uk/study/postgraduate/medical-sciences",
+    "file": "source-015.html",
+    "sha256": "ae44f4b5af40bdd9db5e12fc4a22a0e697609a5baa91474062e004dbcdefd7a4",
+    "text_file": "source-015.txt"
+  },
+  {
+    "url": "https://www.bangor.ac.uk/study/postgraduate/translation-studies",
+    "checked_at": "2026-10-28T23:48:32.944792+00:00",
+    "status": 200,
+    "final_url": "https://www.bangor.ac.uk/study/postgraduate",
+    "file": "source-016.html",
+    "sha256": "0d0ff95e2905b0039231ea31adcb4e0a5358b0bf438db7168ce7492fbc5cfa3c",
+    "text_file": "source-016.txt"
+  },
+  {
+    "url": "https://www.bangor.ac.uk/courses/postgraduate-modules/",
+    "checked_at": "2026-10-28T23:48:32.960509+00:00",
+    "status": 200,
+    "final_url": "https://www.bangor.ac.uk/courses/postgraduate-modules/",
+    "file": "source-017.html",
+    "sha256": "f08d4c66c4e30cdd51621f2af03e417cf5b50010bf000bf9e75460f7ebe8b6dd",
+    "text_file": "source-017.txt"
+  },
+  {
+    "url": "https://www.bangor.ac.uk/courses/postgraduate-taught/international-law-and-human-rights",
+    "checked_at": "2026-10-28T23:48:36.010376+00:00",
+    "status": 200,
+    "final_url": "https://www.bangor.ac.uk/courses/postgraduate-taught/international-law-and-human-rights",
+    "file": "source-018.html",
+    "sha256": "5189ff3b95b83247d615fe0ce7eccbe41e5b38caa04ab859e9aa1a57d1264ef7",
+    "text_file": "source-018.txt"
+  },
+  {
+    "url": "https://www.bangor.ac.uk/courses/postgraduate-taught/pgce-primary-with-qts-3-11-english-medium",
+    "checked_at": "2026-10-28T23:48:36.125373+00:00",
+    "status": 200,
+    "final_url": "https://www.bangor.ac.uk/courses/postgraduate-taught/pgce-primary-with-qts-3-11-english-medium",
+    "file": "source-019.html",
+    "sha256": "ac113b420da826d0dc4e6eb720acc50fde58a574fc767b02c0de2bb051beef9c",
+    "text_file": "source-019.txt"
+  },
+  {
+    "url": "https://www.bangor.ac.uk/courses/postgraduate-taught/pgce-primary-with-qts-3-11-welsh-medium-tar",
+    "checked_at": "2026-10-28T23:48:36.145201+00:00",
+    "status": 200,
+    "final_url": "https://www.bangor.ac.uk/courses/postgraduate-taught/pgce-primary-with-qts-3-11-welsh-medium-tar",
+    "file": "source-020.html",
+    "sha256": "43603816a99e82d67aecbdac3059d2b5245edf24cf08ab56cae3030b17666660",
+    "text_file": "source-020.txt"
+  },
+  {
+    "url": "https://www.bangor.ac.uk/courses/postgraduate-research/philosophy-and-religion-phd",
+    "checked_at": "2026-10-28T23:48:36.237215+00:00",
+    "status": 200,
+    "final_url": "https://www.bangor.ac.uk/courses/postgraduate-research/philosophy-and-religion-phd",
+    "file": "source-021.html",
+    "sha256": "5b1e38ce980f7288bb92fe17b465879d334bba2b7c9517d66e14fc7b78bc6e2d",
+    "text_file": "source-021.txt"
+  },
+  {
+    "url": "https://www.bangor.ac.uk/courses/postgraduate-research/doctorate-in-public-health-dhealthcare",
+    "checked_at": "2026-10-28T23:48:38.071956+00:00",
+    "status": 200,
+    "final_url": "https://www.bangor.ac.uk/courses/postgraduate-research/doctorate-in-public-health-dhealthcare",
+    "file": "source-022.html",
+    "sha256": "2cedc8d5a43d2677b42b5e4d663eef928659f7b38f9058530c036ccca2564a76",
+    "text_file": "source-022.txt"
+  },
+  {
+    "url": "https://www.bangor.ac.uk/courses/postgraduate-taught/public-health-and-health-promotion-msc",
+    "checked_at": "2026-10-28T23:48:40.109278+00:00",
+    "status": 200,
+    "final_url": "https://www.bangor.ac.uk/courses/postgraduate-taught/public-health-and-health-promotion-msc",
+    "file": "source-023.html",
+    "sha256": "b900186444237b5f3f2d8ed75d73dc7d3829b67cc830145d529ce92902249a5f",
+    "text_file": "source-023.txt"
+  },
+  {
+    "url": "https://www.bangor.ac.uk/sites/default/files/2021-04/prospectus-2020-english-PG.pdf",
+    "checked_at": "2026-10-28T23:48:40.200568+00:00",
+    "status": 200,
+    "final_url": "https://www.bangor.ac.uk/sites/default/files/2021-04/prospectus-2020-english-PG.pdf",
+    "file": "source-024.pdf",
+    "sha256": "9e40a63415df36aba39bd4c0be9e42228de29f7499dfb88acd0ae225341f1f07"
+  },
+  {
+    "url": "https://www.bangor.ac.uk/sites/default/files/2021-03/Bangor%20International%20October%202018.pdf",
+    "checked_at": "2026-10-28T23:48:40.209623+00:00",
+    "status": 200,
+    "final_url": "https://www.bangor.ac.uk/sites/default/files/2021-03/Bangor%20International%20October%202018.pdf",
+    "file": "source-025.pdf",
+    "sha256": "03cfac175687df30f29a68a1eefb640c1e25b941c0be445f1ecce50d3630503f"
+  }
+]

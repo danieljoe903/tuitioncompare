@@ -1,0 +1,111 @@
+{
+  "owner": "bangor_social_pair_preview_v1",
+  "university_id": "UK008",
+  "generated_at": "2026-10-28T11:51:47.315687+00:00",
+  "database_changes": false,
+  "mappings_approved": false,
+  "source_review_date": "2026-10-28",
+  "evidence_revalidated_by_command": false,
+  "proposals": [
+    {
+      "course_id": "C_UK008_48",
+      "title": "MA Criminology and Sociology",
+      "proposed": {
+        "course_url": "https://www.bangor.ac.uk/courses/postgraduate-taught/criminology-and-sociology-ma",
+        "start_month": "January",
+        "start_year": 2027,
+        "academic_year": "2026/27",
+        "duration": "1 Year",
+        "study_mode": "full_time",
+        "tuition_fee": "19000.00",
+        "currency": "GBP",
+        "fee_basis": "annual_tuition"
+      },
+      "published_duration": "1 year full-time; 2 years part-time",
+      "intake_change_requires_acceptance": true,
+      "fee_assessment": "Published January 2027 postgraduate Arts/Humanities subject-band match, not an individual course fee quotation.",
+      "source_discrepancy": "Individual course page heading retains September 2026 and January 2025/26 wording. Official January intake list names the exact course; catalogue search results show January 2027. Preserve both sources and this discrepancy.",
+      "source_urls": [
+        "https://www.bangor.ac.uk/courses/postgraduate-taught/criminology-and-sociology-ma",
+        "https://www.bangor.ac.uk/international/courses/january-start",
+        "https://www.bangor.ac.uk/international/fees",
+        "https://www.bangor.ac.uk/courses?term=criminology"
+      ],
+      "scholarship": "Exact applicable applicant award requires offer-letter confirmation. No deduction assigned by this preview.",
+      "deposit": "Deposit amount and deadline remain offer-letter specific, subject to applicant/CAS assessment; credited against tuition where applicable. No numeric deposit assigned.",
+      "reviewed_on": "2026-10-28",
+      "evidence_revalidated_by_command": false,
+      "before": {
+        "title": "MA Criminology and Sociology",
+        "level": "PG",
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "location": "Main Campus Bangor",
+        "is_active": true,
+        "international_tuitions": [
+          {
+            "tuition_fee": "19000.0",
+            "scholarship": "3000.0",
+            "tuition_deposit": "2000",
+            "currency": "GBP"
+          }
+        ]
+      }
+    },
+    {
+      "course_id": "C_UK008_62",
+      "title": "MA Social Policy",
+      "proposed": {
+        "course_url": "https://www.bangor.ac.uk/courses/postgraduate-taught/social-policy-ma",
+        "start_month": "January",
+        "start_year": 2027,
+        "academic_year": "2026/27",
+        "duration": "1 Year",
+        "study_mode": "full_time",
+        "tuition_fee": "19000.00",
+        "currency": "GBP",
+        "fee_basis": "annual_tuition"
+      },
+      "published_duration": "1 year full-time; 2 years part-time",
+      "intake_change_requires_acceptance": true,
+      "fee_assessment": "Published January 2027 postgraduate Arts/Humanities subject-band match, not an individual course fee quotation.",
+      "source_discrepancy": "Individual course page heading retains September 2026 and January 2025/26 wording. Official January intake list names the exact course; catalogue search results show January 2027. Preserve both sources and this discrepancy.",
+      "source_urls": [
+        "https://www.bangor.ac.uk/courses/postgraduate-taught/social-policy-ma",
+        "https://www.bangor.ac.uk/international/courses/january-start",
+        "https://www.bangor.ac.uk/international/fees",
+        "https://www.bangor.ac.uk/courses?term=social+policy"
+      ],
+      "scholarship": "Exact applicable applicant award requires offer-letter confirmation. No deduction assigned by this preview.",
+      "deposit": "Deposit amount and deadline remain offer-letter specific, subject to applicant/CAS assessment; credited against tuition where applicable. No numeric deposit assigned.",
+      "reviewed_on": "2026-10-28",
+      "evidence_revalidated_by_command": false,
+      "before": {
+        "title": "MA Social Policy",
+        "level": "PG",
+        "course_url": "www.bangor.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "location": "Main Campus Bangor",
+        "is_active": true,
+        "international_tuitions": [
+          {
+            "tuition_fee": "19000.0",
+            "scholarship": "3000.0",
+            "tuition_deposit": "2000",
+            "currency": "GBP"
+          }
+        ]
+      }
+    }
+  ],
+  "blocked": [],
+  "fee_proposals": 2,
+  "deductions_assigned": 0,
+  "numeric_deposits_assigned": 0,
+  "next_step": "Review proposals and intake changes before import. Reconcile scholarship/deposit scopes in the importer; this preview saves no scopes.",
+  "final_audit_instruction": "Retain the course-heading discrepancy and subject-band fee basis. Count these as proposals until an audited import verifies them."
+}

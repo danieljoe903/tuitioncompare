@@ -1,0 +1,135 @@
+ python manage.py review_bangor_blocked_details --use-reviewed-ucas-captures --apply --accept-intake-change
+System check identified some issues:
+
+WARNINGS:
+?: (ckeditor.W001) django-ckeditor bundles CKEditor 4.22.1 which isn't supported anymore and which does have unfixed security issues, see for example https://ckeditor.com/cke4/release/CKEditor-4.24.0-LTS . You should consider strongly switching to a different editor (maybe CKEditor 5 respectively django-ckeditor-5 after checking whether the CKEditor 5 license terms work for you) or switch to the non-free CKEditor 4 LTS package. See https://ckeditor.com/ckeditor-4-support/ for more on this. (Note! This notice has been added by the django-ckeditor developers and we are not affiliated with CKSource and were not involved in the licensing change, so please refrain from complaining to us. Thanks.)
+Eligible proposals: 4; blocked and skipped: 0.
+Reviewed UCAS captures used: 4
+Course changes: 4; detail metadata changes: 4.
+Pending source holders: 4; fee verification remains false.
+No fee, scholarship-rule or deposit-policy changes. These four fee reviews remain open; run overall reconciliation for current totals.
+Report: C:\Users\DELL\Downloads\academy-main\academy-main\logs\bangor\blocked-details-20261028T234025529139Z\reconciliation.json
+Applied.
+((venv312) )
+DELL@DANIEL903 MINGW64 ~/Downloads/academy-main/academy-main (main)
+$ python manage.py review_bangor_blocked_details --use-reviewed-ucas-captures
+System check identified some issues:
+
+WARNINGS:
+?: (ckeditor.W001) django-ckeditor bundles CKEditor 4.22.1 which isn't supported anymore and which does have unfixed security issues, see for example https://ckeditor.com/cke4/release/CKEditor-4.24.0-LTS . You should consider strongly switching to a different editor (maybe CKEditor 5 respectively django-ckeditor-5 after checking whether the CKEditor 5 license terms work for you) or switch to the non-free CKEditor 4 LTS package. See https://ckeditor.com/ckeditor-4-support/ for more on this. (Note! This notice has been added by the django-ckeditor developers and we are not affiliated with CKSource and were not involved in the licensing change, so please refrain from complaining to us. Thanks.)
+Eligible proposals: 4; blocked and skipped: 0.
+Reviewed UCAS captures used: 4
+Course changes: 0; detail metadata changes: 0.
+Pending source holders: 0; fee verification remains false.
+No fee, scholarship-rule or deposit-policy changes. These four fee reviews remain open; run overall reconciliation for current totals.
+Report: C:\Users\DELL\Downloads\academy-main\academy-main\logs\bangor\blocked-details-20261028T234033320296Z\reconciliation.json
+Preview only; no database writes.
+((venv312) )
+DELL@DANIEL903 MINGW64 ~/Downloads/academy-main/academy-main (main)
+$ python scripts/universities/uk/bangor/connect_next_batch.py --apply
+Bangor next-batch integration: update
+Applied. Backup: C:\Users\DELL\Downloads\academy-main\academy-main\script_backups\bangor-next-batch-20261028T234057663993Z\calculation.py
+((venv312) )
+DELL@DANIEL903 MINGW64 ~/Downloads/academy-main/academy-main (main)
+$ python manage.py import_bangor_broadband_flyer
+System check identified some issues:
+
+WARNINGS:
+?: (ckeditor.W001) django-ckeditor bundles CKEditor 4.22.1 which isn't supported anymore and which does have unfixed security issues, see for example https://ckeditor.com/cke4/release/CKEditor-4.24.0-LTS . You should consider strongly switching to a different editor (maybe CKEditor 5 respectively django-ckeditor-5 after checking whether the CKEditor 5 license terms work for you) or switch to the non-free CKEditor 4 LTS package. See https://ckeditor.com/ckeditor-4-support/ for more on this. (Note! This notice has been added by the django-ckeditor developers and we are not affiliated with CKSource and were not involved in the licensing change, so please refrain from complaining to us. Thanks.)
+Fee changes: 1; conditional award scope changes: 1; offer-letter deposit scope changes: 1.
+Broadband: GBP 20,500 annual tuition; January 2027 / 2026/27; one-year full-time. Actual award amount required; deposit remains offer-specific.
+Report: C:\Users\DELL\Downloads\academy-main\academy-main\logs\bangor\broadband-flyer-20261028T234111807092Z\reconciliation.json
+Preview only; no database changes.
+((venv312) )
+DELL@DANIEL903 MINGW64 ~/Downloads/academy-main/academy-main (main)
+$ python manage.py import_bangor_broadband_flyer --apply
+System check identified some issues:
+
+WARNINGS:
+?: (ckeditor.W001) django-ckeditor bundles CKEditor 4.22.1 which isn't supported anymore and which does have unfixed security issues, see for example https://ckeditor.com/cke4/release/CKEditor-4.24.0-LTS . You should consider strongly switching to a different editor (maybe CKEditor 5 respectively django-ckeditor-5 after checking whether the CKEditor 5 license terms work for you) or switch to the non-free CKEditor 4 LTS package. See https://ckeditor.com/ckeditor-4-support/ for more on this. (Note! This notice has been added by the django-ckeditor developers and we are not affiliated with CKSource and were not involved in the licensing change, so please refrain from complaining to us. Thanks.)
+Fee changes: 1; conditional award scope changes: 1; offer-letter deposit scope changes: 1.
+Broadband: GBP 20,500 annual tuition; January 2027 / 2026/27; one-year full-time. Actual award amount required; deposit remains offer-specific.
+Report: C:\Users\DELL\Downloads\academy-main\academy-main\logs\bangor\broadband-flyer-20261028T234136118265Z\reconciliation.json
+Applied.
+((venv312) )
+DELL@DANIEL903 MINGW64 ~/Downloads/academy-main/academy-main (main)
+$ python manage.py import_bangor_broadband_flyer
+System check identified some issues:
+
+WARNINGS:
+?: (ckeditor.W001) django-ckeditor bundles CKEditor 4.22.1 which isn't supported anymore and which does have unfixed security issues, see for example https://ckeditor.com/cke4/release/CKEditor-4.24.0-LTS . You should consider strongly switching to a different editor (maybe CKEditor 5 respectively django-ckeditor-5 after checking whether the CKEditor 5 license terms work for you) or switch to the non-free CKEditor 4 LTS package. See https://ckeditor.com/ckeditor-4-support/ for more on this. (Note! This notice has been added by the django-ckeditor developers and we are not affiliated with CKSource and were not involved in the licensing change, so please refrain from complaining to us. Thanks.)
+Fee changes: 0; conditional award scope changes: 0; offer-letter deposit scope changes: 0.
+Broadband: GBP 20,500 annual tuition; January 2027 / 2026/27; one-year full-time. Actual award amount required; deposit remains offer-specific.
+Report: C:\Users\DELL\Downloads\academy-main\academy-main\logs\bangor\broadband-flyer-20261028T234148931512Z\reconciliation.json
+Preview only; no database changes.
+((venv312) )
+DELL@DANIEL903 MINGW64 ~/Downloads/academy-main/academy-main (main)
+$ python manage.py shell -c "exec(open('scripts/universities/uk/bangor/test_next_batch.py', encoding='utf-8').read())"
+20 objects imported automatically (use -v 2 for details).
+
+PASS C_UK008_26 : fee, confirmed award, missing facts and offer-letter deposit.
+PASS C_UK008_27 : fee, confirmed award, missing facts and offer-letter deposit.
+PASS C_UK008_38 : fee, confirmed award, missing facts and offer-letter deposit.
+PASS C_UK008_39 : fee, confirmed award, missing facts and offer-letter deposit.
+PASS C_UK008_13 : fee, confirmed award, missing facts and offer-letter deposit.
+PASS C_UK008_25 : fee, confirmed award, missing facts and offer-letter deposit.
+PASS C_UK008_50 : fee, confirmed award, missing facts and offer-letter deposit.
+PASS C_UK008_46 : fee, confirmed award, missing facts and offer-letter deposit.
+PASS C_UK008_49 : fee, confirmed award, missing facts and offer-letter deposit.
+PASS C_UK008_24 : fee, confirmed award, missing facts and offer-letter deposit.
+PASS C_UK008_45 : fee, confirmed award, missing facts and offer-letter deposit.
+PASS C_UK008_36 : fee, confirmed award, missing facts and offer-letter deposit.
+PASS C_UK008_37 : fee, confirmed award, missing facts and offer-letter deposit.
+PASS C_UK008_66 : fee, confirmed award, missing facts and offer-letter deposit.
+PASS C_UK008_67 : fee, confirmed award, missing facts and offer-letter deposit.
+PASS C_UK008_48 : fee, confirmed award, missing facts and offer-letter deposit.
+PASS C_UK008_62 : fee, confirmed award, missing facts and offer-letter deposit.
+PASS C_UK008_18 : fee, confirmed award, missing facts and offer-letter deposit.
+PASS C_UK008_23 : fee, confirmed award, missing facts and offer-letter deposit.
+PASS C_UK008_40 : fee, confirmed award, missing facts and offer-letter deposit.
+PASS C_UK008_41 : fee, confirmed award, missing facts and offer-letter deposit.
+Synthetic saved answers only; no real award or letter independently verified.
+Passed Bangor synthetic API scenarios: 147 No database records changed.
+Bulk outstanding records with no unsupported amounts: 57
+No database writes; no real applicant award verified.
+((venv312) )
+DELL@DANIEL903 MINGW64 ~/Downloads/academy-main/academy-main (main)
+$ python manage.py reconcile_bangor_review_list
+System check identified some issues:
+
+WARNINGS:
+?: (ckeditor.W001) django-ckeditor bundles CKEditor 4.22.1 which isn't supported anymore and which does have unfixed security issues, see for example https://ckeditor.com/cke4/release/CKEditor-4.24.0-LTS . You should consider strongly switching to a different editor (maybe CKEditor 5 respectively django-ckeditor-5 after checking whether the CKEditor 5 license terms work for you) or switch to the non-free CKEditor 4 LTS package. See https://ckeditor.com/ckeditor-4-support/ for more on this. (Note! This notice has been added by the django-ckeditor developers and we are not affiliated with CKSource and were not involved in the licensing change, so please refrain from complaining to us. Thanks.)
+{
+  "total_course_records": 80,
+  "active_courses": 79,
+  "inactive_courses": 1,
+  "verified_international_fees": 21,
+  "international_restricted_courses": 1,
+  "outstanding_active_fee_reviews": 57,
+  "pending_by_category": {
+    "confirmed_2027_route_fee_pending": 1,
+    "fee_band_and_intake_pending": 1,
+    "identity_mapping_pending": 13,
+    "language_intake_fee_pending": 1,
+    "mode_intake_fee_pending": 4,
+    "research_award_mode_start_fee_pending": 12,
+    "route_intake_fee_review": 4,
+    "undergraduate_2027_fee_pending": 19,
+    "undergraduate_route_intake_pending": 2
+  },
+  "verified_fee_years": {
+    "2026/27": 21
+  },
+  "verified_fee_bases": {
+    "annual_tuition": 21
+  },
+  "verified_fee_courses_with_conditional_award_scope": 21,
+  "verified_fee_courses_without_conditional_award_scope": 0,
+  "verified_fee_courses_with_offer_letter_deposit_scope": 21,
+  "verified_fee_courses_with_duration_followup": 3,
+  "confirmed_applicant_awards_inferred": 0
+}
+JSON: C:\Users\DELL\Downloads\academy-main\academy-main\logs\bangor\overall-review-reconciliation-20261028T234328251239Z\reconciliation.json
+Markdown: C:\Users\DELL\Downloads\academy-main\academy-main\logs\bangor\overall-review-reconciliation-20261028T234328251239Z\reconciliation.md
+No database or frontend changes. Existing combined progress register unchanged.
+((venv312) )

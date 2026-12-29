@@ -1,0 +1,30 @@
+{
+  "university_id": "UK020",
+  "university": "City St George’s, University of London",
+  "review_date": "2026-12-12",
+  "batch": "3",
+  "database_write_performed": false,
+  "included_course_ids": [
+    "C_UK020_41",
+    "C_UK020_43",
+    "C_UK020_44"
+  ],
+  "included_course_count": 3,
+  "tuition_rows_added": 6,
+  "application_deadline_exclusion": "2026-12-12 through 2027-01-10 inclusive. Included courses show Apply now/online applications and no fixed application or registration cutoff in this exclusion window; City says most PGT applications are rolling and may close when full.",
+  "course_batch_sha256": "7da1305f9a910bf9a23bdf29e007c05e5b0c06f72f33239e001356c3ea5ce6b4",
+  "tuition_batch_sha256": "8c881332ccbc8dbc16f78bcd95ad6111acb42b6681d0389bffdf4a01e16eb2b7",
+  "verification_ledger_sha256": "ce539ab3eedb40ac07fc11c8b579bba2bfeb153ff89b8de804a569c54b015673",
+  "batch_files": {
+    "courses": "uk020_courses_import.csv",
+    "tuition": "uk020_tuition_import.csv",
+    "verification_ledger": "uk020_course_verification_ledger_20261212.csv"
+  },
+  "excluded_or_pending": [
+    "C_UK020_42: 2027 route awaits curriculum update and RCOT revalidation expected June 2027",
+    "C_UK020_45: exact route but application closed; published deadline 2026-08-31 has passed"
+  ],
+  "scholarships": "No default deductions. Conditional City awards and NHS maintenance support are retained as eligibility notes in verification ledger; only confirmed awards may later be applied.",
+  "deposits": "No numeric course-specific deposit confirmed for included routes. City says required amounts and deadlines are offer-letter specific; legacy £3,000 values are reset to unknown (NULL).",
+  "database_import_command": "python manage.py import_uk020_verified_batch3 [--apply]"
+}

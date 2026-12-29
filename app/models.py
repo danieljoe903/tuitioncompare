@@ -126,8 +126,6 @@ class Course(models.Model):
 
     level = models.CharField(max_length=10, choices=LEVEL_CHOICES)
 
-
-
     overview = models.TextField(blank=True)
 
     modules = models.TextField(blank=True)
@@ -335,6 +333,21 @@ class Scholarship(models.Model):
     name = models.CharField(max_length=255)
 
     level = models.CharField(max_length=10, choices=LEVEL_CHOICES)
+
+    # A separate record is kept for each published award year. Existing
+    # records remain untracked until a source adapter confirms their year.
+    academic_year = models.CharField(max_length=7, blank=True, default="")
+    source_status = models.CharField(
+        max_length=12,
+        choices=(
+            ("legacy", "Legacy / year untracked"),
+            ("active", "Confirmed offered"),
+            ("withdrawn", "Confirmed withdrawn"),
+        ),
+        default="legacy",
+    )
+    source_sha256 = models.CharField(max_length=64, blank=True, default="")
+    source_checked_at = models.DateTimeField(null=True, blank=True)
 
 
 
@@ -603,6 +616,42 @@ class ScholarshipRule(models.Model):
 
     def __str__(self):
         return self.scholarship.name
+
+
+class ScholarshipRefreshAudit(models.Model):
+    """Year-scoped provenance for automatic scholarship-page refreshes."""
+
+    STATUS_CHOICES = (
+        ("updated", "Offer data updated"),
+        ("no_offers", "No applicable offer confirmed"),
+        ("unchanged", "Offer data unchanged"),
+        ("pending", "Evidence needs review"),
+        ("failed", "Source refresh failed"),
+    )
+
+    university = models.ForeignKey(
+        University,
+        on_delete=models.CASCADE,
+        related_name="scholarship_refresh_audits",
+    )
+    scholarship = models.ForeignKey(
+        Scholarship,
+        on_delete=models.SET_NULL,
+        null=True,
+        blank=True,
+        related_name="refresh_audits",
+    )
+    academic_year = models.CharField(max_length=7)
+    status = models.CharField(max_length=12, choices=STATUS_CHOICES)
+    source_url = models.URLField(max_length=500, blank=True)
+    source_sha256 = models.CharField(max_length=64, blank=True, default="")
+    before = models.JSONField(default=dict)
+    after = models.JSONField(default=dict)
+    details = models.JSONField(default=dict)
+    checked_at = models.DateTimeField(auto_now_add=True)
+
+    class Meta:
+        ordering = ["-checked_at", "university_id", "academic_year"]
 
 
 class DepositPolicy(models.Model):

@@ -1,0 +1,48 @@
+{
+  "review_date": "2026-10-30",
+  "source_type": "primary official course/policy pages and UCAS provider course records",
+  "scope": "supplement to the 102-course matching review",
+  "links": [
+    {
+      "role": "2026 course cohort catalogue",
+      "url": "https://www.ucas.com/explore/unis/5871db48/bimm-university/courses?studyYear=2026",
+      "retrieval_ref": "turn97view0"
+    },
+    {
+      "role": "2026 five-campus Music degree listings and MetStudios full-time listing",
+      "url": "https://www.ucas.com/explore/search/courses?query=&refinementList%5BacademicYear%5D%5B0%5D=2026&refinementList%5Bscheme%5D%5B0%5D=Undergraduate&refinementList%5Buniversity%5D%5B0%5D=BIMM+University",
+      "retrieval_ref": "turn100view0"
+    },
+    {
+      "role": "Music international 2026/27 gross and conditional funding/deposit policy",
+      "url": "https://www.bimm.ac.uk/international/fees-finance/",
+      "retrieval_ref": "turn93view1"
+    },
+    {
+      "role": "Music Creative Futures",
+      "url": "https://www.bimm.ac.uk/fees-finance/",
+      "retrieval_ref": "turn104view0"
+    },
+    {
+      "role": "Manchester full-time MA programme fee and 2027 Creative Futures",
+      "url": "https://www.metfilmschool.ac.uk/courses/postgraduate/ma-screen-film-production/",
+      "retrieval_ref": "turn103view1"
+    },
+    {
+      "role": "MetStudios dated course fee",
+      "url": "https://www.metstudios.ac.uk/courses/undergraduate/ba-games-art-and-technology/",
+      "retrieval_ref": "turn104view1"
+    },
+    {
+      "role": "MetStudios separate 2026 funding and deposit terms",
+      "url": "https://www.metstudios.ac.uk/international/fees-finance/",
+      "retrieval_ref": "turn104view2"
+    }
+  ],
+  "all_course_cohort_fee_links": "bulk_import_plan.json proposals and reviewed_sources.json",
+  "notes": [
+    "Report contains paraphrases, not reproduced whole source pages.",
+    "Source retrieval references document this research session; public source URLs identify the official pages for later checking.",
+    "Unsuccessful UCAS option fetches were not relied on as successful captures. A later selected-option or exact cohort listing was used instead."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "university_id": "UK020",
+  "university": "City St George’s, University of London",
+  "review_date": "2026-12-14",
+  "batch": "7",
+  "database_write_performed": false,
+  "included_course_ids": [
+    "C_UK020_157",
+    "C_UK020_160",
+    "C_UK020_161",
+    "C_UK020_168",
+    "C_UK020_169",
+    "C_UK020_170",
+    "C_UK020_171"
+  ],
+  "included_course_count": 7,
+  "tuition_rows_added_or_updated": 14,
+  "deadline_exclusion_window": "2026-12-14 through 2027-01-10 inclusive. These seven are September 2027 routes. The official general postgraduate policy is rolling and may close when full; no exact course-specific application/registration cutoff in this window was found. January entries and unresolved routes are excluded from this batch.",
+  "course_batch_sha256": "56600c6a8630b8131d20ca597b184251974c9ba62753f5b555714d06dd3c8bad",
+  "tuition_batch_sha256": "9e29b18b6ac93f25afc9ea598133cbdc0774f7f59442d6b05c7d81a4842cd6b5",
+  "verification_ledger_sha256": "8f13e2e97e755e903d498ad40337570e50c663c97893af29b167906cdfd9af89",
+  "batch_files": {
+    "courses": "uk020_courses_import.csv",
+    "tuition": "uk020_tuition_import.csv",
+    "verification_ledger": "uk020_course_verification_ledger_20261214.csv"
+  },
+  "financial_policy": "Only 2027/28 Home and International tuition is imported. No scholarship is deducted without an applicant-specific confirmed award; net remains gross. No fixed deposit is confirmed; blank deposits intentionally clear unsupported seed amounts.",
+  "excluded_or_pending": [
+    "C_UK020_152: January route cutoff unconfirmed",
+    "C_UK020_154: January route cutoff and 2027/28 tuition unconfirmed",
+    "C_UK020_167: January route cutoff and 2027/28 tuition unconfirmed",
+    "C_UK020_151: 2027/28 tuition not captured",
+    "all route/award mismatch and non-open cases remain pending"
+  ],
+  "database_import_command": "python manage.py import_uk020_verified_batch7 [--apply]"
+}

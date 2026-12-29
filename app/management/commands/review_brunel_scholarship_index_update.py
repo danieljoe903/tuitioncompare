@@ -1,0 +1,1 @@
+from app.scraping.uk.brunel.commands.review_brunel_scholarship_index_update import Command

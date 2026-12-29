@@ -1,0 +1,278 @@
+{
+  "owner": "cardiff_met_final_documentary_audit_v1",
+  "university_id": "UK018",
+  "university_name": "Cardiff Metropolitan University",
+  "reviewed_on": "2026-12-09",
+  "status": "reviewed_with_outstanding_cases",
+  "audit_type": "documentary_reconciliation_of_user_supplied_final_audit_summary_and_saved_case_reviews",
+  "database_changes": false,
+  "source_provenance": {
+    "audit_console_output": "User-provided console output dated 8 December 2026; the full reconciliation.json remained on the user machine and was not available in this workspace.",
+    "saved_case_review": "data/universities/uk/cardiff_met/remaining160-review-20261209.json",
+    "research_19_review": "data/universities/uk/cardiff_met/research-19-review-20261209.json",
+    "limitation": "Counts are reconciled to the supplied audit summary; this workspace did not connect to or query the live production database."
+  },
+  "summary": {
+    "course_records_total": 209,
+    "active_courses": 208,
+    "inactive_courses": 1,
+    "verified_fee_receipts": 48,
+    "outstanding_active_fee_reviews": 160,
+    "undergraduate_application_checks_queued": 0,
+    "reconciliation_equation": "208 active = 48 verified + 160 pending",
+    "status_note": "The 160 pending cases were reviewed with outstanding reasons; they are not marked fully resolved."
+  },
+  "pending_case_groups": [
+    {
+      "category": "degree_apprenticeship_employer_and_fee_scope_review",
+      "count": 2,
+      "course_ids": [
+        "C_UK018_79",
+        "C_UK018_80"
+      ]
+    },
+    {
+      "category": "delivery_campus_or_named_pathway_conflict",
+      "count": 3,
+      "course_ids": [
+        "C_UK018_30",
+        "C_UK018_40",
+        "C_UK018_95"
+      ]
+    },
+    {
+      "category": "international_applicant_restriction",
+      "count": 2,
+      "course_ids": [
+        "C_UK018_105",
+        "C_UK018_85"
+      ]
+    },
+    {
+      "category": "january2027_closed_future_option_separate_review",
+      "count": 17,
+      "course_ids": [
+        "C_UK018_114",
+        "C_UK018_115",
+        "C_UK018_142",
+        "C_UK018_145",
+        "C_UK018_161",
+        "C_UK018_163",
+        "C_UK018_164",
+        "C_UK018_165",
+        "C_UK018_195",
+        "C_UK018_198",
+        "C_UK018_199",
+        "C_UK018_200",
+        "C_UK018_46",
+        "C_UK018_94",
+        "C_UK018_96",
+        "C_UK018_98",
+        "C_UK018_99"
+      ]
+    },
+    {
+      "category": "may2027_advertised_duration_and_route_binding_pending",
+      "count": 2,
+      "course_ids": [
+        "C_UK018_192",
+        "C_UK018_193"
+      ]
+    },
+    {
+      "category": "research_award_duration_supervision_and_intake_binding_pending",
+      "count": 19,
+      "course_ids": [
+        "C_CMU018_RES_01",
+        "C_CMU018_RES_02",
+        "C_CMU018_RES_03",
+        "C_CMU018_RES_04",
+        "C_CMU018_RES_05",
+        "C_CMU018_RES_06",
+        "C_UK018_117",
+        "C_UK018_118",
+        "C_UK018_119",
+        "C_UK018_120",
+        "C_UK018_143",
+        "C_UK018_166",
+        "C_UK018_167",
+        "C_UK018_168",
+        "C_UK018_169",
+        "C_UK018_47",
+        "C_UK018_48",
+        "C_UK018_49",
+        "C_UK018_50"
+      ]
+    },
+    {
+      "category": "september2027_alternative_requires_month_approval",
+      "count": 2,
+      "course_ids": [
+        "C_UK018_191",
+        "C_UK018_196"
+      ]
+    },
+    {
+      "category": "september2027_exact_option_duration_or_application_binding_pending",
+      "count": 17,
+      "course_ids": [
+        "C_CMU018_01",
+        "C_UK018_104",
+        "C_UK018_109",
+        "C_UK018_111",
+        "C_UK018_112",
+        "C_UK018_147",
+        "C_UK018_20",
+        "C_UK018_25",
+        "C_UK018_43",
+        "C_UK018_67",
+        "C_UK018_68",
+        "C_UK018_69",
+        "C_UK018_70",
+        "C_UK018_71",
+        "C_UK018_88",
+        "C_UK018_89",
+        "C_UK018_90"
+      ]
+    },
+    {
+      "category": "september2027_mba_duration_or_placement_binding_pending",
+      "count": 5,
+      "course_ids": [
+        "C_UK018_175",
+        "C_UK018_18",
+        "C_UK018_66",
+        "C_UK018_73",
+        "C_UK018_75"
+      ]
+    },
+    {
+      "category": "spring_exact_route_not_established",
+      "count": 6,
+      "course_ids": [
+        "C_UK018_116",
+        "C_UK018_123",
+        "C_UK018_139",
+        "C_UK018_140",
+        "C_UK018_194",
+        "C_UK018_197"
+      ]
+    },
+    {
+      "category": "title_pathway_award_or_option_mapping_confirmation_required",
+      "count": 85,
+      "course_ids": [
+        "C_UK018_03",
+        "C_UK018_04",
+        "C_UK018_07",
+        "C_UK018_101",
+        "C_UK018_102",
+        "C_UK018_103",
+        "C_UK018_106",
+        "C_UK018_107",
+        "C_UK018_108",
+        "C_UK018_110",
+        "C_UK018_113",
+        "C_UK018_12",
+        "C_UK018_121",
+        "C_UK018_122",
+        "C_UK018_125",
+        "C_UK018_126",
+        "C_UK018_127",
+        "C_UK018_128",
+        "C_UK018_129",
+        "C_UK018_130",
+        "C_UK018_131",
+        "C_UK018_132",
+        "C_UK018_133",
+        "C_UK018_134",
+        "C_UK018_135",
+        "C_UK018_136",
+        "C_UK018_137",
+        "C_UK018_144",
+        "C_UK018_146",
+        "C_UK018_148",
+        "C_UK018_149",
+        "C_UK018_150",
+        "C_UK018_152",
+        "C_UK018_153",
+        "C_UK018_154",
+        "C_UK018_155",
+        "C_UK018_156",
+        "C_UK018_157",
+        "C_UK018_158",
+        "C_UK018_159",
+        "C_UK018_160",
+        "C_UK018_170",
+        "C_UK018_171",
+        "C_UK018_172",
+        "C_UK018_173",
+        "C_UK018_174",
+        "C_UK018_176",
+        "C_UK018_177",
+        "C_UK018_178",
+        "C_UK018_179",
+        "C_UK018_180",
+        "C_UK018_181",
+        "C_UK018_182",
+        "C_UK018_183",
+        "C_UK018_184",
+        "C_UK018_185",
+        "C_UK018_186",
+        "C_UK018_187",
+        "C_UK018_188",
+        "C_UK018_189",
+        "C_UK018_19",
+        "C_UK018_190",
+        "C_UK018_21",
+        "C_UK018_23",
+        "C_UK018_27",
+        "C_UK018_31",
+        "C_UK018_32",
+        "C_UK018_33",
+        "C_UK018_35",
+        "C_UK018_36",
+        "C_UK018_37",
+        "C_UK018_39",
+        "C_UK018_42",
+        "C_UK018_44",
+        "C_UK018_45",
+        "C_UK018_54",
+        "C_UK018_55",
+        "C_UK018_60",
+        "C_UK018_64",
+        "C_UK018_72",
+        "C_UK018_77",
+        "C_UK018_78",
+        "C_UK018_84",
+        "C_UK018_87",
+        "C_UK018_92"
+      ]
+    }
+  ],
+  "fee_scholarship_deposit_conclusion": {
+    "additional_course_specific_fee_imports_supported_by_final_review": 0,
+    "applicant_scholarship_awards_confirmed_in_pending_cases": 0,
+    "numeric_applicant_deposit_quotes_confirmed": 0,
+    "general_fee_bands_not_course_quotes": true,
+    "scholarship_eligibility_questions_destination": "Scholarship page; not the compare-tuition page."
+  },
+  "completed_case_reviews": [
+    "remaining160-review-20261209.json",
+    "title-pathway-85-review-20261209.json",
+    "may-mba-review-20261209.json",
+    "research-19-review-20261209.json"
+  ],
+  "course_source_validity": {
+    "shared_official_pages_rechecked": "2026-12-09",
+    "saved_course_specific_reviews_recheck_after": "2026-12-14",
+    "may_mba_evidence_recheck_after": "2026-12-15"
+  },
+  "next_university": {
+    "university_id": "UK019",
+    "name": "Cardiff University",
+    "slug": "cardiff-university",
+    "workflow_state": "baseline_started_official_catalogue_reconciliation_pending"
+  },
+  "decision": "Close Cardiff Metropolitan University as reviewed with outstanding cases. Keep all 160 active fee cases pending with their saved reasons; retain the 48 verified receipts; make no database change. Move the active workflow to Cardiff University (UK019)."
+}

@@ -24,6 +24,12 @@ class Command(BaseCommand):
             action="store_true",
             help="Save changes. Without this flag, preview only.",
         )
+        parser.add_argument(
+            "--skip-source-url",
+            action="append",
+            default=[],
+            help="Leave this source URL unchanged when its live extraction failed.",
+        )
 
     def handle(self, *args, **options):
         root = Path(settings.BASE_DIR)
@@ -55,7 +61,30 @@ class Command(BaseCommand):
                     record["source_url"], []
                 ).append(record)
 
-        entries = mapping["mappings"]
+        failed_source_urls = {
+            record.get("source_url")
+            for record in extraction["records"]
+            if record.get("status") != "extracted"
+            and isinstance(record.get("source_url"), str)
+        }
+        unapproved_source_urls = {
+            entry.get("source_url")
+            for entry in mapping["mappings"]
+            if entry.get("approved") is not True
+            and isinstance(entry.get("source_url"), str)
+        }
+        skipped_source_urls = set(options["skip_source_url"] or [])
+        if not skipped_source_urls.issubset(
+            failed_source_urls | unapproved_source_urls
+        ):
+            raise CommandError(
+                "Only currently failed or unapproved mapped source URLs may be skipped."
+            )
+
+        entries = [
+            entry for entry in mapping["mappings"]
+            if entry.get("source_url") not in skipped_source_urls
+        ]
 
         if not entries:
             raise CommandError("Mapping contains no courses.")
@@ -244,10 +273,27 @@ class Command(BaseCommand):
                     or source.source_url != fee_source_url
                     or source.fee_basis != "annual_tuition"
                 ):
-                    raise CommandError(
-                        f"{course_id}: existing source metadata "
-                        "conflicts; review before replacing it."
+                    # C_UK001_37 and C_UK001_41 were originally supported
+                    # by the central 2026/27 schedule because their pages
+                    # lacked an international fee table. If the exact
+                    # approved course page now publishes that fee, refresh
+                    # the provenance automatically and retain the previous
+                    # source in TuitionUpdateAudit.
+                    central_to_course_page = (
+                        course_id in {"C_UK001_37", "C_UK001_41"}
+                        and source.academic_year == year
+                        and source.source_url == central_fee_url
+                        and source.fee_basis == "annual_tuition"
+                        and fee_source_url == source_url == course.course_url
+                        and data.get("fee_method") == "course_page"
+                        and year == "2026/27"
                     )
+                    if not central_to_course_page:
+                        raise CommandError(
+                            f"{course_id}: existing source metadata differs "
+                            "outside the approved central-to-course-page "
+                            "transition; record left unchanged."
+                        )
 
                 metadata = {
                     "academic_year": year,

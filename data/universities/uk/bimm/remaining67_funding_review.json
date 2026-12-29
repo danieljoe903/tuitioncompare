@@ -1,0 +1,93 @@
+{
+  "reviewed_on": "2026-10-30",
+  "status": "reviewed_plan_not_imported",
+  "compare_tuition_questions": false,
+  "questions_location": "scholarship_page",
+  "net_tuition": "Gross minus confirmed matching tuition reduction only. Deposit is credited toward tuition, not subtracted again.",
+  "unknown_amounts": null,
+  "policies": [
+    {
+      "scope": "performers_2027",
+      "course_ids": [
+        "C_UK010_14",
+        "C_UK010_66",
+        "C_UK010_67",
+        "C_UK010_68",
+        "C_UK010_69",
+        "C_UK010_70",
+        "C_UK010_71",
+        "C_UK010_72"
+      ],
+      "scholarship": "Current regional and early-acceptance criteria are published, but 6 August 2026 is not a 2027 deadline. No 2027 numeric deduction approved by this review.",
+      "deposit": "General GBP4000 self-funded / GBP1000 government loan or grant information; exact 2027 offer applicability and deadline unconfirmed. Personal loans do not establish the funded branch.",
+      "numeric_applicant_deposit": null,
+      "source": "https://performerscollege.ac.uk/international/fees-finance/"
+    },
+    {
+      "scope": "metfilm_ma_2027",
+      "course_ids": [
+        "C_UK010_76",
+        "C_UK010_77",
+        "C_UK010_78",
+        "C_UK010_80",
+        "C_UK010_81"
+      ],
+      "scholarship": "Creative Futures GBP1000 for qualifying completed BIMM/MetFilm award. Exact programme-total award confirmation and no other discount required. Neither award nor eligibility is inferred.",
+      "deposit": "2026 general terms do not establish a numeric deposit or deadline for the September 2027 offer.",
+      "numeric_applicant_deposit": null,
+      "source": "Individual MA course page in each proposal"
+    },
+    {
+      "scope": "metfilm_ug_2027",
+      "course_ids": [
+        "C_UK010_40",
+        "C_UK010_42"
+      ],
+      "scholarship": "Applicability and exact tuition award await confirmation. No 2026 early-acceptance deadline inherited.",
+      "deposit": "Confirm exact 2027 route amount and deadline.",
+      "numeric_applicant_deposit": null,
+      "source": "https://www.metfilmschool.ac.uk/international/fees-and-finance/"
+    },
+    {
+      "scope": "games_design_brighton_2026",
+      "course_ids": [
+        "C_UK010_17"
+      ],
+      "scholarship": "Exact course page states GBP6000 annual qualifying passport discount and GBP2000 annual non-EU/EEA early acceptance, mutually exclusive. Historical early acceptance requires timely acceptance/deposit by 6 August 2026, original intake and confirmed award.",
+      "deposit": "Published 2026 self-funded/government-funded branches require exact offer and deadline confirmation.",
+      "numeric_applicant_deposit": null,
+      "source": "https://www.metstudios.ac.uk/courses/undergraduate/ba-games-design-and-development/"
+    },
+    {
+      "scope": "berlin_2026",
+      "course_ids": [
+        "C_UK010_47",
+        "C_UK010_48",
+        "C_UK010_87",
+        "C_UK010_88",
+        "C_UK010_89",
+        "C_UK010_90"
+      ],
+      "scholarship": "Published regional prices already include specified waivers; never subtract those twice. Creative Futures and early acceptance are conditional. Graduate Launch 50% is only 2026 FT MA Music for Film/Media/Games for qualifying graduates/final-year students; exact award and percentage base must be confirmed.",
+      "deposit": "Berlin regional-fee category deposit EUR1000 and international/non-EU category EUR4000 are not the UK government-funded policy. Confirm exact category and offer.",
+      "numeric_applicant_deposit": null,
+      "source": "https://www.bimm-university.de/fees-finance/"
+    },
+    {
+      "scope": "dublin",
+      "course_ids": [
+        "C_UK010_49",
+        "C_UK010_91",
+        "C_UK010_92",
+        "C_UK010_93",
+        "C_UK010_94",
+        "C_UK010_95",
+        "C_UK010_96"
+      ],
+      "scholarship": "Creative Futures requires qualifying BIMM-awarded alumni status and exact PG scope/year. Studying a TU Dublin-validated award at BIMM does not establish that criterion automatically. Fee-year binding remains open.",
+      "deposit": "EUR300 is specifically published for foundation/business programmes; not established for all Dublin degrees or MA.",
+      "numeric_applicant_deposit": null,
+      "source": "https://www.bimm.ie/fees-finance/"
+    }
+  ]
+}

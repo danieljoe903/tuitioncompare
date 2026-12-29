@@ -1,0 +1,88 @@
+{
+  "course_id": "C_UK015_36",
+  "assessment_date": "2026-11-09",
+  "expires_on": "2026-11-16",
+  "review_sha256": "020c8b406caf2326cb94e289c54f734b2de0bd28fd21985f5529ad659416dfb9",
+  "government_listing_url": "https://find-teacher-training-courses.service.gov.uk/course/B84/X100",
+  "route": {
+    "provider_code": "B84",
+    "course_code": "X100",
+    "application_url": "https://find-teacher-training-courses.service.gov.uk/course/B84/X100/confirm-apply",
+    "intake": "September 2027",
+    "academic_year": "2027/28",
+    "mode": "full_time",
+    "duration_months": 12,
+    "delivery": "blended",
+    "school_placements_required": true,
+    "international_application_deadline": "2027-07-02",
+    "international_interview_deadline": "2027-07-09",
+    "international_fee_basis": "one_year_course_tuition",
+    "student_visa_sponsorship": "confirm_availability_with_brunel"
+  },
+  "before": {
+    "course": {
+      "course_id": "C_UK015_36",
+      "university_id": "UK015",
+      "subject_id": 47,
+      "title": "PGCE Primary Education (with QTS)",
+      "level": "PG",
+      "overview": "Professional teacher training including extensive clinical placements in London schools.",
+      "modules": "Pedagogy, Core Subjects, Classroom Management, School Practice",
+      "entry_requirements": "2.2 Honours; GCSE English/Maths/Science; IELTS 7.0 (7.0)",
+      "duration": "1 Year",
+      "location": "Uxbridge Campus",
+      "start_year": 2026,
+      "start_month": "September",
+      "is_active": true,
+      "ucas_cao_code": "",
+      "work_placement": false,
+      "intake_months": "September",
+      "course_url": "www.brunel.ac.uk",
+      "created_at": "2026-03-28T18:15:14.174582+00:00",
+      "updated_at": "2026-03-28T18:15:14.174619+00:00"
+    },
+    "tuition": {
+      "id": 7287,
+      "course_id": "C_UK015_36",
+      "residency": "INTL",
+      "tuition_fee": "18500.0",
+      "scholarship": "0.0",
+      "tuition_deposit": "2000",
+      "currency": "GBP",
+      "scholarship_source_id": null
+    }
+  },
+  "proposed": {
+    "course": {
+      "course_id": "C_UK015_36",
+      "university_id": "UK015",
+      "subject_id": 47,
+      "title": "PGCE in Primary Education (5-11 years) with recommendation for QTS",
+      "level": "PG",
+      "overview": "Primary teacher training for ages 5–11, with blended university teaching and required school placements.",
+      "modules": "Pedagogy, Core Subjects, Classroom Management, School Practice",
+      "entry_requirements": "2:2 degree or equivalent; GCSE English, mathematics and science at grade 4/C or equivalent; IELTS 7.0 overall with at least 6.0 in each component.",
+      "duration": "1 Year",
+      "location": "Uxbridge Campus",
+      "start_year": 2027,
+      "start_month": "September",
+      "is_active": true,
+      "ucas_cao_code": "X100",
+      "work_placement": false,
+      "intake_months": "September",
+      "course_url": "https://www.brunel.ac.uk/study/courses/pgce-in-primary-education-5-11-years-with-recommendation-for-qts",
+      "created_at": "2026-03-28T18:15:14.174582+00:00",
+      "updated_at": "2026-03-28T18:15:14.174619+00:00"
+    },
+    "tuition": {
+      "id": 7287,
+      "course_id": "C_UK015_36",
+      "residency": "INTL",
+      "tuition_fee": "21010.00",
+      "scholarship": "0.00",
+      "tuition_deposit": null,
+      "currency": "GBP",
+      "scholarship_source_id": null
+    }
+  }
+}

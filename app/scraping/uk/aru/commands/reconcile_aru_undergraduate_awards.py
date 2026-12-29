@@ -128,6 +128,8 @@ def rule_data(course_ids, amount, tier):
         "compatible_ids": [],
         "percentage_basis": "original_tuition",
         "fee_basis_confirmed": True,
+        "evidence_complete": True,
+        "award_letter_required": False,
         "conditions": {
             "course_id": course_ids,
             "fee_status": ["INTL"],

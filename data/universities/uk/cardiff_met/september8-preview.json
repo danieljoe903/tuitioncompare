@@ -1,0 +1,161 @@
+{
+  "university_id": "UK018",
+  "reviewed_on": "2026-11-12",
+  "inventory_sha256": "a25638947647e0bd5b0948dbc54669aab1656c370a1457d32769cff331856a60",
+  "fee_source": "https://www.cardiffmet.ac.uk/support/fees-and-finance/tuition-fees/academic-year-202728/",
+  "fee_amount_gbp": 17600,
+  "records": [
+    {
+      "title": "MSc International Business Management",
+      "source_url": "https://www.cardiffmet.ac.uk/courses/postgraduate/msc-international-business-management/",
+      "operation": "update",
+      "baseline": {
+        "course_id": "C_UK018_41",
+        "title": "MSc International Business Management",
+        "level": "PG",
+        "subject_id": 83,
+        "duration": "1 Year",
+        "location": "Llandaff Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk"
+      }
+    },
+    {
+      "title": "MSc Strategic Marketing",
+      "source_url": "https://www.cardiffmet.ac.uk/courses/postgraduate/msc-strategic-marketing/",
+      "operation": "update",
+      "baseline": {
+        "course_id": "C_UK018_22",
+        "title": "MSc Strategic Marketing",
+        "level": "PG",
+        "subject_id": 84,
+        "duration": "1 Year",
+        "location": "Llandaff Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk"
+      }
+    },
+    {
+      "title": "MSc Financial Management",
+      "source_url": "https://www.cardiffmet.ac.uk/courses/postgraduate/msc-financial-management/",
+      "operation": "update",
+      "baseline": {
+        "course_id": "C_UK018_24",
+        "title": "MSc Financial Management",
+        "level": "PG",
+        "subject_id": 46,
+        "duration": "1 Year",
+        "location": "Llandaff Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk"
+      }
+    },
+    {
+      "title": "MSc Accounting and Finance",
+      "source_url": "https://www.cardiffmet.ac.uk/courses/postgraduate/msc-accounting-and-finance/",
+      "operation": "update",
+      "baseline": {
+        "course_id": "C_UK018_65",
+        "title": "MSc Accounting & Finance",
+        "level": "PG",
+        "subject_id": 1,
+        "duration": "1 Year",
+        "location": "Llandaff Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk"
+      }
+    },
+    {
+      "title": "MSc International Supply Chain and Logistics Management",
+      "source_url": "https://www.cardiffmet.ac.uk/courses/postgraduate/msc-international-supply-chain-and-logistics-management/",
+      "operation": "update",
+      "baseline": {
+        "course_id": "C_UK018_74",
+        "title": "MSc International Supply Chain & Logistics Management",
+        "level": "PG",
+        "subject_id": 83,
+        "duration": "1 Year",
+        "location": "Llandaff Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk"
+      }
+    },
+    {
+      "title": "MSc Digital Marketing Management",
+      "source_url": "https://www.cardiffmet.ac.uk/courses/postgraduate/msc-digital-marketing-management/",
+      "operation": "update",
+      "baseline": {
+        "course_id": "C_UK018_91",
+        "title": "MSc Digital Marketing Management",
+        "level": "PG",
+        "subject_id": 84,
+        "duration": "1 Year",
+        "location": "Llandaff Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.cardiffmet.ac.uk"
+      }
+    },
+    {
+      "title": "MSc Project Management",
+      "source_url": "https://www.cardiffmet.ac.uk/courses/postgraduate/msc-project-management/",
+      "operation": "add",
+      "baseline": {
+        "course_id": "C_UK018_141",
+        "title": "MSc Project Management (Jan Start)",
+        "level": "PG",
+        "subject_id": 83,
+        "duration": "1 Year",
+        "location": "Llandaff Campus",
+        "start_year": 2027,
+        "start_month": "January",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "January",
+        "course_url": "www.cardiffmet.ac.uk"
+      }
+    },
+    {
+      "title": "MSc Banking and Finance",
+      "source_url": "https://www.cardiffmet.ac.uk/courses/postgraduate/msc-banking-and-finance/",
+      "operation": "add",
+      "baseline": {
+        "course_id": "C_UK018_97",
+        "title": "MSc Banking & Finance (Jan Start)",
+        "level": "PG",
+        "subject_id": null,
+        "duration": "1 Year",
+        "location": "Llandaff Campus",
+        "start_year": 2027,
+        "start_month": "January",
+        "is_active": true,
+        "work_placement": false,
+        "intake_months": "January",
+        "course_url": "www.cardiffmet.ac.uk"
+      }
+    }
+  ]
+}

@@ -1,0 +1,384 @@
+{
+  "review_date": "2026-11-12",
+  "records": [
+    {
+      "course": {
+        "course_id": "C_UK018_138",
+        "title": "MSc International Business Management (Jan Start)",
+        "level": "PG",
+        "duration": "1 Year",
+        "location": "Llandaff Campus",
+        "start_year": 2027,
+        "start_month": "January",
+        "is_active": true,
+        "work_placement": false,
+        "course_url": "www.cardiffmet.ac.uk",
+        "intake_months": "January",
+        "ucas_cao_code": ""
+      },
+      "tuitions": [
+        {
+          "id": 8491,
+          "course_id": "C_UK018_138",
+          "residency": "INTL",
+          "tuition_fee": "16500.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 8492,
+          "course_id": "C_UK018_138",
+          "residency": "EU",
+          "tuition_fee": "16500.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "january_course": {
+        "title": "MSc International Business Management",
+        "url": "https://www.cardiffmet.ac.uk/courses/postgraduate/msc-international-business-management/",
+        "campus": "Llandaff Campus",
+        "mode": "full-time",
+        "duration_months": 12,
+        "programme_list": "https://www.cardiffmet.ac.uk/international-students/january-2027-intake/",
+        "start_date": "2027-01-25"
+      },
+      "later_intakes": {
+        "may_2027": {
+          "confirmed": false,
+          "status": "exact_course_not_advertised_for_may_on_checked_page",
+          "fee_gbp": null,
+          "existing_may_records": [
+            "C_UK018_191"
+          ]
+        },
+        "september_2027": {
+          "status": "advertised_course_page",
+          "course_url": "https://www.cardiffmet.ac.uk/courses/postgraduate/msc-international-business-management/",
+          "campus": "Llandaff Campus",
+          "mode": "full-time",
+          "duration_months": 12,
+          "international_portal_verified": false,
+          "standard_full_time_masters_fee_candidate_gbp": 17600,
+          "academic_year": "2027/28",
+          "fee_source": "https://www.cardiffmet.ac.uk/support/fees-and-finance/tuition-fees/academic-year-202728/",
+          "existing_september_records": [
+            "C_UK018_41"
+          ],
+          "award_confirmed_gbp": null,
+          "deposit_confirmed_gbp": null
+        }
+      }
+    },
+    {
+      "course": {
+        "course_id": "C_UK018_141",
+        "title": "MSc Project Management (Jan Start)",
+        "level": "PG",
+        "duration": "1 Year",
+        "location": "Llandaff Campus",
+        "start_year": 2027,
+        "start_month": "January",
+        "is_active": true,
+        "work_placement": false,
+        "course_url": "www.cardiffmet.ac.uk",
+        "intake_months": "January",
+        "ucas_cao_code": ""
+      },
+      "tuitions": [
+        {
+          "id": 8497,
+          "course_id": "C_UK018_141",
+          "residency": "INTL",
+          "tuition_fee": "16500.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 8498,
+          "course_id": "C_UK018_141",
+          "residency": "EU",
+          "tuition_fee": "16500.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "january_course": {
+        "title": "MSc Project Management",
+        "url": "https://www.cardiffmet.ac.uk/courses/postgraduate/msc-project-management/",
+        "campus": "Llandaff Campus",
+        "mode": "full-time",
+        "duration_months": 12,
+        "programme_list": "https://www.cardiffmet.ac.uk/international-students/january-2027-intake/",
+        "start_date": "2027-01-25"
+      },
+      "later_intakes": {
+        "may_2027": {
+          "confirmed": false,
+          "status": "exact_course_not_advertised_for_may_on_checked_page",
+          "fee_gbp": null,
+          "existing_may_records": []
+        },
+        "september_2027": {
+          "status": "advertised_course_page",
+          "course_url": "https://www.cardiffmet.ac.uk/courses/postgraduate/msc-project-management/",
+          "campus": "Llandaff Campus",
+          "mode": "full-time",
+          "duration_months": 12,
+          "international_portal_verified": false,
+          "standard_full_time_masters_fee_candidate_gbp": 17600,
+          "academic_year": "2027/28",
+          "fee_source": "https://www.cardiffmet.ac.uk/support/fees-and-finance/tuition-fees/academic-year-202728/",
+          "existing_september_records": [],
+          "award_confirmed_gbp": null,
+          "deposit_confirmed_gbp": null
+        }
+      }
+    },
+    {
+      "course": {
+        "course_id": "C_UK018_162",
+        "title": "MSc Strategic Marketing (Jan Start)",
+        "level": "PG",
+        "duration": "1 Year",
+        "location": "Llandaff Campus",
+        "start_year": 2027,
+        "start_month": "January",
+        "is_active": true,
+        "work_placement": false,
+        "course_url": "www.cardiffmet.ac.uk",
+        "intake_months": "January",
+        "ucas_cao_code": ""
+      },
+      "tuitions": [
+        {
+          "id": 8539,
+          "course_id": "C_UK018_162",
+          "residency": "INTL",
+          "tuition_fee": "16500.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 8540,
+          "course_id": "C_UK018_162",
+          "residency": "EU",
+          "tuition_fee": "16500.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "january_course": {
+        "title": "MSc Strategic Marketing",
+        "url": "https://www.cardiffmet.ac.uk/courses/postgraduate/msc-strategic-marketing/",
+        "campus": "Llandaff Campus",
+        "mode": "full-time",
+        "duration_months": 12,
+        "programme_list": "https://www.cardiffmet.ac.uk/international-students/january-2027-intake/",
+        "start_date": "2027-01-25"
+      },
+      "later_intakes": {
+        "may_2027": {
+          "confirmed": false,
+          "status": "exact_course_not_advertised_for_may_on_checked_page",
+          "fee_gbp": null,
+          "existing_may_records": [
+            "C_UK018_196"
+          ]
+        },
+        "september_2027": {
+          "status": "advertised_course_page",
+          "course_url": "https://www.cardiffmet.ac.uk/courses/postgraduate/msc-strategic-marketing/",
+          "campus": "Llandaff Campus",
+          "mode": "full-time",
+          "duration_months": 12,
+          "international_portal_verified": false,
+          "standard_full_time_masters_fee_candidate_gbp": 17600,
+          "academic_year": "2027/28",
+          "fee_source": "https://www.cardiffmet.ac.uk/support/fees-and-finance/tuition-fees/academic-year-202728/",
+          "existing_september_records": [
+            "C_UK018_22"
+          ],
+          "award_confirmed_gbp": null,
+          "deposit_confirmed_gbp": null
+        }
+      }
+    },
+    {
+      "course": {
+        "course_id": "C_UK018_97",
+        "title": "MSc Banking & Finance (Jan Start)",
+        "level": "PG",
+        "duration": "1 Year",
+        "location": "Llandaff Campus",
+        "start_year": 2027,
+        "start_month": "January",
+        "is_active": true,
+        "work_placement": false,
+        "course_url": "www.cardiffmet.ac.uk",
+        "intake_months": "January",
+        "ucas_cao_code": ""
+      },
+      "tuitions": [
+        {
+          "id": 8409,
+          "course_id": "C_UK018_97",
+          "residency": "INTL",
+          "tuition_fee": "16500.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "3000",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        },
+        {
+          "id": 8410,
+          "course_id": "C_UK018_97",
+          "residency": "EU",
+          "tuition_fee": "16500.0",
+          "scholarship": "1500.0",
+          "tuition_deposit": "0",
+          "currency": "GBP",
+          "scholarship_source_id": null
+        }
+      ],
+      "january_course": {
+        "title": "MSc Banking and Finance",
+        "url": "https://www.cardiffmet.ac.uk/courses/postgraduate/msc-banking-and-finance/",
+        "campus": "Llandaff Campus",
+        "mode": "full-time",
+        "duration_months": 12,
+        "programme_list": "https://www.cardiffmet.ac.uk/international-students/january-2027-intake/",
+        "start_date": "2027-01-25"
+      },
+      "later_intakes": {
+        "may_2027": {
+          "confirmed": false,
+          "status": "exact_course_not_advertised_for_may_on_checked_page",
+          "fee_gbp": null,
+          "existing_may_records": []
+        },
+        "september_2027": {
+          "status": "advertised_course_page",
+          "course_url": "https://www.cardiffmet.ac.uk/courses/postgraduate/msc-banking-and-finance/",
+          "campus": "Llandaff Campus",
+          "mode": "full-time",
+          "duration_months": 12,
+          "international_portal_verified": false,
+          "standard_full_time_masters_fee_candidate_gbp": 17600,
+          "academic_year": "2027/28",
+          "fee_source": "https://www.cardiffmet.ac.uk/support/fees-and-finance/tuition-fees/academic-year-202728/",
+          "existing_september_records": [],
+          "award_confirmed_gbp": null,
+          "deposit_confirmed_gbp": null
+        }
+      }
+    }
+  ],
+  "sources": {
+    "ibm": {
+      "url": "https://www.cardiffmet.ac.uk/courses/postgraduate/msc-international-business-management/",
+      "sha256": "2f5b349050da6fa883165005cfaf8f81b0b7ba1db1c8a6ea709b9090ad5c9cea",
+      "checked_at": "2026-11-12T20:49:54.363045+00:00"
+    },
+    "project": {
+      "url": "https://www.cardiffmet.ac.uk/courses/postgraduate/msc-project-management/",
+      "sha256": "22ec70e2082129eedbcbdd3d1c4da2a58abba711b92d32e764dea07daa2ba694",
+      "checked_at": "2026-11-12T20:49:54.171871+00:00"
+    },
+    "marketing": {
+      "url": "https://www.cardiffmet.ac.uk/courses/postgraduate/msc-strategic-marketing/",
+      "sha256": "f28be6e75a112bbc76e6ccf3dc7aeb999aaffa0b3c85bc9c5f169c7a7f49e677",
+      "checked_at": "2026-11-12T20:49:54.218854+00:00"
+    },
+    "banking": {
+      "url": "https://www.cardiffmet.ac.uk/courses/postgraduate/msc-banking-and-finance/",
+      "sha256": "fcea35033ed24542ea39617169aa6c7e705e323f34ecb5615426af0bb6f1a073",
+      "checked_at": "2026-11-12T20:49:54.210670+00:00"
+    },
+    "dates": {
+      "url": "https://www.cardiffmet.ac.uk/international-students/important-dates/",
+      "sha256": "fb963642ea753c6e02973ecc90a9c956a3d789d203e2e0f303fe8d43e727076b",
+      "checked_at": "2026-11-12T20:49:54.171679+00:00"
+    },
+    "january": {
+      "url": "https://www.cardiffmet.ac.uk/international-students/january-2027-intake/",
+      "sha256": "4e0afcb21eb9c6bdfd73f21613a920c9786f2c9f895dd2084e201efc89f062c3",
+      "checked_at": "2026-11-12T20:49:53.807770+00:00"
+    },
+    "fee26": {
+      "url": "https://www.cardiffmet.ac.uk/support/fees-and-finance/tuition-fees/academic-year-202627/",
+      "sha256": "8ad0b4330286bebb6ea5ac5751faa27f4d3bf518a02099a48f62b333d10bef40",
+      "checked_at": "2026-11-12T20:49:53.809486+00:00"
+    },
+    "fee27": {
+      "url": "https://www.cardiffmet.ac.uk/support/fees-and-finance/tuition-fees/academic-year-202728/",
+      "sha256": "681adf3e5627b098548838eab43bccc339a9c29ca639116f1f11473d94e856e0",
+      "checked_at": "2026-11-12T20:49:53.441428+00:00"
+    },
+    "scholarship": {
+      "url": "https://www.cardiffmet.ac.uk/international-students/fees-and-finance/international-scholarships/",
+      "sha256": "1adabed23f546425d545f2e624fbe0cd0100923dc8104e6e17e211a2a08ad99e",
+      "checked_at": "2026-11-12T20:50:00.754472+00:00"
+    },
+    "payment": {
+      "url": "https://www.cardiffmet.ac.uk/support/fees-and-finance/payments/payment-deadlines/",
+      "sha256": "f3605277c04795cba67a138357181f4d5241cb1f655bc53febac4af9b5f65521",
+      "checked_at": "2026-11-12T20:50:00.768087+00:00"
+    }
+  },
+  "january": {
+    "application_deadline_uk": "2026-11-20T12:00:00+00:00",
+    "conditions_deadline_uk": "2026-11-27T12:00:00+00:00",
+    "deposit_deadline_uk": "2026-12-04T12:00:00+00:00",
+    "fee": {
+      "amount_gbp": 17600,
+      "academic_year": "2026/27",
+      "basis": "one_year_standard_masters_course",
+      "fee_scope": "standard full-time international fee before any award",
+      "fee_source": "https://www.cardiffmet.ac.uk/support/fees-and-finance/tuition-fees/academic-year-202627/",
+      "award_confirmed_gbp": null,
+      "net_tuition_confirmed_gbp": null,
+      "deposit_confirmed_gbp": null
+    },
+    "scholarship": {
+      "max_vice_chancellor_award_gbp": 3500,
+      "confirmed_only_at_offer": true,
+      "source": "https://www.cardiffmet.ac.uk/international-students/fees-and-finance/international-scholarships/"
+    },
+    "deposit_note": "Standard payment schedule lists 50%. Use the individual offer for the exact amount."
+  },
+  "later_intake_deadlines": {
+    "may_2027_general": {
+      "application_deadline_uk": "2027-03-15T12:00:00+00:00",
+      "start_date": "2027-05-17",
+      "scope": "general schedule only"
+    },
+    "september_2027_postgraduate": {
+      "bangladesh_pakistan": {
+        "application_deadline_uk": "2027-06-18T12:00:00+01:00",
+        "deposit_deadline_uk": "2027-07-23T12:00:00+01:00"
+      },
+      "india_nepal_sri_lanka_ghana_nigeria_west_africa": {
+        "application_deadline_uk": "2027-07-16T12:00:00+01:00",
+        "deposit_deadline_uk": "2027-08-06T12:00:00+01:00"
+      },
+      "rest_of_world": {
+        "application_deadline_uk": "2027-07-16T12:00:00+01:00",
+        "deposit_deadline_uk": "2027-08-06T12:00:00+01:00",
+        "published_start_date": "2027-09-20"
+      }
+    }
+  }
+}

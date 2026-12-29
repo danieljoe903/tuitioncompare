@@ -1,0 +1,33 @@
+{
+  "university_id": "UK010",
+  "status": "review_only_not_active_policy",
+  "no_automatic_awards": true,
+  "comparison_page": "Use saved scholarship-page answers; no questions here. Net tuition is gross less an exact confirmed applicable tuition award. Show deposits separately as tuition credits. Unknown amounts stay null.",
+  "notes": [
+    {
+      "scope": "Berlin 2026",
+      "source": "berlin_fees",
+      "finding": "Keep EUR16950 FT and EUR8475 PT prices separate. Regional published fee totals already include their waivers, so never subtract the same waiver again. EUR4000 international deposits are cohort/fee-status specific. Early acceptance ended 6 August 2026; do not automatically grant it now."
+    },
+    {
+      "scope": "Berlin MA Music for Film, Media and Games FT 2026",
+      "source": "berlin_fees",
+      "finding": "A 50% launch scholarship is published for BIMM graduates/current final-year BIMM students for 2026 only. It is not a confirmed personal award and cannot be extended to 2027."
+    },
+    {
+      "scope": "Dublin MA",
+      "source": "dublin_fees",
+      "finding": "Published EUR1000 Creative Futures alumni discount from 2026 requires exact alumni/award/programme confirmation and no stacking; the fee-year and selected mode remain unresolved."
+    },
+    {
+      "scope": "Dublin diplomas",
+      "source": "dublin_fees",
+      "finding": "EUR300 acceptance deposit is listed for diploma courses. It is not evidence of an MA or all-course deposit; fee-year/individual scope remains pending."
+    },
+    {
+      "scope": "Restricted Performers MA routes",
+      "source": "acting/theatre",
+      "finding": "Published provisional international prices or alumni discounts do not override international admissions restrictions."
+    }
+  ]
+}

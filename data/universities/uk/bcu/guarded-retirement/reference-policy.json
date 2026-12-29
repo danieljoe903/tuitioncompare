@@ -1,0 +1,199 @@
+{
+  "csv_references": {
+    "data/courses.csv": {
+      "matching_rows": [
+        {
+          "line": 3305,
+          "course_ids": [
+            "C_UK012_58"
+          ],
+          "row_sha256": "3308ac2d9b86a3ec6edc8f0aaa3aab84ea839754a257802e2aae373141880f44"
+        },
+        {
+          "line": 3398,
+          "course_ids": [
+            "C_UK012_151"
+          ],
+          "row_sha256": "607a8efcb994366b8ec13d355102ad91e986f3a33767d620cccafbbf93676f29"
+        },
+        {
+          "line": 3399,
+          "course_ids": [
+            "C_UK012_152"
+          ],
+          "row_sha256": "c003a5f3a096b0dab6f644e3319cad2bc6b282e39d95c71d51d98731ef33ab51"
+        }
+      ],
+      "course_ids": [
+        "C_UK012_151",
+        "C_UK012_152",
+        "C_UK012_58"
+      ]
+    },
+    "data/courses_mres.csv": {
+      "matching_rows": [
+        {
+          "line": 137,
+          "course_ids": [
+            "C_BCU012_RES_02"
+          ],
+          "row_sha256": "bd9e4a24f08b3b5fd740be861ed5c4153756497590790f97cf258c6adcc3856b"
+        },
+        {
+          "line": 138,
+          "course_ids": [
+            "C_BCU012_RES_03"
+          ],
+          "row_sha256": "d4eea6370c01edde2df7eae5f82f099654e4e7f9c55992abee41697e51ceb770"
+        },
+        {
+          "line": 141,
+          "course_ids": [
+            "C_BCU012_RES_06"
+          ],
+          "row_sha256": "0796e10fc6e1d29c7892d6e44aaafffa5bbc2745a1675c415b1913b9b54dab25"
+        }
+      ],
+      "course_ids": [
+        "C_BCU012_RES_02",
+        "C_BCU012_RES_03",
+        "C_BCU012_RES_06"
+      ]
+    },
+    "data/courses_mres_old.csv": {
+      "matching_rows": [
+        {
+          "line": 98,
+          "course_ids": [
+            "C_BCU012_RES_02"
+          ],
+          "row_sha256": "c383a2d54b21c3ff7c190b51b290ecf811688338011d6d88146d4ca0cb998ca7"
+        },
+        {
+          "line": 99,
+          "course_ids": [
+            "C_BCU012_RES_03"
+          ],
+          "row_sha256": "b099910b2d5bf43461dc947b609305fea6c2b9402b805263530ce7f9608c55fe"
+        }
+      ],
+      "course_ids": [
+        "C_BCU012_RES_02",
+        "C_BCU012_RES_03"
+      ]
+    },
+    "data/tuition_fees.csv": {
+      "matching_rows": [
+        {
+          "line": 6542,
+          "course_ids": [
+            "C_UK012_58"
+          ],
+          "row_sha256": "be5f5860b5f96ba58db8a4e94b811e4d5d70e0d0d70fde6f72f05b08167f30b8"
+        },
+        {
+          "line": 6543,
+          "course_ids": [
+            "C_UK012_58"
+          ],
+          "row_sha256": "ba6a32e189c57b9b2e0943a9a8ad826d3b532e0ed6383da487f1de002da40896"
+        },
+        {
+          "line": 6728,
+          "course_ids": [
+            "C_UK012_151"
+          ],
+          "row_sha256": "f39b035bedbd97a1e42e3ebecc73f19e9f9d77f6142b225dcfbff6f2b94f3421"
+        },
+        {
+          "line": 6729,
+          "course_ids": [
+            "C_UK012_151"
+          ],
+          "row_sha256": "360842dbece1ec3009a83d05accdb9291ad24222669a98a3828c1c05d8b2a484"
+        },
+        {
+          "line": 6730,
+          "course_ids": [
+            "C_UK012_152"
+          ],
+          "row_sha256": "735a56920de16462ddedef7cc8758c5795f3216c4288d9565c93f4e16c998433"
+        },
+        {
+          "line": 6731,
+          "course_ids": [
+            "C_UK012_152"
+          ],
+          "row_sha256": "043f009b085877f3354d47365ef25a1f1012d61f0fc9707b583f271bf5edae21"
+        }
+      ],
+      "course_ids": [
+        "C_UK012_151",
+        "C_UK012_152",
+        "C_UK012_58"
+      ]
+    },
+    "data/tuition_mres.csv": {
+      "matching_rows": [
+        {
+          "line": 274,
+          "course_ids": [
+            "C_BCU012_RES_02"
+          ],
+          "row_sha256": "4b44927f93ec89861b1d06769582460abf964ea5e70dc7e87ff3f494e3101f75"
+        },
+        {
+          "line": 275,
+          "course_ids": [
+            "C_BCU012_RES_02"
+          ],
+          "row_sha256": "87b77f71bc9f105ae680d967eb18a93ff351ef622a87e0312ff3089b8dfb831a"
+        },
+        {
+          "line": 276,
+          "course_ids": [
+            "C_BCU012_RES_03"
+          ],
+          "row_sha256": "9cabf06f80f0e0a659812a741094836f5a24203a44611a3f0bba3205aae3ea6a"
+        },
+        {
+          "line": 277,
+          "course_ids": [
+            "C_BCU012_RES_03"
+          ],
+          "row_sha256": "d02a84e70d6c7bc4ec7491405b68bc52dd87575a2c9d439b9b3fc5297658bbdb"
+        },
+        {
+          "line": 282,
+          "course_ids": [
+            "C_BCU012_RES_06"
+          ],
+          "row_sha256": "ec43e8f06e420167179a4161e4a9a30e0b82d1d6ae9fe38ad64ba82bfa69e17b"
+        },
+        {
+          "line": 283,
+          "course_ids": [
+            "C_BCU012_RES_06"
+          ],
+          "row_sha256": "1b7dcc1a83d4ce37187839510dbc2373a3c89329dd28b8439c7ab742029c57b5"
+        }
+      ],
+      "course_ids": [
+        "C_BCU012_RES_02",
+        "C_BCU012_RES_03",
+        "C_BCU012_RES_06"
+      ]
+    }
+  },
+  "original_reader_sha256": {
+    "app/management/commands/import_csv.py": "78a0ec0bdc449b241f8cc00f827c4b172431717b7097712dba5aaad8bb4929d0",
+    "scripts/maintenance/find_missing_courses.py": "6073d0a53e67a586dccf52a1223496bec09076cc3d3802047aa60fa778ded450",
+    "scripts/maintenance/find_missing_universities.py": "7fb95f3044d8b86a9608c6eac83aae41b58e0831a87dab1626e2b9bb7aafad27",
+    "app/management/commands/import_topup.py": "8578b19f5ef3fbd2354180db7dc85837e474757b5df9cc24eb887488fbfaaecc"
+  },
+  "guard_dependency_sha256": {
+    "app/topup_import_guard.py": "852d62483ba19488b704fb74217ae62d85c195f541b69cc75a674169603b38da",
+    "app/topup_guard_connector.py": "2ca20bf883481707a7e534bb429e289bfaf84908d8cd8b0a6366c3bd7b67423e"
+  },
+  "source_report_sha256": "05bb80746d2f8769d034fc650e4dd2819e09bcb607f2c57f458b70305ddd83e7"
+}

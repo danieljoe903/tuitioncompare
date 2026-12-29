@@ -1,0 +1,28 @@
+{
+  "university_id": "UK008",
+  "course_id": "C_UK008_68",
+  "status": "pending_route_and_intake",
+  "include_in_final_bangor_audit": true,
+  "reviewed_on": "2026-10-28",
+  "reason": "Language route unconfirmed: English medium (3D8R) or Welsh medium (3D8S). Confirm the exact route and current intake before assigning a course URL, code or verified fee.",
+  "evidence_from_stored_record": "Generic PGCE Primary (with QTS) title, blank UCAS code and generic entry requirements do not establish language medium.",
+  "candidate_routes": [
+    {
+      "language": "English",
+      "ucas_code": "3D8R",
+      "source_url": "https://www.bangor.ac.uk/courses/postgraduate-taught/pgce-primary-with-qts-3-11-english-medium"
+    },
+    {
+      "language": "Welsh",
+      "ucas_code": "3D8S",
+      "source_url": "https://www.bangor.ac.uk/courses/postgraduate-taught/pgce-primary-with-qts-3-11-welsh-medium-tar"
+    }
+  ],
+  "intake_note": "Reviewed pages identify September 2026; no upcoming intake is inferred.",
+  "tuition_status": "unverified_for_current_intake",
+  "scholarship_status": "pending",
+  "deposit_status": "pending",
+  "frontend_work": "deferred_until_scraping_handoff",
+  "database_changes": false,
+  "combined_register_updated": false
+}

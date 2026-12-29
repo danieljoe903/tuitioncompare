@@ -1,0 +1,458 @@
+{
+  "university_id": "UK009",
+  "academic_year": "2027/28",
+  "questions_location": "scholarship_page",
+  "questions": [
+    {
+      "key": "bath_spa_outside_uk_eligible",
+      "type": "boolean",
+      "label": "Has Bath Spa confirmed your eligibility as an international applicant from outside the UK?",
+      "answer_effects": {
+        "true": "Pass this condition; remaining conditions still required.",
+        "false_or_missing": "No deduction."
+      }
+    },
+    {
+      "key": "bath_spa_offer_accepted",
+      "type": "boolean",
+      "label": "Have you accepted your offer for this exact course and September 2027 intake?",
+      "answer_effects": {
+        "true": "Pass this condition; remaining conditions still required.",
+        "false_or_missing": "No deduction."
+      }
+    },
+    {
+      "key": "bath_spa_full_international_fees",
+      "type": "boolean",
+      "label": "Has Bath Spa confirmed that you pay full international fees?",
+      "answer_effects": {
+        "true": "Pass this condition; remaining conditions still required.",
+        "false_or_missing": "No deduction."
+      }
+    },
+    {
+      "key": "bath_spa_full_time_confirmed",
+      "type": "boolean",
+      "label": "Is your confirmed offer for the reviewed full-time programme?",
+      "answer_effects": {
+        "true": "Pass this condition; remaining conditions still required.",
+        "false_or_missing": "No deduction."
+      }
+    },
+    {
+      "key": "bath_spa_bath_campus_confirmed",
+      "type": "boolean",
+      "label": "Does Bath Spa confirm that your programme is based at an eligible Bath campus? For mixed-location courses, obtain explicit confirmation.",
+      "answer_effects": {
+        "true": "Pass this condition; remaining conditions still required.",
+        "false_or_missing": "No deduction."
+      }
+    },
+    {
+      "key": "bath_spa_iro_award_confirmed",
+      "type": "boolean",
+      "label": "Has Bath Spa confirmed your International Recruitment Office Scholarship for this exact course and intake?",
+      "answer_effects": {
+        "true": "Pass this condition; remaining conditions still required.",
+        "false_or_missing": "No deduction."
+      }
+    },
+    {
+      "key": "bath_spa_tuition_reduction_confirmed",
+      "type": "boolean",
+      "label": "Does Bath Spa confirm that this award reduces tuition rather than being a cash or living-cost payment?",
+      "answer_effects": {
+        "true": "Pass this condition; remaining conditions still required.",
+        "false_or_missing": "No deduction."
+      }
+    },
+    {
+      "key": "bath_spa_first_year_2027_confirmed",
+      "type": "boolean",
+      "label": "Does Bath Spa confirm the amount applies to your first comparison year, 2027/28, rather than another year or the whole programme?",
+      "answer_effects": {
+        "true": "Pass this condition; remaining conditions still required.",
+        "false_or_missing": "No deduction."
+      }
+    },
+    {
+      "key": "bath_spa_education_bursary",
+      "type": "boolean",
+      "label": "Are you receiving an Institute for Education bursary covering tuition?",
+      "answer_effects": {
+        "true": "Excluded from reviewed IRO scheme.",
+        "false": "Continue remaining conditions.",
+        "missing": "Eligibility unknown; no deduction."
+      }
+    },
+    {
+      "key": "bath_spa_iro_amount",
+      "type": "money",
+      "currency": "GBP",
+      "label": "What first-year IRO tuition reduction has Bath Spa confirmed? The reviewed Bath-campus amount is GBP 2,000.",
+      "answer_effects": {
+        "2000.00": "Apply only with all conditions and matching first-year university confirmation.",
+        "other_or_invalid": "No deduction under this reviewed rule."
+      }
+    }
+  ],
+  "rule_preview_UG": {
+    "importer": "bath_spa_policy_scope_v1",
+    "benefit": "tuition",
+    "kind": "confirmed_amount",
+    "value": "0",
+    "currency": "GBP",
+    "academic_year": "2027/28",
+    "study_years": [
+      1
+    ],
+    "conditions": {
+      "course_id": [
+        "C_UK009_03",
+        "C_UK009_04",
+        "C_UK009_05",
+        "C_UK009_07",
+        "C_UK009_08",
+        "C_UK009_09",
+        "C_UK009_10",
+        "C_UK009_11",
+        "C_UK009_12",
+        "C_UK009_13",
+        "C_UK009_15",
+        "C_UK009_31",
+        "C_UK009_32",
+        "C_UK009_33",
+        "C_UK009_34",
+        "C_UK009_35",
+        "C_UK009_36",
+        "C_UK009_40",
+        "C_UK009_53",
+        "C_UK009_56",
+        "C_UK009_58",
+        "C_UK009_61",
+        "C_UK009_62",
+        "C_UK009_65",
+        "C_UK009_66",
+        "C_UK009_67",
+        "C_UK009_69",
+        "C_UK009_70",
+        "C_UK009_71",
+        "C_UK009_85",
+        "C_UK009_88",
+        "C_UK009_92"
+      ],
+      "fee_status": [
+        "INTL"
+      ]
+    },
+    "award_status": "conditional",
+    "stacking": "exclusive",
+    "compatible_ids": [],
+    "percentage_basis": "original_tuition",
+    "fee_basis_confirmed": true,
+    "fee_basis": "annual_tuition",
+    "published_bath_amount": "2000.00",
+    "cohort_basis": "explicit_applicant_university_confirmation_required",
+    "recurrence_verified": false,
+    "eligibility_questions": [
+      {
+        "key": "bath_spa_outside_uk_eligible",
+        "type": "boolean",
+        "label": "Has Bath Spa confirmed your eligibility as an international applicant from outside the UK?",
+        "answer_effects": {
+          "true": "Pass this condition; remaining conditions still required.",
+          "false_or_missing": "No deduction."
+        }
+      },
+      {
+        "key": "bath_spa_offer_accepted",
+        "type": "boolean",
+        "label": "Have you accepted your offer for this exact course and September 2027 intake?",
+        "answer_effects": {
+          "true": "Pass this condition; remaining conditions still required.",
+          "false_or_missing": "No deduction."
+        }
+      },
+      {
+        "key": "bath_spa_full_international_fees",
+        "type": "boolean",
+        "label": "Has Bath Spa confirmed that you pay full international fees?",
+        "answer_effects": {
+          "true": "Pass this condition; remaining conditions still required.",
+          "false_or_missing": "No deduction."
+        }
+      },
+      {
+        "key": "bath_spa_full_time_confirmed",
+        "type": "boolean",
+        "label": "Is your confirmed offer for the reviewed full-time programme?",
+        "answer_effects": {
+          "true": "Pass this condition; remaining conditions still required.",
+          "false_or_missing": "No deduction."
+        }
+      },
+      {
+        "key": "bath_spa_bath_campus_confirmed",
+        "type": "boolean",
+        "label": "Does Bath Spa confirm that your programme is based at an eligible Bath campus? For mixed-location courses, obtain explicit confirmation.",
+        "answer_effects": {
+          "true": "Pass this condition; remaining conditions still required.",
+          "false_or_missing": "No deduction."
+        }
+      },
+      {
+        "key": "bath_spa_iro_award_confirmed",
+        "type": "boolean",
+        "label": "Has Bath Spa confirmed your International Recruitment Office Scholarship for this exact course and intake?",
+        "answer_effects": {
+          "true": "Pass this condition; remaining conditions still required.",
+          "false_or_missing": "No deduction."
+        }
+      },
+      {
+        "key": "bath_spa_tuition_reduction_confirmed",
+        "type": "boolean",
+        "label": "Does Bath Spa confirm that this award reduces tuition rather than being a cash or living-cost payment?",
+        "answer_effects": {
+          "true": "Pass this condition; remaining conditions still required.",
+          "false_or_missing": "No deduction."
+        }
+      },
+      {
+        "key": "bath_spa_first_year_2027_confirmed",
+        "type": "boolean",
+        "label": "Does Bath Spa confirm the amount applies to your first comparison year, 2027/28, rather than another year or the whole programme?",
+        "answer_effects": {
+          "true": "Pass this condition; remaining conditions still required.",
+          "false_or_missing": "No deduction."
+        }
+      },
+      {
+        "key": "bath_spa_education_bursary",
+        "type": "boolean",
+        "label": "Are you receiving an Institute for Education bursary covering tuition?",
+        "answer_effects": {
+          "true": "Excluded from reviewed IRO scheme.",
+          "false": "Continue remaining conditions.",
+          "missing": "Eligibility unknown; no deduction."
+        }
+      },
+      {
+        "key": "bath_spa_iro_amount",
+        "type": "money",
+        "currency": "GBP",
+        "label": "What first-year IRO tuition reduction has Bath Spa confirmed? The reviewed Bath-campus amount is GBP 2,000.",
+        "answer_effects": {
+          "2000.00": "Apply only with all conditions and matching first-year university confirmation.",
+          "other_or_invalid": "No deduction under this reviewed rule."
+        }
+      }
+    ],
+    "questions_location": "scholarship_page",
+    "note": "Published IRO eligibility reviewed; the page is undated and does not establish an automatic annual 2027/28 award. Deduct only a confirmed GBP 2,000 tuition reduction for the exact first year, with all conditions satisfied. No stacking, recurrence, London amount, cash award or legacy deduction inferred."
+  },
+  "rule_preview_PG": {
+    "importer": "bath_spa_policy_scope_v1",
+    "benefit": "tuition",
+    "kind": "confirmed_amount",
+    "value": "0",
+    "currency": "GBP",
+    "academic_year": "2027/28",
+    "study_years": [
+      1
+    ],
+    "conditions": {
+      "course_id": [
+        "C_UK009_16",
+        "C_UK009_19",
+        "C_UK009_21",
+        "C_UK009_22",
+        "C_UK009_23",
+        "C_UK009_41",
+        "C_UK009_42",
+        "C_UK009_44",
+        "C_UK009_47",
+        "C_UK009_49",
+        "C_UK009_57",
+        "C_UK009_74",
+        "C_UK009_75",
+        "C_UK009_78"
+      ],
+      "fee_status": [
+        "INTL"
+      ]
+    },
+    "award_status": "conditional",
+    "stacking": "exclusive",
+    "compatible_ids": [],
+    "percentage_basis": "original_tuition",
+    "fee_basis_confirmed": true,
+    "fee_basis": "annual_tuition",
+    "published_bath_amount": "2000.00",
+    "cohort_basis": "explicit_applicant_university_confirmation_required",
+    "recurrence_verified": false,
+    "eligibility_questions": [
+      {
+        "key": "bath_spa_outside_uk_eligible",
+        "type": "boolean",
+        "label": "Has Bath Spa confirmed your eligibility as an international applicant from outside the UK?",
+        "answer_effects": {
+          "true": "Pass this condition; remaining conditions still required.",
+          "false_or_missing": "No deduction."
+        }
+      },
+      {
+        "key": "bath_spa_offer_accepted",
+        "type": "boolean",
+        "label": "Have you accepted your offer for this exact course and September 2027 intake?",
+        "answer_effects": {
+          "true": "Pass this condition; remaining conditions still required.",
+          "false_or_missing": "No deduction."
+        }
+      },
+      {
+        "key": "bath_spa_full_international_fees",
+        "type": "boolean",
+        "label": "Has Bath Spa confirmed that you pay full international fees?",
+        "answer_effects": {
+          "true": "Pass this condition; remaining conditions still required.",
+          "false_or_missing": "No deduction."
+        }
+      },
+      {
+        "key": "bath_spa_full_time_confirmed",
+        "type": "boolean",
+        "label": "Is your confirmed offer for the reviewed full-time programme?",
+        "answer_effects": {
+          "true": "Pass this condition; remaining conditions still required.",
+          "false_or_missing": "No deduction."
+        }
+      },
+      {
+        "key": "bath_spa_bath_campus_confirmed",
+        "type": "boolean",
+        "label": "Does Bath Spa confirm that your programme is based at an eligible Bath campus? For mixed-location courses, obtain explicit confirmation.",
+        "answer_effects": {
+          "true": "Pass this condition; remaining conditions still required.",
+          "false_or_missing": "No deduction."
+        }
+      },
+      {
+        "key": "bath_spa_iro_award_confirmed",
+        "type": "boolean",
+        "label": "Has Bath Spa confirmed your International Recruitment Office Scholarship for this exact course and intake?",
+        "answer_effects": {
+          "true": "Pass this condition; remaining conditions still required.",
+          "false_or_missing": "No deduction."
+        }
+      },
+      {
+        "key": "bath_spa_tuition_reduction_confirmed",
+        "type": "boolean",
+        "label": "Does Bath Spa confirm that this award reduces tuition rather than being a cash or living-cost payment?",
+        "answer_effects": {
+          "true": "Pass this condition; remaining conditions still required.",
+          "false_or_missing": "No deduction."
+        }
+      },
+      {
+        "key": "bath_spa_first_year_2027_confirmed",
+        "type": "boolean",
+        "label": "Does Bath Spa confirm the amount applies to your first comparison year, 2027/28, rather than another year or the whole programme?",
+        "answer_effects": {
+          "true": "Pass this condition; remaining conditions still required.",
+          "false_or_missing": "No deduction."
+        }
+      },
+      {
+        "key": "bath_spa_education_bursary",
+        "type": "boolean",
+        "label": "Are you receiving an Institute for Education bursary covering tuition?",
+        "answer_effects": {
+          "true": "Excluded from reviewed IRO scheme.",
+          "false": "Continue remaining conditions.",
+          "missing": "Eligibility unknown; no deduction."
+        }
+      },
+      {
+        "key": "bath_spa_iro_amount",
+        "type": "money",
+        "currency": "GBP",
+        "label": "What first-year IRO tuition reduction has Bath Spa confirmed? The reviewed Bath-campus amount is GBP 2,000.",
+        "answer_effects": {
+          "2000.00": "Apply only with all conditions and matching first-year university confirmation.",
+          "other_or_invalid": "No deduction under this reviewed rule."
+        }
+      }
+    ],
+    "questions_location": "scholarship_page",
+    "note": "Published IRO eligibility reviewed; the page is undated and does not establish an automatic annual 2027/28 award. Deduct only a confirmed GBP 2,000 tuition reduction for the exact first year, with all conditions satisfied. No stacking, recurrence, London amount, cash award or legacy deduction inferred."
+  },
+  "deposit_information_preview": {
+    "importer": "bath_spa_policy_scope_v1",
+    "kind": "individual_confirmation",
+    "academic_year": "2027/28",
+    "currency": "GBP",
+    "course_ids": [
+      "C_UK009_03",
+      "C_UK009_04",
+      "C_UK009_05",
+      "C_UK009_07",
+      "C_UK009_08",
+      "C_UK009_09",
+      "C_UK009_10",
+      "C_UK009_11",
+      "C_UK009_12",
+      "C_UK009_13",
+      "C_UK009_15",
+      "C_UK009_16",
+      "C_UK009_19",
+      "C_UK009_21",
+      "C_UK009_22",
+      "C_UK009_23",
+      "C_UK009_31",
+      "C_UK009_32",
+      "C_UK009_33",
+      "C_UK009_34",
+      "C_UK009_35",
+      "C_UK009_36",
+      "C_UK009_40",
+      "C_UK009_41",
+      "C_UK009_42",
+      "C_UK009_44",
+      "C_UK009_47",
+      "C_UK009_49",
+      "C_UK009_53",
+      "C_UK009_56",
+      "C_UK009_57",
+      "C_UK009_58",
+      "C_UK009_61",
+      "C_UK009_62",
+      "C_UK009_65",
+      "C_UK009_66",
+      "C_UK009_67",
+      "C_UK009_69",
+      "C_UK009_70",
+      "C_UK009_71",
+      "C_UK009_74",
+      "C_UK009_75",
+      "C_UK009_78",
+      "C_UK009_85",
+      "C_UK009_88",
+      "C_UK009_92"
+    ],
+    "amount": null,
+    "included_in_tuition": true,
+    "comparison_period": "first_year",
+    "requires_cas_confirmation": true,
+    "published_minimum_information_gbp": "3000.00",
+    "published_maximum_information": "100% of tuition",
+    "amount_verified_for_applicant": false,
+    "deadline": null,
+    "deadline_status": "conflicting_undated_or_older_public_dates_confirm_individually",
+    "year_basis": "confirm_exact_2027_offer_terms",
+    "note": "Published deposit range is informational, not an individual or universal 2027/28 quote. Confirm exact requirement, CAS applicability, waivers and deadline with Bath Spa; balance is credited against first-year tuition. No numeric deposit calculated."
+  },
+  "applicant_answers_saved": false,
+  "real_awards_verified": false
+}

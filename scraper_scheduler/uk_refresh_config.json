@@ -1,0 +1,23 @@
+{
+  "project_root": ".",
+  "python_executable": "venv312/Scripts/python.exe",
+  "university_ids": [
+    "UK001", "UK002", "UK003", "UK004", "UK005",
+    "UK006", "UK007", "UK008", "UK009", "UK010",
+    "UK011", "UK012", "UK013", "UK015",
+    "UK016", "UK017", "UK018", "UK019", "UK020"
+  ],
+  "paused_university_ids": ["UK014"],
+  "pause_reasons": {
+    "UK014": "Paused until current official Bournemouth course and policy evidence can be revalidated; review requests returned HTTP 403."
+  },
+  "cadence": "weekly",
+  "local_run_time": "02:00",
+  "timeout_seconds": 10800,
+  "log_retention_days": 180,
+  "max_workers": 4,
+  "request_timeout_seconds": 25,
+  "max_response_bytes": 4000000,
+  "database_writes": true,
+  "pending_records": "watch_only"
+}

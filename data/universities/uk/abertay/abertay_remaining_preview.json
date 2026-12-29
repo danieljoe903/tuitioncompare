@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-19T00:51:04.361843+00:00",
+  "generated_at": "2026-12-22T22:57:56.052402+00:00",
   "academic_year": "2026/27",
   "database_changes": false,
   "collection_complete": true,
@@ -517,6 +517,60 @@
       "approved": false
     },
     {
+      "source_url": "https://www.abertay.ac.uk/course-search/undergraduate/business-management-with-law/",
+      "catalogue_title": "Business Management with Law BA (Hons)",
+      "data": {
+        "title": "BA (Hons) Business Management with Law",
+        "start_month": "September",
+        "duration": "2 years (full-time)",
+        "award_title": "BA (Hons)",
+        "ucas_code": "N2M1",
+        "academic_year": "2026/27",
+        "fee_status": "International",
+        "currency": "GBP",
+        "raw_fee": "£16,950",
+        "annual_tuition": "16950.00",
+        "footnote_marker": "",
+        "fee_categories": [
+          {
+            "source_fee_category": "Scotland",
+            "academic_year": "2026/27",
+            "currency": "GBP",
+            "raw_annual_fee": "£1,820 (typically paid by SAAS)",
+            "annual_tuition": "1820.00",
+            "footnote_marker": "",
+            "annotation": "(typically paid by SAAS)",
+            "amount_requires_review": false
+          },
+          {
+            "source_fee_category": "England/Wales/N Ireland/Rep of Ireland",
+            "academic_year": "2026/27",
+            "currency": "GBP",
+            "raw_annual_fee": "£9,790",
+            "annual_tuition": "9790.00",
+            "footnote_marker": "",
+            "annotation": "",
+            "amount_requires_review": false
+          },
+          {
+            "source_fee_category": "International",
+            "academic_year": "2026/27",
+            "currency": "GBP",
+            "raw_annual_fee": "£16,950",
+            "annual_tuition": "16950.00",
+            "footnote_marker": "",
+            "annotation": "",
+            "amount_requires_review": false
+          }
+        ],
+        "fee_source_url": "https://www.abertay.ac.uk/course-search/undergraduate/business-management-with-law/",
+        "fee_method": "course_page"
+      },
+      "candidates": [],
+      "status": "no_normalised_title_match",
+      "approved": false
+    },
+    {
       "source_url": "https://www.abertay.ac.uk/course-search/undergraduate/business-management-with-people-management/",
       "catalogue_title": "Business Management with People Management (Yr3) BA (Hons)",
       "data": {
@@ -582,13 +636,13 @@
     },
     {
       "source_url": "https://www.abertay.ac.uk/course-search/undergraduate/civil-and-environmental-engineering/",
-      "catalogue_title": "Civil and Environmental Engineering (Yr2) MEng/BEng (Hons)",
+      "catalogue_title": "Civil and Environmental Engineering (Yr2) BEng (Hons)",
       "data": {
         "title": "MEng/BEng (Hons) Civil and Environmental Engineering",
         "start_month": "September",
-        "duration": "3 years (full-time) BEng (Hons) | 4 years (full-time) MEng",
-        "award_title": "MEng/BEng (Hons)",
-        "ucas_code": "H3H3 BEng (Hons) | H2H2 MEng",
+        "duration": "3 years (full-time) BEng (Hons)",
+        "award_title": "BEng (Hons)",
+        "ucas_code": "H3H3 BEng (Hons)",
         "academic_year": "2026/27",
         "fee_status": "International",
         "currency": "GBP",
@@ -646,13 +700,13 @@
     },
     {
       "source_url": "https://www.abertay.ac.uk/course-search/undergraduate/civil-and-environmental-engineering-with-dundee-angus-college/",
-      "catalogue_title": "Civil and Environmental Engineering w/ D&A College MEng/BEng (Hons)",
+      "catalogue_title": "Civil and Environmental Engineering w/ D&A College BEng (Hons)",
       "data": {
-        "title": "MEng/BEng (Hons) Civil and Environmental Engineering (with D&A College)",
+        "title": "BEng (Hons) Civil and Environmental Engineering (with D&A College)",
         "start_month": "September",
-        "duration": "4 years (full-time) BEng (Hons) | 5 years (full-time) MEng",
-        "award_title": "MEng/BEng (Hons)",
-        "ucas_code": "HDH3 BEng (Hons) | HDH2 MEng",
+        "duration": "4 years (full-time) BEng (Hons)",
+        "award_title": "BEng (Hons)",
+        "ucas_code": "HDH3 BEng (Hons)",
         "academic_year": "2026/27",
         "fee_status": "International",
         "currency": "GBP",
@@ -868,6 +922,16 @@
       },
       "candidates": [],
       "status": "no_normalised_title_match",
+      "approved": false
+    },
+    {
+      "source_url": "https://www.abertay.ac.uk/course-search/undergraduate/digital-media-technology/",
+      "catalogue_title": "Digital Media Technology BA (Hons)",
+      "course_id": null,
+      "mapping_approved": false,
+      "status": "pending_source_extraction",
+      "reason": "Course is not approved for this fallback.",
+      "candidates": [],
       "approved": false
     },
     {
@@ -1313,6 +1377,60 @@
       "approved": false
     },
     {
+      "source_url": "https://www.abertay.ac.uk/course-search/undergraduate/live-and-digital-production-esports/",
+      "catalogue_title": "Live and Digital Production (Esports) BSc (Hons)",
+      "data": {
+        "title": "Live and Digital Production (Esports)",
+        "start_month": "September",
+        "duration": "4 years (full-time)",
+        "award_title": "BSc (Hons)",
+        "ucas_code": "G416",
+        "academic_year": "2026/27",
+        "fee_status": "International",
+        "currency": "GBP",
+        "raw_fee": "£16,950",
+        "annual_tuition": "16950.00",
+        "footnote_marker": "",
+        "fee_categories": [
+          {
+            "source_fee_category": "Scotland",
+            "academic_year": "2026/27",
+            "currency": "GBP",
+            "raw_annual_fee": "£1,820 (typically paid by SAAS)",
+            "annual_tuition": "1820.00",
+            "footnote_marker": "",
+            "annotation": "(typically paid by SAAS)",
+            "amount_requires_review": false
+          },
+          {
+            "source_fee_category": "England/Wales/N Ireland/Rep of Ireland",
+            "academic_year": "2026/27",
+            "currency": "GBP",
+            "raw_annual_fee": "£9,790",
+            "annual_tuition": "9790.00",
+            "footnote_marker": "",
+            "annotation": "",
+            "amount_requires_review": false
+          },
+          {
+            "source_fee_category": "International",
+            "academic_year": "2026/27",
+            "currency": "GBP",
+            "raw_annual_fee": "£16,950",
+            "annual_tuition": "16950.00",
+            "footnote_marker": "",
+            "annotation": "",
+            "amount_requires_review": false
+          }
+        ],
+        "fee_source_url": "https://www.abertay.ac.uk/course-search/undergraduate/live-and-digital-production-esports/",
+        "fee_method": "course_page"
+      },
+      "candidates": [],
+      "status": "no_normalised_title_match",
+      "approved": false
+    },
+    {
       "source_url": "https://www.abertay.ac.uk/course-search/undergraduate/marketing/",
       "catalogue_title": "Marketing BA (Hons)",
       "data": {
@@ -1634,6 +1752,18 @@
       },
       "candidates": [],
       "status": "no_normalised_title_match",
+      "approved": false
+    }
+  ],
+  "undergraduate_pending_source_failures": [
+    {
+      "source_url": "https://www.abertay.ac.uk/course-search/undergraduate/digital-media-technology/",
+      "catalogue_title": "Digital Media Technology BA (Hons)",
+      "course_id": null,
+      "mapping_approved": false,
+      "status": "pending_source_extraction",
+      "reason": "Course is not approved for this fallback.",
+      "candidates": [],
       "approved": false
     }
   ],
@@ -3276,6 +3406,198 @@
     },
     {
       "kind": "postgraduate_taught",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-taught/engineering-hybrid/",
+      "catalogue_title": "Engineering (Hybrid) MSc/PGDip",
+      "approved": false,
+      "response_url": "https://www.abertay.ac.uk/course-search/postgraduate-taught/engineering-hybrid/",
+      "source_title": "MSc Engineering (Hybrid)",
+      "course_details": {
+        "Start Date": "September and November,January,September,November",
+        "Duration": "Full-time: 12 months (September)/14 months (November)/16 months (January)",
+        "Award Title": "MSc/PGDip",
+        "UCAS Code": "Apply Direct"
+      },
+      "candidates": [],
+      "fee_context": "Fees and Funding Postgraduate study is a significant investment, so it’s important to understand the full picture. The tuition fees you’ll pay and the funding available depend on factors such as your nationality, location, personal circumstances and the course you’re studying. If you’re studying a postgraduate taught (PGT) degree, your fee status will be classed as one of the following: Scotland England, Wales, Northern Ireland, and the Republic of Ireland International Fee Status Your fee status is typically based on the country where you’ve lived on a regular, non-temporary basis for the three years prior to the start of your course. We’ll confirm your tuition fees once you’ve applied. International International includes applicants from EU countries who do not hold Pre-Settled or Settled Status in the UK. (Students from the Republic of Ireland are not included.) Annual Tuition Fees Fee Status 2026/27 2027/28** Scotland £6,900* £6,900* England/Wales/N Ireland/Rep of Ireland £7,300* £7,300* International £7,300* £7,300* *Eligible students will automatically receive a £500 fee discount. **Fees for 2027/28 are yet to be confirmed and may be subject to change. More information Find out about grants, bursaries, maintenance loans and living costs in our postgraduate taught fees and funding section .",
+      "data": {
+        "title": "MSc Engineering (Hybrid)",
+        "start_month": "September and November,January,September,November",
+        "duration": "Full-time: 12 months (September)/14 months (November)/16 months (January)",
+        "award_title": "MSc/PGDip",
+        "ucas_code": "Apply Direct",
+        "academic_year": "2026/27",
+        "fee_status": "International",
+        "currency": "GBP",
+        "raw_fee": "£7,300*",
+        "annual_tuition": "7300.00",
+        "footnote_marker": "*",
+        "fee_categories": [
+          {
+            "source_fee_category": "Scotland",
+            "academic_year": "2026/27",
+            "currency": "GBP",
+            "raw_annual_fee": "£6,900*",
+            "annual_tuition": "6900.00",
+            "footnote_marker": "*",
+            "annotation": "",
+            "amount_requires_review": false
+          },
+          {
+            "source_fee_category": "England/Wales/N Ireland/Rep of Ireland",
+            "academic_year": "2026/27",
+            "currency": "GBP",
+            "raw_annual_fee": "£7,300*",
+            "annual_tuition": "7300.00",
+            "footnote_marker": "*",
+            "annotation": "",
+            "amount_requires_review": false
+          },
+          {
+            "source_fee_category": "International",
+            "academic_year": "2026/27",
+            "currency": "GBP",
+            "raw_annual_fee": "£7,300*",
+            "annual_tuition": "7300.00",
+            "footnote_marker": "*",
+            "annotation": "",
+            "amount_requires_review": false
+          }
+        ],
+        "fee_source_url": "https://www.abertay.ac.uk/course-search/postgraduate-taught/engineering-hybrid/",
+        "fee_method": "course_page"
+      },
+      "status": "extracted"
+    },
+    {
+      "kind": "postgraduate_taught",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-taught/engineering-management-hybrid/",
+      "catalogue_title": "Engineering Management (Hybrid) MSc/PGDip",
+      "approved": false,
+      "response_url": "https://www.abertay.ac.uk/course-search/postgraduate-taught/engineering-management-hybrid/",
+      "source_title": "MSc Engineering Management (Hybrid)",
+      "course_details": {
+        "Start Date": "September and November,January,September,November",
+        "Duration": "Full-time: 12 months (September)/ 14 months (November)/16 months (January)",
+        "Award Title": "MSc/PGDip",
+        "UCAS Code": "Apply Direct"
+      },
+      "candidates": [],
+      "fee_context": "Fees and Funding Postgraduate study is a significant investment, so it’s important to understand the full picture. The tuition fees you’ll pay and the funding available depend on factors such as your nationality, location, personal circumstances and the course you’re studying. If you’re studying a postgraduate taught (PGT) degree, your fee status will be classed as one of the following: Scotland England, Wales, Northern Ireland, and the Republic of Ireland International Fee Status Your fee status is typically based on the country where you’ve lived on a regular, non-temporary basis for the three years prior to the start of your course. We’ll confirm your tuition fees once you’ve applied. International International includes applicants from EU countries who do not hold Pre-Settled or Settled Status in the UK. (Students from the Republic of Ireland are not included.) Annual Tuition Fees Fee Status 2026/27 2027/28** Scotland £6,900* £6,900* England/Wales/N Ireland/Rep of Ireland £7,300* £7,300* International £7,300* £7,300* *Eligible students will automatically receive a £500 fee discount. **Fees for 2027/28 are yet to be confirmed and may be subject to change. More information Find out about grants, bursaries, maintenance loans and living costs in our postgraduate taught fees and funding section .",
+      "data": {
+        "title": "MSc Engineering Management (Hybrid)",
+        "start_month": "September and November,January,September,November",
+        "duration": "Full-time: 12 months (September)/ 14 months (November)/16 months (January)",
+        "award_title": "MSc/PGDip",
+        "ucas_code": "Apply Direct",
+        "academic_year": "2026/27",
+        "fee_status": "International",
+        "currency": "GBP",
+        "raw_fee": "£7,300*",
+        "annual_tuition": "7300.00",
+        "footnote_marker": "*",
+        "fee_categories": [
+          {
+            "source_fee_category": "Scotland",
+            "academic_year": "2026/27",
+            "currency": "GBP",
+            "raw_annual_fee": "£6,900*",
+            "annual_tuition": "6900.00",
+            "footnote_marker": "*",
+            "annotation": "",
+            "amount_requires_review": false
+          },
+          {
+            "source_fee_category": "England/Wales/N Ireland/Rep of Ireland",
+            "academic_year": "2026/27",
+            "currency": "GBP",
+            "raw_annual_fee": "£7,300*",
+            "annual_tuition": "7300.00",
+            "footnote_marker": "*",
+            "annotation": "",
+            "amount_requires_review": false
+          },
+          {
+            "source_fee_category": "International",
+            "academic_year": "2026/27",
+            "currency": "GBP",
+            "raw_annual_fee": "£7,300*",
+            "annual_tuition": "7300.00",
+            "footnote_marker": "*",
+            "annotation": "",
+            "amount_requires_review": false
+          }
+        ],
+        "fee_source_url": "https://www.abertay.ac.uk/course-search/postgraduate-taught/engineering-management-hybrid/",
+        "fee_method": "course_page"
+      },
+      "status": "extracted"
+    },
+    {
+      "kind": "postgraduate_taught",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-taught/engineering-with-construction-management-hybrid/",
+      "catalogue_title": "Engineering with Construction Management (Hybrid) MSc/PGDip",
+      "approved": false,
+      "response_url": "https://www.abertay.ac.uk/course-search/postgraduate-taught/engineering-with-construction-management-hybrid/",
+      "source_title": "MSc Engineering with Construction Management (Hybrid)",
+      "course_details": {
+        "Start Date": "September and November,January,September,November",
+        "Duration": "Full-time: 12 months (September)/14 months (November)/16 months (January)",
+        "Award Title": "MSc/PGDip",
+        "UCAS Code": "Apply Direct"
+      },
+      "candidates": [],
+      "fee_context": "Fees and Funding Postgraduate study is a significant investment, so it’s important to understand the full picture. The tuition fees you’ll pay and the funding available depend on factors such as your nationality, location, personal circumstances and the course you’re studying. If you’re studying a postgraduate taught (PGT) degree, your fee status will be classed as one of the following: Scotland England, Wales, Northern Ireland, and the Republic of Ireland International Fee Status Your fee status is typically based on the country where you’ve lived on a regular, non-temporary basis for the three years prior to the start of your course. We’ll confirm your tuition fees once you’ve applied. International International includes applicants from EU countries who do not hold Pre-Settled or Settled Status in the UK. (Students from the Republic of Ireland are not included.) Annual Tuition Fees Fee Status 2026/27 2027/28** Scotland £6,900* £6,900* England/Wales/N Ireland/Rep of Ireland £7,300* £7,300* International £7,300* £7,300* *Eligible students will automatically receive a £500 fee discount. **Fees for 2027/28 are yet to be confirmed and may be subject to change. More information Find out about grants, bursaries, maintenance loans and living costs in our postgraduate taught fees and funding section .",
+      "data": {
+        "title": "MSc Engineering with Construction Management (Hybrid)",
+        "start_month": "September and November,January,September,November",
+        "duration": "Full-time: 12 months (September)/14 months (November)/16 months (January)",
+        "award_title": "MSc/PGDip",
+        "ucas_code": "Apply Direct",
+        "academic_year": "2026/27",
+        "fee_status": "International",
+        "currency": "GBP",
+        "raw_fee": "£7,300*",
+        "annual_tuition": "7300.00",
+        "footnote_marker": "*",
+        "fee_categories": [
+          {
+            "source_fee_category": "Scotland",
+            "academic_year": "2026/27",
+            "currency": "GBP",
+            "raw_annual_fee": "£6,900*",
+            "annual_tuition": "6900.00",
+            "footnote_marker": "*",
+            "annotation": "",
+            "amount_requires_review": false
+          },
+          {
+            "source_fee_category": "England/Wales/N Ireland/Rep of Ireland",
+            "academic_year": "2026/27",
+            "currency": "GBP",
+            "raw_annual_fee": "£7,300*",
+            "annual_tuition": "7300.00",
+            "footnote_marker": "*",
+            "annotation": "",
+            "amount_requires_review": false
+          },
+          {
+            "source_fee_category": "International",
+            "academic_year": "2026/27",
+            "currency": "GBP",
+            "raw_annual_fee": "£7,300*",
+            "annual_tuition": "7300.00",
+            "footnote_marker": "*",
+            "annotation": "",
+            "amount_requires_review": false
+          }
+        ],
+        "fee_source_url": "https://www.abertay.ac.uk/course-search/postgraduate-taught/engineering-with-construction-management-hybrid/",
+        "fee_method": "course_page"
+      },
+      "status": "extracted"
+    },
+    {
+      "kind": "postgraduate_taught",
       "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-taught/environment-and-business/",
       "catalogue_title": "Environment and Business MSc",
       "approved": false,
@@ -4210,6 +4532,134 @@
           }
         ],
         "fee_source_url": "https://www.abertay.ac.uk/course-search/postgraduate-taught/international-management/",
+        "fee_method": "course_page"
+      },
+      "status": "extracted"
+    },
+    {
+      "kind": "postgraduate_taught",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-taught/mba-hybrid/",
+      "catalogue_title": "MBA (Hybrid) MBA",
+      "approved": false,
+      "response_url": "https://www.abertay.ac.uk/course-search/postgraduate-taught/mba-hybrid/",
+      "source_title": "MBA (Hybrid)",
+      "course_details": {
+        "Start Date": "September and November,January,September,November",
+        "Duration": "Full-time: 12 months (September)/14 months (November)/16 months (January)",
+        "Award Title": "MBA",
+        "UCAS Code": "Apply Direct"
+      },
+      "candidates": [],
+      "fee_context": "Fees and Funding Please note: this course will run between 12-16 months full-time (depending on start date). Postgraduate study is a significant investment, so it’s important to understand the full picture. The tuition fees you’ll pay and the funding available depend on factors such as your nationality, location, personal circumstances and the course you’re studying. If you’re studying a postgraduate taught (PGT) degree, your fee status will be classed as one of the following: Scotland England, Wales, Northern Ireland, and the Republic of Ireland International Fee Status Your fee status is typically based on the country where you’ve lived on a regular, non-temporary basis for the three years prior to the start of your course. We’ll confirm your tuition fees once you’ve applied. International International includes applicants from EU countries who do not hold Pre-Settled or Settled Status in the UK. (Students from the Republic of Ireland are not included.) Annual Tuition Fees Fee Status 2026/27 2027/28** Scotland £7,500 £7,500* England/Wales/N Ireland/Rep of Ireland £7,900 £7,900* International £7,900 £7.900* *Eligible students will automatically receive a discount worth £500. **Fees for 2027/28 are yet to be confirmed and may be subject to change. More information Find out about grants, bursaries, maintenance loans and living costs in our postgraduate taught fees and funding section .",
+      "data": {
+        "title": "MBA (Hybrid)",
+        "start_month": "September and November,January,September,November",
+        "duration": "Full-time: 12 months (September)/14 months (November)/16 months (January)",
+        "award_title": "MBA",
+        "ucas_code": "Apply Direct",
+        "academic_year": "2026/27",
+        "fee_status": "International",
+        "currency": "GBP",
+        "raw_fee": "£7,900",
+        "annual_tuition": "7900.00",
+        "footnote_marker": "",
+        "fee_categories": [
+          {
+            "source_fee_category": "Scotland",
+            "academic_year": "2026/27",
+            "currency": "GBP",
+            "raw_annual_fee": "£7,500",
+            "annual_tuition": "7500.00",
+            "footnote_marker": "",
+            "annotation": "",
+            "amount_requires_review": false
+          },
+          {
+            "source_fee_category": "England/Wales/N Ireland/Rep of Ireland",
+            "academic_year": "2026/27",
+            "currency": "GBP",
+            "raw_annual_fee": "£7,900",
+            "annual_tuition": "7900.00",
+            "footnote_marker": "",
+            "annotation": "",
+            "amount_requires_review": false
+          },
+          {
+            "source_fee_category": "International",
+            "academic_year": "2026/27",
+            "currency": "GBP",
+            "raw_annual_fee": "£7,900",
+            "annual_tuition": "7900.00",
+            "footnote_marker": "",
+            "annotation": "",
+            "amount_requires_review": false
+          }
+        ],
+        "fee_source_url": "https://www.abertay.ac.uk/course-search/postgraduate-taught/mba-hybrid/",
+        "fee_method": "course_page"
+      },
+      "status": "extracted"
+    },
+    {
+      "kind": "postgraduate_taught",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-taught/mba-with-project-management-hybrid/",
+      "catalogue_title": "MBA with Project Management (Hybrid) MBA",
+      "approved": false,
+      "response_url": "https://www.abertay.ac.uk/course-search/postgraduate-taught/mba-with-project-management-hybrid/",
+      "source_title": "MBA with Project Management (Hybrid)",
+      "course_details": {
+        "Start Date": "September and November,January,September,November",
+        "Duration": "Full-time: 12 months (September)/14 months (November)/16 months (January)",
+        "Award Title": "MBA",
+        "UCAS Code": "Apply Direct"
+      },
+      "candidates": [],
+      "fee_context": "Fees and Funding Please note: this course will run between 12-16 months full-time (depending on start date). Postgraduate study is a significant investment, so it’s important to understand the full picture. The tuition fees you’ll pay and the funding available depend on factors such as your nationality, location, personal circumstances and the course you’re studying. If you’re studying a postgraduate taught (PGT) degree, your fee status will be classed as one of the following: Scotland England, Wales, Northern Ireland, and the Republic of Ireland International Fee Status Your fee status is typically based on the country where you’ve lived on a regular, non-temporary basis for the three years prior to the start of your course. We’ll confirm your tuition fees once you’ve applied. International International includes applicants from EU countries who do not hold Pre-Settled or Settled Status in the UK. (Students from the Republic of Ireland are not included.) Annual Tuition Fees Fee Status 2026/27 2027/28** Scotland £7,500 £7,500* England/Wales/N Ireland/Rep of Ireland £7,900 £7,900* International £7,900 £7,900* *Eligible students will automatically receive a fee discount worth £500. **Fees for 2027/28 are yet to be confirmed and may be subject to change. More information Find out about grants, bursaries, maintenance loans and living costs in our postgraduate taught fees and funding section .",
+      "data": {
+        "title": "MBA with Project Management (Hybrid)",
+        "start_month": "September and November,January,September,November",
+        "duration": "Full-time: 12 months (September)/14 months (November)/16 months (January)",
+        "award_title": "MBA",
+        "ucas_code": "Apply Direct",
+        "academic_year": "2026/27",
+        "fee_status": "International",
+        "currency": "GBP",
+        "raw_fee": "£7,900",
+        "annual_tuition": "7900.00",
+        "footnote_marker": "",
+        "fee_categories": [
+          {
+            "source_fee_category": "Scotland",
+            "academic_year": "2026/27",
+            "currency": "GBP",
+            "raw_annual_fee": "£7,500",
+            "annual_tuition": "7500.00",
+            "footnote_marker": "",
+            "annotation": "",
+            "amount_requires_review": false
+          },
+          {
+            "source_fee_category": "England/Wales/N Ireland/Rep of Ireland",
+            "academic_year": "2026/27",
+            "currency": "GBP",
+            "raw_annual_fee": "£7,900",
+            "annual_tuition": "7900.00",
+            "footnote_marker": "",
+            "annotation": "",
+            "amount_requires_review": false
+          },
+          {
+            "source_fee_category": "International",
+            "academic_year": "2026/27",
+            "currency": "GBP",
+            "raw_annual_fee": "£7,900",
+            "annual_tuition": "7900.00",
+            "footnote_marker": "",
+            "annotation": "",
+            "amount_requires_review": false
+          }
+        ],
+        "fee_source_url": "https://www.abertay.ac.uk/course-search/postgraduate-taught/mba-with-project-management-hybrid/",
         "fee_method": "course_page"
       },
       "status": "extracted"
@@ -5234,8 +5684,282 @@
     }
   ],
   "catalogue_counts": {
-    "postgraduate_taught": 31,
+    "postgraduate_taught": 36,
     "postgraduate_research": 33
   },
-  "catalogue_errors": []
+  "catalogue_errors": [],
+  "postgraduate_pending_source_failures": [
+    {
+      "kind": "postgraduate_taught",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-taught/construction-management/",
+      "source_title": "MSc Construction Management",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    },
+    {
+      "kind": "postgraduate_research",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-research/accounting-and-finance/",
+      "source_title": "Accounting and Finance MSc by Research, MPhil, PhD",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    },
+    {
+      "kind": "postgraduate_research",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-research/analytical-sensory-and-consumer-science-food-and-drink/",
+      "source_title": "Analytical, sensory and consumer science (food and drink) MSc by Research, MPhil, PhD",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    },
+    {
+      "kind": "postgraduate_research",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-research/applied-games/",
+      "source_title": "Applied Games MSc by Research, MPhil, PhD",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    },
+    {
+      "kind": "postgraduate_research",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-research/business-and-management/",
+      "source_title": "Business and Management MSc by Research, MPhil, PhD",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    },
+    {
+      "kind": "postgraduate_research",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-research/civil-structural-and-geotechnical-engineering/",
+      "source_title": "Civil, Structural and Geotechnical Engineering MSc by Research, MPhil, PhD",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    },
+    {
+      "kind": "postgraduate_research",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-research/computer-arts/",
+      "source_title": "Computer Arts MA by Research, MPhil, PhD",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    },
+    {
+      "kind": "postgraduate_research",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-research/computer-games-development-and-technology/",
+      "source_title": "Computer Games Development and Technology MSc by Research, MPhil, PhD",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    },
+    {
+      "kind": "postgraduate_research",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-research/computing/",
+      "source_title": "Computing MSc by Research, MPhil, PhD",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    },
+    {
+      "kind": "postgraduate_research",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-research/criminology/",
+      "source_title": "Criminology MA by Research; PhD; MPhil",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    },
+    {
+      "kind": "postgraduate_research",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-research/cyber-security/",
+      "source_title": "Cybersecurity MSc by Research, MPhil, PhD",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    },
+    {
+      "kind": "postgraduate_research",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-research/data-science-and-systems-modelling/",
+      "source_title": "Data Science and Systems Modelling MSc by Research, MPhil, PhD",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    },
+    {
+      "kind": "postgraduate_research",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-research/fingerprints-and-forensic-mark-visualisation/",
+      "source_title": "Fingerprints and Forensic Mark Visualisation MSc by Research, MPhil, PhD",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    },
+    {
+      "kind": "postgraduate_research",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-research/food-drink-science-technology/",
+      "source_title": "Food & Drink Science & Technology Novel & Sustainable Production including new product development",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    },
+    {
+      "kind": "postgraduate_research",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-research/game-art-and-animation/",
+      "source_title": "Game Art and Animation MSc by Research, MPhil, PhD",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    },
+    {
+      "kind": "postgraduate_research",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-research/game-design/",
+      "source_title": "Game Design MSc by Research, MPhil, PhD",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    },
+    {
+      "kind": "postgraduate_research",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-research/game-studies/",
+      "source_title": "Game Studies MSc by Research, MPhil, PhD",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    },
+    {
+      "kind": "postgraduate_research",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-research/high-intensity-exercise-and-performance-measures/",
+      "source_title": "High intensity exercise and performance measures MSc by Research, MPhil, PhD",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    },
+    {
+      "kind": "postgraduate_research",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-research/human-nutrition-dietary-patterns-and-physical-activity-linked-to-health-and-wellbeing-across-the-lifespan/",
+      "source_title": "Human nutrition, dietary patterns and physical activity linked to health and wellbeing across the lifespan",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    },
+    {
+      "kind": "postgraduate_research",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-research/immersive-experiences-and-technologies/",
+      "source_title": "Immersive Experiences and Technologies MSc by Research, MPhil, PhD",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    },
+    {
+      "kind": "postgraduate_research",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-research/impact-of-contaminants-on-metabolic-health/",
+      "source_title": "Impact of contaminants on metabolic health MSc by Research, MPhil, PhD",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    },
+    {
+      "kind": "postgraduate_research",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-research/infertility-and-sperm-function/",
+      "source_title": "Infertility and sperm function MSc by Research, MPhil, PhD",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    },
+    {
+      "kind": "postgraduate_research",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-research/interactive-sound-and-music/",
+      "source_title": "Interactive Sound and Music MSc by Research, MPhil, PhD",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    },
+    {
+      "kind": "postgraduate_research",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-research/law/",
+      "source_title": "Law LLM by Research, MPhil, PhD",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    },
+    {
+      "kind": "postgraduate_research",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-research/marketing/",
+      "source_title": "Marketing MSc by Research, MPhil, PhD",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    },
+    {
+      "kind": "postgraduate_research",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-research/mathematical-approaches-to-evaluate-health-risks-behaviour-and-interventions/",
+      "source_title": "Mathematical approaches to evaluate health risks, behaviour, and interventions MSc by Research, MPhil, PhD",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    },
+    {
+      "kind": "postgraduate_research",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-research/performance-and-play/",
+      "source_title": "Performance and Play MSc by Research, MPhil, PhD",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    },
+    {
+      "kind": "postgraduate_research",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-research/pluralism-as-a-framework-and-approach-to-counselling-and-social-and-health-interventions/",
+      "source_title": "Pluralism as a framework and approach to counselling and social and health interventions MSc by Research, MPhil, PhD",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    },
+    {
+      "kind": "postgraduate_research",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-research/postgraduate-research-opportunities-in-psychology/",
+      "source_title": "Postgraduate Research Opportunities in Psychology MSc by Research, MPhil, PhD",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    },
+    {
+      "kind": "postgraduate_research",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-research/professional-development-in-mental-health-nursing-and-counselling/",
+      "source_title": "Professional development in mental health nursing and counselling MSc by Research, MPhil, PhD",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    },
+    {
+      "kind": "postgraduate_research",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-research/sociology/",
+      "source_title": "Sociology MA by Research, MPhil, PhD",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    },
+    {
+      "kind": "postgraduate_research",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-research/sport-and-development-exercise-and-physical-activity-including-in-response-to-a-global-pandemic/",
+      "source_title": "Sport and development, exercise and physical activity (including in response to a global pandemic) MSc by Research, MPhil, PhD",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    },
+    {
+      "kind": "postgraduate_research",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-research/sustainable-environmental-and-water-management/",
+      "source_title": "Sustainable Environmental and Water Management MSc by Research, MPhil, PhD",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    },
+    {
+      "kind": "postgraduate_research",
+      "source_url": "https://www.abertay.ac.uk/course-search/postgraduate-research/welfare-and-wellbeing-in-sport/",
+      "source_title": "Welfare and Wellbeing in Sport MSc by Research, MPhil, PhD",
+      "status": "pending_source_extraction",
+      "reason": "No fee table found for 2026/27.",
+      "candidates": []
+    }
+  ]
 }

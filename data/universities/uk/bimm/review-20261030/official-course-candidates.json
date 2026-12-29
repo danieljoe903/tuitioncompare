@@ -1,0 +1,1019 @@
+{
+  "music": {
+    "title": "BA (Hons) Music",
+    "school": "music",
+    "source_url": "https://www.bimm.ac.uk/courses/ba-hons-music/",
+    "campuses": [
+      "London",
+      "Brighton",
+      "Bristol",
+      "Birmingham",
+      "Manchester",
+      "Berlin"
+    ],
+    "duration_months": [
+      36
+    ],
+    "study_modes": [
+      "full_time"
+    ],
+    "source_ref": "turn72view6",
+    "course_code": "W301",
+    "fee": null,
+    "intake_date": null,
+    "intake_year": null,
+    "fee_basis": null,
+    "note": null
+  },
+  "prod": {
+    "title": "BA (Hons) Music Production",
+    "school": "music",
+    "source_url": "https://www.bimm.ac.uk/courses/ba-hons-music-production/",
+    "campuses": [
+      "London",
+      "Brighton",
+      "Bristol",
+      "Birmingham",
+      "Manchester",
+      "Berlin"
+    ],
+    "duration_months": [
+      36,
+      72
+    ],
+    "study_modes": [
+      "full_time",
+      "part_time_UK_only"
+    ],
+    "source_ref": "turn72view7",
+    "course_code": "W373",
+    "fee": null,
+    "intake_date": null,
+    "intake_year": null,
+    "fee_basis": null,
+    "note": null
+  },
+  "business": {
+    "title": "BA (Hons) Music Business, Events and Media",
+    "school": "music",
+    "source_url": "https://www.bimm.ac.uk/courses/ba-hons-music-business-events-media/",
+    "campuses": [
+      "London",
+      "Brighton",
+      "Bristol",
+      "Birmingham",
+      "Manchester",
+      "Berlin",
+      "Dublin"
+    ],
+    "duration_months": [
+      36,
+      72
+    ],
+    "study_modes": [
+      "full_time",
+      "part_time_UK_only"
+    ],
+    "source_ref": "turn72view9",
+    "course_code": "N101",
+    "fee": null,
+    "intake_date": null,
+    "intake_year": null,
+    "fee_basis": null,
+    "note": null
+  },
+  "performance": {
+    "title": "BMus (Hons) Popular Music Performance",
+    "school": "music",
+    "source_url": "https://www.bimm.ac.uk/courses/bmus-hons-music-performance/",
+    "campuses": [
+      "London",
+      "Brighton",
+      "Bristol",
+      "Birmingham",
+      "Manchester",
+      "Berlin"
+    ],
+    "duration_months": [
+      36
+    ],
+    "study_modes": [
+      "full_time"
+    ],
+    "source_ref": "turn72view8",
+    "course_code": "W316",
+    "fee": null,
+    "intake_date": null,
+    "intake_year": null,
+    "fee_basis": null,
+    "note": null
+  },
+  "song": {
+    "title": "BMus (Hons) Songwriting",
+    "school": "music",
+    "source_url": "https://www.bimm.ac.uk/courses/bmus-hons-songwriting/",
+    "campuses": [
+      "London",
+      "Brighton",
+      "Bristol",
+      "Birmingham",
+      "Manchester",
+      "Berlin"
+    ],
+    "duration_months": [
+      36
+    ],
+    "study_modes": [
+      "full_time"
+    ],
+    "source_ref": "turn74view14",
+    "course_code": "3C45",
+    "fee": null,
+    "intake_date": null,
+    "intake_year": null,
+    "fee_basis": null,
+    "note": null
+  },
+  "perfprod": {
+    "title": "BA (Hons) Popular Music Performance & Music Production",
+    "school": "music",
+    "source_url": "https://www.bimm.ac.uk/courses/ba-hons-joint-music-performance-music-production/",
+    "campuses": [
+      "London",
+      "Brighton",
+      "Bristol",
+      "Birmingham",
+      "Manchester",
+      "Berlin"
+    ],
+    "duration_months": [
+      36
+    ],
+    "study_modes": [
+      "full_time"
+    ],
+    "source_ref": "turn73view8",
+    "course_code": "W382",
+    "fee": null,
+    "intake_date": null,
+    "intake_year": null,
+    "fee_basis": null,
+    "note": null
+  },
+  "songprod": {
+    "title": "BA (Hons) Songwriting & Music Production",
+    "school": "music",
+    "source_url": "https://www.bimm.ac.uk/courses/ba-hons-joint-songwriting-music-production/",
+    "campuses": [
+      "London",
+      "Brighton",
+      "Bristol",
+      "Birmingham",
+      "Manchester"
+    ],
+    "duration_months": [
+      36
+    ],
+    "study_modes": [
+      "full_time"
+    ],
+    "source_ref": "turn73view7",
+    "course_code": "3C49",
+    "fee": null,
+    "intake_date": null,
+    "intake_year": null,
+    "fee_basis": null,
+    "note": null
+  },
+  "perfsong": {
+    "title": "BMus (Hons) Popular Music Performance & Songwriting",
+    "school": "music",
+    "source_url": "https://www.bimm.ac.uk/courses/bmus-hons-joint-music-performance-songwriting/",
+    "campuses": [
+      "London",
+      "Brighton",
+      "Bristol",
+      "Birmingham",
+      "Manchester",
+      "Berlin"
+    ],
+    "duration_months": [
+      36
+    ],
+    "study_modes": [
+      "full_time"
+    ],
+    "source_ref": "turn74view15",
+    "course_code": "3C48",
+    "fee": null,
+    "intake_date": null,
+    "intake_year": null,
+    "fee_basis": null,
+    "note": null
+  },
+  "pmp": {
+    "title": "MA Popular Music Practice",
+    "school": "music",
+    "source_url": "https://www.bimm.ac.uk/courses/ma-popular-music-practice/",
+    "campuses": [
+      "London",
+      "Brighton",
+      "Bristol",
+      "Birmingham",
+      "Manchester",
+      "Berlin",
+      "Dublin"
+    ],
+    "duration_months": [
+      12,
+      24
+    ],
+    "study_modes": [
+      "full_time",
+      "part_time"
+    ],
+    "source_ref": "turn73view10",
+    "course_code": null,
+    "fee": null,
+    "intake_date": null,
+    "intake_year": null,
+    "fee_basis": null,
+    "note": null
+  },
+  "screenmusic": {
+    "title": "MA Music for Film, Media and Games",
+    "school": "music",
+    "source_url": "https://www.bimm.ac.uk/courses/ma-music-film-media-and-games/",
+    "campuses": [
+      "Brighton",
+      "Manchester",
+      "London",
+      "Berlin"
+    ],
+    "duration_months": [
+      12,
+      24
+    ],
+    "study_modes": [
+      "full_time",
+      "part_time"
+    ],
+    "source_ref": "turn73view9",
+    "course_code": null,
+    "fee": null,
+    "intake_date": null,
+    "intake_year": null,
+    "fee_basis": null,
+    "note": null
+  },
+  "creativebiz": {
+    "title": "MA Business for the Creative Industries",
+    "school": "music",
+    "source_url": "https://www.bimm.ac.uk/courses/ma-business-for-the-creative-industries/",
+    "campuses": [
+      "Birmingham",
+      "Brighton",
+      "Bristol",
+      "Berlin",
+      "London",
+      "Manchester"
+    ],
+    "duration_months": [
+      12,
+      24
+    ],
+    "study_modes": [
+      "full_time",
+      "part_time"
+    ],
+    "source_ref": "turn73view11",
+    "course_code": null,
+    "fee": null,
+    "intake_date": null,
+    "intake_year": null,
+    "fee_basis": null,
+    "note": null
+  },
+  "teaching": {
+    "title": "MA Learning & Teaching in Creative Industries",
+    "school": "music",
+    "source_url": "https://www.bimm.ac.uk/courses/ma-learning-teaching-creative-industries/",
+    "campuses": [
+      "Brighton",
+      "Bristol"
+    ],
+    "duration_months": [
+      12,
+      24
+    ],
+    "study_modes": [
+      "full_time",
+      "part_time"
+    ],
+    "source_ref": "turn73view12",
+    "course_code": null,
+    "fee": null,
+    "intake_date": null,
+    "intake_year": null,
+    "fee_basis": null,
+    "note": null
+  },
+  "certperf": {
+    "title": "CertHE Popular Music Performance",
+    "school": "music",
+    "source_url": "https://www.bimm.ac.uk/courses/cert-he-popular-music-performance/",
+    "campuses": [
+      "London",
+      "Berlin"
+    ],
+    "duration_months": [
+      12
+    ],
+    "study_modes": [
+      "full_time"
+    ],
+    "source_ref": "turn79view0",
+    "course_code": "W320",
+    "fee": null,
+    "intake_date": null,
+    "intake_year": null,
+    "fee_basis": null,
+    "note": "Official exit award depends on the named pathway; generic CertHE Music is not an exact title match."
+  },
+  "certprod": {
+    "title": "CertHE Music Production",
+    "school": "music",
+    "source_url": "https://www.bimm.ac.uk/courses/cert-he-music-production/",
+    "campuses": [
+      "London",
+      "Berlin"
+    ],
+    "duration_months": [
+      12
+    ],
+    "study_modes": [
+      "full_time"
+    ],
+    "source_ref": "turn79view1",
+    "course_code": "W322",
+    "fee": null,
+    "intake_date": null,
+    "intake_year": null,
+    "fee_basis": null,
+    "note": null
+  },
+  "acting": {
+    "title": "BA (Hons) Acting for Stage, Screen & Digital Media",
+    "school": "performers",
+    "source_url": "https://performerscollege.ac.uk/courses/ba-hons-acting-stage-screen-digital-media/",
+    "campuses": [
+      "Birmingham",
+      "Brighton",
+      "Essex",
+      "Manchester"
+    ],
+    "duration_months": [
+      36
+    ],
+    "study_modes": [
+      "full_time"
+    ],
+    "source_ref": "turn74view11",
+    "course_code": null,
+    "fee": null,
+    "intake_date": null,
+    "intake_year": null,
+    "fee_basis": null,
+    "note": null
+  },
+  "musical": {
+    "title": "BA (Hons) Musical Theatre",
+    "school": "performers",
+    "source_url": "https://performerscollege.ac.uk/courses/ba-hons-musical-theatre/",
+    "campuses": [
+      "Brighton",
+      "Manchester"
+    ],
+    "duration_months": [
+      36
+    ],
+    "study_modes": [
+      "full_time"
+    ],
+    "source_ref": "turn74view10",
+    "course_code": null,
+    "fee": null,
+    "intake_date": null,
+    "intake_year": null,
+    "fee_basis": null,
+    "note": null
+  },
+  "musicaldance": {
+    "title": "BA (Hons) Musical Theatre and Dance",
+    "school": "performers",
+    "source_url": "https://performerscollege.ac.uk/courses/ba-hons-musical-theatre-dance/",
+    "campuses": [
+      "Birmingham",
+      "Essex"
+    ],
+    "duration_months": [
+      36
+    ],
+    "study_modes": [
+      "full_time"
+    ],
+    "source_ref": "turn74view12",
+    "course_code": null,
+    "fee": null,
+    "intake_date": null,
+    "intake_year": null,
+    "fee_basis": null,
+    "note": null
+  },
+  "performtop": {
+    "title": "BA (Hons) Performing Arts (Top-Up)",
+    "school": "performers",
+    "source_url": "https://performerscollege.ac.uk/courses/ba-hons-performing-arts-top-up/",
+    "campuses": [
+      "Brighton",
+      "Manchester"
+    ],
+    "duration_months": [
+      12
+    ],
+    "study_modes": [
+      "full_time"
+    ],
+    "source_ref": "turn74view13",
+    "course_code": null,
+    "fee": null,
+    "intake_date": null,
+    "intake_year": null,
+    "fee_basis": null,
+    "note": "Final year entry only; programme page describes three years with final-year top-up route. One-year top-up also corroborated by official international prospectus (turn78search50)."
+  },
+  "choreo": {
+    "title": "MA Choreography",
+    "school": "performers",
+    "source_url": "https://performerscollege.ac.uk/courses/ma-choreography/",
+    "campuses": [
+      "Essex"
+    ],
+    "duration_months": [
+      12
+    ],
+    "study_modes": [
+      "full_time"
+    ],
+    "source_ref": "turn74view8",
+    "course_code": null,
+    "fee": "16500.00",
+    "intake_date": null,
+    "intake_year": null,
+    "fee_basis": null,
+    "note": "Current catalogue labels New for 2027, while a university news post describes September 2026 launch; intake/fee cohort requires resolution."
+  },
+  "pgacting": {
+    "title": "MA Professional Performance (Acting)",
+    "school": "performers",
+    "source_url": "https://performerscollege.ac.uk/courses/ma-professional-performance-acting/",
+    "campuses": [
+      "Birmingham"
+    ],
+    "duration_months": [
+      12
+    ],
+    "study_modes": [
+      "full_time"
+    ],
+    "source_ref": "turn74view7",
+    "course_code": null,
+    "fee": "19500.00",
+    "intake_date": null,
+    "intake_year": null,
+    "fee_basis": null,
+    "note": "Current New for 2027 catalogue label conflicts with September 2026 launch news; do not silently assign fee year."
+  },
+  "theatredirect": {
+    "title": "MA Theatre Directing",
+    "school": "performers",
+    "source_url": "https://performerscollege.ac.uk/courses/ma-theatre-directing/",
+    "campuses": [
+      "Birmingham"
+    ],
+    "duration_months": [
+      12
+    ],
+    "study_modes": [
+      "full_time"
+    ],
+    "source_ref": "turn74view9",
+    "course_code": null,
+    "fee": "16500.00",
+    "intake_date": null,
+    "intake_year": null,
+    "fee_basis": null,
+    "note": "Current New for 2027 catalogue label conflicts with September 2026 launch news; exact cohort pending."
+  },
+  "filmmaking": {
+    "title": "BA (Hons) Filmmaking",
+    "school": "film",
+    "source_url": "https://www.metfilmschool.ac.uk/courses/undergraduate/ba-filmmaking/",
+    "campuses": [
+      "London",
+      "Birmingham",
+      "Brighton",
+      "Leeds",
+      "Manchester",
+      "Berlin"
+    ],
+    "duration_months": [
+      36
+    ],
+    "study_modes": [],
+    "source_ref": "turn76view4",
+    "course_code": "W600",
+    "fee": "15950.00",
+    "intake_date": "2027-09-13",
+    "intake_year": 2027,
+    "fee_basis": "annual_tuition",
+    "note": null
+  },
+  "content": {
+    "title": "BA (Hons) Content, Media and Film Production",
+    "school": "film",
+    "source_url": "https://www.metfilmschool.ac.uk/courses/undergraduate/ba-content-media-film-production/",
+    "campuses": [
+      "London",
+      "Leeds",
+      "Birmingham"
+    ],
+    "duration_months": [
+      36
+    ],
+    "study_modes": [],
+    "source_ref": "turn76view1",
+    "course_code": "P3W6",
+    "fee": "15950.00",
+    "intake_date": "2027-09-13",
+    "intake_year": 2027,
+    "fee_basis": "annual_tuition",
+    "note": null
+  },
+  "filmBusiness": {
+    "title": "BA (Hons) Film Business & Production",
+    "school": "film",
+    "source_url": "https://www.metfilmschool.ac.uk/courses/undergraduate/ba-film-business-production/",
+    "campuses": [
+      "London",
+      "Brighton",
+      "Manchester"
+    ],
+    "duration_months": [
+      36
+    ],
+    "study_modes": [],
+    "source_ref": "turn76view3",
+    "course_code": "N400",
+    "fee": "15950.00",
+    "intake_date": "2027-09-13",
+    "intake_year": 2027,
+    "fee_basis": "annual_tuition",
+    "note": null
+  },
+  "hair": {
+    "title": "BA (Hons) Hair and Make-Up for Screen & Film",
+    "school": "film",
+    "source_url": "https://www.metfilmschool.ac.uk/courses/undergraduate/ba-hair-make-up/",
+    "campuses": [
+      "Brighton"
+    ],
+    "duration_months": [
+      36
+    ],
+    "study_modes": [],
+    "source_ref": "turn76view5",
+    "course_code": "W452",
+    "fee": "15950.00",
+    "intake_date": "2027-09-13",
+    "intake_year": 2027,
+    "fee_basis": "annual_tuition",
+    "note": null
+  },
+  "digital": {
+    "title": "BA (Hons) Digital Film Practice",
+    "school": "film",
+    "source_url": "https://www.metfilmschool.ac.uk/courses/undergraduate/ba-digital-film-practice/",
+    "campuses": [
+      "London"
+    ],
+    "duration_months": [
+      36
+    ],
+    "study_modes": [],
+    "source_ref": "turn80view6",
+    "course_code": null,
+    "fee": "15950.00",
+    "intake_date": "2027-09-13",
+    "intake_year": 2027,
+    "fee_basis": "annual_tuition",
+    "note": "Official UCAS guide lists BDVF (VFX) and BDPP (Post Production), but current shared page emphasises Post Production. Confirm named pathway option before using common price."
+  },
+  "screenacting": {
+    "title": "BA (Hons) Screen Acting (Two-Year)",
+    "school": "film",
+    "source_url": "https://www.metfilmschool.ac.uk/courses/undergraduate/ba-screen-acting/",
+    "campuses": [
+      "London"
+    ],
+    "duration_months": [
+      24
+    ],
+    "study_modes": [],
+    "source_ref": "turn83view1",
+    "course_code": null,
+    "fee": "23950.00",
+    "intake_date": "2027-09-13",
+    "intake_year": 2027,
+    "fee_basis": "conflict_per_year_vs_course_total",
+    "note": "Dated rows say per year while their introduction says prices cover course duration; resolve before net tuition or annual/total conversion."
+  },
+  "actscreen": {
+    "title": "BA (Hons) Acting for Screen",
+    "school": "film",
+    "source_url": "https://www.metfilmschool.ac.uk/courses/undergraduate/ba-acting-for-screen/",
+    "campuses": [
+      "Leeds"
+    ],
+    "duration_months": [
+      36
+    ],
+    "study_modes": [
+      "full_time"
+    ],
+    "source_ref": "turn75view0",
+    "course_code": "W4P3",
+    "fee": "15950.00",
+    "intake_date": "2027-09-13",
+    "intake_year": 2027,
+    "fee_basis": "annual_tuition",
+    "note": null
+  },
+  "filmtop": {
+    "title": "BA (Hons) Filmmaking Top-Up",
+    "school": "film",
+    "source_url": "https://www.metfilmschool.ac.uk/courses/undergraduate/ba-filmmaking-top-up/",
+    "campuses": [
+      "Birmingham",
+      "Brighton",
+      "Manchester",
+      "Berlin"
+    ],
+    "duration_months": [
+      12
+    ],
+    "study_modes": [],
+    "source_ref": "turn84view2",
+    "course_code": "W610",
+    "fee": "15950.00",
+    "intake_date": "2027-09-13",
+    "intake_year": 2027,
+    "fee_basis": "total_programme_fee",
+    "note": null
+  },
+  "screenCert": {
+    "title": "CertHE Screen and Film",
+    "school": "film",
+    "source_url": "https://www.metfilmschool.ac.uk/courses/undergraduate/cert-he-screen-and-film/",
+    "campuses": [
+      "Brighton",
+      "Berlin"
+    ],
+    "duration_months": [
+      12
+    ],
+    "study_modes": [],
+    "source_ref": "turn83view0",
+    "course_code": "C100",
+    "fee": "16950.00",
+    "intake_date": "2027-09-13",
+    "intake_year": 2027,
+    "fee_basis": "total_programme_fee",
+    "note": "Berlin EUR16,950; Brighton GBP15,950. Do not apply UK currency to Berlin."
+  },
+  "cine": {
+    "title": "MA Cinematography",
+    "school": "film",
+    "source_url": "https://www.metfilmschool.ac.uk/courses/postgraduate/ma-cinematography/",
+    "campuses": [
+      "London",
+      "Leeds",
+      "Berlin"
+    ],
+    "duration_months": [
+      12
+    ],
+    "study_modes": [],
+    "source_ref": "turn76view8",
+    "course_code": null,
+    "fee": "26500.00",
+    "intake_date": "2027-09-20",
+    "intake_year": 2027,
+    "fee_basis": "total_programme_fee",
+    "note": null
+  },
+  "direct": {
+    "title": "MA Directing",
+    "school": "film",
+    "source_url": "https://www.metfilmschool.ac.uk/courses/postgraduate/ma-directing/",
+    "campuses": [
+      "London",
+      "Leeds",
+      "Berlin"
+    ],
+    "duration_months": [
+      12
+    ],
+    "study_modes": [],
+    "source_ref": "turn76view9",
+    "course_code": null,
+    "fee": "26500.00",
+    "intake_date": "2027-09-20",
+    "intake_year": 2027,
+    "fee_basis": "total_programme_fee",
+    "note": null
+  },
+  "producing": {
+    "title": "MA Producing",
+    "school": "film",
+    "source_url": "https://www.metfilmschool.ac.uk/courses/postgraduate/ma-producing/",
+    "campuses": [
+      "London",
+      "Berlin"
+    ],
+    "duration_months": [
+      12
+    ],
+    "study_modes": [],
+    "source_ref": "turn76view11",
+    "course_code": null,
+    "fee": "24000.00",
+    "intake_date": "2027-09-20",
+    "intake_year": 2027,
+    "fee_basis": "total_programme_fee",
+    "note": null
+  },
+  "screenMA": {
+    "title": "MA Screen Acting",
+    "school": "film",
+    "source_url": "https://www.metfilmschool.ac.uk/courses/postgraduate/ma-screen-acting/",
+    "campuses": [
+      "London",
+      "Berlin"
+    ],
+    "duration_months": [
+      12
+    ],
+    "study_modes": [],
+    "source_ref": "turn76view13",
+    "course_code": null,
+    "fee": "22000.00",
+    "intake_date": "2027-09-20",
+    "intake_year": 2027,
+    "fee_basis": "total_programme_fee",
+    "note": null
+  },
+  "writingMA": {
+    "title": "MA Screenwriting",
+    "school": "film",
+    "source_url": "https://www.metfilmschool.ac.uk/courses/postgraduate/ma-screenwriting/",
+    "campuses": [
+      "London",
+      "Leeds",
+      "Berlin"
+    ],
+    "duration_months": [
+      12
+    ],
+    "study_modes": [],
+    "source_ref": "turn76view14",
+    "course_code": null,
+    "fee": "23000.00",
+    "intake_date": "2027-09-20",
+    "intake_year": 2027,
+    "fee_basis": "total_programme_fee",
+    "note": null
+  },
+  "doc": {
+    "title": "MA Documentary and Factual",
+    "school": "film",
+    "source_url": "https://www.metfilmschool.ac.uk/courses/postgraduate/ma-documentary-factual/",
+    "campuses": [
+      "Berlin"
+    ],
+    "duration_months": [
+      12
+    ],
+    "study_modes": [],
+    "source_ref": "turn76view10",
+    "course_code": null,
+    "fee": "20500.00",
+    "intake_date": "2027-09-20",
+    "intake_year": 2027,
+    "fee_basis": "total_programme_fee",
+    "note": null
+  },
+  "screenfilm": {
+    "title": "MA Screen & Film Production",
+    "school": "film",
+    "source_url": "https://www.metfilmschool.ac.uk/courses/postgraduate/ma-screen-film-production/",
+    "campuses": [
+      "Birmingham",
+      "Brighton",
+      "Manchester",
+      "Leeds",
+      "Berlin"
+    ],
+    "duration_months": [
+      12,
+      24
+    ],
+    "study_modes": [
+      "full_time",
+      "part_time"
+    ],
+    "source_ref": "turn84view0",
+    "course_code": null,
+    "fee": "16500.00",
+    "intake_date": "2027-09-20",
+    "intake_year": 2027,
+    "fee_basis": "full_time_course_fee",
+    "note": "Part-time paragraph GBP5,475 per year does not establish an international part-time fee; do not halve international FT amount. Explicit FT scope can be reviewed separately."
+  },
+  "games": {
+    "title": "BA (Hons) Games Design and Development",
+    "school": "games",
+    "source_url": "https://www.metstudios.ac.uk/courses/undergraduate/ba-games-design-and-development/",
+    "campuses": [
+      "Brighton"
+    ],
+    "duration_months": [
+      36
+    ],
+    "study_modes": [],
+    "source_ref": "turn76view15",
+    "course_code": null,
+    "fee": "15950.00",
+    "intake_date": "2026-09-14",
+    "intake_year": 2026,
+    "fee_basis": "annual_tuition",
+    "note": null
+  },
+  "gamesart": {
+    "title": "BA (Hons) Games Art and Technology",
+    "school": "games",
+    "source_url": "https://www.metstudios.ac.uk/courses/undergraduate/ba-games-art-and-technology/",
+    "campuses": [
+      "Brighton"
+    ],
+    "duration_months": [
+      36
+    ],
+    "study_modes": [],
+    "source_ref": "turn76view16",
+    "course_code": null,
+    "fee": "15950.00",
+    "intake_date": "2026-09-14",
+    "intake_year": 2026,
+    "fee_basis": "annual_tuition",
+    "note": null
+  },
+  "dubsong": {
+    "title": "BA (Hons) Commercial Modern Music – Songwriting",
+    "school": "dublin",
+    "source_url": "https://www.bimm.ie/courses/ba-hons-commercial-modern-music-songwriting/",
+    "campuses": [
+      "Dublin"
+    ],
+    "duration_months": [
+      48
+    ],
+    "study_modes": [
+      "full_time"
+    ],
+    "source_ref": "turn79view4",
+    "course_code": null,
+    "fee": "13500.00",
+    "intake_date": null,
+    "intake_year": null,
+    "fee_basis": "annual_tuition",
+    "note": "Awarded by TU Dublin; page price has no independently established intake academic year."
+  },
+  "dubperf": {
+    "title": "BA (Hons) Commercial Modern Music – Guitar, Bass, Drums and Vocals",
+    "school": "dublin",
+    "source_url": "https://www.bimm.ie/courses/ba-hons-commercial-modern-music/",
+    "campuses": [
+      "Dublin"
+    ],
+    "duration_months": [
+      48
+    ],
+    "study_modes": [
+      "full_time"
+    ],
+    "source_ref": "turn79view3",
+    "course_code": null,
+    "fee": "13500.00",
+    "intake_date": null,
+    "intake_year": null,
+    "fee_basis": "annual_tuition",
+    "note": "Awarded by TU Dublin; page price has no independently established intake academic year."
+  },
+  "dubprod": {
+    "title": "BA (Hons) Commercial Modern Music – Music Production",
+    "school": "dublin",
+    "source_url": "https://www.bimm.ie/courses/ba-hons-commercial-modern-music-production/",
+    "campuses": [
+      "Dublin"
+    ],
+    "duration_months": [
+      48
+    ],
+    "study_modes": [
+      "full_time"
+    ],
+    "source_ref": "turn79view2",
+    "course_code": null,
+    "fee": "13500.00",
+    "intake_date": null,
+    "intake_year": null,
+    "fee_basis": "annual_tuition",
+    "note": "Awarded by TU Dublin; page price has no independently established intake academic year."
+  },
+  "dubdip": {
+    "title": "Foundation Diploma in Professional Musicianship",
+    "school": "dublin",
+    "source_url": "https://www.bimm.ie/courses/foundation-diploma-professional-musicianship/",
+    "campuses": [
+      "Dublin"
+    ],
+    "duration_months": [
+      12
+    ],
+    "study_modes": [
+      "part_time"
+    ],
+    "source_ref": "turn79view6",
+    "course_code": null,
+    "fee": "10950.00",
+    "intake_date": null,
+    "intake_year": null,
+    "fee_basis": "total_course_fee",
+    "note": "Instrumental/singing pathway or Songwriting must be selected; nominal credits 60 CATS/30 ECTS, not a full-time BA foundation year."
+  },
+  "dubdipprod": {
+    "title": "Foundation Diploma in Music and Audio Production",
+    "school": "dublin",
+    "source_url": "https://www.bimm.ie/courses/foundation-diploma-music-audio-production/",
+    "campuses": [
+      "Dublin"
+    ],
+    "duration_months": [
+      12
+    ],
+    "study_modes": [
+      "part_time"
+    ],
+    "source_ref": "turn79view5",
+    "course_code": null,
+    "fee": "10950.00",
+    "intake_date": null,
+    "intake_year": null,
+    "fee_basis": "total_course_fee",
+    "note": null
+  },
+  "dubMA": {
+    "title": "MA Popular Music Practice",
+    "school": "dublin",
+    "source_url": "https://www.bimm.ie/courses/ma-popular-music-practice/",
+    "campuses": [
+      "Dublin"
+    ],
+    "duration_months": [
+      12,
+      24
+    ],
+    "study_modes": [
+      "full_time",
+      "part_time"
+    ],
+    "source_ref": "turn85view0",
+    "course_code": null,
+    "fee": "16950.00",
+    "intake_date": null,
+    "intake_year": null,
+    "fee_basis": "annual_tuition",
+    "note": "Fee page not tied to exact intake year/mode; do not apply full-time amount to two-year part-time option."
+  }
+}

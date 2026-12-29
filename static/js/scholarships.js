@@ -249,6 +249,19 @@ function createScholarshipCard(scholarship, index) {
     
     // Parse requirements
     const requirements = scholarship.requirements ? scholarship.requirements.split(';').filter(r => r.trim()) : [];
+
+    const feeRuleStatus = scholarship.calculation_status === 'verified'
+        ? `Eligibility rule verified for ${scholarship.academic_year || 'the recorded year'}; award calculation uses the published conditions.`
+        : `Eligibility or award terms are pending review${scholarship.academic_year ? ` for ${scholarship.academic_year}` : ''}; no automatic deduction is assumed.`;
+    const amountTiers = scholarship.calculation_rule?.amount_tiers || [];
+    const amountTierHtml = amountTiers.length ? `
+        <div class="mb-3 text-sm text-SlateBlueText dark:text-opacity-80">
+            <strong>Published award tiers:</strong>
+            <ul class="list-disc list-inside mt-1">
+                ${amountTiers.map(tier => `<li>${tier.label || 'Eligibility tier'}: ${tier.currency || scholarship.currency} ${tier.value}</li>`).join('')}
+            </ul>
+        </div>
+    ` : '';
     
     card.innerHTML = `
         <div class="flex justify-between items-start mb-4">
@@ -259,6 +272,11 @@ function createScholarshipCard(scholarship, index) {
         <div class="mb-3 text-sm text-primary font-semibold">
             ${universityName}
         </div>
+
+        <p class="mb-3 text-sm ${scholarship.calculation_status === 'verified' ? 'text-green-700' : 'text-amber-700'}">
+            ${feeRuleStatus}
+        </p>
+        ${amountTierHtml}
         
         <div class="space-y-2 mb-4">
             <p class="text-SlateBlueText dark:text-opacity-80">

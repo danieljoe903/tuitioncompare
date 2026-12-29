@@ -1,0 +1,100 @@
+{
+  "owner": "bangor_biology_music_review_v1",
+  "university_id": "UK008",
+  "generated_at": "2026-10-28T11:42:11.284099+00:00",
+  "database_changes": false,
+  "mappings_approved": false,
+  "evidence_collected_at_runtime": false,
+  "review_basis": "Official-source findings reviewed on 28 October 2026; this command does not fetch or revalidate sources.",
+  "records": [
+    {
+      "currency": "GBP",
+      "fee_source_url": "https://www.bangor.ac.uk/international/fees",
+      "fee_candidate_intake": "September 2026",
+      "fee_candidate_academic_year": "2026/27",
+      "fee_candidate_basis": "annual_tuition",
+      "fee_candidate_verified_for_proposed_intake": false,
+      "selected_fee": null,
+      "scholarship_deduction": null,
+      "deposit_amount": null,
+      "reviewed_on": "2026-10-28",
+      "evidence_revalidated_by_command": false,
+      "scholarship_followup": "Exact applicable applicant award must be confirmed; no deduction assigned while the applicable tuition remains unverified.",
+      "deposit_followup": "Amount and deadline remain offer-letter specific, subject to applicant/CAS assessment. No numeric deposit or later-year policy assumed.",
+      "course_id": "C_UK008_57",
+      "title": "MSc Medical Molecular Biology with Genetics",
+      "status": "september_2027_route_supported_fee_pending",
+      "source_urls": [
+        "https://www.bangor.ac.uk/courses/postgraduate-taught/medical-molecular-biology-with-genetics",
+        "https://www.bangor.ac.uk/courses?term=molecular+biology"
+      ],
+      "published_duration": "1 year full-time",
+      "detail_proposal": {
+        "course_url": "https://www.bangor.ac.uk/courses/postgraduate-taught/medical-molecular-biology-with-genetics",
+        "start_month": "September",
+        "start_year": 2027,
+        "duration": "1 Year",
+        "study_mode": "full_time",
+        "academic_year": "2027/28"
+      },
+      "fee_candidate": "26000.00",
+      "bench_fee_note": "The September 2026 published GBP 26,000 includes a GBP 5,000 bench fee. Do not add it again or assume the same amount for September 2027.",
+      "unresolved_reason": "Official course page and catalogue support September 2027, one year full-time. The named GBP 26,000 annual fee is in the September 2026 column only. Obtain the applicable 2027/28 international fee before displaying tuition or calculating deductions.",
+      "stored_course": {
+        "title": "MSc Medical Molecular Biology with Genetics",
+        "course_url": "www.bangor.ac.uk",
+        "level": "PG",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "location": "Main Campus Bangor",
+        "is_active": true
+      }
+    },
+    {
+      "currency": "GBP",
+      "fee_source_url": "https://www.bangor.ac.uk/international/fees",
+      "fee_candidate_intake": "September 2026",
+      "fee_candidate_academic_year": "2026/27",
+      "fee_candidate_basis": "annual_tuition",
+      "fee_candidate_verified_for_proposed_intake": false,
+      "selected_fee": null,
+      "scholarship_deduction": null,
+      "deposit_amount": null,
+      "reviewed_on": "2026-10-28",
+      "evidence_revalidated_by_command": false,
+      "scholarship_followup": "Exact applicable applicant award must be confirmed; no deduction assigned while the applicable tuition remains unverified.",
+      "deposit_followup": "Amount and deadline remain offer-letter specific, subject to applicant/CAS assessment. No numeric deposit or later-year policy assumed.",
+      "course_id": "C_UK008_59",
+      "title": "MA Music Education",
+      "status": "upcoming_intake_mode_and_fee_pending",
+      "source_urls": [
+        "https://www.bangor.ac.uk/courses/postgraduate-taught/music-education-ma"
+      ],
+      "published_duration": "1 year listed; full-time and part-time options listed; exact part-time duration not established",
+      "detail_proposal": {
+        "course_url": "https://www.bangor.ac.uk/courses/postgraduate-taught/music-education-ma"
+      },
+      "fee_candidate": "22500.00",
+      "unresolved_reason": "Exact MA found; page advertises September 2026. The GBP 22,500 annual fee belongs to September 2026 / 2026/27. Confirm the next recruiting intake, chosen mode and mode-specific duration, then its applicable international fee. Do not infer September 2027 from a September start month.",
+      "stored_course": {
+        "title": "MA Music Education",
+        "course_url": "www.bangor.ac.uk",
+        "level": "PG",
+        "start_month": "September",
+        "start_year": 2026,
+        "duration": "1 Year",
+        "location": "Main Campus Bangor",
+        "is_active": true
+      }
+    }
+  ],
+  "reviewed_records": 2,
+  "intake_detail_proposals": 1,
+  "fee_statement_assessment": "The 2027/28 Fee Limit Statement addresses regulated home fees; it does not establish these international postgraduate prices.",
+  "fee_statement_source_url": "https://www.bangor.ac.uk/tuition-fees",
+  "verified_fee_proposals": 0,
+  "scholarship_amounts_assigned": 0,
+  "deposit_amounts_assigned": 0,
+  "final_audit_instruction": "Include these unresolved course reasons in Bangor final handoff; they remain outstanding fee reviews. Do not count this report as fee verification."
+}

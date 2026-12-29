@@ -1,0 +1,967 @@
+{
+  "owner": "newman_january6_v1",
+  "assessment_date": "2026-11-05",
+  "records": [
+    {
+      "course_id": "C_UK013_34",
+      "before_course": {
+        "course_id": "C_UK013_34",
+        "university_id": "UK013",
+        "subject_id": 33,
+        "title": "MSc Advanced Computer Science",
+        "level": "PG",
+        "overview": "Deepening knowledge in cloud architecture, enterprise systems, and software engineering.",
+        "modules": "Cloud Computing, Software Quality, Advanced Algorithms, Thesis",
+        "entry_requirements": "2.2 Honours (STEM); IELTS 6.5 (6.0)",
+        "duration": "1 Year",
+        "location": "Birmingham Campus",
+        "start_year": 2026,
+        "start_month": "January",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "January",
+        "course_url": "www.newman.ac.uk",
+        "created_at": "2026-03-28T18:15:07.686758+00:00",
+        "updated_at": "2026-03-28T18:15:07.686793+00:00"
+      },
+      "after_course": {
+        "course_id": "C_UK013_34",
+        "university_id": "UK013",
+        "subject_id": 33,
+        "title": "MSc Advanced Computer Science",
+        "level": "PG",
+        "overview": "Deepening knowledge in cloud architecture, enterprise systems, and software engineering.",
+        "modules": "Cloud Computing, Software Quality, Advanced Algorithms, Thesis",
+        "entry_requirements": "2.2 Honours (STEM); IELTS 6.5 (6.0)",
+        "duration": "1 Year",
+        "location": "Birmingham Campus",
+        "start_year": 2027,
+        "start_month": "January",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "January",
+        "course_url": "https://newman.ac.uk/courses/course/msc-advanced-computer-science/",
+        "created_at": "2026-03-28T18:15:07.686758+00:00",
+        "updated_at": "2026-03-28T18:15:07.686793+00:00"
+      },
+      "qualification": "MSc",
+      "duration_months": 12,
+      "amount": "13500.00",
+      "currency": "GBP",
+      "academic_year": "2026/27",
+      "intake_month": "January",
+      "intake_year": 2027,
+      "intake_start": "2027-01-14",
+      "mode_id": "9767",
+      "course_url": "https://newman.ac.uk/courses/course/msc-advanced-computer-science/",
+      "portal_url": "https://my.newman.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MSS1ACOM1NWFA&code2=0042",
+      "source_keys": [
+        "39ba609bd83095a7",
+        "aa969be82b126f0e",
+        "07db1f4d253a3748",
+        "9479b0f839fcd481",
+        "70464966eff0dd15",
+        "0f93ccfe5e544a47",
+        "06fcd4d1473fa727",
+        "9f63a7f2e3940600"
+      ],
+      "fee_basis": "full_time_course_fee",
+      "comparison_period": "programme_total",
+      "study_mode": "full_time",
+      "public_delivery_note": "Programme delivery/site not silently inferred; current exact offer confirmation required for quoting.",
+      "stored_location_is_not_new_verified_delivery_evidence": true,
+      "accept_intake_change_required": true,
+      "alternative_month": false,
+      "portal_selection": {
+        "title": "MSc Advanced Computer Science",
+        "code": "MSS1ACOM1NWFA",
+        "sequence": "0042",
+        "start_date": "14/Jan/2027",
+        "study_mode": "FULL-TIME",
+        "academic_year": "26/27"
+      }
+    },
+    {
+      "course_id": "C_UK013_38",
+      "before_course": {
+        "course_id": "C_UK013_38",
+        "university_id": "UK013",
+        "subject_id": 33,
+        "title": "MSc Computer Science (Conversion)",
+        "level": "PG",
+        "overview": "Intensive pathway for non-CS graduates to enter the software development and IT industry.",
+        "modules": "Programming, Database Design, Web Technologies, Software Engineering",
+        "entry_requirements": "2.2 Honours (Any Subject); IELTS 6.5 (6.0)",
+        "duration": "1 Year",
+        "location": "Birmingham Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.newman.ac.uk",
+        "created_at": "2026-03-28T18:15:07.788717+00:00",
+        "updated_at": "2026-03-28T18:15:07.788754+00:00"
+      },
+      "after_course": {
+        "course_id": "C_UK013_38",
+        "university_id": "UK013",
+        "subject_id": 33,
+        "title": "MSc Computer Science (Conversion)",
+        "level": "PG",
+        "overview": "Intensive pathway for non-CS graduates to enter the software development and IT industry.",
+        "modules": "Programming, Database Design, Web Technologies, Software Engineering",
+        "entry_requirements": "2.2 Honours (Any Subject); IELTS 6.5 (6.0)",
+        "duration": "1 Year",
+        "location": "Birmingham Campus",
+        "start_year": 2027,
+        "start_month": "January",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "January",
+        "course_url": "https://newman.ac.uk/courses/course/msc-computer-science-conversion/",
+        "created_at": "2026-03-28T18:15:07.788717+00:00",
+        "updated_at": "2026-03-28T18:15:07.788754+00:00"
+      },
+      "qualification": "MSc",
+      "duration_months": 12,
+      "amount": "13500.00",
+      "currency": "GBP",
+      "academic_year": "2026/27",
+      "intake_month": "January",
+      "intake_year": 2027,
+      "intake_start": "2027-01-14",
+      "mode_id": "9761",
+      "course_url": "https://newman.ac.uk/courses/course/msc-computer-science-conversion/",
+      "portal_url": "https://my.newman.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MSS1COMP1NWFA&code2=0042",
+      "source_keys": [
+        "7209cfee78dd62d7",
+        "e54b840adcb972cd",
+        "d2197df1d23a5d3a",
+        "9479b0f839fcd481",
+        "70464966eff0dd15",
+        "0f93ccfe5e544a47",
+        "06fcd4d1473fa727",
+        "9f63a7f2e3940600"
+      ],
+      "fee_basis": "full_time_course_fee",
+      "comparison_period": "programme_total",
+      "study_mode": "full_time",
+      "public_delivery_note": "Programme delivery/site not silently inferred; current exact offer confirmation required for quoting.",
+      "stored_location_is_not_new_verified_delivery_evidence": true,
+      "accept_intake_change_required": true,
+      "alternative_month": true,
+      "portal_selection": {
+        "title": "MSc Computer Science (conversion)",
+        "code": "MSS1COMP1NWFA",
+        "sequence": "0042",
+        "start_date": "14/Jan/2027",
+        "study_mode": "FULL-TIME",
+        "academic_year": "26/27"
+      }
+    },
+    {
+      "course_id": "C_UK013_40",
+      "before_course": {
+        "course_id": "C_UK013_40",
+        "university_id": "UK013",
+        "subject_id": 39,
+        "title": "MSc Data Science (Conversion)",
+        "level": "PG",
+        "overview": "A conversion master's for analyzing big data and machine learning for business intelligence.",
+        "modules": "Machine Learning, SQL, Big Data Tools, Statistical Modelling",
+        "entry_requirements": "2.2 Honours; IELTS 6.5 (6.0)",
+        "duration": "1 Year",
+        "location": "Birmingham Campus",
+        "start_year": 2026,
+        "start_month": "January",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "January",
+        "course_url": "www.newman.ac.uk",
+        "created_at": "2026-03-28T18:15:07.847467+00:00",
+        "updated_at": "2026-03-28T18:15:07.847510+00:00"
+      },
+      "after_course": {
+        "course_id": "C_UK013_40",
+        "university_id": "UK013",
+        "subject_id": 39,
+        "title": "MSc Data Science (Conversion)",
+        "level": "PG",
+        "overview": "A conversion master's for analyzing big data and machine learning for business intelligence.",
+        "modules": "Machine Learning, SQL, Big Data Tools, Statistical Modelling",
+        "entry_requirements": "2.2 Honours; IELTS 6.5 (6.0)",
+        "duration": "1 Year",
+        "location": "Birmingham Campus",
+        "start_year": 2027,
+        "start_month": "January",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "January",
+        "course_url": "https://newman.ac.uk/courses/course/msc-data-science-conversion/",
+        "created_at": "2026-03-28T18:15:07.847467+00:00",
+        "updated_at": "2026-03-28T18:15:07.847510+00:00"
+      },
+      "qualification": "MSc",
+      "duration_months": 12,
+      "amount": "13500.00",
+      "currency": "GBP",
+      "academic_year": "2026/27",
+      "intake_month": "January",
+      "intake_year": 2027,
+      "intake_start": "2027-01-14",
+      "mode_id": "9764",
+      "course_url": "https://newman.ac.uk/courses/course/msc-data-science-conversion/",
+      "portal_url": "https://my.newman.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MSS1DATA1NWFA&code2=0042",
+      "source_keys": [
+        "66ee59fdfb7ebf80",
+        "f4aa7620b34ae7b0",
+        "636772d2fdbc1d0c",
+        "9479b0f839fcd481",
+        "70464966eff0dd15",
+        "0f93ccfe5e544a47",
+        "06fcd4d1473fa727",
+        "9f63a7f2e3940600"
+      ],
+      "fee_basis": "full_time_course_fee",
+      "comparison_period": "programme_total",
+      "study_mode": "full_time",
+      "public_delivery_note": "Programme delivery/site not silently inferred; current exact offer confirmation required for quoting.",
+      "stored_location_is_not_new_verified_delivery_evidence": true,
+      "accept_intake_change_required": true,
+      "alternative_month": false,
+      "portal_selection": {
+        "title": "MSc Data Science (conversion)",
+        "code": "MSS1DATA1NWFA",
+        "sequence": "0042",
+        "start_date": "14/Jan/2027",
+        "study_mode": "FULL-TIME",
+        "academic_year": "26/27"
+      }
+    },
+    {
+      "course_id": "C_UK013_41",
+      "before_course": {
+        "course_id": "C_UK013_41",
+        "university_id": "UK013",
+        "subject_id": 47,
+        "title": "MA Education",
+        "level": "PG",
+        "overview": "Exploring the diverse factors that influence educational success in global societies.",
+        "modules": "Psychology of Learning, Educational Policy, Inclusion, Research",
+        "entry_requirements": "2.2 Honours; Experience preferred; IELTS 6.5 (6.0)",
+        "duration": "1 Year",
+        "location": "Birmingham Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.newman.ac.uk",
+        "created_at": "2026-03-28T18:15:07.881022+00:00",
+        "updated_at": "2026-03-28T18:15:07.881065+00:00"
+      },
+      "after_course": {
+        "course_id": "C_UK013_41",
+        "university_id": "UK013",
+        "subject_id": 47,
+        "title": "MA Education",
+        "level": "PG",
+        "overview": "Exploring the diverse factors that influence educational success in global societies.",
+        "modules": "Psychology of Learning, Educational Policy, Inclusion, Research",
+        "entry_requirements": "2.2 Honours; Experience preferred; IELTS 6.5 (6.0)",
+        "duration": "1 Year",
+        "location": "Birmingham Campus",
+        "start_year": 2027,
+        "start_month": "January",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "January",
+        "course_url": "https://newman.ac.uk/courses/course/master-of-arts-in-education-2/",
+        "created_at": "2026-03-28T18:15:07.881022+00:00",
+        "updated_at": "2026-03-28T18:15:07.881065+00:00"
+      },
+      "qualification": "MA",
+      "duration_months": 12,
+      "amount": "13500.00",
+      "currency": "GBP",
+      "academic_year": "2026/27",
+      "intake_month": "January",
+      "intake_year": 2027,
+      "intake_start": "2027-01-13",
+      "mode_id": "23372",
+      "course_url": "https://newman.ac.uk/courses/course/master-of-arts-in-education-2/",
+      "portal_url": "https://my.newman.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MAS1EDUC3NWFA&code2=0042",
+      "source_keys": [
+        "1b1d5721da1f5628",
+        "b40909a2b49eb096",
+        "90a26066d3d80a5c",
+        "9479b0f839fcd481",
+        "70464966eff0dd15",
+        "0f93ccfe5e544a47",
+        "06fcd4d1473fa727",
+        "9f63a7f2e3940600"
+      ],
+      "fee_basis": "full_time_course_fee",
+      "comparison_period": "programme_total",
+      "study_mode": "full_time",
+      "public_delivery_note": "Programme delivery/site not silently inferred; current exact offer confirmation required for quoting.",
+      "stored_location_is_not_new_verified_delivery_evidence": true,
+      "accept_intake_change_required": true,
+      "alternative_month": true,
+      "portal_selection": {
+        "title": "MA Education (Full-Time) 1yr",
+        "code": "MAS1EDUC3NWFA",
+        "sequence": "0042",
+        "start_date": "13/Jan/2027",
+        "study_mode": "FULL-TIME",
+        "academic_year": "26/27"
+      }
+    },
+    {
+      "course_id": "C_UK013_47",
+      "before_course": {
+        "course_id": "C_UK013_47",
+        "university_id": "UK013",
+        "subject_id": 23,
+        "title": "MSc International Business Management",
+        "level": "PG",
+        "overview": "Strategic introduction to how organizations operate across borders in a globalized trade era.",
+        "modules": "Global Strategy, Cross Cultural Management, Marketing, Finance",
+        "entry_requirements": "2.2 Honours; IELTS 6.5 (6.0)",
+        "duration": "1 Year",
+        "location": "Birmingham Campus",
+        "start_year": 2026,
+        "start_month": "May",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "May",
+        "course_url": "www.newman.ac.uk",
+        "created_at": "2026-03-28T18:15:08.063714+00:00",
+        "updated_at": "2026-03-28T18:15:08.063741+00:00"
+      },
+      "after_course": {
+        "course_id": "C_UK013_47",
+        "university_id": "UK013",
+        "subject_id": 23,
+        "title": "MSc International Business Management",
+        "level": "PG",
+        "overview": "Strategic introduction to how organizations operate across borders in a globalized trade era.",
+        "modules": "Global Strategy, Cross Cultural Management, Marketing, Finance",
+        "entry_requirements": "2.2 Honours; IELTS 6.5 (6.0)",
+        "duration": "1 Year",
+        "location": "Birmingham Campus",
+        "start_year": 2027,
+        "start_month": "January",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "January",
+        "course_url": "https://newman.ac.uk/courses/course/msc-international-business-management/",
+        "created_at": "2026-03-28T18:15:08.063714+00:00",
+        "updated_at": "2026-03-28T18:15:08.063741+00:00"
+      },
+      "qualification": "MSc",
+      "duration_months": 12,
+      "amount": "13500.00",
+      "currency": "GBP",
+      "academic_year": "2026/27",
+      "intake_month": "January",
+      "intake_year": 2027,
+      "intake_start": "2027-01-15",
+      "mode_id": "10205",
+      "course_url": "https://newman.ac.uk/courses/course/msc-international-business-management/",
+      "portal_url": "https://my.newman.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MSS1INBM1NWFA&code2=0042",
+      "source_keys": [
+        "eee6983286967e68",
+        "98afda32575654e6",
+        "3510c4f59268774c",
+        "9479b0f839fcd481",
+        "70464966eff0dd15",
+        "0f93ccfe5e544a47",
+        "06fcd4d1473fa727",
+        "9f63a7f2e3940600"
+      ],
+      "fee_basis": "full_time_course_fee",
+      "comparison_period": "programme_total",
+      "study_mode": "full_time",
+      "public_delivery_note": "Programme delivery/site not silently inferred; current exact offer confirmation required for quoting.",
+      "stored_location_is_not_new_verified_delivery_evidence": true,
+      "accept_intake_change_required": true,
+      "alternative_month": true,
+      "portal_selection": {
+        "title": "MSc International Business Management",
+        "code": "MSS1INBM1NWFA",
+        "sequence": "0042",
+        "start_date": "15/Jan/2027",
+        "study_mode": "FULL-TIME",
+        "academic_year": "26/27"
+      }
+    },
+    {
+      "course_id": "C_UK013_49",
+      "before_course": {
+        "course_id": "C_UK013_49",
+        "university_id": "UK013",
+        "subject_id": 21,
+        "title": "MBA Master of Business Administration",
+        "level": "PG",
+        "overview": "Focusing on strategic thinking, cultural intelligence, and responsible leadership.",
+        "modules": "Strategy, Finance, Global Operations, Team Management",
+        "entry_requirements": "2.2 Honours; 2 years experience; IELTS 6.5 (6.0)",
+        "duration": "1 Year",
+        "location": "Birmingham Campus",
+        "start_year": 2026,
+        "start_month": "January",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "January",
+        "course_url": "www.newman.ac.uk",
+        "created_at": "2026-03-28T18:15:08.121340+00:00",
+        "updated_at": "2026-03-28T18:15:08.121364+00:00"
+      },
+      "after_course": {
+        "course_id": "C_UK013_49",
+        "university_id": "UK013",
+        "subject_id": 21,
+        "title": "MBA Master of Business Administration",
+        "level": "PG",
+        "overview": "Focusing on strategic thinking, cultural intelligence, and responsible leadership.",
+        "modules": "Strategy, Finance, Global Operations, Team Management",
+        "entry_requirements": "2.2 Honours; 2 years experience; IELTS 6.5 (6.0)",
+        "duration": "1 Year",
+        "location": "Birmingham Campus",
+        "start_year": 2027,
+        "start_month": "January",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "January",
+        "course_url": "https://newman.ac.uk/courses/course/master-of-business-administration/",
+        "created_at": "2026-03-28T18:15:08.121340+00:00",
+        "updated_at": "2026-03-28T18:15:08.121364+00:00"
+      },
+      "qualification": "MBA",
+      "duration_months": 12,
+      "amount": "13500.00",
+      "currency": "GBP",
+      "academic_year": "2026/27",
+      "intake_month": "January",
+      "intake_year": 2027,
+      "intake_start": "2027-01-15",
+      "mode_id": "10150",
+      "course_url": "https://newman.ac.uk/courses/course/master-of-business-administration/",
+      "portal_url": "https://my.newman.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MAS1MBAX1NWFA&code2=0042",
+      "source_keys": [
+        "e2b950b4a668a3eb",
+        "6998a9994f40acff",
+        "9a3f4581b9b368c4",
+        "9479b0f839fcd481",
+        "70464966eff0dd15",
+        "0f93ccfe5e544a47",
+        "06fcd4d1473fa727",
+        "9f63a7f2e3940600"
+      ],
+      "fee_basis": "full_time_course_fee",
+      "comparison_period": "programme_total",
+      "study_mode": "full_time",
+      "public_delivery_note": "Programme delivery/site not silently inferred; current exact offer confirmation required for quoting.",
+      "stored_location_is_not_new_verified_delivery_evidence": true,
+      "accept_intake_change_required": true,
+      "alternative_month": false,
+      "portal_selection": {
+        "title": "Master of Business Administration",
+        "code": "MAS1MBAX1NWFA",
+        "sequence": "0042",
+        "start_date": "15/Jan/2027",
+        "study_mode": "FULL-TIME",
+        "academic_year": "26/27"
+      }
+    }
+  ],
+  "sources": {
+    "39ba609bd83095a7": {
+      "kind": "course",
+      "url": "https://newman.ac.uk/courses/course/msc-advanced-computer-science/",
+      "final_url": "https://newman.ac.uk/courses/course/msc-advanced-computer-science/",
+      "status": 200,
+      "raw_sha256": "1a9d4dc7bef9e2027bdc40bd78a943a3ae562b89a50ad351b72266009a8f6655",
+      "facts": {
+        "heading": "Advanced Computer Science MSc",
+        "mode_ids": [
+          "9767",
+          "9768"
+        ],
+        "international_fee": "£13,500",
+        "course_content_sha256": "fbc2bc8bf5dd93c289cf353222febd54d3836148de955333519c115128b0a103",
+        "entry_requirements_sha256": "d12b64e450a2edc2cc79b31984f4de08f21eb71fba6bf4a26649981444a715d0",
+        "why_study_sha256": "7b0c996383164d42e6a8356abfe1daa17db229829e0c6e1a4b82f00412a5df32"
+      },
+      "checked_on": "2026-11-05",
+      "error": null
+    },
+    "aa969be82b126f0e": {
+      "kind": "mode",
+      "url": "https://newman.ac.uk/courses/wp-json/modes/get?mode=9767",
+      "final_url": "https://newman.ac.uk/courses/wp-json/modes/get?mode=9767",
+      "status": 200,
+      "raw_sha256": "5215c006f13bb62d55454e56e662ef7941ec05c8b25e9cce5ec18f19889011b5",
+      "facts": {
+        "start-date": "January 2027",
+        "study-mode": "Full-time",
+        "course-mode": "",
+        "ucas-code": "",
+        "course-length": "1 years",
+        "apply-link": "",
+        "open-day-link": "https://newman.ac.uk/study/open-days/",
+        "apply-links": [
+          {
+            "label": "Apply International",
+            "url": "https://my.newman.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MSS1ACOM1NWFA&code2=0042",
+            "type": "intl"
+          },
+          {
+            "label": "Apply Direct",
+            "url": "https://my.newman.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MSS1ACOM1NWFD&code2=0042",
+            "type": "direct"
+          }
+        ]
+      },
+      "checked_on": "2026-11-05",
+      "error": null
+    },
+    "07db1f4d253a3748": {
+      "kind": "portal",
+      "url": "https://my.newman.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MSS1ACOM1NWFA&code2=0042",
+      "final_url": "https://my.newman.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MSS1ACOM1NWFA&code2=0042",
+      "status": 200,
+      "raw_sha256": "d75e53df83ba7a3c8ee6eda33b9c62072278246d5e624da260ee54782e5e555f",
+      "facts": {
+        "title": "MSc Advanced Computer Science",
+        "code": "MSS1ACOM1NWFA",
+        "sequence": "0042",
+        "start_date": "14/Jan/2027",
+        "study_mode": "FULL-TIME",
+        "academic_year": "26/27"
+      },
+      "checked_on": "2026-11-05",
+      "error": null
+    },
+    "7209cfee78dd62d7": {
+      "kind": "course",
+      "url": "https://newman.ac.uk/courses/course/msc-computer-science-conversion/",
+      "final_url": "https://newman.ac.uk/courses/course/msc-computer-science-conversion/",
+      "status": 200,
+      "raw_sha256": "e409b435db5fd49830775631e588d4f05b1945c8b88614c04b0cfa6ab1a5b355",
+      "facts": {
+        "heading": "Computer Science (conversion) MSc",
+        "mode_ids": [
+          "9761",
+          "9762"
+        ],
+        "international_fee": "£13,500",
+        "course_content_sha256": "6dd8752334e1a938d9fdfa1a8b1f2bdf1f54c016a620bfa3ff0e363d35ac5823",
+        "entry_requirements_sha256": "d12b64e450a2edc2cc79b31984f4de08f21eb71fba6bf4a26649981444a715d0",
+        "why_study_sha256": "3504daae1cbcbb8facddda579eff35aa6557103b9183b64cd327a4eafa6e35c0"
+      },
+      "checked_on": "2026-11-05",
+      "error": null
+    },
+    "e54b840adcb972cd": {
+      "kind": "mode",
+      "url": "https://newman.ac.uk/courses/wp-json/modes/get?mode=9761",
+      "final_url": "https://newman.ac.uk/courses/wp-json/modes/get?mode=9761",
+      "status": 200,
+      "raw_sha256": "6b013f00095da397f437a7fdeb6956c77e0af582d9699bcccdb883101027d692",
+      "facts": {
+        "start-date": "January 2027",
+        "study-mode": "Full-time",
+        "course-mode": "",
+        "ucas-code": "",
+        "course-length": "1 years",
+        "apply-link": "",
+        "open-day-link": "https://newman.ac.uk/study/open-days/",
+        "apply-links": [
+          {
+            "label": "Apply International",
+            "url": "https://my.newman.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MSS1COMP1NWFA&code2=0042",
+            "type": "intl"
+          },
+          {
+            "label": "Apply Direct",
+            "url": "https://my.newman.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MSS1COMP1NWFD&code2=0042",
+            "type": "direct"
+          }
+        ]
+      },
+      "checked_on": "2026-11-05",
+      "error": null
+    },
+    "d2197df1d23a5d3a": {
+      "kind": "portal",
+      "url": "https://my.newman.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MSS1COMP1NWFA&code2=0042",
+      "final_url": "https://my.newman.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MSS1COMP1NWFA&code2=0042",
+      "status": 200,
+      "raw_sha256": "fbab33b956602758658ce3c77a6f57f3649784f7e9ba9d5846ff95bb58eff98f",
+      "facts": {
+        "title": "MSc Computer Science (conversion)",
+        "code": "MSS1COMP1NWFA",
+        "sequence": "0042",
+        "start_date": "14/Jan/2027",
+        "study_mode": "FULL-TIME",
+        "academic_year": "26/27"
+      },
+      "checked_on": "2026-11-05",
+      "error": null
+    },
+    "66ee59fdfb7ebf80": {
+      "kind": "course",
+      "url": "https://newman.ac.uk/courses/course/msc-data-science-conversion/",
+      "final_url": "https://newman.ac.uk/courses/course/msc-data-science-conversion/",
+      "status": 200,
+      "raw_sha256": "a468590ff5abe736e0694391caf0287441d9ac00cf7611a57c2b620c2d935cac",
+      "facts": {
+        "heading": "Data Science (conversion) MSc",
+        "mode_ids": [
+          "9764",
+          "9765"
+        ],
+        "international_fee": "£13,500",
+        "course_content_sha256": "365b6d0cd177ffc4d4d8e6e90e5dcc25c0d8c67f444692f0c278551e052bcf4a",
+        "entry_requirements_sha256": "d12b64e450a2edc2cc79b31984f4de08f21eb71fba6bf4a26649981444a715d0",
+        "why_study_sha256": "fd529fc20093272ea9f0c15861fcc983a83c2fe08f3a38f54cd972e58da3510c"
+      },
+      "checked_on": "2026-11-05",
+      "error": null
+    },
+    "f4aa7620b34ae7b0": {
+      "kind": "mode",
+      "url": "https://newman.ac.uk/courses/wp-json/modes/get?mode=9764",
+      "final_url": "https://newman.ac.uk/courses/wp-json/modes/get?mode=9764",
+      "status": 200,
+      "raw_sha256": "2d97b54ea57ff5e2af014453f881d08cd769820b513784beaa2a62e7cca05b0e",
+      "facts": {
+        "start-date": "January 2027",
+        "study-mode": "Full-time",
+        "course-mode": "",
+        "ucas-code": "",
+        "course-length": "1 years",
+        "apply-link": "",
+        "open-day-link": "https://newman.ac.uk/study/open-days/",
+        "apply-links": [
+          {
+            "label": "Apply International",
+            "url": "https://my.newman.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MSS1DATA1NWFA&code2=0042",
+            "type": "intl"
+          },
+          {
+            "label": "Apply Direct",
+            "url": "https://my.newman.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MSS1DATA1NWFD&code2=0042",
+            "type": "direct"
+          }
+        ]
+      },
+      "checked_on": "2026-11-05",
+      "error": null
+    },
+    "636772d2fdbc1d0c": {
+      "kind": "portal",
+      "url": "https://my.newman.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MSS1DATA1NWFA&code2=0042",
+      "final_url": "https://my.newman.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MSS1DATA1NWFA&code2=0042",
+      "status": 200,
+      "raw_sha256": "e91f6d1670412c74f122248c4e207f2b2ce7b91e80f7ccf1b5a32a285660a799",
+      "facts": {
+        "title": "MSc Data Science (conversion)",
+        "code": "MSS1DATA1NWFA",
+        "sequence": "0042",
+        "start_date": "14/Jan/2027",
+        "study_mode": "FULL-TIME",
+        "academic_year": "26/27"
+      },
+      "checked_on": "2026-11-05",
+      "error": null
+    },
+    "1b1d5721da1f5628": {
+      "kind": "course",
+      "url": "https://newman.ac.uk/courses/course/master-of-arts-in-education-2/",
+      "final_url": "https://newman.ac.uk/courses/course/master-of-arts-in-education-2/",
+      "status": 200,
+      "raw_sha256": "8e26575c89be3caecc36951c0788f2bf95eb3ee1ffa29a568ea26b48a475b0ab",
+      "facts": {
+        "heading": "Education MA",
+        "mode_ids": [
+          "23372",
+          "23373"
+        ],
+        "international_fee": "£13,500",
+        "course_content_sha256": "32c7538c46a8c4dd224ca610bf7ed6b96e36f24204f1af6505c019640c83980f",
+        "entry_requirements_sha256": "d12b64e450a2edc2cc79b31984f4de08f21eb71fba6bf4a26649981444a715d0",
+        "why_study_sha256": "7f14bd113b054675e3e172a4b0f9bd9c359dc6b68cb2f2fd6d3be0e88daa28d7"
+      },
+      "checked_on": "2026-11-05",
+      "error": null
+    },
+    "b40909a2b49eb096": {
+      "kind": "mode",
+      "url": "https://newman.ac.uk/courses/wp-json/modes/get?mode=23372",
+      "final_url": "https://newman.ac.uk/courses/wp-json/modes/get?mode=23372",
+      "status": 200,
+      "raw_sha256": "616e22d65fd37960bb6d83fffd9b8398427cab38c9cff78be4e747f3da19aff7",
+      "facts": {
+        "start-date": "January 2027",
+        "study-mode": "Full-time",
+        "course-mode": "",
+        "ucas-code": "",
+        "course-length": "1 years",
+        "apply-link": "",
+        "open-day-link": "https://newman.ac.uk/study/open-days/",
+        "apply-links": [
+          {
+            "label": "Apply International",
+            "url": "https://my.newman.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MAS1EDUC3NWFA&code2=0042",
+            "type": "intl"
+          },
+          {
+            "label": "Apply Direct",
+            "url": "https://my.newman.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MAS1EDUC3NWFD&code2=0042",
+            "type": "direct"
+          }
+        ]
+      },
+      "checked_on": "2026-11-05",
+      "error": null
+    },
+    "90a26066d3d80a5c": {
+      "kind": "portal",
+      "url": "https://my.newman.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MAS1EDUC3NWFA&code2=0042",
+      "final_url": "https://my.newman.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MAS1EDUC3NWFA&code2=0042",
+      "status": 200,
+      "raw_sha256": "faa4e4a1d2bc0fb255ccb4059f477eeef202c2446ff121ae568e58b2db87c289",
+      "facts": {
+        "title": "MA Education (Full-Time) 1yr",
+        "code": "MAS1EDUC3NWFA",
+        "sequence": "0042",
+        "start_date": "13/Jan/2027",
+        "study_mode": "FULL-TIME",
+        "academic_year": "26/27"
+      },
+      "checked_on": "2026-11-05",
+      "error": null
+    },
+    "eee6983286967e68": {
+      "kind": "course",
+      "url": "https://newman.ac.uk/courses/course/msc-international-business-management/",
+      "final_url": "https://newman.ac.uk/courses/course/msc-international-business-management/",
+      "status": 200,
+      "raw_sha256": "db7e02924d9703ce899a6481aa95224e78ba03940eb4e9c058dfef2a88a61d41",
+      "facts": {
+        "heading": "International Business Management MSc",
+        "mode_ids": [
+          "9773",
+          "10205",
+          "20594"
+        ],
+        "international_fee": "£13,500",
+        "course_content_sha256": "59f3f91dd01cbc909dc94f1459f8d5b91a44ac267754ef57104cd11cd2d8e10c",
+        "entry_requirements_sha256": "d12b64e450a2edc2cc79b31984f4de08f21eb71fba6bf4a26649981444a715d0",
+        "why_study_sha256": "bea70d280c8a1ffae5d62b1968536ffc3b3588577205244b0135abf44adfa91f"
+      },
+      "checked_on": "2026-11-05",
+      "error": null
+    },
+    "98afda32575654e6": {
+      "kind": "mode",
+      "url": "https://newman.ac.uk/courses/wp-json/modes/get?mode=10205",
+      "final_url": "https://newman.ac.uk/courses/wp-json/modes/get?mode=10205",
+      "status": 200,
+      "raw_sha256": "3d7134df0eea72283666287661ada37acf621532b31dbec5f44c00031aef7c3a",
+      "facts": {
+        "start-date": "January 2027",
+        "study-mode": "Full-time",
+        "course-mode": "",
+        "ucas-code": "",
+        "course-length": "1 years",
+        "apply-link": "",
+        "open-day-link": "https://newman.ac.uk/study/open-days/",
+        "apply-links": [
+          {
+            "label": "Apply International",
+            "url": "https://my.newman.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MSS1INBM1NWFA&code2=0042",
+            "type": "intl"
+          },
+          {
+            "label": "Apply Direct",
+            "url": "https://my.newman.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MSS1INBM1NWFD&code2=0042",
+            "type": "direct"
+          }
+        ]
+      },
+      "checked_on": "2026-11-05",
+      "error": null
+    },
+    "3510c4f59268774c": {
+      "kind": "portal",
+      "url": "https://my.newman.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MSS1INBM1NWFA&code2=0042",
+      "final_url": "https://my.newman.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MSS1INBM1NWFA&code2=0042",
+      "status": 200,
+      "raw_sha256": "63983f780e2372cd87c7c50148e6d635176f4e2d79235845d634cc6548894521",
+      "facts": {
+        "title": "MSc International Business Management",
+        "code": "MSS1INBM1NWFA",
+        "sequence": "0042",
+        "start_date": "15/Jan/2027",
+        "study_mode": "FULL-TIME",
+        "academic_year": "26/27"
+      },
+      "checked_on": "2026-11-05",
+      "error": null
+    },
+    "e2b950b4a668a3eb": {
+      "kind": "course",
+      "url": "https://newman.ac.uk/courses/course/master-of-business-administration/",
+      "final_url": "https://newman.ac.uk/courses/course/master-of-business-administration/",
+      "status": 200,
+      "raw_sha256": "aabffdf24dc5b6484f6c2b672ef0ca3bc762089601faad11406eef016225b60f",
+      "facts": {
+        "heading": "Master of Business Administration",
+        "mode_ids": [
+          "9747",
+          "10150",
+          "20589"
+        ],
+        "international_fee": "£13,500",
+        "course_content_sha256": "06a3ca123c8bce859afd0fe40244d2557e2cd59a21c4cb3eb7ec4ee60f875c1e",
+        "entry_requirements_sha256": "d12b64e450a2edc2cc79b31984f4de08f21eb71fba6bf4a26649981444a715d0",
+        "why_study_sha256": "ae9662393b4e922e60dc36ba0d3f235b93ac7642eb563bba4f7574ccd5700c06"
+      },
+      "checked_on": "2026-11-05",
+      "error": null
+    },
+    "6998a9994f40acff": {
+      "kind": "mode",
+      "url": "https://newman.ac.uk/courses/wp-json/modes/get?mode=10150",
+      "final_url": "https://newman.ac.uk/courses/wp-json/modes/get?mode=10150",
+      "status": 200,
+      "raw_sha256": "8a185a593f13069ec01349ed2cf5f2cf4e661946ad7f60ad4815f70e539f97c9",
+      "facts": {
+        "start-date": "January 2027",
+        "study-mode": "Full-time",
+        "course-mode": "",
+        "ucas-code": "",
+        "course-length": "1 years",
+        "apply-link": "",
+        "open-day-link": "https://newman.ac.uk/study/open-days/",
+        "apply-links": [
+          {
+            "label": "Apply International",
+            "url": "https://my.newman.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MAS1MBAX1NWFA&code2=0042",
+            "type": "intl"
+          },
+          {
+            "label": "Apply Direct",
+            "url": "https://my.newman.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MAS1MBAX1NWFD&code2=0042",
+            "type": "direct"
+          }
+        ]
+      },
+      "checked_on": "2026-11-05",
+      "error": null
+    },
+    "9a3f4581b9b368c4": {
+      "kind": "portal",
+      "url": "https://my.newman.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MAS1MBAX1NWFA&code2=0042",
+      "final_url": "https://my.newman.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MAS1MBAX1NWFA&code2=0042",
+      "status": 200,
+      "raw_sha256": "238a211ac0ad9979c93deb0daeb46d10cce8c80d65a5fa2700193f17efdd5d83",
+      "facts": {
+        "title": "Master of Business Administration",
+        "code": "MAS1MBAX1NWFA",
+        "sequence": "0042",
+        "start_date": "15/Jan/2027",
+        "study_mode": "FULL-TIME",
+        "academic_year": "26/27"
+      },
+      "checked_on": "2026-11-05",
+      "error": null
+    },
+    "9479b0f839fcd481": {
+      "kind": "policy",
+      "url": "https://newman.ac.uk/international-students/",
+      "final_url": "https://newman.ac.uk/international-students/",
+      "status": 200,
+      "raw_sha256": "66571b5f6d22d493508decf3b933d27ea8aea8a03f8beb278475a6378aed5cad",
+      "facts": {
+        "main_text_sha256": "d464f80425200e271d4b95bbf744801b4d278cae2925c13bd2d50bd01029dbdc"
+      },
+      "checked_on": "2026-11-05",
+      "error": null
+    },
+    "70464966eff0dd15": {
+      "kind": "policy",
+      "url": "https://newman.ac.uk/international-students/international-tuition-fees-and-scholarships/",
+      "final_url": "https://newman.ac.uk/international-students/international-tuition-fees-and-scholarships/",
+      "status": 200,
+      "raw_sha256": "79d8b6af5947c7ba96b7b7ba15ecc7a2778e2c54e7ccf84dd0e4e6d41ab7f9f0",
+      "facts": {
+        "main_text_sha256": "cf57ae14b04f511b36ac2a07293830df768425abf4add4dce186dcb3cc9e43b5"
+      },
+      "checked_on": "2026-11-05",
+      "error": null
+    },
+    "0f93ccfe5e544a47": {
+      "kind": "policy",
+      "url": "https://newman.ac.uk/international-students/entry-requirements-and-visa-information/",
+      "final_url": "https://newman.ac.uk/international-students/entry-requirements-and-visa-information/",
+      "status": 200,
+      "raw_sha256": "bf50bb8ca0da221f18f8acec36c73a328a58d8c6d7e12a9bcb7f41d75f74a7d8",
+      "facts": {
+        "main_text_sha256": "3a0f8755f3c3a326636ec68f1f640a4370fdc2e6c709f8a174920ad5334f1690"
+      },
+      "checked_on": "2026-11-05",
+      "error": null
+    },
+    "06fcd4d1473fa727": {
+      "kind": "policy",
+      "url": "https://newman.ac.uk/courses/january/",
+      "final_url": "https://newman.ac.uk/courses/january/",
+      "status": 200,
+      "raw_sha256": "c35609d04dba3f9238356a72b225b46f355a52683af9b9d41508619b05a403ca",
+      "facts": {
+        "main_text_sha256": "e8027cd4c6aa694380eab77290826d0f3ae8e14402758f494ca2870a7ebba997"
+      },
+      "checked_on": "2026-11-05",
+      "error": null
+    },
+    "9f63a7f2e3940600": {
+      "kind": "policy",
+      "url": "https://newman.ac.uk/student-life-and-support/student-finance/postgraduate-finance-information/",
+      "final_url": "https://newman.ac.uk/student-life-and-support/student-finance/postgraduate-finance-information/",
+      "status": 200,
+      "raw_sha256": "cd071d5e7e0357f6b55cf1509cc6e6e9e74ddbfbd8bb0e225b3930da5d5e473e",
+      "facts": {
+        "main_text_sha256": "651260e39c001d07bf9f6492cb9776280ca0f862753396d3d31e76c79e56548e"
+      },
+      "checked_on": "2026-11-05",
+      "error": null
+    }
+  },
+  "cutoff": "2026-11-30",
+  "cutoff_scope": "January deposits/conditions; separate application-submission deadline and capacity not inferred.",
+  "stop_on_cutoff_day": true,
+  "automatic_excellence_award": "5500.00",
+  "policy_net_if_eligible": "8000.00",
+  "numeric_deposit_inferred": false,
+  "legacy_scholarship_id_not_used": 106,
+  "public_delivery_scope": "Current exact offer confirmation required; not independently asserted for all six.",
+  "database_changes": false
+}

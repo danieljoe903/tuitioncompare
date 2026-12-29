@@ -37,6 +37,8 @@ def fee_metadata(tuition):
         "annual_tuition": "Annual tuition fee",
         "tuition_year_1": "First-year tuition",
         "published_total_year_1": "First-year published total fee",
+        "published_non_eu_fee_year_1": "First-year non-EU tuition fee",
+        "published_non_eu_total_year_1": "First-year non-EU total fee",
     }
 
     note = ""

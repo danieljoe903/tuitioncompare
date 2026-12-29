@@ -1,0 +1,550 @@
+{
+  "university_id": "UK012",
+  "assessment_date": "2026-11-03",
+  "assessment_timezone": "Africa/Lagos",
+  "evidence_max_age_days": 14,
+  "assessed": 4,
+  "records": [
+    {
+      "course_id": "C_UK012_116",
+      "stored_title": "MSc Management and International Business (Jan Start)",
+      "source_key": "6b04cded2828a60f",
+      "source_url": "https://www.bcu.ac.uk/courses/management-and-international-business-msc-2026-27",
+      "source_heading": "Management and International Business - MSc",
+      "amount": "18970.00",
+      "currency": "GBP",
+      "academic_year": "2026/27",
+      "qualification": "MSc",
+      "study_mode": "full_time",
+      "delivery": "on_campus",
+      "intake_month": "January",
+      "intake_year": 2027,
+      "duration_months": 12,
+      "fee_basis": "annual_tuition",
+      "study_year": 1,
+      "entry_year_only": true,
+      "whole_programme_total_guaranteed": false,
+      "application_form": {
+        "action": "/IppGateway/Apply",
+        "method": "post",
+        "hidden_fields": {
+          "mcr": "PT1617JAN-04I",
+          "seq": "0006"
+        }
+      },
+      "exact_fee_option": {
+        "award": "MSc",
+        "starting": "Jan 2027",
+        "mode": "Full Time",
+        "duration": "1 Year",
+        "amount": "18970.00",
+        "currency": "GBP",
+        "academic_year": "2026/27",
+        "application_form": {
+          "action": "/IppGateway/Apply",
+          "method": "post",
+          "hidden_fields": {
+            "mcr": "PT1617JAN-04I",
+            "seq": "0006"
+          }
+        }
+      },
+      "excluded_other_options": [
+        {
+          "award": "MSc",
+          "starting": "Jan 2027",
+          "mode": "Full Time",
+          "duration": "18 Months (Professional Placement)",
+          "amount": "20865.00",
+          "currency": "GBP",
+          "academic_year": "2026/27",
+          "application_form": {
+            "action": "/IppGateway/Apply",
+            "method": "post",
+            "hidden_fields": {
+              "mcr": "PT1619JAN-04I",
+              "seq": "0006"
+            }
+          }
+        }
+      ],
+      "original_course": {
+        "course_id": "C_UK012_116",
+        "university_id": "UK012",
+        "subject_id": 21,
+        "title": "MSc Management and International Business (Jan Start)",
+        "level": "PG",
+        "overview": "January intake for the leadership degree focusing on global trade and organizational strategy.",
+        "modules": "Global Strategy, HRM, Marketing, Cross Cultural Management",
+        "entry_requirements": "2.2 Honours; IELTS 6.5",
+        "duration": "1 Year",
+        "location": "City Centre Campus",
+        "start_year": 2026,
+        "start_month": "January",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "January",
+        "course_url": "www.bcu.ac.uk",
+        "created_at": "2026-03-28T18:15:04.702191+00:00",
+        "updated_at": "2026-03-28T18:15:04.702236+00:00"
+      },
+      "proposed_course_changes": {
+        "start_year": 2027,
+        "course_url": "https://www.bcu.ac.uk/courses/management-and-international-business-msc-2026-27"
+      },
+      "requires_separate_guarded_import": true,
+      "documentary_fee_assessment": "supported_fee_proposal",
+      "applicant_award_confirmed": false,
+      "applicant_deposit_quote_verified": false
+    },
+    {
+      "course_id": "C_UK012_119",
+      "stored_title": "MSc Cyber Security (Jan Start)",
+      "source_key": "9a46e569faab3881",
+      "source_url": "https://www.bcu.ac.uk/courses/cyber-security-msc-2026-27",
+      "source_heading": "Cyber Security - MSc",
+      "amount": "18970.00",
+      "currency": "GBP",
+      "academic_year": "2026/27",
+      "qualification": "MSc",
+      "study_mode": "full_time",
+      "delivery": "on_campus",
+      "intake_month": "January",
+      "intake_year": 2027,
+      "duration_months": 12,
+      "fee_basis": "annual_tuition",
+      "study_year": 1,
+      "entry_year_only": true,
+      "whole_programme_total_guaranteed": false,
+      "application_form": {
+        "action": "/IppGateway/Apply",
+        "method": "post",
+        "hidden_fields": {
+          "mcr": "PT0959JAN-01I",
+          "seq": "0007"
+        }
+      },
+      "exact_fee_option": {
+        "award": "MSc",
+        "starting": "Jan 2027",
+        "mode": "Full Time",
+        "duration": "12 months",
+        "amount": "18970.00",
+        "currency": "GBP",
+        "academic_year": "2026/27",
+        "application_form": {
+          "action": "/IppGateway/Apply",
+          "method": "post",
+          "hidden_fields": {
+            "mcr": "PT0959JAN-01I",
+            "seq": "0007"
+          }
+        }
+      },
+      "excluded_other_options": [
+        {
+          "award": "MSc",
+          "starting": "Jan 2027",
+          "mode": "Full Time",
+          "duration": "18 months (with Professional Placement)",
+          "amount": "20865.00",
+          "currency": "GBP",
+          "academic_year": "2026/27",
+          "application_form": {
+            "action": "/IppGateway/Apply",
+            "method": "post",
+            "hidden_fields": {
+              "mcr": "PT1354JAN-01I",
+              "seq": "0007"
+            }
+          }
+        }
+      ],
+      "original_course": {
+        "course_id": "C_UK012_119",
+        "university_id": "UK012",
+        "subject_id": 33,
+        "title": "MSc Cyber Security (Jan Start)",
+        "level": "PG",
+        "overview": "January start focusing on network defense, ethical hacking, and vulnerability research.",
+        "modules": "Digital Forensics, Cryptography, Network Security, Incident Response",
+        "entry_requirements": "2.2 Honours (STEM); IELTS 6.5",
+        "duration": "1 Year",
+        "location": "City Centre Campus",
+        "start_year": 2026,
+        "start_month": "January",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "January",
+        "course_url": "www.bcu.ac.uk",
+        "created_at": "2026-03-28T18:15:04.804578+00:00",
+        "updated_at": "2026-03-28T18:15:04.804624+00:00"
+      },
+      "proposed_course_changes": {
+        "start_year": 2027,
+        "course_url": "https://www.bcu.ac.uk/courses/cyber-security-msc-2026-27"
+      },
+      "requires_separate_guarded_import": true,
+      "documentary_fee_assessment": "supported_fee_proposal",
+      "applicant_award_confirmed": false,
+      "applicant_deposit_quote_verified": false
+    },
+    {
+      "course_id": "C_UK012_123",
+      "stored_title": "MSc Finance and Investment (Jan Start)",
+      "source_key": "81432a0c59612d83",
+      "source_url": "https://www.bcu.ac.uk/courses/finance-and-investment-msc-2026-27",
+      "source_heading": "Finance and Investment - MSc",
+      "amount": "18970.00",
+      "currency": "GBP",
+      "academic_year": "2026/27",
+      "qualification": "MSc",
+      "study_mode": "full_time",
+      "delivery": "on_campus",
+      "intake_month": "January",
+      "intake_year": 2027,
+      "duration_months": 12,
+      "fee_basis": "annual_tuition",
+      "study_year": 1,
+      "entry_year_only": true,
+      "whole_programme_total_guaranteed": false,
+      "application_form": {
+        "action": "/IppGateway/Apply",
+        "method": "post",
+        "hidden_fields": {
+          "mcr": "PT1613JAN-01I",
+          "seq": "0006"
+        }
+      },
+      "exact_fee_option": {
+        "award": "MSc",
+        "starting": "Jan 2027",
+        "mode": "Full Time",
+        "duration": "1 Year",
+        "amount": "18970.00",
+        "currency": "GBP",
+        "academic_year": "2026/27",
+        "application_form": {
+          "action": "/IppGateway/Apply",
+          "method": "post",
+          "hidden_fields": {
+            "mcr": "PT1613JAN-01I",
+            "seq": "0006"
+          }
+        }
+      },
+      "excluded_other_options": [
+        {
+          "award": "MSc",
+          "starting": "Jan 2027",
+          "mode": "Full Time",
+          "duration": "18 Months (Professional Placement)",
+          "amount": "20865.00",
+          "currency": "GBP",
+          "academic_year": "2026/27",
+          "application_form": {
+            "action": "/IppGateway/Apply",
+            "method": "post",
+            "hidden_fields": {
+              "mcr": "PT1615JAN-01I",
+              "seq": "0006"
+            }
+          }
+        }
+      ],
+      "original_course": {
+        "course_id": "C_UK012_123",
+        "university_id": "UK012",
+        "subject_id": 58,
+        "title": "MSc Finance and Investment (Jan Start)",
+        "level": "PG",
+        "overview": "January start for careers in asset management, wealth strategy, and corporate investment.",
+        "modules": "Investment Analysis, Risk, Derivatives, Corporate Finance",
+        "entry_requirements": "2.2 Honours; IELTS 6.5",
+        "duration": "1 Year",
+        "location": "City Centre Campus",
+        "start_year": 2026,
+        "start_month": "January",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "January",
+        "course_url": "www.bcu.ac.uk",
+        "created_at": "2026-03-28T18:15:04.943559+00:00",
+        "updated_at": "2026-03-28T18:15:04.943604+00:00"
+      },
+      "proposed_course_changes": {
+        "start_year": 2027,
+        "course_url": "https://www.bcu.ac.uk/courses/finance-and-investment-msc-2026-27"
+      },
+      "requires_separate_guarded_import": true,
+      "documentary_fee_assessment": "supported_fee_proposal",
+      "applicant_award_confirmed": false,
+      "applicant_deposit_quote_verified": false
+    },
+    {
+      "course_id": "C_UK012_124",
+      "stored_title": "MSc Accounting and Finance (Jan Start)",
+      "source_key": "47ab3261a1af0e97",
+      "source_url": "https://www.bcu.ac.uk/courses/accounting-and-finance-msc-2026-27",
+      "source_heading": "Accounting and Finance - MSc",
+      "amount": "18970.00",
+      "currency": "GBP",
+      "academic_year": "2026/27",
+      "qualification": "MSc",
+      "study_mode": "full_time",
+      "delivery": "on_campus",
+      "intake_month": "January",
+      "intake_year": 2027,
+      "duration_months": 12,
+      "fee_basis": "annual_tuition",
+      "study_year": 1,
+      "entry_year_only": true,
+      "whole_programme_total_guaranteed": false,
+      "application_form": {
+        "action": "/IppGateway/Apply",
+        "method": "post",
+        "hidden_fields": {
+          "mcr": "PT1607JAN-01I",
+          "seq": "0006"
+        }
+      },
+      "exact_fee_option": {
+        "award": "MSc",
+        "starting": "Jan 2027",
+        "mode": "Full Time",
+        "duration": "1 Year",
+        "amount": "18970.00",
+        "currency": "GBP",
+        "academic_year": "2026/27",
+        "application_form": {
+          "action": "/IppGateway/Apply",
+          "method": "post",
+          "hidden_fields": {
+            "mcr": "PT1607JAN-01I",
+            "seq": "0006"
+          }
+        }
+      },
+      "excluded_other_options": [
+        {
+          "award": "MSc",
+          "starting": "Jan 2027",
+          "mode": "Full Time",
+          "duration": "18 Months (Professional Placement)",
+          "amount": "20865.00",
+          "currency": "GBP",
+          "academic_year": "2026/27",
+          "application_form": {
+            "action": "/IppGateway/Apply",
+            "method": "post",
+            "hidden_fields": {
+              "mcr": "PT1611JAN-01I",
+              "seq": "0006"
+            }
+          }
+        }
+      ],
+      "original_course": {
+        "course_id": "C_UK012_124",
+        "university_id": "UK012",
+        "subject_id": 1,
+        "title": "MSc Accounting and Finance (Jan Start)",
+        "level": "PG",
+        "overview": "January intake for advanced professional study in financial reporting and management strategy.",
+        "modules": "Advanced Reporting, Corporate Finance, Taxation, Research",
+        "entry_requirements": "2.2 Honours; IELTS 6.5",
+        "duration": "1 Year",
+        "location": "City Centre Campus",
+        "start_year": 2026,
+        "start_month": "January",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "January",
+        "course_url": "www.bcu.ac.uk",
+        "created_at": "2026-03-28T18:15:04.971981+00:00",
+        "updated_at": "2026-03-28T18:15:04.972025+00:00"
+      },
+      "proposed_course_changes": {
+        "start_year": 2027,
+        "course_url": "https://www.bcu.ac.uk/courses/accounting-and-finance-msc-2026-27"
+      },
+      "requires_separate_guarded_import": true,
+      "documentary_fee_assessment": "supported_fee_proposal",
+      "applicant_award_confirmed": false,
+      "applicant_deposit_quote_verified": false
+    }
+  ],
+  "fee_assessment_counts": {
+    "supported_fee_proposal": 4
+  },
+  "documentary_fee_proposal_count": 4,
+  "funding_review_sha256": "c1b51590b44ac87878b73981b892332f3f1fc3a5d6a2f0595693a294112e58eb",
+  "sources": {
+    "9a46e569faab3881": {
+      "url": "https://www.bcu.ac.uk/courses/cyber-security-msc-2026-27",
+      "captured_at": "2026-11-02T23:33:18.933626+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/cyber-security-msc-2026-27",
+      "sha256": "9f0bf06884db5212c2fd4b97f2b17bc6588ea2a99ea2724606e684fa9a55341d",
+      "text_file": "evidence/9a46e569faab3881.txt",
+      "text_sha256": "795abc81440cdf33d2164846ff08037ab0a78609df1169bd2db252d0e1e0162a",
+      "heading": "Cyber Security - MSc",
+      "file": "evidence/9a46e569faab3881.html"
+    },
+    "47ab3261a1af0e97": {
+      "url": "https://www.bcu.ac.uk/courses/accounting-and-finance-msc-2026-27",
+      "captured_at": "2026-11-02T23:33:18.937101+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/accounting-and-finance-msc-2026-27",
+      "sha256": "5173e9f7c3ae1a95b823dcda363bfac495d17bb3b736ddfd67b91b8d2d1f6cb4",
+      "text_file": "evidence/47ab3261a1af0e97.txt",
+      "text_sha256": "0f444b4ec4c47187a0e87e03bcb184614be82c01d7be205ec63b7afc07fd44c1",
+      "heading": "Accounting and Finance - MSc",
+      "file": "evidence/47ab3261a1af0e97.html"
+    },
+    "81432a0c59612d83": {
+      "url": "https://www.bcu.ac.uk/courses/finance-and-investment-msc-2026-27",
+      "captured_at": "2026-11-02T23:33:18.934440+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/finance-and-investment-msc-2026-27",
+      "sha256": "1a5697a1d88e53117251c863da49f95a440129ef7c883d9f9972fdeca85b3d42",
+      "text_file": "evidence/81432a0c59612d83.txt",
+      "text_sha256": "a1398393e899e032df80e39eda27695e4e7c85f2748ce3b5d404fc094c7360b8",
+      "heading": "Finance and Investment - MSc",
+      "file": "evidence/81432a0c59612d83.html"
+    },
+    "6b04cded2828a60f": {
+      "url": "https://www.bcu.ac.uk/courses/management-and-international-business-msc-2026-27",
+      "captured_at": "2026-11-02T23:33:18.932987+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/courses/management-and-international-business-msc-2026-27",
+      "sha256": "0392aad1aa20390fe631ab21a8e90c6c8f26a93f85900c2a350a14a6b0f3549e",
+      "text_file": "evidence/6b04cded2828a60f.txt",
+      "text_sha256": "756df423f60a93f41e7853c5d38a34b9425e7657ec0536a1722391b0d45c4e3f",
+      "heading": "Management and International Business - MSc",
+      "file": "evidence/6b04cded2828a60f.html"
+    },
+    "00f4795e668cd24e": {
+      "url": "https://www.bcu.ac.uk/student-info/types-of-study/postgraduate/fees-and-funding/graduate-scholarship",
+      "captured_at": "2026-11-02T23:33:26.780531+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/student-info/types-of-study/postgraduate/fees-and-funding/graduate-scholarship",
+      "sha256": "02fa021fede705e026b1deb8b3bc75a73b9a1bc785c9cb5a6b1f1caad0c1557e",
+      "text_file": "evidence/00f4795e668cd24e.txt",
+      "text_sha256": "ffda9b0d8ae5319803ae0ff1d37c2e1003d489dfac713cda6fe3730443022eeb",
+      "heading": "Graduate Scholarship",
+      "file": "evidence/00f4795e668cd24e.html"
+    },
+    "311a56fd8457f997": {
+      "url": "https://www.bcu.ac.uk/international/fees-costs-and-scholarships/pg-scholarships",
+      "captured_at": "2026-11-02T23:33:25.756891+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/international/fees-costs-and-scholarships/pg-scholarships",
+      "sha256": "32865b4eea63a0f6fbd413668fa85b8cb3b051db614d78dfcf44f27ed987db22",
+      "text_file": "evidence/311a56fd8457f997.txt",
+      "text_sha256": "82dbb2a003b59258eb3190a4e19c5716c45e7e5bff020dc37a3cb1e4852ecc92",
+      "heading": "International Postgraduate Scholarships",
+      "file": "evidence/311a56fd8457f997.html"
+    },
+    "d60631a0b8bde433": {
+      "url": "https://www.bcu.ac.uk/international/how-to-pay",
+      "captured_at": "2026-11-02T23:33:26.386377+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/international/how-to-pay",
+      "sha256": "ed570d64d441b8ff52960daf879acf008fbd73b0c9abcc75847a34311d75a1b3",
+      "text_file": "evidence/d60631a0b8bde433.txt",
+      "text_sha256": "ef2ce6da83e16dafbe7fc90ca2ef78d36777ad26ebea898f177e807b95c3ccd0",
+      "heading": "Paying your tuition fees as an overseas student",
+      "file": "evidence/d60631a0b8bde433.html"
+    },
+    "4ebc990e45bee5ad": {
+      "url": "https://www.bcu.ac.uk/international/your-application/key-dates",
+      "captured_at": "2026-11-02T23:33:25.698576+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/international/your-application/key-dates",
+      "sha256": "71868d1f2c8fd91ba979ae973c7063eb2ee75843e22a1fb4c673ae076dc8a0fc",
+      "text_file": "evidence/4ebc990e45bee5ad.txt",
+      "text_sha256": "79bd7c881373b0ba6489ac76544168fdf677d376cc149af953686cf5e5ec9a69",
+      "heading": "Dates",
+      "file": "evidence/4ebc990e45bee5ad.html"
+    },
+    "1ca9f2bfbef2b2d9": {
+      "url": "https://www.bcu.ac.uk/international/preparing-for-the-uk/get-your-cas",
+      "captured_at": "2026-11-02T23:35:11.789573+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://www.bcu.ac.uk/international/preparing-for-the-uk/get-your-cas",
+      "file": "evidence/1ca9f2bfbef2b2d9.html",
+      "sha256": "5e0073db32a13e63a4a8086790202ab996fce76d2376aa3162c14a32c4dcfcc0",
+      "heading": "Getting your CAS",
+      "text_file": "evidence/1ca9f2bfbef2b2d9.txt",
+      "text_sha256": "1a9a3a97f329f18e7c4701a758350ca55146a08ec33f91c24b1a332e13ec8f35"
+    },
+    "e015a41fa4f00ac8": {
+      "url": "https://www.bcu.ac.uk/Download/Asset/459cb031-faad-f111-9b32-6045bd0ccb9a",
+      "captured_at": "2026-11-02T23:35:16.790756+00:00",
+      "error": null,
+      "http_status": 200,
+      "final_url": "https://bcuassets.blob.core.windows.net/docs/bcu-student-faq-v2-2026-27-134336161521314321.pdf",
+      "file": "evidence/e015a41fa4f00ac8.pdf",
+      "sha256": "f176e689613c9098c8bb982420533c30732a87640e05a692e16c7c8adc04dd77",
+      "heading": "Tuition Fee Payment Policy 2026-27 (PDF)",
+      "text_file": "evidence/e015a41fa4f00ac8.txt",
+      "text_sha256": "c7f9034fd448868f927dcf94fe314df53b524af244a01203ee2bad12dddc8386",
+      "ocr_text_file": "evidence/policy-ocr-reviewed.txt",
+      "ocr_text_sha256": "446301d26a488018a2b8bdf9f7dce3daa66753d6a574fd1577d27c6465ef1c21",
+      "ocr_note": "Scanned PDF; OCR used for navigation. Cover and refund page visually inspected. FAQ wording does not establish all pre-CAS refund terms."
+    }
+  },
+  "application_windows": {
+    "Pakistan_and_Bangladesh": {
+      "applications_close": "2026-11-11",
+      "interview_deposit_due": "2026-11-16",
+      "CAS_documents_and_interview_due": "2026-11-27",
+      "CAS_deposit_due": "2026-12-04",
+      "last_CAS_issue": "2026-12-11"
+    },
+    "Ghana_India_Iran_Nepal_Nigeria_Sierra_Leone_Somalia": {
+      "applications_close": "2026-11-18",
+      "interview_deposit_due": "2026-11-23",
+      "CAS_documents_and_interview_due": "2026-12-04",
+      "CAS_deposit_due": "2026-12-11",
+      "last_CAS_issue": "2026-12-18"
+    },
+    "all_other_countries": {
+      "applications_close": "2026-12-04",
+      "interview_deposit_due": null,
+      "CAS_documents_and_interview_due": null,
+      "CAS_deposit_due": "2026-12-11",
+      "last_CAS_issue": "2026-12-23"
+    }
+  },
+  "application_dates_source_key": "4ebc990e45bee5ad",
+  "teaching_start": "2027-01-25",
+  "latest_enrolment": "2027-02-05",
+  "restrictions": [
+    "Sri Lanka applicants currently not accepted",
+    "Bangladesh undergraduate restriction does not itself exclude these postgraduate MSc routes; the earlier deadline and exact applicant scope still apply"
+  ],
+  "actionable_import_proposals": 0,
+  "confirmed_applicant_awards": 0,
+  "scholarship_deductions_inferred": 0,
+  "applicant_deposit_quotes_inferred": 0,
+  "database_changes": false,
+  "api_changes": false,
+  "combined_register_changed": false,
+  "status": "fee_and_funding_review_completed_import_pending",
+  "scope_note": "Four documentary one-year January 2027 annual-fee proposals only. Do not price an 18-month placement, home student, another intake, Master’s-stage top-up or whole-programme extra costs from these figures. Initial quote hold remains active."
+}

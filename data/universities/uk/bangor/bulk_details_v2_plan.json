@@ -1,0 +1,514 @@
+{
+  "owner": "bangor_bulk_details_v2",
+  "university_id": "UK008",
+  "review_date": "2026-10-28",
+  "proposals": [
+    {
+      "course_id": "C_UK008_01",
+      "expected_title": "BSc (Hons) Accounting and Finance",
+      "level": "UG",
+      "changes": {
+        "course_url": "https://www.bangor.ac.uk/courses/undergraduate/nn4h-accounting-and-finance-bsc-hons"
+      },
+      "source_checks": [
+        {
+          "url": "https://www.bangor.ac.uk/courses?term=accounting+and+finance",
+          "kind": "catalogue_link",
+          "path": "/courses/undergraduate/nn4h-accounting-and-finance-bsc-hons",
+          "code": "NN4H",
+          "qualification": "BSc (Hons)"
+        }
+      ],
+      "outcome": "Exact catalogue UCAS code and award support canonical course URL. Existing 2027 year/code/duration retained; 2027/28 tuition remains pending.",
+      "pending_category": "undergraduate_2027_fee_pending"
+    },
+    {
+      "course_id": "C_UK008_02",
+      "expected_title": "BSc (Hons) Business Management",
+      "level": "UG",
+      "changes": {
+        "course_url": "https://www.bangor.ac.uk/courses/undergraduate/n200-business-management-bsc-hons"
+      },
+      "source_checks": [
+        {
+          "url": "https://www.bangor.ac.uk/courses?term=Business+Management",
+          "kind": "catalogue_link",
+          "path": "/courses/undergraduate/n200-business-management-bsc-hons",
+          "code": "N200",
+          "qualification": "BSc (Hons)"
+        }
+      ],
+      "outcome": "Exact catalogue UCAS code and award support canonical course URL. Existing 2027 year/code/duration retained; 2027/28 tuition remains pending.",
+      "pending_category": "undergraduate_2027_fee_pending"
+    },
+    {
+      "course_id": "C_UK008_03",
+      "expected_title": "BSc (Hons) Computer Science",
+      "level": "UG",
+      "changes": {
+        "course_url": "https://www.bangor.ac.uk/courses/undergraduate/g400-computer-science-bsc-hons"
+      },
+      "source_checks": [
+        {
+          "url": "https://www.bangor.ac.uk/courses?level_of_study=wt_undergraduate_programme&term=computer",
+          "kind": "catalogue_link",
+          "path": "/courses/undergraduate/g400-computer-science-bsc-hons",
+          "code": "G400",
+          "qualification": "BSc (Hons)"
+        }
+      ],
+      "outcome": "Exact catalogue UCAS code and award support canonical course URL. Existing 2027 year/code/duration retained; 2027/28 tuition remains pending.",
+      "pending_category": "undergraduate_2027_fee_pending"
+    },
+    {
+      "course_id": "C_UK008_04",
+      "expected_title": "LLB (Hons) Law",
+      "level": "UG",
+      "changes": {
+        "course_url": "https://www.bangor.ac.uk/courses/undergraduate/m100-law-llb-hons"
+      },
+      "source_checks": [
+        {
+          "url": "https://www.bangor.ac.uk/courses?level_of_study=All&term=law",
+          "kind": "catalogue_link",
+          "path": "/courses/undergraduate/m100-law-llb-hons",
+          "code": "M100",
+          "qualification": "LLB (Hons)"
+        }
+      ],
+      "outcome": "Exact catalogue UCAS code and award support canonical course URL. Existing 2027 year/code/duration retained; 2027/28 tuition remains pending.",
+      "pending_category": "undergraduate_2027_fee_pending"
+    },
+    {
+      "course_id": "C_UK008_05",
+      "expected_title": "BSc (Hons) Psychology",
+      "level": "UG",
+      "changes": {
+        "course_url": "https://www.bangor.ac.uk/courses/undergraduate/c800-psychology-bsc-hons"
+      },
+      "source_checks": [
+        {
+          "url": "https://www.bangor.ac.uk/courses?level_of_study=All&term=psychology",
+          "kind": "catalogue_link",
+          "path": "/courses/undergraduate/c800-psychology-bsc-hons",
+          "code": "C800",
+          "qualification": "BSc (Hons)"
+        }
+      ],
+      "outcome": "Exact catalogue UCAS code and award support canonical course URL. Existing 2027 year/code/duration retained; 2027/28 tuition remains pending.",
+      "pending_category": "undergraduate_2027_fee_pending"
+    },
+    {
+      "course_id": "C_UK008_06",
+      "expected_title": "BSc (Hons) Marine Biology",
+      "level": "UG",
+      "changes": {
+        "course_url": "https://www.bangor.ac.uk/courses/undergraduate/c160-marine-biology-bsc-hons"
+      },
+      "source_checks": [
+        {
+          "url": "https://www.bangor.ac.uk/courses?level_of_study=wt_undergraduate_programme&term=marine+biology",
+          "kind": "catalogue_link",
+          "path": "/courses/undergraduate/c160-marine-biology-bsc-hons",
+          "code": "C160",
+          "qualification": "BSc (Hons)"
+        }
+      ],
+      "outcome": "Exact catalogue UCAS code and award support canonical course URL. Existing 2027 year/code/duration retained; 2027/28 tuition remains pending.",
+      "pending_category": "undergraduate_2027_fee_pending"
+    },
+    {
+      "course_id": "C_UK008_07",
+      "expected_title": "BSc (Hons) Zoology with Herpetology",
+      "level": "UG",
+      "changes": {
+        "course_url": "https://www.bangor.ac.uk/courses/undergraduate/c304-zoology-with-herpetology-bsc-hons"
+      },
+      "source_checks": [
+        {
+          "url": "https://www.bangor.ac.uk/courses?term=zoology",
+          "kind": "catalogue_link",
+          "path": "/courses/undergraduate/c304-zoology-with-herpetology-bsc-hons",
+          "code": "C304",
+          "qualification": "BSc (Hons)"
+        }
+      ],
+      "outcome": "Exact catalogue UCAS code and award support canonical course URL. Existing 2027 year/code/duration retained; 2027/28 tuition remains pending.",
+      "pending_category": "undergraduate_2027_fee_pending"
+    },
+    {
+      "course_id": "C_UK008_08",
+      "expected_title": "BSc (Hons) Environmental Science",
+      "level": "UG",
+      "changes": {
+        "course_url": "https://www.bangor.ac.uk/courses/undergraduate/f900-environmental-science-bsc-hons"
+      },
+      "source_checks": [
+        {
+          "url": "https://www.bangor.ac.uk/courses?level_of_study=wt_undergraduate_programme&term=environmental",
+          "kind": "catalogue_link",
+          "path": "/courses/undergraduate/f900-environmental-science-bsc-hons",
+          "code": "F900",
+          "qualification": "BSc (Hons)"
+        }
+      ],
+      "outcome": "Exact catalogue UCAS code and award support canonical course URL. Existing 2027 year/code/duration retained; 2027/28 tuition remains pending.",
+      "pending_category": "undergraduate_2027_fee_pending"
+    },
+    {
+      "course_id": "C_UK008_09",
+      "expected_title": "BSc (Hons) Marketing",
+      "level": "UG",
+      "changes": {
+        "course_url": "https://www.bangor.ac.uk/courses/undergraduate/n501-marketing-bsc-hons"
+      },
+      "source_checks": [
+        {
+          "url": "https://www.bangor.ac.uk/courses?term=marketing",
+          "kind": "catalogue_link",
+          "path": "/courses/undergraduate/n501-marketing-bsc-hons",
+          "code": "N501",
+          "qualification": "BSc (Hons)"
+        }
+      ],
+      "outcome": "Exact catalogue UCAS code and award support canonical course URL. Existing 2027 year/code/duration retained; 2027/28 tuition remains pending.",
+      "pending_category": "undergraduate_2027_fee_pending"
+    },
+    {
+      "course_id": "C_UK008_28",
+      "expected_title": "BSc (Hons) Business Management (with Foundation Year)",
+      "level": "UG",
+      "changes": {
+        "course_url": "https://www.bangor.ac.uk/courses/undergraduate/n20f-business-management-with-foundation-year-bsc-hons"
+      },
+      "source_checks": [
+        {
+          "url": "https://www.bangor.ac.uk/courses?term=Business+Management",
+          "kind": "catalogue_link",
+          "path": "/courses/undergraduate/n20f-business-management-with-foundation-year-bsc-hons",
+          "code": "N20F",
+          "qualification": "BSc (Hons)"
+        }
+      ],
+      "outcome": "Exact catalogue UCAS code and award support canonical course URL. Existing 2027 year/code/duration retained; 2027/28 tuition remains pending.",
+      "pending_category": "undergraduate_2027_fee_pending"
+    },
+    {
+      "course_id": "C_UK008_29",
+      "expected_title": "BSc (Hons) Computer Science (with Foundation Year)",
+      "level": "UG",
+      "changes": {
+        "course_url": "https://www.bangor.ac.uk/courses/undergraduate/g40f-computer-science-with-foundation-year-bsc-hons"
+      },
+      "source_checks": [
+        {
+          "url": "https://www.bangor.ac.uk/courses?level_of_study=wt_undergraduate_programme&term=computer",
+          "kind": "catalogue_link",
+          "path": "/courses/undergraduate/g40f-computer-science-with-foundation-year-bsc-hons",
+          "code": "G40F",
+          "qualification": "BSc (Hons)"
+        }
+      ],
+      "outcome": "Exact catalogue UCAS code and award support canonical course URL. Existing 2027 year/code/duration retained; 2027/28 tuition remains pending.",
+      "pending_category": "undergraduate_2027_fee_pending"
+    },
+    {
+      "course_id": "C_UK008_30",
+      "expected_title": "BSc (Hons) Marine Biology & Oceanography",
+      "level": "UG",
+      "changes": {
+        "course_url": "https://www.bangor.ac.uk/courses/undergraduate/cf17-marine-biology-and-oceanography-bsc-hons"
+      },
+      "source_checks": [
+        {
+          "url": "https://www.bangor.ac.uk/courses?level_of_study=wt_undergraduate_programme&term=biology",
+          "kind": "catalogue_link",
+          "path": "/courses/undergraduate/cf17-marine-biology-and-oceanography-bsc-hons",
+          "code": "CF17",
+          "qualification": "BSc (Hons)"
+        }
+      ],
+      "outcome": "Exact catalogue UCAS code and award support canonical course URL. Existing 2027 year/code/duration retained; 2027/28 tuition remains pending.",
+      "pending_category": "undergraduate_2027_fee_pending"
+    },
+    {
+      "course_id": "C_UK008_31",
+      "expected_title": "BSc (Hons) Zoology with Animal Behaviour",
+      "level": "UG",
+      "changes": {
+        "course_url": "https://www.bangor.ac.uk/courses/undergraduate/c3d3-zoology-with-animal-behaviour-bsc-hons"
+      },
+      "source_checks": [
+        {
+          "url": "https://www.bangor.ac.uk/courses?term=zoology",
+          "kind": "catalogue_link",
+          "path": "/courses/undergraduate/c3d3-zoology-with-animal-behaviour-bsc-hons",
+          "code": "C3D3",
+          "qualification": "BSc (Hons)"
+        }
+      ],
+      "outcome": "Exact catalogue UCAS code and award support canonical course URL. Existing 2027 year/code/duration retained; 2027/28 tuition remains pending.",
+      "pending_category": "undergraduate_2027_fee_pending"
+    },
+    {
+      "course_id": "C_UK008_32",
+      "expected_title": "BSc (Hons) Sport and Exercise Science",
+      "level": "UG",
+      "changes": {
+        "course_url": "https://www.bangor.ac.uk/courses/undergraduate/c616-sport-and-exercise-science-bsc-hons"
+      },
+      "source_checks": [
+        {
+          "url": "https://www.bangor.ac.uk/courses?term=sport",
+          "kind": "catalogue_link",
+          "path": "/courses/undergraduate/c616-sport-and-exercise-science-bsc-hons",
+          "code": "C616",
+          "qualification": "BSc (Hons)"
+        }
+      ],
+      "outcome": "Exact catalogue UCAS code and award support canonical course URL. Existing 2027 year/code/duration retained; 2027/28 tuition remains pending.",
+      "pending_category": "undergraduate_2027_fee_pending"
+    },
+    {
+      "course_id": "C_UK008_35",
+      "expected_title": "BSc (Hons) Forestry",
+      "level": "UG",
+      "changes": {
+        "course_url": "https://www.bangor.ac.uk/courses/undergraduate/d500-forestry-bsc-hons"
+      },
+      "source_checks": [
+        {
+          "url": "https://www.bangor.ac.uk/courses?term=forestry",
+          "kind": "catalogue_link",
+          "path": "/courses/undergraduate/d500-forestry-bsc-hons",
+          "code": "D500",
+          "qualification": "BSc (Hons)"
+        }
+      ],
+      "outcome": "Exact catalogue UCAS code and award support canonical course URL. Existing 2027 year/code/duration retained; 2027/28 tuition remains pending.",
+      "pending_category": "undergraduate_2027_fee_pending"
+    },
+    {
+      "course_id": "C_UK008_11",
+      "expected_title": "BA (Hons) English Literature",
+      "level": "UG",
+      "changes": {
+        "course_url": "https://www.bangor.ac.uk/courses/undergraduate/8h25-english-literature-ba-hons",
+        "start_month": "September",
+        "start_year": 2027,
+        "intake_months": "September",
+        "duration": "3 Years",
+        "ucas_cao_code": "8H25"
+      },
+      "source_checks": [
+        {
+          "url": "https://www.ucas.com/explore/courses/75e3e05f-34a5-8d23-cb5f-022db0c55eba/course?studyYear=2027",
+          "kind": "ucas_route",
+          "code": "8H25",
+          "title": "English Literature",
+          "start_date": "20 September 2027",
+          "duration": "3 Years",
+          "qualification": "Bachelor of Arts (with Honours)"
+        },
+        {
+          "url": "https://www.bangor.ac.uk/courses/undergraduate/8h25-english-literature-ba-hons",
+          "kind": "title_award",
+          "title": "English Literature",
+          "qualification": "BA (Hons)"
+        }
+      ],
+      "outcome": "UCAS confirms exact full-time 3-year BA route, code and 20 September 2027 start. International tuition for 2027/28 remains pending.",
+      "pending_category": "undergraduate_2027_fee_pending"
+    },
+    {
+      "course_id": "C_UK008_12",
+      "expected_title": "BA (Hons) History",
+      "level": "UG",
+      "changes": {
+        "course_url": "https://www.bangor.ac.uk/courses/undergraduate/v100-history-ba-hons",
+        "start_month": "September",
+        "start_year": 2027,
+        "intake_months": "September",
+        "duration": "3 Years",
+        "ucas_cao_code": "V100"
+      },
+      "source_checks": [
+        {
+          "url": "https://www.ucas.com/explore/courses/7bb64cc6-8f3d-fb59-c4d7-a994a0440ec7/history?studyYear=2027",
+          "kind": "ucas_route",
+          "code": "V100",
+          "title": "History",
+          "start_date": "20 September 2027",
+          "duration": "3 Years",
+          "qualification": "Bachelor of Arts (with Honours)"
+        },
+        {
+          "url": "https://www.bangor.ac.uk/courses/undergraduate/v100-history-ba-hons",
+          "kind": "title_award",
+          "title": "History",
+          "qualification": "BA (Hons)"
+        }
+      ],
+      "outcome": "UCAS confirms exact full-time 3-year BA route, code and 20 September 2027 start. International tuition for 2027/28 remains pending.",
+      "pending_category": "undergraduate_2027_fee_pending"
+    },
+    {
+      "course_id": "C_UK008_54",
+      "expected_title": "BA (Hons) Politics",
+      "level": "UG",
+      "changes": {
+        "course_url": "https://www.bangor.ac.uk/courses/undergraduate/l200-politics-ba-hons",
+        "start_month": "September",
+        "start_year": 2027,
+        "intake_months": "September",
+        "duration": "3 Years",
+        "ucas_cao_code": "L200"
+      },
+      "source_checks": [
+        {
+          "url": "https://www.ucas.com/explore/courses/0bd0b0fd-fbe1-4a71-9bf5-f0add4a94f99/politics?studyYear=2027",
+          "kind": "ucas_route",
+          "code": "L200",
+          "title": "Politics",
+          "start_date": "20 September 2027",
+          "duration": "3 Years",
+          "qualification": "Bachelor of Arts (with Honours)"
+        },
+        {
+          "url": "https://www.bangor.ac.uk/courses/undergraduate/l200-politics-ba-hons",
+          "kind": "title_award",
+          "title": "Politics",
+          "qualification": "BA (Hons)"
+        }
+      ],
+      "outcome": "UCAS confirms exact full-time 3-year BA route, code and 20 September 2027 start. International tuition for 2027/28 remains pending.",
+      "pending_category": "undergraduate_2027_fee_pending"
+    },
+    {
+      "course_id": "C_UK008_55",
+      "expected_title": "BA (Hons) Sociology",
+      "level": "UG",
+      "changes": {
+        "course_url": "https://www.bangor.ac.uk/courses/undergraduate/l300-sociology-ba-hons",
+        "start_month": "September",
+        "start_year": 2027,
+        "intake_months": "September",
+        "duration": "3 Years",
+        "ucas_cao_code": "L300"
+      },
+      "source_checks": [
+        {
+          "url": "https://www.ucas.com/explore/courses/aa08f01f-cae7-931a-9cc3-3bdfe540b7db/sociology?studyYear=2027",
+          "kind": "ucas_route",
+          "code": "L300",
+          "title": "Sociology",
+          "start_date": "20 September 2027",
+          "duration": "3 Years",
+          "qualification": "Bachelor of Arts (with Honours)"
+        },
+        {
+          "url": "https://www.bangor.ac.uk/courses/undergraduate/l300-sociology-ba-hons",
+          "kind": "title_award",
+          "title": "Sociology",
+          "qualification": "BA (Hons)"
+        }
+      ],
+      "outcome": "UCAS confirms exact full-time 3-year BA route, code and 20 September 2027 start. International tuition for 2027/28 remains pending.",
+      "pending_category": "undergraduate_2027_fee_pending"
+    },
+    {
+      "course_id": "C_UK008_41",
+      "expected_title": "MSc Broadband and Optical Communications",
+      "level": "PG",
+      "changes": {
+        "course_url": "https://www.bangor.ac.uk/courses/postgraduate-taught/broadband-and-optical-communications-msc",
+        "start_month": "January",
+        "start_year": 2027,
+        "intake_months": "January, September",
+        "duration": "1 Year"
+      },
+      "source_checks": [
+        {
+          "url": "https://www.bangor.ac.uk/international/courses/january-start",
+          "kind": "january_list",
+          "title": "Broadband and Optical Communications"
+        },
+        {
+          "url": "https://www.bangor.ac.uk/courses/postgraduate-taught/broadband-and-optical-communications-msc",
+          "kind": "taught_route",
+          "title": "Broadband and Optical Communications",
+          "qualification": "MSc",
+          "duration": "1 year",
+          "mode": "Full Time"
+        }
+      ],
+      "outcome": "January 2027 recruitment and one-year full-time route supported. Subject fee-band conflict remains unresolved; no fee or scholarship/deposit scope proposed.",
+      "pending_category": "fee_band_and_intake_pending"
+    },
+    {
+      "course_id": "C_UK008_70",
+      "expected_title": "MSc Nanotechnology and Microfabrication",
+      "level": "PG",
+      "changes": {
+        "course_url": "https://www.bangor.ac.uk/courses/postgraduate-taught/nanotechnology-and-microfabrication-msc",
+        "start_month": "January",
+        "start_year": 2027,
+        "intake_months": "January, September",
+        "duration": "1 Year"
+      },
+      "source_checks": [
+        {
+          "url": "https://www.bangor.ac.uk/international/courses/january-start",
+          "kind": "january_list",
+          "title": "Nanotechnology and Microfabrication"
+        },
+        {
+          "url": "https://www.bangor.ac.uk/courses/postgraduate-taught/nanotechnology-and-microfabrication-msc",
+          "kind": "taught_route",
+          "title": "Nanotechnology and Microfabrication",
+          "qualification": "MSc",
+          "duration": "1 year",
+          "mode": "Full Time"
+        }
+      ],
+      "outcome": "January 2027 recruitment and one-year full-time route supported. Subject fee-band conflict remains unresolved; no fee or scholarship/deposit scope proposed.",
+      "pending_category": "fee_band_and_intake_pending"
+    },
+    {
+      "course_id": "C_UK008_64",
+      "expected_title": "PhD Ocean Sciences",
+      "level": "PG",
+      "changes": {
+        "course_url": "https://www.bangor.ac.uk/courses/postgraduate-research/ocean-sciences-phd"
+      },
+      "source_checks": [
+        {
+          "url": "https://www.bangor.ac.uk/courses/postgraduate-research/ocean-sciences-phd",
+          "kind": "research_route",
+          "title": "Ocean Sciences",
+          "qualification": "PhD"
+        }
+      ],
+      "outcome": "Exact PhD URL supported. Variable start/mode and duration evidence retained; no new fixed start, duration or verified fee selected.",
+      "pending_category": "research_award_mode_start_fee_pending"
+    },
+    {
+      "course_id": "C_UK008_65",
+      "expected_title": "PhD Law",
+      "level": "PG",
+      "changes": {
+        "course_url": "https://www.bangor.ac.uk/courses/postgraduate-research/law-phd"
+      },
+      "source_checks": [
+        {
+          "url": "https://www.bangor.ac.uk/courses/postgraduate-research/law-phd",
+          "kind": "research_route",
+          "title": "Law",
+          "qualification": "PhD"
+        }
+      ],
+      "outcome": "Exact PhD URL supported. Variable start/mode and duration evidence retained; no new fixed start, duration or verified fee selected.",
+      "pending_category": "research_award_mode_start_fee_pending"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "music_2026": {
+    "source": "https://www.bimm.ac.uk/international/fees-finance/",
+    "ref": "turn82view0",
+    "fee_year": "2026/27",
+    "full_time_UG_CertHE_PG_gross": "15950.00",
+    "currency": "GBP",
+    "regional_discount": {
+      "EU_EEA_Swiss_passport": "6000.00"
+    },
+    "early_acceptance": {
+      "amount": "2000.00",
+      "deadline": "2026-08-06",
+      "requires": [
+        "overseas_non_EU_EEA",
+        "ineligible_home_fees",
+        "offer",
+        "acceptance",
+        "deposit_by_deadline_if_applicable",
+        "same_intake_no_deferral"
+      ],
+      "stacking": "exclusive"
+    },
+    "deposit": {
+      "self_funded": "4000.00",
+      "government_loan_or_grant_funded": "1000.00",
+      "personal_loan_counts_as_funded": false,
+      "credited_against_tuition": true,
+      "balance_deadline": "individual offer"
+    }
+  },
+  "performers": {
+    "source": "https://performerscollege.ac.uk/international/fees-finance/",
+    "ref": "turn83view6",
+    "intake_year_limit": "Resolve 2026 policy vs New for 2027 course labels. No 2027 EAD inherited.",
+    "UG_gross": "15950.00",
+    "PG_gross": {
+      "Choreography": "16500.00",
+      "Professional Performance (Acting)": "19500.00",
+      "Theatre Directing": "16500.00",
+      "Business for the Creative Industries": "15950.00"
+    },
+    "currency": "GBP",
+    "deposit": {
+      "self_funded": "4000.00",
+      "government_funded": "1000.00"
+    },
+    "discounts": "2026 EAD and Creative Futures are conditional and mutually exclusive."
+  },
+  "film_2027": {
+    "source": "https://www.metfilmschool.ac.uk/international/fees-and-finance/",
+    "ref": "turn69view0",
+    "fees": "Use exact course/campus dated 2027 block, not a central flat fee.",
+    "deposit": "General page refers to 2026. GBP4000 self-funded / GBP1000 government-funded published; confirm exact 2027 route applicability and offer deadline.",
+    "early_discount": "Do not carry 6 August 2026 deadline into 2027.",
+    "alumni": {
+      "UK_amount": "1000.00",
+      "Germany_amount": "1000.00",
+      "start_year_from": 2027,
+      "conditions": [
+        "qualifying MetFilm/BIMM award completed",
+        "eligible postgraduate enrolment",
+        "institution confirms tuition reduction for exact period"
+      ],
+      "stacking": "exclusive",
+      "recurrence": "not independently verified"
+    }
+  },
+  "games_2026": {
+    "source": "https://www.metstudios.ac.uk/international/fees-finance/",
+    "ref": "turn69view1",
+    "currency": "GBP",
+    "deposit": {
+      "self_funded": "4000.00",
+      "government_funded": "1000.00"
+    },
+    "early_discount_deadline": "2026-08-06",
+    "early_discount": "2000.00",
+    "regional_discount": "up to 6000; confirm precise course",
+    "stacking": "exclusive"
+  },
+  "berlin_2026": {
+    "source": "https://www.bimm-university.de/fees-finance/",
+    "ref": "turn82view2",
+    "fee_year": "2026 entry only",
+    "currency": "EUR",
+    "music_UG_CertHE_FT": "16950.00",
+    "music_PG_FT": "16950.00",
+    "music_PG_PT_annual": "8475.00",
+    "international_deposit": "4000.00",
+    "regional_deposit": "1000.00",
+    "warning": "Regional fee columns already include stated waivers; do not subtract again. UK passport not same fee group as Non-EU. EAD 2000 requires deadline 2026-08-06.",
+    "graduate_launch_scholarship": {
+      "course_id_candidate": "C_UK010_88",
+      "percent": 50,
+      "year": 2026,
+      "mode": "full_time_only",
+      "requires": "BIMM graduate or final-year BIMM undergraduate, confirmed award and tuition basis",
+      "automatic_deduction": false,
+      "stacking": "do not combine with other benefits unless university explicitly confirms",
+      "ref": "turn92view0"
+    }
+  },
+  "dublin": {
+    "source": "https://www.bimm.ie/fees-finance/",
+    "ref": "turn69view2",
+    "currency": "EUR",
+    "year": "undated fee tables; confirm cohort",
+    "commercial_modern_music_annual": "13500.00",
+    "MA_PMP_annual": "16950.00",
+    "foundation_diploma_course": "10950.00",
+    "foundation_deposit": "300.00",
+    "MA_deposit": null,
+    "commercial_modern_music_deposit": null,
+    "alumni": "Conditional EUR1000 qualifying postgraduate award; no stacking.",
+    "warning": "Music Business EUR300 deposit does not establish deposit for Commercial Modern Music or MA. TU Dublin awards/free-fee rules differ."
+  },
+  "alumni_music": {
+    "source": "https://www.bimm.ac.uk/fees-finance/",
+    "ref": "turn83view4",
+    "amount_UK": "1000.00",
+    "amount_IE_DE": "1000.00",
+    "intake_year_from": 2026,
+    "eligibility": "Completed qualifying BIMM undergraduate degree, masters, PGCert or PGDip; exact tuition reduction confirmation required.",
+    "stacking": "exclusive"
+  }
+}

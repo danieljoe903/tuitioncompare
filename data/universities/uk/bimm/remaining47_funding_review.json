@@ -1,0 +1,55 @@
+{
+  "owner": "bimm_remaining47_v1",
+  "academic_year": "2026/27",
+  "currency": "EUR",
+  "routes": [
+    "C_UK010_87",
+    "C_UK010_88"
+  ],
+  "fee_status": "international_non_eu",
+  "early_acceptance": {
+    "amount": "2000.00",
+    "deadline": "2026-08-06",
+    "period": "annual",
+    "requires": [
+      "confirmed_exact_award",
+      "accepted_offer_by_deadline",
+      "deposit_requirement_satisfied_by_deadline",
+      "outside_eu_eea",
+      "not_deferred"
+    ],
+    "stacking": "exclusive"
+  },
+  "creative_futures": {
+    "amount": "1000.00",
+    "requires": [
+      "eligible_completed_BIMM_undergraduate_or_postgraduate_award",
+      "confirmed_exact_tuition_award"
+    ],
+    "stacking": "exclusive"
+  },
+  "launch_2026": {
+    "course_id": "C_UK010_88",
+    "percentage": "50",
+    "amount_on_full_annual_fee": "8475.00",
+    "requires": [
+      "BIMM_graduate_or_current_final_year_student",
+      "confirmed_exact_50_percent_tuition_award",
+      "exact_2026_full_time_course"
+    ],
+    "stacking": "exclusive"
+  },
+  "regional_fee_waivers": "Do not deduct the published domestic/EU fee waiver again from a fee table total or from the international tariff. No regional amount automatically approved.",
+  "deposit": {
+    "published_international_amount": "4000.00",
+    "requires": [
+      "exact_offer_scope",
+      "confirmed_amount",
+      "confirmed_individual_deadline"
+    ],
+    "credit_against_tuition": true,
+    "deadline_guidance": "Published acceptance/remaining-balance guidance is information, not an independently verified personal deadline."
+  },
+  "source_url": "https://www.bimm-university.de/fees-finance/",
+  "no_real_applicant_award_verified": true
+}

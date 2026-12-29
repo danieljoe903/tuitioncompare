@@ -1,0 +1,131 @@
+{
+  "spec": {
+    "course_id": "C_UK010_29",
+    "official_award": "BA (Hons) Screen Acting (Two-Year)",
+    "qualification": "BA (Hons)",
+    "school": "MetFilm School",
+    "campus": "London",
+    "delivery_country": "UK",
+    "study_mode": "full_time",
+    "duration_months": 24,
+    "intake_year": 2027,
+    "academic_year": "2027/28",
+    "comparison_period": "annual",
+    "fee_basis": "annual_tuition",
+    "amount": "23950.00",
+    "currency": "GBP",
+    "course_code": "W410",
+    "course_url": "https://www.metfilmschool.ac.uk/courses/undergraduate/ba-screen-acting/",
+    "cohort_url": "https://www.ucas.com/explore/courses/42a248e4-97a3-4a89-8015-f40bc9298df6/screen-acting-2-year?studyYear=2027",
+    "fee_url": "https://www.ucas.com/explore/courses/42a248e4-97a3-4a89-8015-f40bc9298df6/screen-acting-2-year?studyYear=2027",
+    "course_changes": {
+      "title": "BA (Hons) Screen Acting (Two-Year)",
+      "level": "UG",
+      "is_active": true,
+      "course_url": "https://www.metfilmschool.ac.uk/courses/undergraduate/ba-screen-acting/",
+      "start_month": "September",
+      "start_year": 2027,
+      "intake_months": "September",
+      "duration": "2 Years",
+      "location": "London Campus",
+      "work_placement": false,
+      "ucas_cao_code": "W410"
+    },
+    "funding_scope": "w410_2027_pending",
+    "published_provisional": true,
+    "fee_note": "Provisional international annual tuition for year one only. No second-year fee or two-year total inferred. Scholarship and deposit applicability await confirmation. Confirm exact September induction/teaching dates."
+  },
+  "expected_course": {
+    "title": "BA (Hons) Screen Acting (Two-Year)",
+    "level": "UG",
+    "is_active": true,
+    "course_url": "https://www.metfilmschool.ac.uk/courses/undergraduate/ba-screen-acting/",
+    "start_month": "September",
+    "start_year": 2027,
+    "intake_months": "September",
+    "duration": "2 Years",
+    "location": "London Campus",
+    "work_placement": false,
+    "ucas_cao_code": "W410"
+  },
+  "original_intl": {
+    "id": 6083,
+    "course_id": "C_UK010_29",
+    "residency": "INTL",
+    "tuition_fee": "15950.0",
+    "scholarship": "2000.0",
+    "tuition_deposit": "3000",
+    "currency": "GBP",
+    "scholarship_source_id": null
+  },
+  "sources": {
+    "https://www.ucas.com/explore/courses/42a248e4-97a3-4a89-8015-f40bc9298df6/screen-acting-2-year?studyYear=2027": {
+      "heading": "Screen Acting",
+      "required_terms": [
+        "BIMM University",
+        "2 Years",
+        "Full-Time",
+        "September 2027",
+        "MetFilm School London",
+        "W410",
+        "13 January 2027",
+        "Per year tuition fees",
+        "EU & International",
+        "23950",
+        "provisional",
+        "year 1 of study only"
+      ],
+      "finding": "Exact London W410 two-year FT September 2027 option advertises applications; international fee is provisional GBP23950 annually for year one only. UCAS start day indicative.",
+      "reviewed_on": "2026-10-31",
+      "review_sha256": "28d85453acd7ee078626e37e5a2a3c352873bf7e7af321bc47aab7f8efa6a5ff"
+    },
+    "https://www.metfilmschool.ac.uk/courses/undergraduate/ba-screen-acting/": {
+      "heading": "BA (Hons) Screen Acting (Two-Year)",
+      "required_terms": [
+        "2 years accelerated",
+        "London",
+        "W410",
+        "13 September 2027",
+        "International Students",
+        "23,950",
+        "per year"
+      ],
+      "finding": "Exact London W410 provider course advertises September 2027; international GBP23950 per year. Exact UCAS year-one annual clarification resolves generic duration wording.",
+      "reviewed_on": "2026-10-31",
+      "review_sha256": "e15b702c14aee43ecf0ebe119f7f6221fb4f07879c8ccf89a88c0cf3011da71a"
+    }
+  },
+  "funding": {
+    "scholarship": "awaiting_confirmation",
+    "deposit": "awaiting_confirmation",
+    "no_numeric_deduction_or_deposit_approved": true,
+    "scholarship_message": "Scholarship applicability awaiting confirmation.",
+    "deposit_message": "Confirm deposit applicability, amount and deadline with MetFilm School for September 2027.",
+    "eligibility_questions_saved_for_later_scholarship_page": [
+      {
+        "id": "w410_2027_scholarship",
+        "question": "Has MetFilm School confirmed a scholarship for this exact September 2027 W410 offer, including its amount, covered study year and stacking conditions?",
+        "status": "applicability_awaiting_confirmation"
+      },
+      {
+        "id": "w410_2027_deposit",
+        "question": "Has MetFilm School confirmed the deposit applicability, amount, deadline and tuition-credit treatment for this exact September 2027 W410 offer?",
+        "status": "applicability_awaiting_confirmation"
+      }
+    ]
+  },
+  "availability": {
+    "course_id": "C_UK010_29",
+    "intake_year": 2027,
+    "checked_on": "2026-10-31",
+    "recheck_after": "2026-11-14",
+    "eligible_for_current_comparison": true,
+    "status": "applications_advertised",
+    "message": "Applications are advertised for September 2027. Confirm availability and your individual application deadline with MetFilm School.",
+    "source_urls": [
+      "https://www.ucas.com/explore/courses/42a248e4-97a3-4a89-8015-f40bc9298df6/screen-acting-2-year?studyYear=2027",
+      "https://www.metfilmschool.ac.uk/courses/undergraduate/ba-screen-acting/"
+    ],
+    "spec_fingerprint": "45326742b5515c728ed73331cf99f39e8ed8e9182a44b319dca56533cf1971f2"
+  }
+}

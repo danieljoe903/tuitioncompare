@@ -1,0 +1,153 @@
+{
+  "reviewed_on_lagos": "2026-11-15",
+  "university_id": "UK018",
+  "intake": {
+    "month": "September",
+    "year": 2027,
+    "mode": "full_time",
+    "duration_years": 3
+  },
+  "ucas": {
+    "institution_code": "C20",
+    "equal_consideration_deadline": "2027-01-13T18:00:00+00:00",
+    "submission_opened_on": "2026-09-01",
+    "calendar_url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications"
+  },
+  "cardiff_met_international": {
+    "application_guidance_url": "https://www.cardiffmet.ac.uk/international-students/how-to-apply/",
+    "regional_calendar_url": "https://www.cardiffmet.ac.uk/international-students/important-dates/",
+    "regional_application_deadlines": [
+      {
+        "region": "Bangladesh and Pakistan",
+        "cutoff": "2027-06-18T12:00:00+01:00"
+      },
+      {
+        "region": "India, Nepal, Sri Lanka, Ghana, Nigeria and other West African countries",
+        "cutoff": "2027-07-16T12:00:00+01:00"
+      },
+      {
+        "region": "Rest of the world",
+        "cutoff": "2027-07-16T12:00:00+01:00"
+      }
+    ]
+  },
+  "start_day_observations": {
+    "ucas_listings": "2027-09-21",
+    "university_general_calendar": "2027-09-20",
+    "confirmed_course_start_day": null
+  },
+  "records": {
+    "C_UK018_01": {
+      "ucas_course_code": "M200",
+      "ucas_listing_url": "https://www.ucas.com/explore/courses/c4b8d337-0bf5-47e2-bacf-35a2337521b3/course?studyYear=2027"
+    },
+    "C_UK018_02": {
+      "ucas_course_code": "C600",
+      "ucas_listing_url": "https://www.ucas.com/explore/courses/01971f83-1e12-6783-6235-f80b5384c03b/sport-and-exercise-science?studyYear=2027"
+    },
+    "C_UK018_05": {
+      "ucas_course_code": "B900",
+      "ucas_listing_url": "https://www.ucas.com/explore/courses/0b06d875-03c2-5d1d-a123-8ea757e479e3/biomedical-science?studyYear=2027"
+    },
+    "C_UK018_06": {
+      "ucas_course_code": "56F1",
+      "ucas_listing_url": "https://www.ucas.com/explore/courses/705f0983-d9c1-dea1-abad-2ac5300da925/interior-design?studyYear=2027"
+    },
+    "C_UK018_08": {
+      "ucas_course_code": "N500",
+      "ucas_listing_url": "https://www.ucas.com/explore/courses/813c25f3-ec51-7ed7-b96a-f989aa48c4a7/marketing-management?studyYear=2027"
+    },
+    "C_UK018_09": {
+      "ucas_course_code": "M100",
+      "ucas_listing_url": "https://www.ucas.com/explore/courses/147f7f2a-cc23-4b22-95cd-9e4a65107e00/llb-law?studyYear=2027"
+    },
+    "C_UK018_10": {
+      "ucas_course_code": "C800",
+      "ucas_listing_url": "https://www.ucas.com/explore/courses/4ff076a9-02c8-34a4-fdbf-f05f10c47efe/psychology?studyYear=2027"
+    },
+    "C_UK018_124": {
+      "ucas_course_code": "B910",
+      "ucas_listing_url": "https://www.ucas.com/explore/courses/08d26703-ffe1-ec30-76d2-1f8fcb567bce/environmental-health?studyYear=2027"
+    },
+    "C_UK018_13": {
+      "ucas_course_code": "C603",
+      "ucas_listing_url": "https://www.ucas.com/explore/courses/2dd1d1f8-9854-14d6-cee4-20bfe4a19d01/sport-coaching?studyYear=2027"
+    },
+    "C_UK018_14": {
+      "ucas_course_code": "N84C",
+      "ucas_listing_url": "https://www.ucas.com/explore/courses/c35cf434-4b4e-c2e7-e2a3-54c3b0fd0c65/fashion-design?studyYear=2027"
+    },
+    "C_UK018_15": {
+      "ucas_course_code": "N801",
+      "ucas_listing_url": "https://www.ucas.com/explore/courses/065409c6-a848-1389-4951-bef80bda4137/international-tourism-management?studyYear=2027"
+    },
+    "C_UK018_151": {
+      "ucas_course_code": "433Y",
+      "ucas_listing_url": "https://www.ucas.com/explore/courses/96e0ec36-af87-b590-6f73-f30e4efc900e/computer-games-design-and-development?studyYear=2027"
+    },
+    "C_UK018_16": {
+      "ucas_course_code": "B840",
+      "ucas_listing_url": "https://www.ucas.com/explore/courses/37db70ce-577d-b347-23b0-5dcf3310d702/dental-technology?studyYear=2027"
+    },
+    "C_UK018_28": {
+      "ucas_course_code": "C690",
+      "ucas_listing_url": "https://www.ucas.com/explore/courses/6c688d72-4323-2c61-9bd5-ecd63a5b6272/sport-performance-analysis?studyYear=2027"
+    },
+    "C_UK018_29": {
+      "ucas_course_code": "G600",
+      "ucas_listing_url": "https://www.ucas.com/explore/courses/11a05531-e145-48f1-90f9-3298d0539dcd/software-engineering?studyYear=2027"
+    },
+    "C_UK018_34": {
+      "ucas_course_code": "6HJ3",
+      "ucas_listing_url": "https://www.ucas.com/explore/courses/7cc068ce-6696-2f67-8dd6-cbd3570bb373/animation?studyYear=2027"
+    },
+    "C_UK018_38": {
+      "ucas_course_code": "W220",
+      "ucas_listing_url": "https://www.ucas.com/explore/courses/50f17b68-3da9-6695-342b-2b4ad8752a8c/course?studyYear=2027"
+    },
+    "C_UK018_57": {
+      "ucas_course_code": "W232",
+      "ucas_listing_url": "https://www.ucas.com/explore/courses/9a87b8a5-dde1-6c86-bcc9-21463e58290b/ceramics?studyYear=2027"
+    },
+    "C_UK018_58": {
+      "ucas_course_code": "W100",
+      "ucas_listing_url": "https://www.ucas.com/explore/courses/2c1c2765-237b-2080-b55b-bce9cae0476c/fine-art?studyYear=2027"
+    },
+    "C_UK018_59": {
+      "ucas_course_code": "D93T",
+      "ucas_listing_url": "https://www.ucas.com/explore/courses/ffcaf3b1-f91c-f705-0662-a8939b6b09a5/primary-education-studies?studyYear=2027"
+    },
+    "C_UK018_61": {
+      "ucas_course_code": "C604",
+      "ucas_listing_url": "https://www.ucas.com/explore/courses/ad7aaf68-2000-9876-66e0-29dd7e785bd9/course?studyYear=2027"
+    },
+    "C_UK018_62": {
+      "ucas_course_code": "C607",
+      "ucas_listing_url": "https://www.ucas.com/explore/courses/1625df84-b6c1-559a-5d91-6fbf1fc16bb1/course?studyYear=2027"
+    },
+    "C_UK018_63": {
+      "ucas_course_code": "C610",
+      "ucas_listing_url": "https://www.ucas.com/explore/courses/fe5981a4-7759-4760-9559-0ae0fe100e12/course?studyYear=2027"
+    },
+    "C_UK018_76": {
+      "ucas_course_code": "NL41",
+      "ucas_listing_url": "https://www.ucas.com/explore/courses/4a05bfc2-c65f-4f76-a94a-dee375767a15/accounting-and-economics?studyYear=2027"
+    },
+    "C_UK018_81": {
+      "ucas_course_code": "N854",
+      "ucas_listing_url": "https://www.ucas.com/explore/courses/6f2ac7ac-fed9-4b75-929f-75303f1f618f/aviation-management?studyYear=2027"
+    },
+    "C_UK018_82": {
+      "ucas_course_code": "N506",
+      "ucas_listing_url": "https://www.ucas.com/explore/courses/4c38cbd3-8853-4b2f-84ff-1a787753a985/course"
+    },
+    "C_UK018_83": {
+      "ucas_course_code": "707W",
+      "ucas_listing_url": "https://www.ucas.com/explore/courses/dbbb659f-ccd2-ca3b-79fa-9198777d3963/biomedical-sciences-health-exercise-and-nutrition?studyYear=2027"
+    },
+    "C_UK018_86": {
+      "ucas_course_code": "N502",
+      "ucas_listing_url": "https://www.ucas.com/explore/courses/f1f92cea-c2f8-4bd7-8b5e-f0a1bf0e7b85/advertising-and-marketing-management?studyYear=2027"
+    }
+  }
+}

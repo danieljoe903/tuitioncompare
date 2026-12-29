@@ -1,0 +1,116 @@
+{
+  "university_id": "UK020",
+  "reviewed_on": "2026-12-09",
+  "status": "priority_four_second_pass_completed_open_cases_retained",
+  "scope": [
+    "C_UK020_148",
+    "C_UK020_187",
+    "C_UK020_196",
+    "C_UK020_197"
+  ],
+  "summary": {
+    "confirmed_january_llm_routes": 3,
+    "llm_fixed_application_cutoffs_published": 0,
+    "llm_registration_cutoffs_published": 0,
+    "llm_cas_cutoff": "2027-01-04",
+    "acp_january_routes_listed": true,
+    "acp_current_application_status": "not currently open for applications",
+    "acp_apprenticeship_processing": "minimum 8 weeks; January 2027 is less than 8 weeks away on 2026-12-09",
+    "acp_stored_specialty_duration_matches": false,
+    "database_changes": false,
+    "imports_authorized": false
+  },
+  "route_findings": [
+    {
+      "course_id": "C_UK020_148",
+      "title": "LLM Law (January Start)",
+      "route_deadline_review_status": "January 2027 route confirmed; exact award is Master of Laws LLM",
+      "official_start_or_intake": "January 2027",
+      "course_application_deadline": "No course-specific fixed application date published. City states most PG courses use rolling admissions and close when full; exact closing date not published.",
+      "registration_deadline": "No course-specific registration cutoff published. City says invitations are usually sent to firmly accepted unconditional offer holders 4–6 weeks before start; no January 2027 registration date/cutoff was found.",
+      "cas_issuance_deadline": "4 January 2027 CAS issuance cutoff for January LLM intake; this is a visa-document deadline, not an application or registration deadline.",
+      "deadline_window_decision": "No numeric course-application or registration deadline inside 9 Dec–10 Jan was found. CAS issuance is due 4 Jan but is separate from those deadlines. Keep pending until the course-specific application remains open/capacity and verified fee scope are confirmed.",
+      "official_evidence_url": "https://www.citystgeorges.ac.uk/prospective-students/courses/postgraduate/master-of-laws-llm",
+      "deadline_review_note": "Official page confirms Jan 2027, course code LAPLLM, 1 year full-time / 2 years part-time, in-person and online options. Application links are listed for Jan 2027; City-wide PG admissions are rolling and may close when full. No specific close date was found.",
+      "current_application_status": "January application options listed; rolling/capacity closure; exact availability not stated"
+    },
+    {
+      "course_id": "C_UK020_187",
+      "title": "LLM Maritime Law (January Start)",
+      "route_deadline_review_status": "January 2027 route confirmed; exact award LLM Maritime Law",
+      "official_start_or_intake": "January 2027",
+      "course_application_deadline": "No course-specific fixed application date published. City states most PG courses use rolling admissions and close when full; exact closing date not published.",
+      "registration_deadline": "No course-specific registration cutoff published. City says invitations are usually sent to firmly accepted unconditional offer holders 4–6 weeks before start; no January 2027 registration date/cutoff was found.",
+      "cas_issuance_deadline": "4 January 2027 CAS issuance cutoff for January LLM intake; this is a visa-document deadline, not an application or registration deadline.",
+      "deadline_window_decision": "No numeric course-application or registration deadline inside 9 Dec–10 Jan was found. CAS issuance is due 4 Jan but is separate from those deadlines. Keep pending until the course-specific application remains open/capacity and verified fee scope are confirmed.",
+      "official_evidence_url": "https://www.citystgeorges.ac.uk/prospective-students/courses/postgraduate/maritime-law-llm",
+      "deadline_review_note": "Official page confirms Jan 2027 entry, course code LAPLLM, 1 year full-time / 2 years part-time, and in-person/online options. Application links are listed for Jan 2027; no numeric application closing date or registration cutoff was found.",
+      "current_application_status": "January application options listed; rolling/capacity closure; exact availability not stated"
+    },
+    {
+      "course_id": "C_UK020_196",
+      "title": "MSc Advanced Clinical Practice (Musculoskeletal) (January Start)",
+      "route_deadline_review_status": "General January 2027 ACP routes listed; page currently says not open for applications; stored specialty/duration mismatch",
+      "official_start_or_intake": "January 2027 (general MSc ACP; standard and apprenticeship pathways listed)",
+      "course_application_deadline": "Course page currently states “not currently open for applications.” No numeric course application deadline is published. Apprenticeship requires at least 8 weeks to process employer/contract assessments; because any January 2027 start is less than 8 weeks from 9 Dec 2026, the January apprenticeship pathway is at late-processing risk and may be deferred. Standard route has no fixed cutoff located.",
+      "registration_deadline": "No course-specific registration cutoff/date published or found. Generic City registration invitations are usually sent 4–6 weeks before start to firmly accepted unconditional offer holders; that is not a deadline.",
+      "cas_issuance_deadline": "No student-visa CAS route supported by the page: it says the course is not suitable for students who are not eligible to work in the UK.",
+      "deadline_window_decision": "Do not import the stored Musculoskeletal one-year record: current page is not open for applications and the verified general course is 3 years part-time (up to 5), with standard/apprenticeship pathways. No application/registration cutoff date can be assigned; January apprenticeship processing is likely too late as of 9 Dec.",
+      "official_evidence_url": "https://www.citystgeorges.ac.uk/prospective-students/courses/postgraduate/advanced-clinical-practice/2026",
+      "deadline_review_note": "Official page lists January 2027 for general MSc Advanced Clinical Practice (codes NUPACP/NUPACA), not a named Musculoskeletal specialization. It says currently not open for applications, 3 years part-time (up to 5), unsuitable for people not eligible to work in the UK; apprenticeship needs at least 8 weeks and may be deferred if requirements cannot be met before start.",
+      "current_application_status": "not currently open for applications"
+    },
+    {
+      "course_id": "C_UK020_197",
+      "title": "LLM International Human Rights (January Start)",
+      "route_deadline_review_status": "January 2027 route confirmed; stored title differs from current title",
+      "official_start_or_intake": "January 2027",
+      "course_application_deadline": "No course-specific fixed application date published. City states most PG courses use rolling admissions and close when full; exact closing date not published.",
+      "registration_deadline": "No course-specific registration cutoff published. City says invitations are usually sent to firmly accepted unconditional offer holders 4–6 weeks before start; no January 2027 registration date/cutoff was found.",
+      "cas_issuance_deadline": "4 January 2027 CAS issuance cutoff for January LLM intake; this is a visa-document deadline, not an application or registration deadline.",
+      "deadline_window_decision": "No numeric course-application or registration deadline inside 9 Dec–10 Jan was found. CAS issuance is due 4 Jan but is separate from those deadlines. Keep pending until the title mapping, current application availability/capacity, and verified fee scope are confirmed.",
+      "official_evidence_url": "https://www.citystgeorges.ac.uk/prospective-students/courses/postgraduate/public-international-law-and-human-rights",
+      "deadline_review_note": "Official title is Public International Law and Human Rights LLM, course code LALMLLM02; official page confirms Jan 2027 entry and lists application options. The stored title “LLM International Human Rights” needs normalization after identity/fee review.",
+      "current_application_status": "January application options listed; rolling/capacity closure; exact availability not stated"
+    }
+  ],
+  "sources": [
+    {
+      "label": "City postgraduate application policy",
+      "url": "https://www.citystgeorges.ac.uk/prospective-students/apply/how-to-apply/postgraduate",
+      "finding": "Most PG courses have rolling admissions and close when full; individual pages carry specific deadlines. Application review normally takes 2–6 weeks; offer response and deposit dates are set in offer letters."
+    },
+    {
+      "label": "City registration FAQ",
+      "url": "https://studenthub.citystgeorges.ac.uk/new-students/registration-and-enrolment/registration-and-re-registration/frequently-asked-questions-about-registration",
+      "finding": "Registration invitations are usually sent 4–6 weeks before a course start to students with firmly accepted unconditional offers; no January 2027 registration deadline is published."
+    },
+    {
+      "label": "January LLM Master of Laws",
+      "url": "https://www.citystgeorges.ac.uk/prospective-students/courses/postgraduate/master-of-laws-llm",
+      "finding": "January 2027 start; code LAPLLM; application links listed; 1 year full-time / 2 years part-time."
+    },
+    {
+      "label": "January LLM Maritime Law",
+      "url": "https://www.citystgeorges.ac.uk/prospective-students/courses/postgraduate/maritime-law-llm",
+      "finding": "January 2027 start; code LAPLLM; application links listed; 1 year full-time / 2 years part-time."
+    },
+    {
+      "label": "January Public International Law and Human Rights LLM",
+      "url": "https://www.citystgeorges.ac.uk/prospective-students/courses/postgraduate/public-international-law-and-human-rights",
+      "finding": "January 2027 start; code LALMLLM02; application links listed; stored title differs."
+    },
+    {
+      "label": "January Advanced Clinical Practice MSc",
+      "url": "https://www.citystgeorges.ac.uk/prospective-students/courses/postgraduate/advanced-clinical-practice/2026",
+      "finding": "January 2027 entry listed; course page says not currently open for applications; 3 years part-time (up to 5); not suitable for those not eligible to work in UK; apprenticeship requires minimum 8 weeks processing."
+    },
+    {
+      "label": "January 2027 Student visa CAS deadlines",
+      "url": "https://www.citystgeorges.ac.uk/prospective-students/apply/visas/student-visa",
+      "finding": "CAS issuance deadline for LLM is 4 January 2027; kept separate from application and registration deadlines."
+    }
+  ],
+  "database_changes": false,
+  "imports_authorized": false
+}

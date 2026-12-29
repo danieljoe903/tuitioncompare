@@ -1,0 +1,115 @@
+# BNU UK016: 83 future-intake alternatives
+
+Reviewed 10 November 2026. The original evidence expires 17 November 2026; the review does not extend it.
+
+All 73 pinned official course, UCAS and application-policy sources were fetched again with HTTP 200 and matched their reviewed facts. A separate public application-form request returned HTTP 302 and supplies no exact intake acceptance evidence. No application was submitted.
+
+This report uses the existing 205-course export and the user's successful matched88 result. It does not connect to the user's database. The supplied management command rechecks that database and the 56 Brunel receipt guards before producing a local reconciliation.
+
+## Findings
+
+| Advertised alternative | Records | Application finding |
+| --- | ---: | --- |
+| September 2027 | 83 | Exact international dates absent from the reviewed guide; acceptance requires confirmation. |
+| April 2027 | 26 | General application deadline 22 February 2027; applicants based in Pakistan/Bangladesh 1 February 2027. Dates alone do not establish current acceptance. |
+| January 2027 | 27 | General application deadline 23 October 2026; applicants based in Pakistan/Bangladesh 2 October 2026. Both passed. |
+
+Counts overlap: a course can advertise several dates. Eight placement rows are observations from shared course pages and require placement-specific option/intake binding. Fifteen foundation rows have a separate UCAS option corroborating September 2027. Six rows list multiple campuses. One distance-learning course requires residence and international-delivery confirmation. Both possible Business Management top-up duplicates remain active and separate.
+
+BNU's current notice accepts applications only from people who do not require a UK study visa. This current restriction must not be treated as a permanent closure of future cohorts. Exact acceptance for an applicant who does not require a visa also needs confirmation. Distance learning needs a separate residence/delivery assessment. No registration opening is confirmed by this review.
+
+No intake changes, fee proposals, scholarship deductions, deposit quotes, retirements or cumulative-register updates are authorised. Unknown deposits remain unknown. January's five previously matched records and the remaining 117 records are preserved.
+
+## Exact course-to-intake inventory
+
+Shared course-page duration wording is retained in the JSON report. Foundation and placement variants must use their own scope; standard-course duration is not a substitute.
+
+| Course ID | Stored title | Variant | Advertised alternatives | Additional scope hold |
+| --- | --- | --- | --- | --- |
+| C_BNU016_01 | [BA (Hons) Business Management (Top-up)](https://www.bucks.ac.uk/courses/undergraduate/ba-hons-business-management-top) | topup | September 2027 | Confirm the campus attached to each intake and application option. Possible duplicate top-up pair: retain both IDs until a separate reference review. |
+| C_UK016_01 | [BSc (Hons) Aviation Management](https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-aviation-management) | standard | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_03 | [BSc (Hons) Adult Nursing](https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-adult-nursing) | standard | January 2027, September 2027 | Confirm the campus attached to each intake and application option. |
+| C_UK016_05 | [BA (Hons) 3D Game Art](https://www.bucks.ac.uk/courses/undergraduate/ba-hons-3d-game-art) | standard | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_06 | [BA (Hons) Animation](https://www.bucks.ac.uk/courses/undergraduate/ba-hons-animation) | standard | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_07 | [BSc (Hons) Computer Science](https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-computer-science) | standard | January 2027, September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_08 | [BSc (Hons) Cyber Security](https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-cyber-security) | standard | January 2027, September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_09 | [BSc (Hons) International Business Studies](https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-international-business-studies) | standard | January 2027, April 2027, September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_104 | [MSc Aviation Security (Part-time)](https://www.bucks.ac.uk/courses/postgraduate/msc-aviation-security) | standard | September 2027 | Confirm international distance-study residence, delivery and application eligibility; a UK study-visa restriction does not establish overseas online eligibility. |
+| C_UK016_106 | [BSc (Hons) Aviation Management with Logistics](https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-aviation-management-logistics) | standard | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_107 | [BSc (Hons) Aviation Management with Logistics (with Foundation Year)](https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-aviation-management-logistics) | foundation | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_11 | [LLB (Hons) Law](https://www.bucks.ac.uk/courses/undergraduate/llb-hons-law) | standard | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_110 | [BSc (Hons) Operating Department Practice](https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-operating-department-practice) | standard | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_118 | [BA (Hons) Illustration](https://www.bucks.ac.uk/courses/undergraduate/ba-hons-illustration) | standard | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_12 | [BSc (Hons) Psychology](https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-psychology) | standard | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_120 | [BA (Hons) Graphic Design](https://www.bucks.ac.uk/courses/undergraduate/ba-hons-graphic-design) | standard | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_122 | [BSc (Hons) Software Engineering](https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-software-engineering) | standard | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_123 | [BSc (Hons) Software Engineering (with Foundation Year)](https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-software-engineering) | foundation | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_13 | [BA (Hons) Fashion Design](https://www.bucks.ac.uk/courses/undergraduate/ba-hons-fashion-design) | standard | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_138 | [BA (Hons) Costume Design and Making](https://www.bucks.ac.uk/courses/undergraduate/ba-hons-costume-design-and-making) | standard | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_14 | [BSc (Hons) Architectural Design and Technology](https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-architectural-design-and-technology) | standard | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_140 | [BA (Hons) Set Design for Stage and Screen](https://www.bucks.ac.uk/courses/undergraduate/ba-hons-set-design-stage-and-screen) | standard | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_148 | [BA (Hons) Business Management (Top-Up)](https://www.bucks.ac.uk/courses/undergraduate/ba-hons-business-management-top) | topup | September 2027 | Confirm the campus attached to each intake and application option. Possible duplicate top-up pair: retain both IDs until a separate reference review. |
+| C_UK016_151 | [BA (Hons) Costume Design and Making (Top-up)](https://www.bucks.ac.uk/courses/undergraduate/ba-hons-costume-design-and-making-top) | topup | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_152 | [BA (Hons) Fashion Design (Top-up)](https://www.bucks.ac.uk/courses/undergraduate/ba-hons-fashion-design-top) | topup | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_153 | [BA (Hons) Graphic Design (Top-up)](https://www.bucks.ac.uk/courses/undergraduate/ba-hons-graphic-design-top) | topup | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_154 | [BA (Hons) Illustration (Top-up)](https://www.bucks.ac.uk/courses/undergraduate/ba-hons-illustration-top) | topup | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_155 | [BA (Hons) Interior and Spatial Design (Top-up)](https://www.bucks.ac.uk/courses/undergraduate/ba-hons-interior-and-spatial-design-top) | topup | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_156 | [BA (Hons) Textiles Design (Top-up)](https://www.bucks.ac.uk/courses/undergraduate/ba-hons-textile-design-top) | topup | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_16 | [BSc (Hons) Sport and Exercise Science](https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-sport-and-exercise-science) | standard | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_163 | [MSc Cyber Security (with Professional Placement)](https://www.bucks.ac.uk/courses/postgraduate/msc-cyber-security) | placement | April 2027, September 2027 | Exact placement-specific intake, duration and application option require confirmation; base-course dates alone are insufficient. |
+| C_UK016_164 | [MSc Artificial Intelligence (with Professional Placement)](https://www.bucks.ac.uk/courses/postgraduate/msc-artificial-intelligence) | placement | April 2027, September 2027 | Exact placement-specific intake, duration and application option require confirmation; base-course dates alone are insufficient. |
+| C_UK016_165 | [MSc Data Science (with Professional Placement)](https://www.bucks.ac.uk/courses/postgraduate/msc-data-science) | placement | April 2027, September 2027 | Exact placement-specific intake, duration and application option require confirmation; base-course dates alone are insufficient. |
+| C_UK016_167 | [MSc Digital Marketing Leadership (with Professional Placement)](https://www.bucks.ac.uk/courses/postgraduate/msc-digital-marketing-leadership) | placement | January 2027, April 2027, September 2027 | Exact placement-specific intake, duration and application option require confirmation; base-course dates alone are insufficient. Confirm the campus attached to each intake and application option. |
+| C_UK016_168 | [MSc Construction Project Management (with Professional Placement)](https://www.bucks.ac.uk/courses/postgraduate/msc-construction-project-management) | placement | January 2027, April 2027, September 2027 | Exact placement-specific intake, duration and application option require confirmation; base-course dates alone are insufficient. |
+| C_UK016_169 | [MSc Engineering Management (with Professional Placement)](https://www.bucks.ac.uk/courses/postgraduate/msc-engineering-management-ft) | placement | April 2027, September 2027 | Exact placement-specific intake, duration and application option require confirmation; base-course dates alone are insufficient. |
+| C_UK016_172 | [MSc International Supply Chain Management (with Professional Placement)](https://www.bucks.ac.uk/courses/postgraduate/msc-international-supply-chain-management) | placement | January 2027, April 2027, September 2027 | Exact placement-specific intake, duration and application option require confirmation; base-course dates alone are insufficient. |
+| C_UK016_173 | [MSc Finance and Investment (with Professional Placement)](https://www.bucks.ac.uk/courses/postgraduate/msc-finance-and-investment) | placement | January 2027, April 2027, September 2027 | Exact placement-specific intake, duration and application option require confirmation; base-course dates alone are insufficient. |
+| C_UK016_178 | [BSc (Hons) International Business Studies (with Foundation Year)](https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-international-business-studies) | foundation | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_18 | [MSc Computer Science (Conversion)](https://www.bucks.ac.uk/courses/postgraduate/msc-computer-science-conversion) | standard | January 2027, April 2027, September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_183 | [FDA Health and Social Care](https://www.bucks.ac.uk/courses/foundation/fda-health-and-social-care) | standard | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_19 | [MSc Cyber Security](https://www.bucks.ac.uk/courses/postgraduate/msc-cyber-security) | standard | January 2027, April 2027, September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_193 | [MSc Computer Science (Conversion) (April Start)](https://www.bucks.ac.uk/courses/postgraduate/msc-computer-science-conversion) | standard | January 2027, April 2027, September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_195 | [MSc International Supply Chain Management (April Start)](https://www.bucks.ac.uk/courses/postgraduate/msc-international-supply-chain-management) | standard | January 2027, April 2027, September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_197 | [MPH Public Health (April Start)](https://www.bucks.ac.uk/courses/postgraduate/mph-public-health) | standard | January 2027, April 2027, September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_198 | [MSc Artificial Intelligence (April Start)](https://www.bucks.ac.uk/courses/postgraduate/msc-artificial-intelligence) | standard | January 2027, April 2027, September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_199 | [MSc Cyber Security (April Start)](https://www.bucks.ac.uk/courses/postgraduate/msc-cyber-security) | standard | January 2027, April 2027, September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_20 | [MSc Artificial Intelligence](https://www.bucks.ac.uk/courses/postgraduate/msc-artificial-intelligence) | standard | January 2027, April 2027, September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_21 | [MSc Digital Marketing Leadership](https://www.bucks.ac.uk/courses/postgraduate/msc-digital-marketing-leadership) | standard | January 2027, April 2027, September 2027 | Confirm the campus attached to each intake and application option. |
+| C_UK016_23 | [MSc Data Science](https://www.bucks.ac.uk/courses/postgraduate/msc-data-science) | standard | January 2027, April 2027, September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_24 | [MPH Public Health](https://www.bucks.ac.uk/courses/postgraduate/mph-public-health) | standard | January 2027, April 2027, September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_25 | [MSc Social Work](https://www.bucks.ac.uk/courses/postgraduate/msc-social-work) | standard | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_26 | [BA (Hons) Audio and Music Production](https://www.bucks.ac.uk/courses/undergraduate/ba-hons-audio-and-music-production) | standard | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_27 | [BA (Hons) Music Business](https://www.bucks.ac.uk/courses/undergraduate/ba-hons-music-business) | standard | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_28 | [BA (Hons) Interior and Spatial Design](https://www.bucks.ac.uk/courses/undergraduate/ba-hons-interior-and-spatial-design) | standard | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_29 | [BA (Hons) Acting for Stage and Screen](https://www.bucks.ac.uk/courses/undergraduate/ba-hons-acting-stage-and-screen) | standard | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_30 | [BA (Hons) Event Management](https://www.bucks.ac.uk/courses/undergraduate/ba-hons-events-management) | standard | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_31 | [BSc (Hons) Aviation Management (with Foundation Year)](https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-aviation-management) | foundation | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_32 | [BA (Hons) 3D Game Art (with Foundation Year)](https://www.bucks.ac.uk/courses/undergraduate/ba-hons-3d-game-art) | foundation | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_33 | [BA (Hons) Animation (with Foundation Year)](https://www.bucks.ac.uk/courses/undergraduate/ba-hons-animation) | foundation | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_34 | [BA (Hons) Fashion Design (with Foundation Year)](https://www.bucks.ac.uk/courses/undergraduate/ba-hons-fashion-design) | foundation | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_35 | [BSc (Hons) Architectural Design and Technology (with Foundation Year)](https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-architectural-design-and-technology) | foundation | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_36 | [MA Advanced 3D Animation](https://www.bucks.ac.uk/courses/postgraduate/ma-advanced-3d-animation) | standard | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_37 | [MA Advanced 3D Game Art](https://www.bucks.ac.uk/courses/postgraduate/ma-advanced-3d-game-art) | standard | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_38 | [MA Filmmaking](https://www.bucks.ac.uk/courses/postgraduate/ma-filmmaking) | standard | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_40 | [MA Music and Audio Production](https://www.bucks.ac.uk/courses/postgraduate/ma-music-and-audio-production) | standard | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_42 | [MA Special Effects for Film and TV](https://www.bucks.ac.uk/courses/postgraduate/ma-special-effects-film-tv) | standard | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_45 | [MSc Construction Project Management](https://www.bucks.ac.uk/courses/postgraduate/msc-construction-project-management) | standard | January 2027, April 2027, September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_46 | [MSc Sustainable Electrical Power Engineering](https://www.bucks.ac.uk/courses/postgraduate/msc-sustainable-electrical-power-engineering) | standard | January 2027, September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_50 | [MSc Engineering Management](https://www.bucks.ac.uk/courses/postgraduate/msc-engineering-management-ft) | standard | January 2027, April 2027, September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_51 | [BSc (Hons) Paramedic Science](https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-paramedic-science) | standard | January 2027, September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_64 | [MSc Finance and Investment](https://www.bucks.ac.uk/courses/postgraduate/msc-finance-and-investment) | standard | January 2027, April 2027, September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_65 | [MSc International Business Management](https://www.bucks.ac.uk/courses/postgraduate/msc-international-business-management) | standard | January 2027, April 2027, September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_66 | [MSc International Supply Chain Management](https://www.bucks.ac.uk/courses/postgraduate/msc-international-supply-chain-management) | standard | January 2027, April 2027, September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_70 | [BSc (Hons) Health and Social Science (April Start)](https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-health-and-social-science) | standard | January 2027, April 2027, September 2027 | Confirm the campus attached to each intake and application option. |
+| C_UK016_74 | [BSc (Hons) Social Work](https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-social-work) | standard | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_79 | [BA (Hons) Audio and Music Production (with Foundation Year)](https://www.bucks.ac.uk/courses/undergraduate/ba-hons-audio-and-music-production) | foundation | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_80 | [BA (Hons) Music Business (with Foundation Year)](https://www.bucks.ac.uk/courses/undergraduate/ba-hons-music-business) | foundation | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_81 | [BA (Hons) Acting for Stage and Screen (with Foundation Year)](https://www.bucks.ac.uk/courses/undergraduate/ba-hons-acting-stage-and-screen) | foundation | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_82 | [BA (Hons) Interior and Spatial Design (with Foundation Year)](https://www.bucks.ac.uk/courses/undergraduate/ba-hons-interior-and-spatial-design) | foundation | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_85 | [BSc (Hons) Sport and Exercise Science (with Foundation Year)](https://www.bucks.ac.uk/courses/undergraduate/bsc-hons-sport-and-exercise-science) | foundation | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_86 | [LLB (Hons) Law (with Foundation Year)](https://www.bucks.ac.uk/courses/undergraduate/llb-hons-law) | foundation | September 2027 | Exact applicant acceptance and separate intake approval. |
+| C_UK016_87 | [BA (Hons) Event Management (with Foundation Year)](https://www.bucks.ac.uk/courses/undergraduate/ba-hons-events-management) | foundation | September 2027 | Exact applicant acceptance and separate intake approval. |
+
+## Validation
+
+Eight evidence tests passed. Isolated SQLite checks exercised the management command with real application models, 205 course rows and 410 tuition rows, source failure propagation and database-drift rejection. The prior Brunel guard was simulated in those local tests. The command checks the installed guard on the user's machine. Local tests use fixtures and do not renew evidence dates.

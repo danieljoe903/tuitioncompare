@@ -1,0 +1,39 @@
+{
+  "university_id": "UK011",
+  "status": "reviewed_with_outstanding_cases",
+  "audit_path": "C:\\Users\\DELL\\Downloads\\academy-main\\academy-main\\logs\\scraping-progress\\birkbeck-handoff-20261102T155958839025Z\\birkbeck-final-audit.json",
+  "generated_at": "2026-11-02T16:03:44.187148+00:00",
+  "summary": {
+    "total_course_records": 108,
+    "active_courses": 106,
+    "inactive_courses": 2,
+    "retired_duplicate_courses": 2,
+    "verified_international_fees": 74,
+    "outstanding_active_fee_reviews": 32,
+    "all_fee_unverified_records": 34,
+    "international_restricted_courses": 0,
+    "eligible_for_current_comparison": 72,
+    "verified_needs_individual_confirmation_or_recheck": 2,
+    "verified_fee_years": {
+      "2027/28": 72,
+      "2026/27": 2
+    },
+    "verified_fee_bases": {
+      "annual_tuition": 74
+    },
+    "verified_study_modes": {
+      "full_time": 73,
+      "part_time": 1
+    },
+    "verified_delivery": {
+      "on_campus": 73,
+      "online": 1
+    },
+    "confirmed_applicant_awards_inferred": 0,
+    "numeric_deposit_quotes_inferred": 0,
+    "database_changes": false,
+    "status": "reviewed_with_outstanding_cases"
+  },
+  "register_update_journal": "C:\\Users\\DELL\\Downloads\\academy-main\\academy-main\\logs\\scraping-progress\\birkbeck-handoff-20261102T155958839025Z\\register-update.json",
+  "database_changes": false
+}

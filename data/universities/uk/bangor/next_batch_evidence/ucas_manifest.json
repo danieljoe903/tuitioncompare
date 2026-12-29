@@ -1,0 +1,58 @@
+{
+  "https://www.ucas.com/explore/courses/75e3e05f-34a5-8d23-cb5f-022db0c55eba/course?studyYear=2027": {
+    "url": "https://www.ucas.com/explore/courses/75e3e05f-34a5-8d23-cb5f-022db0c55eba/course?studyYear=2027",
+    "checked_at": "2026-10-28T22:47:48.251226+00:00",
+    "status": 200,
+    "final_url": "https://www.ucas.com/explore/courses/75e3e05f-34a5-8d23-cb5f-022db0c55eba/course?studyYear=2027",
+    "sha256": "a95a51df7cca3f750577128c5beb915eeb622ae8014b2aa7a5322c38bbadaa0a",
+    "capture": "source-084.html",
+    "text_capture": "source-084.txt",
+    "headings": [
+      "English Literature <!---->"
+    ],
+    "reviewed_on": "2026-10-28",
+    "evidence_mode": "reviewed_capture_not_live_ucas"
+  },
+  "https://www.ucas.com/explore/courses/7bb64cc6-8f3d-fb59-c4d7-a994a0440ec7/history?studyYear=2027": {
+    "url": "https://www.ucas.com/explore/courses/7bb64cc6-8f3d-fb59-c4d7-a994a0440ec7/history?studyYear=2027",
+    "checked_at": "2026-10-28T22:47:49.291435+00:00",
+    "status": 200,
+    "final_url": "https://www.ucas.com/explore/courses/7bb64cc6-8f3d-fb59-c4d7-a994a0440ec7/history?studyYear=2027",
+    "sha256": "b9fcd9e8de88f8207fa46b2c13702effc2de99f20df9f996cbf2f94eec901563",
+    "capture": "source-085.html",
+    "text_capture": "source-085.txt",
+    "headings": [
+      "History <!---->"
+    ],
+    "reviewed_on": "2026-10-28",
+    "evidence_mode": "reviewed_capture_not_live_ucas"
+  },
+  "https://www.ucas.com/explore/courses/0bd0b0fd-fbe1-4a71-9bf5-f0add4a94f99/politics?studyYear=2027": {
+    "url": "https://www.ucas.com/explore/courses/0bd0b0fd-fbe1-4a71-9bf5-f0add4a94f99/politics?studyYear=2027",
+    "checked_at": "2026-10-28T22:47:48.250211+00:00",
+    "status": 200,
+    "final_url": "https://www.ucas.com/explore/courses/0bd0b0fd-fbe1-4a71-9bf5-f0add4a94f99/politics?studyYear=2027",
+    "sha256": "680a4012c120795c167d417109c7b88aca2090bae0787c1121813300660df3a8",
+    "capture": "source-083.html",
+    "text_capture": "source-083.txt",
+    "headings": [
+      "Politics <!---->"
+    ],
+    "reviewed_on": "2026-10-28",
+    "evidence_mode": "reviewed_capture_not_live_ucas"
+  },
+  "https://www.ucas.com/explore/courses/aa08f01f-cae7-931a-9cc3-3bdfe540b7db/sociology?studyYear=2027": {
+    "url": "https://www.ucas.com/explore/courses/aa08f01f-cae7-931a-9cc3-3bdfe540b7db/sociology?studyYear=2027",
+    "checked_at": "2026-10-28T22:47:49.361782+00:00",
+    "status": 200,
+    "final_url": "https://www.ucas.com/explore/courses/aa08f01f-cae7-931a-9cc3-3bdfe540b7db/sociology?studyYear=2027",
+    "sha256": "208c1aef0cdd3c5355f684061ee57d50d29d5ca0179eff2a24c19441e332d9be",
+    "capture": "source-086.html",
+    "text_capture": "source-086.txt",
+    "headings": [
+      "Sociology <!---->"
+    ],
+    "reviewed_on": "2026-10-28",
+    "evidence_mode": "reviewed_capture_not_live_ucas"
+  }
+}

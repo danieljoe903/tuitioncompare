@@ -1,0 +1,32 @@
+{
+  "late-applications": {
+    "url": "https://www.bbk.ac.uk/prospective/late-applications",
+    "sha256": "04ee432780e73ecaa609e4711d6c4422547d0dc00a849871c9b18fa068b0aee1",
+    "html_file": "evidence/late-applications.html",
+    "assessment_date": "2026-10-31"
+  },
+  "postgraduate-applications": {
+    "url": "https://www.bbk.ac.uk/student-services/admissions/postgraduate/applications",
+    "sha256": "6da248252af091188541b6f3f5d23cc0b0e02cdd744912f7d828ba7ed489bcfb",
+    "html_file": "evidence/postgraduate-applications.html",
+    "assessment_date": "2026-10-31"
+  },
+  "undergraduate-applications": {
+    "url": "https://www.bbk.ac.uk/student-services/admissions/undergraduate/applications",
+    "sha256": "9ae006d51f9fea1d6520ef85a03c7a7001d16fdcf4c55094427e678b1d8b69ac",
+    "html_file": "evidence/undergraduate-applications.html",
+    "assessment_date": "2026-10-31"
+  },
+  "international-deadlines": {
+    "url": "https://www.bbk.ac.uk/international/entry-requirements",
+    "sha256": "764233bb1995e7e62e4c385836e81fc2988e404dd893c0ee414a9e11315f7d93",
+    "html_file": "evidence/international-deadlines.html",
+    "assessment_date": "2026-10-31"
+  },
+  "programme-specifications": {
+    "url": "https://www.bbk.ac.uk/professional-services/registry-services/programme-specifications-2026-27",
+    "sha256": "15fc23baed0ef6bc2d3641a565ff51e17fe89bd07ab1bf759c0caada0209f6f4",
+    "html_file": "evidence/programme-specifications.html",
+    "assessment_date": "2026-10-31"
+  }
+}

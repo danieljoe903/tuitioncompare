@@ -11,6 +11,10 @@ let userCurrency = "GBP";
 let debounceTimer;
 let subjectRequestNumber = 0;
 let comparisonRequestNumber = 0;
+let browseAllUKMode = false;
+let browseAllUKPage = 1;
+let browseAllUKTotalPages = 1;
+let browseAllUKUniversityId = "";
 
 
 function escapeHtml(value) {
@@ -220,9 +224,20 @@ function setResultCount(message) {
 }
 
 
+function setVerificationNote(message = "") {
+    const note = document.getElementById("comparison-verification-note");
+
+    if (!note) return;
+
+    note.textContent = message;
+    note.hidden = !message;
+}
+
+
 function showLoading() {
     showResultsSection();
     setResultCount("Loading courses…");
+    setVerificationNote();
 
     const grid = document.getElementById("comparison-grid");
 
@@ -281,6 +296,8 @@ function invalidateComparison() {
 
     allResults = [];
     allResultsUnfiltered = [];
+    browseAllUKMode = false;
+    setBrowseControls(false);
 
     document.getElementById("comparison-results")
         ?.classList.add("hidden");
@@ -293,10 +310,68 @@ function invalidateComparison() {
     }
 
     setResultCount("Answers changed. Select Compare Fees.");
+    setVerificationNote();
+}
+
+
+// Cardiff Met offer-letter deposit notice v1
+function cardiffMetDepositNoticeHtml(result, currency = null) {
+    if (result.university_id !== "UK018") {
+        return "";
+    }
+
+    const deposit = result.deposit_calculation || {};
+    const available = (
+        currency !== null
+        && deposit.available === true
+        && hasAmount(deposit.amount)
+        && Number(deposit.amount) >= 0
+    );
+    const amountHtml = available
+        ? `<p class="tuition-card-amount">${formatCurrency(
+            deposit.amount, String(deposit.currency || currency)
+        )}</p>`
+        : "";
+
+    const extraNote = available && deposit.note
+        ? `<p class="tuition-card-note">${escapeHtml(deposit.note)}</p>`
+        : "";
+
+    return `
+        <p class="tuition-card-label">${escapeHtml(
+            available ? deposit.label || "Deposit" : "Deposit"
+        )}</p>
+        ${amountHtml}
+        <p class="tuition-card-note" data-cardiff-met-deposit-notice="offer-letter">
+            Check your Cardiff Met offer letter for the deposit amount and payment deadline.
+        </p>
+        ${extraNote}
+    `;
 }
 
 
 function createDepositHtml(result, currency) {
+    if (result.university_id === "UK018") {
+        return cardiffMetDepositNoticeHtml(result, currency);
+    }
+
+    if (result.university_id === "IRL001") {
+        const policyUrl = String(result.deposit_policy_url || "");
+        const policyLink = /^https:\/\/www\.tcd\.ie\//i.test(policyUrl)
+            ? `<a class="tuition-card-link" href="${escapeHtml(policyUrl)}" target="_blank" rel="noopener noreferrer">TCD deposit guidance</a>`
+            : "";
+        return `
+            <p class="tuition-card-label">Deposit amount is offer-specific</p>
+            <p class="tuition-card-note">
+                ${escapeHtml(
+                    result.deposit_calculation?.note
+                    || "Check the TCD offer portal for the course-specific deposit amount."
+                )}
+            </p>
+            ${policyLink}
+        `;
+    }
+
     const deposit = result.deposit_calculation || {};
     const depositCurrency = String(deposit.currency || currency);
 
@@ -384,6 +459,12 @@ function createComparisonCard(result) {
                     </p>
                 </div>
 
+                ${result.university_id === "UK018" ? `
+                    <div class="tuition-card-section">
+                        ${cardiffMetDepositNoticeHtml(result)}
+                    </div>
+                ` : ""}
+
                 <a class="tuition-card-link" href="${detailsUrl}">
                     View Course Details
                 </a>
@@ -398,6 +479,9 @@ function createComparisonCard(result) {
     const scholarship = hasAmount(result.scholarship)
         ? Number(result.scholarship)
         : 0;
+    const tcdScholarshipTermsLabel = result.course_level === "UG"
+        ? "TCD undergraduate scholarship terms"
+        : "TCD postgraduate scholarship terms";
 
     const year = /^\d{4}\/\d{2}$/.test(
         String(result.academic_year || "")
@@ -412,6 +496,15 @@ function createComparisonCard(result) {
     const notes = Array.isArray(calculation.notes)
         ? calculation.notes
         : [];
+    const potentialAward = calculation.potential_award_projection;
+    const displayNotes = notes.filter(note => {
+        const text = typeof note === "string"
+            ? note
+            : note?.reason || "";
+        return !text.includes(
+            "An unverified stored discount was excluded; only verified award rules were evaluated."
+        );
+    });
 
     const verificationText = result.fee_verified === true
         ? "Published fee verified"
@@ -434,6 +527,11 @@ function createComparisonCard(result) {
                 <p class="tuition-card-note">
                     ${escapeHtml(result.scholarship_info || "")}
                 </p>
+                ${result.university_id === "IRL001" && /^https:\/\/www\.tcd\.ie\//i.test(String(result.scholarship_policy_url || "")) ? `
+                    <a class="tuition-card-link" href="${escapeHtml(result.scholarship_policy_url)}" target="_blank" rel="noopener noreferrer">
+                        ${escapeHtml(tcdScholarshipTermsLabel)}
+                    </a>
+                ` : ""}
             </div>
         `
         : `
@@ -444,10 +542,20 @@ function createComparisonCard(result) {
                         || "No verified award applied"
                     )}
                 </p>
+                ${result.scholarship_confirmation_required === true ? `
+                    <a class="tuition-card-link" href="/scholarships/">
+                        View scholarship details and confirmation steps
+                    </a>
+                ` : ""}
+                ${result.university_id === "IRL001" && /^https:\/\/www\.tcd\.ie\//i.test(String(result.scholarship_policy_url || "")) ? `
+                    <a class="tuition-card-link" href="${escapeHtml(result.scholarship_policy_url)}" target="_blank" rel="noopener noreferrer">
+                        ${escapeHtml(tcdScholarshipTermsLabel)}
+                    </a>
+                ` : ""}
             </div>
         `;
 
-    const notesHtml = notes.map(note => {
+    const notesHtml = displayNotes.map(note => {
         const text = typeof note === "string"
             ? note
             : note?.reason || "";
@@ -514,6 +622,26 @@ function createComparisonCard(result) {
 
                 ${convertedAmountHtml(result.net_tuition, currency)}
             </div>
+
+            ${potentialAward && hasAmount(potentialAward.maximum_discount)
+                && hasAmount(potentialAward.potential_net) ? `
+                <div class="tuition-card-section tuition-card-potential-award">
+                    <p class="tuition-card-label">Potential scholarship if eligible</p>
+                    <p class="tuition-card-amount">
+                        Up to ${formatCurrency(potentialAward.maximum_discount, currency)}
+                    </p>
+                    <p class="tuition-card-label">Potential net tuition</p>
+                    <p class="tuition-card-amount">
+                        ${formatCurrency(potentialAward.potential_net, currency)}
+                    </p>
+                    <p class="tuition-card-note">
+                        ${escapeHtml(potentialAward.name)}. This is a conditional estimate, not an awarded discount; the confirmed net above is unchanged. Check the scholarship page for eligibility and award confirmation.
+                    </p>
+                    <a class="tuition-card-link" href="/scholarships/">
+                        Review scholarship eligibility
+                    </a>
+                </div>
+            ` : ""}
 
             <div class="tuition-card-section">
                 ${createDepositHtml(result, currency)}
@@ -606,13 +734,59 @@ function sortResults(sortBy) {
 
 async function handleFormSubmit(event) {
     event.preventDefault();
+    await loadComparison(false);
+}
 
-    const form = event.currentTarget;
 
-    if (!form.reportValidity()) {
-        return;
-    }
+function setBrowseControls(active, data = {}) {
+    const universityFilter = document.getElementById(
+        "verified-uk-university-filter"
+    );
+    const universitySelect = document.getElementById(
+        "verified-uk-university"
+    );
+    const pagination = document.getElementById(
+        "verified-uk-catalog-pagination"
+    );
+    const levelFilter = document.getElementById("level-filter");
+    const applyLevelFilter = document.getElementById("level-search-btn");
 
+    if (universityFilter) universityFilter.hidden = !active;
+    if (pagination) pagination.hidden = !active;
+    if (levelFilter) levelFilter.closest("div").hidden = active;
+    if (applyLevelFilter) applyLevelFilter.hidden = active;
+
+    if (!active || !universitySelect) return;
+
+    const options = Array.isArray(data.university_options)
+        ? data.university_options
+        : [];
+    const currentValue = String(data.filters?.university_id || "");
+    universitySelect.innerHTML = [
+        '<option value="">All UK universities</option>',
+        ...options.map(university =>
+            `<option value="${escapeHtml(university.university_id)}">${escapeHtml(university.name)}</option>`
+        )
+    ].join("");
+    universitySelect.value = currentValue;
+
+    const page = Number(data.page || 1);
+    const totalPages = Number(data.total_pages || 1);
+    const pageStatus = document.getElementById("verified-uk-page-status");
+    const previous = document.getElementById("verified-uk-previous");
+    const next = document.getElementById("verified-uk-next");
+
+    if (pageStatus) pageStatus.textContent = `Page ${page} of ${totalPages}`;
+    if (previous) previous.disabled = page <= 1;
+    if (next) next.disabled = page >= totalPages;
+}
+
+
+async function loadComparison(browseAllUK = false, page = 1, universityId = "") {
+    const form = document.getElementById("tuition-compare-form");
+    if (!form) return;
+
+    if (!browseAllUK && !form.reportValidity()) return;
     const requestNumber = ++comparisonRequestNumber;
     const formData = new FormData(form);
 
@@ -620,9 +794,9 @@ async function handleFormSubmit(event) {
         formData.get("residence") || ""
     ).trim().toUpperCase();
 
-    const destination = String(
-        formData.get("destination") || ""
-    ).trim().toUpperCase();
+    const destination = browseAllUK
+        ? "UK"
+        : String(formData.get("destination") || "").trim().toUpperCase();
 
     const programme = String(
         formData.get("programme") || ""
@@ -632,7 +806,7 @@ async function handleFormSubmit(event) {
         formData.get("subject") || ""
     ).trim();
 
-    if (!destination || !programme || !subject) {
+    if (!destination || (!browseAllUK && (!programme || !subject))) {
         showError(
             "Select a destination, programme and subject."
         );
@@ -641,6 +815,10 @@ async function handleFormSubmit(event) {
 
     allResults = [];
     allResultsUnfiltered = [];
+    browseAllUKMode = browseAllUK;
+    browseAllUKPage = page;
+    browseAllUKUniversityId = universityId;
+    if (!browseAllUK) setBrowseControls(false);
 
     updateUserCurrency(residence);
     showLoading();
@@ -648,22 +826,22 @@ async function handleFormSubmit(event) {
     const params = new URLSearchParams({
         residence,
         destination,
-        programme,
-        subject,
+        programme: browseAllUK ? "" : programme,
+        subject: browseAllUK ? "" : subject,
         fee_status: "international"
     });
 
+    if (browseAllUK) {
+        params.set("browse_all_uk", "1");
+        params.set("page", String(page));
+        params.set(
+            "sort",
+            document.getElementById("sort-filter")?.value || "lowest"
+        );
+        if (universityId) params.set("university_id", universityId);
+    }
+
     for (const key of [
-        "offer_received",
-        "applied_by_deadline",
-        "external_funding",
-        "new_entrant",
-        "full_time",
-        "on_campus_dundee",
-        "academic_conditions_met",
-        "partner_discount",
-        "repeat_year",
-        "pg_2_1_equivalent_met",
         "requires_student_visa",
         "self_funded"
     ]) {
@@ -703,6 +881,33 @@ async function handleFormSubmit(event) {
         if (!Array.isArray(data.results)) {
             throw new Error("The API returned an unexpected response.");
         }
+
+        if (data.filters?.country === "UK") {
+            const excluded = Number(data.pending_excluded_count || 0);
+            setVerificationNote(browseAllUK
+                ? `${data.count} verified courses across ${data.verified_university_count} UK universities are available. ${excluded} unverified ${excluded === 1 ? "route remains" : "routes remain"} outside the catalogue for review.`
+                : excluded > 0
+                    ? `${excluded} matching UK ${excluded === 1 ? "route was" : "routes were"} omitted because tuition evidence is not verified. Pending cases remain in the refresh review logs.`
+                    : "Only UK routes with verified tuition evidence are shown."
+            );
+        } else {
+            setVerificationNote();
+        }
+
+        if (browseAllUK) {
+            setBrowseControls(true, data);
+            browseAllUKPage = Number(data.page || page);
+            browseAllUKTotalPages = Number(data.total_pages || 1);
+            allResultsUnfiltered = [...data.results];
+            allResults = [...data.results];
+            displayResults(allResults);
+            setResultCount(
+                `Showing ${allResults.length} of ${data.count} verified courses`
+            );
+            return;
+        }
+
+        setBrowseControls(false);
 
         allResultsUnfiltered = [...data.results];
         allResults = [...data.results];
@@ -904,6 +1109,36 @@ function initializeTuitionComparison() {
 
     form.addEventListener("submit", handleFormSubmit);
 
+    document.getElementById("browse-all-verified-uk")
+        ?.addEventListener("click", () => loadComparison(true, 1, ""));
+
+    document.getElementById("verified-uk-university")
+        ?.addEventListener("change", event => {
+            loadComparison(true, 1, event.currentTarget.value);
+        });
+
+    document.getElementById("verified-uk-previous")
+        ?.addEventListener("click", () => {
+            if (browseAllUKPage > 1) {
+                loadComparison(
+                    true,
+                    browseAllUKPage - 1,
+                    browseAllUKUniversityId
+                );
+            }
+        });
+
+    document.getElementById("verified-uk-next")
+        ?.addEventListener("click", () => {
+            if (browseAllUKPage < browseAllUKTotalPages) {
+                loadComparison(
+                    true,
+                    browseAllUKPage + 1,
+                    browseAllUKUniversityId
+                );
+            }
+        });
+
     // Old results must not remain visible after answers change.
     form.addEventListener("input", invalidateComparison);
     form.addEventListener("change", invalidateComparison);
@@ -921,7 +1156,15 @@ function initializeTuitionComparison() {
 
     document.getElementById("sort-filter")
         ?.addEventListener("change", event => {
-            sortResults(event.target.value);
+            if (browseAllUKMode) {
+                loadComparison(
+                    true,
+                    1,
+                    browseAllUKUniversityId
+                );
+            } else {
+                sortResults(event.target.value);
+            }
         });
 
     updateUserCurrency(

@@ -106,6 +106,8 @@ def build_rule(course_ids, graduate_required):
         "compatible_ids": [],
         "percentage_basis": "original_tuition",
         "fee_basis_confirmed": True,
+        "evidence_complete": True,
+        "award_letter_required": False,
         "conditions": conditions,
         "eligibility_questions": questions,
         "scope_note": (

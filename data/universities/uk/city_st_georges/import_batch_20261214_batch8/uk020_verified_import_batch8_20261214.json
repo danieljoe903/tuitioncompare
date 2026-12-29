@@ -1,0 +1,30 @@
+{
+  "university_id": "UK020",
+  "university": "City St George’s, University of London",
+  "review_date": "2026-12-14",
+  "batch": "8",
+  "database_write_performed": false,
+  "included_course_ids": [
+    "C_UK020_181",
+    "C_UK020_182",
+    "C_UK020_184",
+    "C_UK020_188",
+    "C_UK020_189"
+  ],
+  "included_course_count": 5,
+  "tuition_rows_added_or_updated": 10,
+  "deadline_exclusion_window": "2026-12-14 through 2027-01-10 inclusive. These are September 2027 routes. Bayes applications are rolling; its registration payment is due at least five days before induction. City postgraduate application/registration cutoff for C_UK020_184 was not published for this route; no date in the exclusion window was found. No CAS or scholarship deadline is treated as an application/registration cutoff.",
+  "course_batch_sha256": "e6040bbce70e2cbff66743d6edce8987eaaddee01684dd91e6a11d3b897c1f1f",
+  "tuition_batch_sha256": "811b1421c755506d787e0ca0e2648d179786745dbbfd3f87c85d457c64e11b4d",
+  "verification_ledger_sha256": "2f4552ddc787100833c4889b9a03692fb50f664c404c78c6ef6e4412243fa55c",
+  "batch_files": {
+    "courses": "uk020_courses_import.csv",
+    "tuition": "uk020_tuition_import.csv",
+    "verification_ledger": "uk020_course_verification_ledger_20261214.csv"
+  },
+  "financial_policy": "Import 2027/28 Home and International tuition only. Set scholarship deduction to £0.00 because no student-specific award is confirmed; net tuition therefore equals listed tuition until an award is confirmed. Store the fixed £2,000 Bayes deposit for C_UK020_181, 182, 188, 189. Keep C_UK020_184 deposit NULL because no course-specific amount is confirmed.",
+  "excluded_or_pending": [
+    "All other UK020 records, including January routes and mismatches, remain outside this batch. C_UK020_152, C_UK020_154 and C_UK020_167 remain pending until their January deadlines are confirmed."
+  ],
+  "database_import_command": "python manage.py import_uk020_verified_batch8 [--apply]"
+}

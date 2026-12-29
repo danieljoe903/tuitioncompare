@@ -1,0 +1,87 @@
+{
+  "university_id": "UK009",
+  "items": [
+    {
+      "course_id": "C_UK009_46",
+      "expected": {
+        "title": "MA Inclusive Education",
+        "level": "PG",
+        "duration": "1 Year",
+        "location": "Newton Park",
+        "course_url": "www.bathspa.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "changes": {
+        "title": "MA Inclusive Education and SEND",
+        "duration": "1 Year",
+        "location": "Newton Park, Bath",
+        "course_url": "https://www.bathspa.ac.uk/courses/pg-inclusive-education-and-send/"
+      },
+      "published_award": "MA Inclusive Education and SEND",
+      "published_duration": "One year full time, or two years part time.",
+      "published_location": "Newton Park, Bath",
+      "source_url": "https://www.bathspa.ac.uk/courses/pg-inclusive-education-and-send/",
+      "study_mode_note": "Full-time route retained; published part-time alternatives require separate pricing."
+    },
+    {
+      "course_id": "C_UK009_79",
+      "expected": {
+        "title": "MA Waldorf Education and Creative Pedagogies",
+        "level": "PG",
+        "duration": "1 Year",
+        "location": "Newton Park",
+        "course_url": "www.bathspa.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "changes": {
+        "title": "PGDip Waldorf Education and Creative Pedagogies",
+        "duration": "12–16 Months",
+        "location": "Distance learning",
+        "course_url": "https://www.bathspa.ac.uk/courses/pg-waldorf-education-and-creative-pedagogies/"
+      },
+      "published_award": "PGDip Waldorf Education and Creative Pedagogies",
+      "published_duration": "12-16 months part time.",
+      "published_location": "Distance learning",
+      "source_url": "https://www.bathspa.ac.uk/courses/pg-waldorf-education-and-creative-pedagogies/",
+      "study_mode_note": "part_time"
+    },
+    {
+      "course_id": "C_UK009_93",
+      "expected": {
+        "title": "BA (Hons) Drama and Education",
+        "level": "UG",
+        "duration": "3 Years",
+        "location": "Newton Park",
+        "course_url": "www.bathspa.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "is_active": true,
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "changes": {
+        "title": "BA (Hons) Education and Drama",
+        "duration": "3 Years",
+        "location": "Newton Park, Bath",
+        "course_url": "https://www.bathspa.ac.uk/courses/ug-education-and-drama/"
+      },
+      "published_award": "BA (Hons) Education and Drama",
+      "published_duration": "Three years full-time.",
+      "published_location": "Newton Park, Bath",
+      "source_url": "https://www.bathspa.ac.uk/courses/ug-education-and-drama/",
+      "study_mode_note": "Full-time route retained; published part-time alternatives require separate pricing."
+    }
+  ],
+  "fee_reviews_remain_open": true
+}

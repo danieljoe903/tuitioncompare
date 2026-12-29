@@ -1,0 +1,58 @@
+{
+  "university_id": "UK020",
+  "university": "City St George’s, University of London",
+  "review_date": "2026-12-15",
+  "batch": "12",
+  "database_write_performed": false,
+  "included_course_ids": [
+    "C_UK020_134",
+    "C_UK020_136",
+    "C_UK020_139",
+    "C_UK020_142"
+  ],
+  "included_course_count": 4,
+  "tuition_rows_added_or_updated": 6,
+  "tuition_rows_removed_if_exact_seed_guard_passes": {
+    "EU": [
+      "C_UK020_134",
+      "C_UK020_136",
+      "C_UK020_139",
+      "C_UK020_142"
+    ],
+    "INTL": [
+      "C_UK020_134",
+      "C_UK020_139"
+    ]
+  },
+  "deadline_exclusion_window": "2026-12-15 through 2027-01-10 inclusive. C_UK020_134 UCAS deadline is 2027-01-13 18:00 UK. Other routes have rolling/no fixed course deadline in the reviewed sources; offer-specific acceptance/deposit dates remain unknown.",
+  "financial_policy": "Store only official 2027/28 fee categories. No personal scholarship award is confirmed, so set deduction to £0 and baseline net equals gross. Deposits remain NULL. C_UK020_139 stores £4,426 annual installment, with £13,278 full-course total documented in fee provenance. Do not infer a separate EU amount. Remove exact legacy seed EU rows for the four routes and legacy INTL rows for 134/139 only after preflight confirms exact seed values and no linked scholarship or provenance.",
+  "excluded_or_pending": {
+    "C_UK020_135": "Module rather than standalone MSc",
+    "C_UK020_137": "Under redevelopment/not open",
+    "C_UK020_138": "Route mismatch; Professional Practice MSc suspended for 2027/28",
+    "C_UK020_140": "2027/28 intake not confirmed",
+    "C_UK020_141": "January 2027 registration cutoff unresolved"
+  },
+  "files": {
+    "courses": "uk020_courses_import.csv",
+    "tuition": "uk020_tuition_import.csv",
+    "verification_ledger": "uk020_course_verification_ledger_batch12.csv",
+    "guide": "UK020_batch12_import_guide.md"
+  },
+  "courses_sha256": "43a6258f6abc54c9857f22898746cb721ca0a504c78eb0df5387ba41d52f16ee",
+  "tuition_sha256": "17084ecb0e407825ce5bc8b82739200daa1b58800e48b72fde18dbfc53c2d0c3",
+  "ledger_sha256": "eed52f886cf58421bd7678d337b89a3770f00dab8fbd0fdc3cc1d3d6087d005c",
+  "importer_sha256": "beb51f2a5db6ffea927e6289f45d911f692a45459571427e7ee4f5785da19620",
+  "adapter_sha256": "511a8375393e1adcb96b707dec91eab7d2dc4696df981f35336465e82368b03d",
+  "database_import_command": "python manage.py import_uk020_verified_batch12 [--apply]",
+  "importer_path": "app/scraping/uk/city_st_georges/commands/import_uk020_verified_batch12.py",
+  "django_command_adapter_path": "app/management/commands/import_uk020_verified_batch12.py",
+  "official_sources": {
+    "C_UK020_134": "https://www.citystgeorges.ac.uk/prospective-students/courses/postgraduate/adult-nursing-pre-registration/2027",
+    "C_UK020_136": "https://www.citystgeorges.ac.uk/prospective-students/courses/postgraduate/clinical-neuroscience-practice",
+    "C_UK020_139": "https://www.citystgeorges.ac.uk/prospective-students/courses/postgraduate/advanced-clinical-practice-tooting",
+    "C_UK020_142": "https://www.citystgeorges.ac.uk/prospective-students/courses/postgraduate/clinical-social-and-cognitive-neuroscience/2027",
+    "general_postgraduate_deadline_and_deposit": "https://www.citystgeorges.ac.uk/prospective-students/apply/how-to-apply/postgraduate",
+    "adult_nursing_ucas": "https://www.ucas.com/explore/courses/1cd3ce97-1dbe-4fd4-634d-5b2c85111462/adult-nursing-pre-registration-msc?studyYear=2027"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-30",
+  "scope": 67,
+  "proposals": 16,
+  "other_cases": 51,
+  "database_changes": false,
+  "combined_register_changed": false,
+  "actual_django_models_isolated_sqlite_readonly_command_tested": true,
+  "existing_guard_fixture_passed": 35,
+  "no_database_writes_verified": true,
+  "pending_snapshot_drift_refused": true,
+  "existing_fee_guard_corruption_detected": true,
+  "review_inventory_and_sha_checks_passed": true,
+  "live_source_revalidation_by_local_command": false,
+  "new_fee_import_tests": "Not run; this package is a research review and read-only checker, not a fee importer.",
+  "real_applicant_awards_verified": 0
+}

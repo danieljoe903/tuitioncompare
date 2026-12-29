@@ -1,0 +1,140 @@
+{
+  "owner": "cardiff_university_initial_catalogue_and_data_baseline_v1",
+  "university_id": "UK019",
+  "university_name": "Cardiff University",
+  "reviewed_on": "2026-12-09",
+  "status": "baseline_started_official_catalogue_reconciliation_pending",
+  "database_changes": false,
+  "project_snapshot": {
+    "core_course_csv": {
+      "path": "data/courses.csv",
+      "rows": 200,
+      "unique_course_ids": 200,
+      "course_levels": {
+        "UG": 69,
+        "PG": 131
+      },
+      "stored_start_years": {
+        "2026": 174,
+        "2027": 26
+      },
+      "stored_start_months": {
+        "September": 154,
+        "January": 26,
+        "October": 20
+      },
+      "description": "Core course inventory; includes taught, research and professional doctorate routes, not taught-only."
+    },
+    "research_course_csv": {
+      "path": "data/courses_mres.csv",
+      "rows": 18,
+      "all_stored_level_values": {
+        "MRes": 18
+      },
+      "stored_start_months": {
+        "September": 18
+      }
+    },
+    "legacy_research_csv": {
+      "path": "data/courses_mres_old.csv",
+      "rows": 17,
+      "unique_course_ids": 17
+    },
+    "tuition_csv": {
+      "path": "data/tuition_fees.csv",
+      "rows": 400,
+      "unique_course_ids": 200,
+      "rows_by_year_residency_currency": {
+        "academic_year": {
+          "2026": 348,
+          "2027": 52
+        },
+        "residency": {
+          "INTL": 200,
+          "EU": 200
+        },
+        "currency": {
+          "GBP": 400
+        }
+      }
+    },
+    "research_tuition_csv": {
+      "path": "data/tuition_mres.csv",
+      "rows": 36,
+      "unique_course_ids": 18,
+      "rows_by_year": {
+        "2026": 36
+      }
+    },
+    "scholarships_csv": {
+      "path": "data/scholarships.csv",
+      "rows": [
+        {
+          "scholarship_id": "S_UK019_01",
+          "name": "Vice-Chancellor’s International Scholarship",
+          "level": "UG",
+          "award_value": "2000.00",
+          "deadline": "2026-01-31",
+          "url": "https://www.cardiff.ac.ukhttps://www.cardiff.ac.uk/study/international/funding-and-fees/international-scholarships/vc-international-scholarship"
+        },
+        {
+          "scholarship_id": "S_UK019_02",
+          "name": "Vice-Chancellor’s International Scholarship",
+          "level": "PG",
+          "award_value": "5000.00",
+          "deadline": "2026-05-30",
+          "url": "https://www.cardiff.ac.uk/study/international/funding-and-fees/international-scholarships/vc-international-scholarship"
+        }
+      ]
+    },
+    "research_csv_comparison": {
+      "current_file_rows": 18,
+      "legacy_file_rows": 17,
+      "overlapping_course_ids": 17,
+      "title_conflict_count": 2,
+      "title_conflict_course_ids": [
+        "C_CAR019_RES_01",
+        "C_CAR019_RES_03"
+      ],
+      "course_url_mismatch_count": 17,
+      "course_url_mismatch_course_ids": [
+        "C_CAR019_RES_01",
+        "C_CAR019_RES_02",
+        "C_CAR019_RES_03",
+        "C_CAR019_RES_04",
+        "C_CAR019_RES_05",
+        "C_CAR019_RES_06",
+        "C_CAR019_RES_07",
+        "C_CAR019_RES_08",
+        "C_CAR019_RES_09",
+        "C_CAR019_RES_10",
+        "C_CAR019_RES_11",
+        "C_CAR019_RES_12",
+        "C_CAR019_RES_13",
+        "C_CAR019_RES_14",
+        "C_CAR019_RES_15",
+        "C_CAR019_RES_16",
+        "C_CAR019_RES_17"
+      ],
+      "interpretation": "The current courses_mres.csv uses the university home page as the course_url for these rows, while legacy rows hold course-specific paths. Two titles also differ. This is a source-quality warning, not evidence that the legacy titles are correct."
+    }
+  },
+  "assessment": {
+    "official_catalogue_coverage": "The project snapshot has 200 core rows (69 undergraduate, 131 postgraduate), plus 18 separate research rows. The core inventory includes PhD, MRes and professional doctorate titles; it is not taught-only. Cardiff University’s current official undergraduate course search returns 243 results for the selectable 2027/28 catalogue, and the official postgraduate taught index describes over 200 programmes. The saved snapshot therefore must be treated as incomplete until course-by-course reconciliation is done; the official counts are catalogue results, not one-to-one course-ID counts.",
+    "research_records": "The current research CSV has 18 rows; the legacy file has 17 rows, with 17 overlapping IDs. Their title fields disagree for 2 IDs (C_CAR019_RES_01, C_CAR019_RES_03); course_url differs for all 17 overlaps because the current file stores only the university home page while the legacy file stores course-specific paths. The current file encodes all rows at MRes level even though some titles say MPhil or MSc by Research. Confirm the real award and course page for each ID before import.",
+    "fees": "Cardiff University states that international tuition is course-specific. Its current course pages may still show 2027/28 fees awaiting confirmation; no general amount should be applied to all rows.",
+    "scholarships": "The two stored scholarship records have malformed duplicated-domain URLs and old flat amounts. Current official 2027/28 schemes show multiple award bands and conditions, including domicile and course scope; rebuild from the official scholarship terms rather than carrying the seeded values.",
+    "deposits": "Official 2027/28 postgraduate taught deposit guidance varies by course and domicile: generally GBP 3,000, with listed GBP 5,000 clinical/programme or Bangladesh/Ghana/Pakistan cases and GBP 1,000 Graduate Diploma Law. Offer letters remain the applicant-specific confirmation.",
+    "intakes": "The saved course snapshot is mostly 2026 entry, already past as of December 2026. Review only future routes; do not automatically change a closed/past intake to a nearby date."
+  },
+  "official_sources": {
+    "undergraduate_course_search": "https://www.cardiff.ac.uk/study/undergraduate/courses/search",
+    "postgraduate_taught_course_index": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses",
+    "international_tuition_and_fees": "https://www.cardiff.ac.uk/study/international/funding-and-fees/tuition-fees",
+    "international_scholarships": "https://www.cardiff.ac.uk/study/international/funding-and-fees/international-scholarships",
+    "vice_chancellors_2027_terms": "https://www.cardiff.ac.uk/documents/3010744-vice-chancellors-international-scholarship-terms-and-conditions-for-september-2027-entry",
+    "2027_28_postgraduate_deposits": "https://www.cardiff.ac.uk/study/postgraduate/tuition-fees/deposits-for-cardiff-university-programmes"
+  },
+  "next_work_batch": "First reconcile the full current official course catalogue (UG, PG taught and research) to stored UK019 IDs, then review exact route/intake/duration and course-specific overseas fee evidence; only after that bind confirmed scholarships/net deductions and deposit policies to eligible course IDs.",
+  "source_files_are_unverified_seed_or_project_snapshot": true
+}

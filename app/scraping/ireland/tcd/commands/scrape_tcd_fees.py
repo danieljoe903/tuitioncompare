@@ -4,6 +4,7 @@ import re
 import unicodedata
 from collections import Counter, defaultdict
 from decimal import Decimal
+from urllib.parse import urljoin, urlparse
 from app.models import University, Course
 from app.fee_models import TuitionSource
 from app.models import Course, Tuition
@@ -18,11 +19,17 @@ from django.db import transaction
 from pathlib import Path
 
 SOURCE_URL = 'https://www.tcd.ie/courses/undergraduate/fees/'
-HEADERS = [
+LEGACY_HEADERS = [
     'Academic Year', 'School', 'Course Name', 'Course Code',
     'Fee Profile Code', 'EU Tuition', 'EU Student Contribution',
     'EU Student Total Fee - Year 1', 'Non-EU Student Total Fee - Year 1',
 ]
+CURRENT_HEADERS = [
+    'Academic Year', 'School', 'Course Name', 'EU Tuition',
+    'EU Student Contribution', 'EU Student Total Fee - Year 1',
+    'Non-EU Student Total Fee - Year 1',
+]
+INTERNATIONAL_FEE_HEADER = 'Non-EU Student Total Fee - Year 1'
 
 
 def clean(value):
@@ -53,34 +60,48 @@ def parse_fees(html, academic_year):
     if not headers:
         first = table.find('tr')
         headers = [clean(c.get_text(' ', strip=True)) for c in first.find_all('th')] if first else []
-    if headers != HEADERS:
+    if headers not in (CURRENT_HEADERS, LEGACY_HEADERS):
         raise ValueError(f'Unexpected fee columns: {headers!r}')
+    current_schema = headers == CURRENT_HEADERS
     records = []
     years = set()
     for row in table.select('tr'):
         cells = row.find_all('td', recursive=False)
         if not cells:
             continue
-        if len(cells) != len(HEADERS):
-            raise ValueError(f'Unexpected row width: {len(cells)}. Expected {len(HEADERS)}.')
+        if len(cells) != len(headers):
+            raise ValueError(f'Unexpected row width: {len(cells)}. Expected {len(headers)}.')
         values = [clean(c.get_text(' ', strip=True)) for c in cells]
         years.add(values[0])
         if values[0] != academic_year:
             continue
-        raw_fees = dict(zip(HEADERS[5:], values[5:]))
+        raw_fees = dict(zip(headers[3:] if current_schema else headers[5:],
+                            values[3:] if current_schema else values[5:]))
         amounts = {key: parse_amount(raw) for key, raw in raw_fees.items()}
-        notes = [f'{key}: {raw or "blank"}' for key, raw in raw_fees.items() if amounts[key] is None]
-        if not values[2] or not values[3]:
-            notes.append('Source course name or course code is missing; review manually.')
-        tuition = amounts[HEADERS[5]]
-        contribution = amounts[HEADERS[6]]
-        total = amounts[HEADERS[7]]
-        if all(x is not None for x in (tuition, contribution, total)) and tuition + contribution != total:
-            notes.append('EU tuition plus contribution does not equal the published EU total.')
+        notes = []
+        if not values[2]:
+            notes.append('Source course name is missing; review manually.')
+        course_link = cells[2].find('a', href=True)
+        course_url = urljoin('https://www.tcd.ie', course_link['href']) if course_link else ''
+        if not course_url:
+            notes.append('Official course detail link is missing; review the route match manually.')
+        raw_fees['official_course_url'] = course_url
+        course_code = '' if current_schema else values[3]
+        if not course_code and course_url:
+            course_code = urlparse(course_url).path.rstrip('/').split('/')[-1][:100]
+        fee_profile_code = '' if current_schema else values[4]
+        international_amount = amounts.get(INTERNATIONAL_FEE_HEADER)
+        if international_amount is None:
+            notes.append(
+                f'{INTERNATIONAL_FEE_HEADER}: '
+                f'{raw_fees.get(INTERNATIONAL_FEE_HEADER) or "blank"}; '
+                'no exact international fee can be applied.'
+            )
         records.append({
             'academic_year': values[0], 'school': values[1],
-            'course_name': values[2], 'source_course_code': values[3],
-            'fee_profile_code': values[4], 'currency': 'EUR',
+            'course_name': values[2], 'source_course_code': course_code,
+            'fee_profile_code': fee_profile_code, 'course_url': course_url,
+            'currency': 'EUR',
             'study_year': 1, 'source_url': SOURCE_URL,
             'raw_fees': raw_fees,
             'amounts': {key: str(amount) if amount is not None else None for key, amount in amounts.items()},
@@ -92,29 +113,55 @@ def parse_fees(html, academic_year):
 
 
 def match_courses(records, courses):
-    """Only normalized exact titles are candidates, never approved mappings."""
+    """Match exact official course URLs first, then unique normalized titles."""
     by_title = defaultdict(list)
+    by_url = defaultdict(list)
+    titles_by_url = defaultdict(set)
+    for record in records:
+        source_url = clean(record.get('course_url') or '').rstrip('/').casefold()
+        if source_url:
+            titles_by_url[source_url].add(normalize_title(record['course_name']))
     for course in courses:
         by_title[normalize_title(course['title'])].append(course)
+        course_url = clean(course.get('course_url') or '').rstrip('/').casefold()
+        if course_url.startswith(('https://', 'http://')):
+            by_url[course_url].append(course)
     for record in records:
-        candidates = by_title.get(normalize_title(record['course_name']), [])
+        source_course_url = clean(record.get('course_url') or '').rstrip('/').casefold()
+        title_candidates = by_title.get(normalize_title(record['course_name']), [])
+        shared_source_url = len(titles_by_url.get(source_course_url, set())) > 1
+        url_candidates = by_url.get(source_course_url, []) if source_course_url else []
+        if shared_source_url:
+            # A broad/generic detail page cannot distinguish multiple fee-table
+            # programs. Only an exact title match can resolve such a route.
+            candidates = title_candidates
+        else:
+            candidates = url_candidates or title_candidates
         record['candidate_course_ids'] = [str(c['course_id']) for c in candidates]
+        record['match_basis'] = (
+            'exact_title' if shared_source_url and candidates
+            else 'exact_course_url' if candidates and source_course_url in by_url
+            else 'exact_title' if candidates else None
+        )
         record['match_status'] = (
-            'exact_title_candidate' if len(candidates) == 1
-            else 'ambiguous_title' if candidates else 'unmatched'
+            'exact_source_candidate' if len(candidates) == 1
+            else 'ambiguous_source_match' if candidates
+            else 'shared_course_url_unresolved' if shared_source_url
+            else 'unmatched'
         )
     return records
 
 
 class Command(BaseCommand):
-    help = 'Preview official TCD undergraduate fees and course-match candidates; no database writes.'
+    help = 'Preview official TCD undergraduate non-EU fees; no database writes unless --apply is supplied.'
 
     def add_arguments(self, parser):
         parser.add_argument('--apply', action='store_true', help='Save unambiguous exact-title matches and explicitly mapped rows.')
         parser.add_argument('--mapping', help='Optional JSON list with source_course_name, source_course_code and course_id.')
-        parser.add_argument('--academic-year', required=True, help='Example: 2026/27')
+        parser.add_argument('--academic-year', required=True, help='Example: 2027/28')
         parser.add_argument('--university-id', help='Existing TCD university ID, if slug lookup fails.')
         parser.add_argument('--limit', type=int, default=10, help='Preview row limit; 0 prints all rows.')
+        parser.add_argument('--report', help='Optional path for the full JSON source/match review report.')
 
     def handle(self, *args, **options):
         
@@ -139,7 +186,7 @@ class Command(BaseCommand):
                 records = parse_fees(response.text, year)
             except (requests.RequestException, ValueError) as exc:
                 raise CommandError(str(exc)) from exc
-        courses = list(Course.objects.filter(university=university, level='UG').values('course_id', 'title'))
+        courses = list(Course.objects.filter(university=university, level='UG').values('course_id', 'title', 'course_url'))
         records = match_courses(records, courses)
         if options['mapping']:
             try:
@@ -147,16 +194,23 @@ class Command(BaseCommand):
                 known = {str(c['course_id']) for c in courses}
                 seen = set()
                 for item in mappings:
-                    key = (item['source_course_name'], item['source_course_code'])
+                    source_course_url = item.get('source_course_url')
+                    key = (source_course_url,) if source_course_url else (
+                        item['source_course_name'], item.get('source_course_code', '')
+                    )
                     if key in seen or item['course_id'] not in known:
                         raise ValueError('Duplicate mapping or course ID outside the selected university/level.')
                     seen.add(key)
-                    matching = [r for r in records if (r['course_name'], r['source_course_code']) == key]
+                    matching = [r for r in records if (
+                        (r.get('course_url'),) == key if source_course_url else
+                        (r['course_name'], r['source_course_code']) == key
+                    )]
                     if not matching:
                         raise ValueError(f'Mapping has no source row: {key}')
                     for row in matching:
                         row['candidate_course_ids'] = [item['course_id']]
                         row['match_status'] = 'explicit_mapping'
+                        row['match_basis'] = 'reviewed_mapping'
             except (OSError, ValueError, KeyError, TypeError) as exc:
                 raise CommandError(f'Invalid mapping: {exc}') from exc
         counts = Counter(r['match_status'] for r in records)
@@ -165,6 +219,22 @@ class Command(BaseCommand):
         repeated_codes = sum(count > 1 for code, count in code_counts.items() if code)
         self.stdout.write(f'EXTRACTION: {len(records)} fee rows for {year}; {len(courses)} database courses.')
         self.stdout.write(f'Matches: {dict(counts)}. Rows with fee notes: {qualified}. Repeated source codes: {repeated_codes}.')
+        if options['report']:
+            report_path = Path(options['report'])
+            report_path.parent.mkdir(parents=True, exist_ok=True)
+            report_path.write_text(json.dumps({
+                'university_id': university.university_id,
+                'academic_year': year,
+                'source_url': SOURCE_URL,
+                'residency_scope': 'INTL / Non-EU only',
+                'fee_basis': 'published_total_year_1',
+                'record_count': len(records),
+                'match_counts': dict(counts),
+                'rows_with_review_notes': qualified,
+                'repeated_source_keys': repeated_codes,
+                'records': records,
+            }, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+            self.stdout.write(f'Full source/match report: {report_path}')
         selected = records if options['limit'] == 0 else records[:options['limit']]
         for record in selected:
             self.stdout.write(json.dumps(record, ensure_ascii=False))
@@ -198,7 +268,9 @@ def apply_records(records):
     report = Counter()
     for row in records:
         ids = row['candidate_course_ids']
-        if len(ids) != 1:
+        if len(ids) != 1 or row.get('match_status') not in {
+            'exact_source_candidate', 'explicit_mapping'
+        }:
             report['unmatched_or_ambiguous_rows'] += 1
             continue
         if row['review_notes']:
@@ -213,9 +285,10 @@ def apply_records(records):
                 continue
             row = rows[0]
             course = Course.objects.select_for_update().get(pk=course_id)
+            # This project is collecting international-student comparisons.
+            # Never create or update EU tuition rows from this TCD command.
             for residency, amount_key, basis in [
-                ('EU', HEADERS[5], 'tuition_year_1'),
-                ('INTL', HEADERS[8], 'published_total_year_1'),
+                ('INTL', INTERNATIONAL_FEE_HEADER, 'published_total_year_1'),
             ]:
                 existing = list(Tuition.objects.select_for_update().filter(course=course, residency=residency))
                 if len(existing) > 1:
@@ -243,8 +316,8 @@ def apply_records(records):
                     'academic_year': row['academic_year'], 'source_url': row['source_url'],
                     'source_course_code': row['source_course_code'], 'source_course_name': row['course_name'],
                     'fee_basis': basis, 'raw_fees': row['raw_fees'],
-                    'student_contribution': Decimal(row['amounts'][HEADERS[6]]),
-                    'published_total': Decimal(row['amounts'][HEADERS[7 if residency == 'EU' else 8]]),
+                    'student_contribution': None,
+                    'published_total': Decimal(row['amounts'][amount_key]),
                 })
                 if hasattr(tuition, '_state'):
                     tuition._state.fields_cache.pop('source_metadata', None)

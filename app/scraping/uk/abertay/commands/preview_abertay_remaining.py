@@ -237,14 +237,19 @@ class Command(BaseCommand):
                 or not ug_records
                 or any(
                     not isinstance(row, dict)
-                    or row.get("status") != "extracted"
                     or not row.get("source_url")
-                    or not isinstance(row.get("data"), dict)
+                    or row.get("status") not in {
+                        "extracted", "needs_review", "request_failed"
+                    }
+                    or (
+                        row.get("status") == "extracted"
+                        and not isinstance(row.get("data"), dict)
+                    )
                     for row in ug_records
                 )
             ):
                 raise ValueError(
-                    "Undergraduate extraction is incomplete."
+                    "Undergraduate extraction inventory is invalid."
                 )
 
         except (
@@ -286,16 +291,30 @@ class Command(BaseCommand):
                 and normalise_title(course.title) == key
             ]
 
-        mapped_urls = {
-            entry["source_url"]
+        mapping_by_url = {
+            entry["source_url"]: entry
             for entry in mapping["mappings"]
-            if entry.get("approved") is True
+            if isinstance(entry, dict) and isinstance(entry.get("source_url"), str)
         }
 
         remaining = []
 
         for record in ug_records:
-            if record["source_url"] in mapped_urls:
+            mapping_entry = mapping_by_url.get(record["source_url"])
+            if record.get("status") != "extracted":
+                remaining.append({
+                    "source_url": record["source_url"],
+                    "catalogue_title": record.get("catalogue_title"),
+                    "course_id": mapping_entry.get("course_id") if mapping_entry else None,
+                    "mapping_approved": mapping_entry.get("approved") is True if mapping_entry else False,
+                    "status": "pending_source_extraction",
+                    "reason": record.get("error") or record.get("error_code") or "Extraction incomplete.",
+                    "candidates": [],
+                    "approved": False,
+                })
+                continue
+
+            if mapping_entry and mapping_entry.get("approved") is True:
                 continue
 
             data = record["data"]
@@ -337,6 +356,10 @@ class Command(BaseCommand):
             "database_changes": False,
             "collection_complete": False,
             "undergraduate_remaining": remaining,
+            "undergraduate_pending_source_failures": [
+                row for row in remaining
+                if row.get("status") == "pending_source_extraction"
+            ],
             "eu_records": eu_records,
             "eu_mapping": {
                 "status": "outside_current_update_scope",
@@ -515,17 +538,13 @@ class Command(BaseCommand):
 
                     report["postgraduate"].append(record)
 
+        allowed_statuses = {"extracted", "needs_review", "request_failed"}
         fatal_records = [
-            record
-            for record in report["postgraduate"]
+            record for record in report["postgraduate"]
             if (
-                record.get("status") != "extracted"
-                and not (
-                    record.get("status") == "needs_review"
-                    and record.get("error_code")
-                    == "missing_fee_table"
-                    and record.get("source_title")
-                )
+                record.get("status") not in allowed_statuses
+                or not record.get("source_url")
+                or not (record.get("source_title") or record.get("catalogue_title"))
             )
         ]
 
@@ -536,6 +555,18 @@ class Command(BaseCommand):
         )
 
         report["collection_complete"] = not incomplete
+        report["postgraduate_pending_source_failures"] = [
+            {
+                "kind": row.get("kind"),
+                "source_url": row.get("source_url"),
+                "source_title": row.get("source_title") or row.get("catalogue_title"),
+                "status": "pending_source_extraction",
+                "reason": row.get("error") or row.get("error_code") or "Extraction incomplete.",
+                "candidates": row.get("candidates", []),
+            }
+            for row in report["postgraduate"]
+            if row.get("status") != "extracted"
+        ]
 
         if incomplete:
             failed_output = output.with_name(
@@ -569,6 +600,10 @@ class Command(BaseCommand):
         )
         self.stdout.write(
             f"Postgraduate fees extracted: {extracted}"
+        )
+        self.stdout.write(
+            "Postgraduate source failures marked pending: "
+            f"{len(report['postgraduate_pending_source_failures'])}"
         )
         self.stdout.write(
             f"Pages requiring central fee evidence: "

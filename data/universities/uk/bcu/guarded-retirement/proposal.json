@@ -1,0 +1,852 @@
+{
+  "name": "BCU three-pair canonical-ID and subject-classification proposal",
+  "proposal_date": "2026-11-04",
+  "university_id": "UK012",
+  "status": "proposal_only_no_database_changes",
+  "approval_recorded": false,
+  "execution_ready": false,
+  "source_report": {
+    "library_file_id": "libfile_debe3fd1da3c8191aa7aa8ea3b1703f4",
+    "filename": "Pasted text(20261103-131454).txt",
+    "sha256": "05bb80746d2f8769d034fc650e4dd2819e09bcb607f2c57f458b70305ddd83e7",
+    "run_date": "2026-11-03",
+    "note": "User-supplied actual database reference report. It predates the Top-up guard installation; reference/guard state must be rechecked before execution."
+  },
+  "original_identity_review_sha256": "6b21905762d5d04f6623b2175a13f56ad228fd0d68dc9ea4bacd3c968d049dbe",
+  "records": [
+    {
+      "subject": "Creative Arts",
+      "canonical_course_id": "C_BCU012_RES_02",
+      "duplicate_course_id": "C_UK012_58",
+      "decision": "recommended_pending_acceptance",
+      "canonical_before": {
+        "course_id": "C_BCU012_RES_02",
+        "university_id": "UK012",
+        "subject_id": 59,
+        "title": "Masters by Research (MRes) Creative Arts",
+        "level": "MRES",
+        "overview": "Practice-based research in art, fashion, jewellery, or media.",
+        "modules": "Creative Research Methodologies, Thesis",
+        "entry_requirements": "2.1 Honours degree; Portfolio; Research Proposal; IELTS 6.5",
+        "duration": "1 Year",
+        "location": "City Centre Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bcu.ac.uk",
+        "created_at": "2026-03-28T18:55:38.388717+00:00",
+        "updated_at": "2026-03-28T19:00:31.881899+00:00"
+      },
+      "canonical_proposed_after": {
+        "course_id": "C_BCU012_RES_02",
+        "university_id": "UK012",
+        "subject_id": null,
+        "title": "Masters by Research (MRes) Creative Arts",
+        "level": "MRES",
+        "overview": "Practice-based research in art, fashion, jewellery, or media.",
+        "modules": "Creative Research Methodologies, Thesis",
+        "entry_requirements": "2.1 Honours degree; Portfolio; Research Proposal; IELTS 6.5",
+        "duration": "1 Year",
+        "location": "City Centre Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bcu.ac.uk",
+        "created_at": "2026-03-28T18:55:38.388717+00:00",
+        "updated_at": "2026-03-28T19:00:31.881899+00:00"
+      },
+      "canonical_field_changes": {
+        "subject_id": null
+      },
+      "duplicate_before": {
+        "course_id": "C_UK012_58",
+        "university_id": "UK012",
+        "subject_id": null,
+        "title": "MRes Creative Arts",
+        "level": "PG",
+        "overview": "A research-led masters providing a foundation for doctoral study or professional research in the arts.",
+        "modules": "Research Methodologies, Disciplinary Practice, Major Research Project",
+        "entry_requirements": "2.1 Honours; Research Proposal; IELTS 6.5",
+        "duration": "1 Year",
+        "location": "City Centre Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bcu.ac.uk",
+        "created_at": "2026-03-28T18:15:02.538721+00:00",
+        "updated_at": "2026-03-28T18:15:02.538767+00:00"
+      },
+      "duplicate_proposed_after": {
+        "course_id": "C_UK012_58",
+        "university_id": "UK012",
+        "subject_id": null,
+        "title": "MRes Creative Arts",
+        "level": "PG",
+        "overview": "A research-led masters providing a foundation for doctoral study or professional research in the arts.",
+        "modules": "Research Methodologies, Disciplinary Practice, Major Research Project",
+        "entry_requirements": "2.1 Honours; Research Proposal; IELTS 6.5",
+        "duration": "1 Year",
+        "location": "City Centre Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": false,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bcu.ac.uk",
+        "created_at": "2026-03-28T18:15:02.538721+00:00",
+        "updated_at": "2026-03-28T18:15:02.538767+00:00"
+      },
+      "duplicate_field_changes": {
+        "is_active": false
+      },
+      "canonical_reason": "Retain the existing dedicated MRES classification matching the official MRes award, with its ID/history intact. The fee amount or scholarship value is not a reason for choosing it.",
+      "subject_classification": {
+        "current_subject_id": 59,
+        "current_subject_label": "Fine Art",
+        "proposed_subject_id": null,
+        "status": "pending_internal_taxonomy_mapping",
+        "official_subject_labels": [
+          "Film and Photography",
+          "Media and Journalism",
+          "Art and Design"
+        ],
+        "reason": "A single narrow legacy subject link is not established as the whole-programme classification. Keep the course unclassified until an appropriate existing broad internal subject is verified; no new Subject row/ID is invented."
+      },
+      "official_course_url": "https://www.bcu.ac.uk/courses/mres-creative-arts-2027-28",
+      "official_evidence_consulted_on": "2026-11-04",
+      "full_course_page_recap_performed": false,
+      "original_capture_date": "2026-11-03",
+      "financial_preservation": {
+        "C_BCU012_RES_02": {
+          "tuition_rows": [
+            {
+              "tuition_id": 61374,
+              "residency": "EU",
+              "currency": "GBP",
+              "tuition_fee": "6400.0",
+              "legacy_scholarship": "0.0",
+              "legacy_deposit": "0",
+              "scholarship_source_id": null,
+              "scholarship_source_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "scholarship_rule_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "source_records": [],
+              "linked_audit_ids": [],
+              "linked_audit_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "monetary_values_verified_for_current_quotes": false
+            },
+            {
+              "tuition_id": 61375,
+              "residency": "INTL",
+              "currency": "GBP",
+              "tuition_fee": "18970.0",
+              "legacy_scholarship": "0.0",
+              "legacy_deposit": "3000",
+              "scholarship_source_id": null,
+              "scholarship_source_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "scholarship_rule_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "source_records": [],
+              "linked_audit_ids": [],
+              "linked_audit_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "monetary_values_verified_for_current_quotes": false
+            }
+          ],
+          "tuition_hash": {
+            "rows": 2,
+            "sha256": "f02630508dc4f2c6725ec9461a2b27028bff839acf826ffd4d1d4f438b921809"
+          },
+          "source_hash": {
+            "rows": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "all_linked_or_identifier_history_hash": {
+            "rows": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "history_records": [],
+          "identifier_history_without_matching_tuition": []
+        },
+        "C_UK012_58": {
+          "tuition_rows": [
+            {
+              "tuition_id": 6541,
+              "residency": "INTL",
+              "currency": "GBP",
+              "tuition_fee": "18970.0",
+              "legacy_scholarship": "3000.0",
+              "legacy_deposit": "3000",
+              "scholarship_source_id": null,
+              "scholarship_source_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "scholarship_rule_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "source_records": [],
+              "linked_audit_ids": [],
+              "linked_audit_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "monetary_values_verified_for_current_quotes": false
+            },
+            {
+              "tuition_id": 6542,
+              "residency": "EU",
+              "currency": "GBP",
+              "tuition_fee": "18970.0",
+              "legacy_scholarship": "5000.0",
+              "legacy_deposit": "0",
+              "scholarship_source_id": null,
+              "scholarship_source_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "scholarship_rule_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "source_records": [],
+              "linked_audit_ids": [],
+              "linked_audit_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "monetary_values_verified_for_current_quotes": false
+            }
+          ],
+          "tuition_hash": {
+            "rows": 2,
+            "sha256": "1f47508f4f0d8e663887fd4c0cb937bc52cf2a00cc2f479b6fc630781448c713"
+          },
+          "source_hash": {
+            "rows": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "all_linked_or_identifier_history_hash": {
+            "rows": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "history_records": [],
+          "identifier_history_without_matching_tuition": []
+        }
+      },
+      "financial_changes": [],
+      "source_changes": [],
+      "audit_history_rewrites": [],
+      "foreign_key_reassignments": [],
+      "alias_map_for_future_recovery_receipt": {
+        "C_UK012_58": "C_BCU012_RES_02"
+      },
+      "fee_quote_approved": false,
+      "scholarship_deduction_approved": false,
+      "deposit_quote_approved": false,
+      "apply_authorized": false
+    },
+    {
+      "subject": "Built Environment",
+      "canonical_course_id": "C_BCU012_RES_03",
+      "duplicate_course_id": "C_UK012_151",
+      "decision": "recommended_pending_acceptance",
+      "canonical_before": {
+        "course_id": "C_BCU012_RES_03",
+        "university_id": "UK012",
+        "subject_id": 26,
+        "title": "Masters by Research (MRes) Built Environment",
+        "level": "MRES",
+        "overview": "Focused research in architecture, construction, and urban development.",
+        "modules": "Technical Writing, Research Integrity, Thesis",
+        "entry_requirements": "2.1 Honours degree; Research Proposal; IELTS 6.0",
+        "duration": "1 Year",
+        "location": "City Centre Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bcu.ac.uk",
+        "created_at": "2026-03-28T18:55:38.430013+00:00",
+        "updated_at": "2026-03-28T19:00:31.907320+00:00"
+      },
+      "canonical_proposed_after": {
+        "course_id": "C_BCU012_RES_03",
+        "university_id": "UK012",
+        "subject_id": null,
+        "title": "Masters by Research (MRes) Built Environment",
+        "level": "MRES",
+        "overview": "Focused research in architecture, construction, and urban development.",
+        "modules": "Technical Writing, Research Integrity, Thesis",
+        "entry_requirements": "2.1 Honours degree; Research Proposal; IELTS 6.0",
+        "duration": "1 Year",
+        "location": "City Centre Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bcu.ac.uk",
+        "created_at": "2026-03-28T18:55:38.430013+00:00",
+        "updated_at": "2026-03-28T19:00:31.907320+00:00"
+      },
+      "canonical_field_changes": {
+        "subject_id": null
+      },
+      "duplicate_before": {
+        "course_id": "C_UK012_151",
+        "university_id": "UK012",
+        "subject_id": null,
+        "title": "MRes Built Environment",
+        "level": "PG",
+        "overview": "A research-led masters providing a foundation for doctoral study or professional research in the built environment sector.",
+        "modules": "Research Practice, MRes Thesis, Data Visualisation, Innovation in Construction",
+        "entry_requirements": "2.1 Honours; Research Proposal; IELTS 6.5",
+        "duration": "1 Year",
+        "location": "City Centre Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bcu.ac.uk",
+        "created_at": "2026-03-28T18:15:05.997098+00:00",
+        "updated_at": "2026-03-28T18:15:05.997140+00:00"
+      },
+      "duplicate_proposed_after": {
+        "course_id": "C_UK012_151",
+        "university_id": "UK012",
+        "subject_id": null,
+        "title": "MRes Built Environment",
+        "level": "PG",
+        "overview": "A research-led masters providing a foundation for doctoral study or professional research in the built environment sector.",
+        "modules": "Research Practice, MRes Thesis, Data Visualisation, Innovation in Construction",
+        "entry_requirements": "2.1 Honours; Research Proposal; IELTS 6.5",
+        "duration": "1 Year",
+        "location": "City Centre Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": false,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bcu.ac.uk",
+        "created_at": "2026-03-28T18:15:05.997098+00:00",
+        "updated_at": "2026-03-28T18:15:05.997140+00:00"
+      },
+      "duplicate_field_changes": {
+        "is_active": false
+      },
+      "canonical_reason": "Retain the existing dedicated MRES classification matching the official MRes award, with its ID/history intact. The fee amount or scholarship value is not a reason for choosing it.",
+      "subject_classification": {
+        "current_subject_id": 26,
+        "current_subject_label": "Civil Engineering",
+        "proposed_subject_id": null,
+        "status": "pending_internal_taxonomy_mapping",
+        "official_subject_labels": [
+          "Construction and the Built Environment"
+        ],
+        "reason": "A single narrow legacy subject link is not established as the whole-programme classification. Keep the course unclassified until an appropriate existing broad internal subject is verified; no new Subject row/ID is invented."
+      },
+      "official_course_url": "https://www.bcu.ac.uk/courses/mres-built-environment-2027-28",
+      "official_evidence_consulted_on": "2026-11-04",
+      "full_course_page_recap_performed": false,
+      "original_capture_date": "2026-11-03",
+      "financial_preservation": {
+        "C_BCU012_RES_03": {
+          "tuition_rows": [
+            {
+              "tuition_id": 61376,
+              "residency": "EU",
+              "currency": "GBP",
+              "tuition_fee": "6400.0",
+              "legacy_scholarship": "0.0",
+              "legacy_deposit": "0",
+              "scholarship_source_id": null,
+              "scholarship_source_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "scholarship_rule_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "source_records": [],
+              "linked_audit_ids": [],
+              "linked_audit_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "monetary_values_verified_for_current_quotes": false
+            },
+            {
+              "tuition_id": 61377,
+              "residency": "INTL",
+              "currency": "GBP",
+              "tuition_fee": "18970.0",
+              "legacy_scholarship": "0.0",
+              "legacy_deposit": "3000",
+              "scholarship_source_id": null,
+              "scholarship_source_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "scholarship_rule_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "source_records": [],
+              "linked_audit_ids": [],
+              "linked_audit_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "monetary_values_verified_for_current_quotes": false
+            }
+          ],
+          "tuition_hash": {
+            "rows": 2,
+            "sha256": "c9a9d5de6b16d839d4af2d28f1bb165d6a2a5336ed8eaededc6c6689e1ca2f5d"
+          },
+          "source_hash": {
+            "rows": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "all_linked_or_identifier_history_hash": {
+            "rows": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "history_records": [],
+          "identifier_history_without_matching_tuition": []
+        },
+        "C_UK012_151": {
+          "tuition_rows": [
+            {
+              "tuition_id": 6727,
+              "residency": "INTL",
+              "currency": "GBP",
+              "tuition_fee": "18970.0",
+              "legacy_scholarship": "3000.0",
+              "legacy_deposit": "3000",
+              "scholarship_source_id": null,
+              "scholarship_source_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "scholarship_rule_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "source_records": [],
+              "linked_audit_ids": [],
+              "linked_audit_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "monetary_values_verified_for_current_quotes": false
+            },
+            {
+              "tuition_id": 6728,
+              "residency": "EU",
+              "currency": "GBP",
+              "tuition_fee": "18970.0",
+              "legacy_scholarship": "5000.0",
+              "legacy_deposit": "0",
+              "scholarship_source_id": null,
+              "scholarship_source_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "scholarship_rule_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "source_records": [],
+              "linked_audit_ids": [],
+              "linked_audit_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "monetary_values_verified_for_current_quotes": false
+            }
+          ],
+          "tuition_hash": {
+            "rows": 2,
+            "sha256": "fc2928f582e0d1a3d5bf585a5b19d1eb961c375ea9de85c048b0a31856c7757f"
+          },
+          "source_hash": {
+            "rows": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "all_linked_or_identifier_history_hash": {
+            "rows": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "history_records": [],
+          "identifier_history_without_matching_tuition": []
+        }
+      },
+      "financial_changes": [],
+      "source_changes": [],
+      "audit_history_rewrites": [],
+      "foreign_key_reassignments": [],
+      "alias_map_for_future_recovery_receipt": {
+        "C_UK012_151": "C_BCU012_RES_03"
+      },
+      "fee_quote_approved": false,
+      "scholarship_deduction_approved": false,
+      "deposit_quote_approved": false,
+      "apply_authorized": false
+    },
+    {
+      "subject": "Sustainable Engineering",
+      "canonical_course_id": "C_BCU012_RES_06",
+      "duplicate_course_id": "C_UK012_152",
+      "decision": "recommended_pending_acceptance",
+      "canonical_before": {
+        "course_id": "C_BCU012_RES_06",
+        "university_id": "UK012",
+        "subject_id": null,
+        "title": "Masters by Research (MRes) Sustainable Engineering",
+        "level": "MRES",
+        "overview": "Technical research focusing on sustainability, manufacturing, and innovation.",
+        "modules": "Advanced Dynamics, Research Methodology, Thesis",
+        "entry_requirements": "2.1 Honours degree; Research Proposal; IELTS 6.0",
+        "duration": "1 Year",
+        "location": "City Centre Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bcu.ac.uk",
+        "created_at": "2026-03-28T18:55:38.523501+00:00",
+        "updated_at": "2026-03-28T19:00:31.980948+00:00"
+      },
+      "canonical_proposed_after": {
+        "course_id": "C_BCU012_RES_06",
+        "university_id": "UK012",
+        "subject_id": null,
+        "title": "Masters by Research (MRes) Sustainable Engineering",
+        "level": "MRES",
+        "overview": "Technical research focusing on sustainability, manufacturing, and innovation.",
+        "modules": "Advanced Dynamics, Research Methodology, Thesis",
+        "entry_requirements": "2.1 Honours degree; Research Proposal; IELTS 6.0",
+        "duration": "1 Year",
+        "location": "City Centre Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bcu.ac.uk",
+        "created_at": "2026-03-28T18:55:38.523501+00:00",
+        "updated_at": "2026-03-28T19:00:31.980948+00:00"
+      },
+      "canonical_field_changes": {},
+      "duplicate_before": {
+        "course_id": "C_UK012_152",
+        "university_id": "UK012",
+        "subject_id": null,
+        "title": "MRes Sustainable Engineering",
+        "level": "PG",
+        "overview": "Developing skills for research careers in academia or industry, focusing on sustainable systems and engineering.",
+        "modules": "Research Methods, MRes Thesis, Sustainable Systems, Professional Practice",
+        "entry_requirements": "2.1 Honours; Research Proposal; IELTS 6.5",
+        "duration": "1 Year",
+        "location": "City Centre Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bcu.ac.uk",
+        "created_at": "2026-03-28T18:15:06.042642+00:00",
+        "updated_at": "2026-03-28T18:15:06.042684+00:00"
+      },
+      "duplicate_proposed_after": {
+        "course_id": "C_UK012_152",
+        "university_id": "UK012",
+        "subject_id": null,
+        "title": "MRes Sustainable Engineering",
+        "level": "PG",
+        "overview": "Developing skills for research careers in academia or industry, focusing on sustainable systems and engineering.",
+        "modules": "Research Methods, MRes Thesis, Sustainable Systems, Professional Practice",
+        "entry_requirements": "2.1 Honours; Research Proposal; IELTS 6.5",
+        "duration": "1 Year",
+        "location": "City Centre Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": false,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bcu.ac.uk",
+        "created_at": "2026-03-28T18:15:06.042642+00:00",
+        "updated_at": "2026-03-28T18:15:06.042684+00:00"
+      },
+      "duplicate_field_changes": {
+        "is_active": false
+      },
+      "canonical_reason": "Retain the existing dedicated MRES classification matching the official MRes award, with its ID/history intact. The fee amount or scholarship value is not a reason for choosing it.",
+      "subject_classification": {
+        "current_subject_id": null,
+        "current_subject_label": null,
+        "proposed_subject_id": null,
+        "status": "pending_internal_taxonomy_mapping",
+        "official_subject_labels": [
+          "Engineering"
+        ],
+        "reason": "A single narrow legacy subject link is not established as the whole-programme classification. Keep the course unclassified until an appropriate existing broad internal subject is verified; no new Subject row/ID is invented."
+      },
+      "official_course_url": "https://www.bcu.ac.uk/courses/mres-sustainable-engineering-2027-28",
+      "official_evidence_consulted_on": "2026-11-04",
+      "full_course_page_recap_performed": false,
+      "original_capture_date": "2026-11-03",
+      "financial_preservation": {
+        "C_BCU012_RES_06": {
+          "tuition_rows": [
+            {
+              "tuition_id": 61382,
+              "residency": "EU",
+              "currency": "GBP",
+              "tuition_fee": "6400.0",
+              "legacy_scholarship": "0.0",
+              "legacy_deposit": "0",
+              "scholarship_source_id": null,
+              "scholarship_source_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "scholarship_rule_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "source_records": [],
+              "linked_audit_ids": [],
+              "linked_audit_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "monetary_values_verified_for_current_quotes": false
+            },
+            {
+              "tuition_id": 61383,
+              "residency": "INTL",
+              "currency": "GBP",
+              "tuition_fee": "18970.0",
+              "legacy_scholarship": "0.0",
+              "legacy_deposit": "3000",
+              "scholarship_source_id": null,
+              "scholarship_source_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "scholarship_rule_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "source_records": [],
+              "linked_audit_ids": [],
+              "linked_audit_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "monetary_values_verified_for_current_quotes": false
+            }
+          ],
+          "tuition_hash": {
+            "rows": 2,
+            "sha256": "c1d119a7c8fc56912640b8a06cceecada85779495abc42561f6258c0bf15810c"
+          },
+          "source_hash": {
+            "rows": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "all_linked_or_identifier_history_hash": {
+            "rows": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "history_records": [],
+          "identifier_history_without_matching_tuition": []
+        },
+        "C_UK012_152": {
+          "tuition_rows": [
+            {
+              "tuition_id": 6729,
+              "residency": "INTL",
+              "currency": "GBP",
+              "tuition_fee": "18970.0",
+              "legacy_scholarship": "3000.0",
+              "legacy_deposit": "3000",
+              "scholarship_source_id": null,
+              "scholarship_source_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "scholarship_rule_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "source_records": [],
+              "linked_audit_ids": [],
+              "linked_audit_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "monetary_values_verified_for_current_quotes": false
+            },
+            {
+              "tuition_id": 6730,
+              "residency": "EU",
+              "currency": "GBP",
+              "tuition_fee": "18970.0",
+              "legacy_scholarship": "5000.0",
+              "legacy_deposit": "0",
+              "scholarship_source_id": null,
+              "scholarship_source_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "scholarship_rule_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "source_records": [],
+              "linked_audit_ids": [],
+              "linked_audit_hash": {
+                "rows": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "monetary_values_verified_for_current_quotes": false
+            }
+          ],
+          "tuition_hash": {
+            "rows": 2,
+            "sha256": "8ebfa217a7a32cd38643574e424b17e648a77158a68e3b974be33524d1fe23ac"
+          },
+          "source_hash": {
+            "rows": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "all_linked_or_identifier_history_hash": {
+            "rows": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "history_records": [],
+          "identifier_history_without_matching_tuition": []
+        }
+      },
+      "financial_changes": [],
+      "source_changes": [],
+      "audit_history_rewrites": [],
+      "foreign_key_reassignments": [],
+      "alias_map_for_future_recovery_receipt": {
+        "C_UK012_152": "C_BCU012_RES_06"
+      },
+      "fee_quote_approved": false,
+      "scholarship_deduction_approved": false,
+      "deposit_quote_approved": false,
+      "apply_authorized": false
+    }
+  ],
+  "canonical_ids": [
+    "C_BCU012_RES_02",
+    "C_BCU012_RES_03",
+    "C_BCU012_RES_06"
+  ],
+  "proposed_retire_ids": [
+    "C_UK012_58",
+    "C_UK012_151",
+    "C_UK012_152"
+  ],
+  "proposed_subject_clears": [
+    "C_BCU012_RES_02",
+    "C_BCU012_RES_03"
+  ],
+  "preserved_tuition_ids": [
+    6541,
+    6542,
+    6727,
+    6728,
+    6729,
+    6730,
+    61374,
+    61375,
+    61376,
+    61377,
+    61382,
+    61383
+  ],
+  "database_changes": false,
+  "register_changes": false,
+  "retirements_applied": 0,
+  "current_counts": {
+    "total_courses": 184,
+    "active_courses": 184,
+    "retired_duplicates": 0,
+    "verified_fee_receipts": 5,
+    "outstanding_active_fee_reviews": 179
+  },
+  "projected_counts_only_if_later_applied": {
+    "total_courses": 184,
+    "active_courses": 181,
+    "retired_duplicates": 3,
+    "verified_fee_receipts": 5,
+    "outstanding_active_fee_reviews": 176,
+    "all_fee_unverified_records": 179
+  },
+  "required_future_guards": [
+    "Recheck six current rows, all12 tuition rows, source/history inventories and operational references against fresh local state. Reject missing rows, drift, new operational references or new source claims until reviewed.",
+    "Require explicit canonical-direction, subject-clear and soft-retirement acceptance of this exact proposal.",
+    "Verify original CSV importer inactive-course preflight and installed Top-up/MRes guard, including all six holds; pin current source bytes/dependencies and five retained dataset row inventories.",
+    "Extend the existing BCU full-scope validator to recognize exactly the owned retirement/subject-correction receipt; generic direct updates would cause scope drift.",
+    "Use a transaction and row locks, preserve financial/source/audit FK targets, verify unrelated-row hashes and5/74/55 historical fee guards, and retain owned before/after recovery evidence.",
+    "Restore must verify ownership and expected post-state, restore all changed flags and the two original subject links from its receipt, keep guards enabled, and preserve history without deleting unrelated rows.",
+    "Check all three retired IDs disappear from active comparison; the retained MRes routes remain quote-free with live expiry/applicant guards intact."
+  ],
+  "scope_notes": [
+    "This proposal is an internal classification recommendation; it is not university approval of legacy September2026 intake, international eligibility, fees or awards.",
+    "Official broad subject labels are reference metadata, not verified existing internal Subject IDs.",
+    "Null subject links may reduce subject-filter discovery until a broad mapping is supported. Title/ID access and quote holds must be tested in the future implementation.",
+    "The earlier reference report omitted2511 archival paths within its declared limits; it did not certify external/opaque/untyped references. No full external-reference clearance is claimed.",
+    "No importer or retirement command is included. No course title, intake, year, duration, location, placement, historical duplicate level or primary key is proposed changed."
+  ],
+  "timestamp_policy": {
+    "created_at": "preserve",
+    "updated_at": "baseline timestamps in proposed rows are illustrative; a later implementation may advance updated_at only for changed rows and must record actual values in its receipt"
+  }
+}

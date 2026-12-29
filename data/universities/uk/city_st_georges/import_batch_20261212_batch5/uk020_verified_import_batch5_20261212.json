@@ -1,0 +1,30 @@
+{
+  "university_id": "UK020",
+  "university": "City St George’s, University of London",
+  "review_date": "2026-12-12",
+  "batch": "5",
+  "database_write_performed": false,
+  "included_course_ids": [
+    "C_UK020_51"
+  ],
+  "included_course_count": 1,
+  "tuition_rows_added": 2,
+  "application_deadline_exclusion": "2026-12-12 through 2027-01-10 inclusive. Actuarial Management MSc uses rolling applications. The listed deposit and registration steps occur after an offer and before September 2027 induction; no application or registration cutoff occurs in the excluded window. Scholarship offer/deposit deadline of 30 April 2027 is outside the excluded window.",
+  "course_batch_sha256": "ed3baa5561f984c5a4730a16d09de4c8856c635d5d5e9313906ffbafd5287832",
+  "tuition_batch_sha256": "f0e3ed5c760cbdb03db5fae7b7a696fbc207e598ed8160572764b4e164319216",
+  "verification_ledger_sha256": "3bb68aa3bf6efa389bf447b806efce107cd0550cb8b51a23c4258da10b4c3713",
+  "batch_files": {
+    "courses": "uk020_courses_import.csv",
+    "tuition": "uk020_tuition_import.csv",
+    "verification_ledger": "uk020_course_verification_ledger_20261212.csv"
+  },
+  "excluded_or_pending": [
+    "C_UK020_52: source ID collision between MSc Actuarial Science and MSc Business Analytics",
+    "C_UK020_53: source ID collision between MSc Actuarial Science with Business Analytics and MSc Entrepreneurship",
+    "C_UK020_54: source ID collision between Executive MSc Aviation Management and MSc Energy, Trade and Finance",
+    "C_UK020_55: source ID collision between MSc Banking and International Finance and MSc Global Supply Chain Management"
+  ],
+  "scholarships": "No default deductions. Conditional Dean’s Scholarship and other awards are recorded for later eligibility/display; only an individual confirmed award may be deducted.",
+  "deposits": "Official £2,000 offer deposit is included for Home and International. Payment is usually due within one month of offer; exact deadline is offer-specific.",
+  "database_import_command": "python manage.py import_uk020_verified_batch5 [--apply]"
+}

@@ -1,0 +1,1 @@
+from app.scraping.uk.bath_spa.commands.verify_bath_spa_corrected_fees import Command,SPECS

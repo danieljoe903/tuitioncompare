@@ -34,7 +34,7 @@ from app.models import University,Course
 # print(f"\ntotal universities: {university.count()}")
 
 course = Course.objects.filter(
-    university__university_id='UK007'
+    university__university_id='UK020'
 ).values("university__name").order_by("course_id")
 
 n = []

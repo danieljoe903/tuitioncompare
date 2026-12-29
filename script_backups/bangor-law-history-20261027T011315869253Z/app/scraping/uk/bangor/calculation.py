@@ -1,0 +1,50 @@
+"""Bangor January 2027: fees and applicant-confirmed award only."""
+from decimal import Decimal, InvalidOperation
+from types import SimpleNamespace
+from app.scholarship_calculation import calculate_scholarships
+UG_IDS={'C_UK008_26','C_UK008_27'}
+MBA_IDS={'C_UK008_38','C_UK008_39'}
+PG_EXTRA_IDS={'C_UK008_13','C_UK008_25','C_UK008_50'}
+IDS=UG_IDS|MBA_IDS|PG_EXTRA_IDS
+OWNER='bangor_jan27_v1'
+AWARD_SOURCE='https://www.bangor.ac.uk/international/future/international-scholarship'
+PAYMENT_SOURCE='https://www.bangor.ac.uk/international/future/payment'
+QUESTIONS=[{'key':'bangor_award_confirmed','type':'boolean','label':'Has Bangor confirmed your International Scholarship for this exact course and intake?'},{'key':'bangor_award_amount','type':'money','currency':'GBP','label':'What annual scholarship amount is stated in your Bangor award letter?'},{'key':'bangor_self_or_part_funded','type':'boolean','label':'Are you self-funded or partially funded?'},{'key':'bangor_overseas_fee_status','type':'boolean','label':'Has Bangor confirmed your international fee status?'}]
+def fee_error(tuition,source):
+ c=tuition.course;r=source.raw_fees if source and isinstance(source.raw_fees,dict) else {}
+ if c.course_id not in IDS or r.get('importer')!=OWNER or r.get('verified') is not True:return 'Bangor international fee for this course and intake awaits review.'
+ if (c.start_month!='January' or c.start_year!=2027 or c.duration!=('3 Years' if c.course_id in UG_IDS else '1 Year') or c.course_url!=r.get('course_url') or c.location!=r.get('location') or tuition.currency!='GBP' or tuition.residency!='INTL' or Decimal(str(tuition.tuition_fee))!=Decimal('19000' if c.course_id in UG_IDS or c.course_id == 'C_UK008_50' else '20500') or source.academic_year!='2026/27' or source.fee_basis!='annual_tuition' or r.get('fee_amount')!=('19000.00' if c.course_id in UG_IDS or c.course_id == 'C_UK008_50' else '20500.00')):
+  return 'Bangor course, intake or fee differs from the reviewed evidence.'
+ return None
+
+def fee_metadata(source,raw):
+ return dict(fee_label='Annual tuition fee',academic_year='2026/27',fee_basis='annual_tuition',comparison_period='annual',fee_note='January 2027 international annual tuition; later years may change.',duration_verified=True,published_duration='3 years' if raw.get('course_kind')=='undergraduate_taught' else '1 year full-time')
+
+def saved_profile(request,course_id,academic_year):
+ s=getattr(request,'session',{}).get('scholarship_eligibility',{});u=s.get('UK008',{}) if isinstance(s,dict) else {};r=u.get(str(course_id),{}) if isinstance(u,dict) else {};a=r.get('answers',{}) if isinstance(r,dict) and r.get('academic_year')==academic_year else {}
+ return {k:a.get(k) for k in ['bangor_award_confirmed','bangor_award_amount','bangor_self_or_part_funded','bangor_overseas_fee_status']} if isinstance(a,dict) else {}
+
+def calculate(tuition,awards,profile,*,academic_year,study_year,allow_unverified_legacy=False):
+ valid=academic_year=='2026/27' and study_year==1 and tuition.course.course_id in IDS and all(profile.get(k) is True for k in ['bangor_award_confirmed','bangor_self_or_part_funded','bangor_overseas_fee_status'])
+ try:
+  amount=Decimal(str(profile.get('bangor_award_amount')))
+  if not amount.is_finite() or amount<=0 or amount>Decimal(str(tuition.tuition_fee)) or amount!=amount.quantize(Decimal('.01')):valid=False
+ except (InvalidOperation,ValueError,TypeError):amount=Decimal('0');valid=False
+ prepared=[]
+ for award in awards:
+  try:rule=award.calculation_rule
+  except AttributeError:continue
+  r=rule.rules
+  if not (rule.verified and rule.source_url==AWARD_SOURCE and isinstance(r,dict) and r.get('importer')==OWNER and r.get('academic_year')=='2026/27' and tuition.course.course_id in r.get('conditions',{}).get('course_id',[])):continue
+  if valid:
+   r={**r,'kind':'fixed','value':str(amount),'conditions':{'course_id':[tuition.course.course_id],'fee_status':['INTL']}}
+   prepared.append(SimpleNamespace(pk=award.pk,name=award.name,deadline=None,calculation_rule=SimpleNamespace(verified=True,source_url=rule.source_url,rules=r)))
+ result=calculate_scholarships(tuition,prepared,profile,academic_year=academic_year,study_year=study_year,allow_unverified_legacy=False)
+ result.setdefault('notes',[]).append('Bangor decides the award and states the amount in the offer letter. Visit the scholarship page to confirm the exact award. Published minimums are not automatically deducted.')
+ result['eligibility_location']='scholarship_page';return result
+
+def deposit(*,tuition,academic_year):
+ from app.models import DepositPolicy
+ p=DepositPolicy.objects.filter(university_id='UK008',academic_year=academic_year,currency='GBP',verified=True).first()
+ ok=bool(p and isinstance(p.rules,dict) and p.rules.get('importer')==OWNER and tuition.course.course_id in p.rules.get('course_ids',[]))
+ return dict(available=False,amount=None,currency='GBP',academic_year=academic_year,source_url=PAYMENT_SOURCE if ok else None,policy_checked_at=p.checked_at.isoformat() if ok and p.checked_at else None,rule='offer_letter' if ok else None,is_estimate=False,included_in_tuition=True,label='Confirm deposit in your Bangor offer',note='Deposit amount and deadline are specified in the offer letter. The deposit is credited against first-year tuition; government sponsorship or other funding may affect the requirement.',missing_facts=[])

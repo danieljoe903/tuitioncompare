@@ -1,0 +1,2922 @@
+{
+  "university_id": "UK016",
+  "assessment_date": "2026-11-11",
+  "evidence_review_until": "2026-11-17",
+  "records_assessed": 24,
+  "distinct_course_pages": 19,
+  "record_intake_options_assessed": 50,
+  "future_april_september_options": 40,
+  "future_exact_year_fee_observations": 29,
+  "future_fee_year_holds": 11,
+  "january_options_held_for_cutoff_confirmation": 10,
+  "all_option_fee_counts": {
+    "exact_year_standard_fee_observed": 39,
+    "exact_year_standard_fee_not_published_in_reviewed_course_section": 11
+  },
+  "records_with_at_least_one_future_exact_year_fee": 19,
+  "future_conditional_3000_examples": 15,
+  "universal_deposit_quotes": 0,
+  "confirmed_applicant_awards": 0,
+  "scholarship_deductions_applied": 0,
+  "actionable_import_proposals": 0,
+  "database_changes": false,
+  "combined_register_changed": false,
+  "application_eligibility_note": "Current visa-required application route is paused. No-visa/online form selectability does not establish a universal registration deadline or applicant eligibility; January cutoff holds retained.",
+  "source_conflict_note": "January Pakistan/Bangladesh application guide lists 2 October 2026; Already applied page lists 23 October 2026. Both are past; neither opens a visa-required route. Do not resolve this by choosing the later deadline.",
+  "excluded_schemes": [
+    "£500 early payment: published April/September 2026 cohorts only",
+    "GREAT Indonesia: September 2026 cohort only",
+    "Refugee/Asylum schemes: September 2026 application window closed 24 July 2026",
+    "Home loans, maintenance and Social Work bursary: not automatic overseas tuition deductions"
+  ],
+  "legacy_scholarship111": "Existing undergraduate £1500 scholarship record preserved; not inherited by postgraduate records",
+  "status": "exact_intake_fee_and_funding_review_completed_with_application_and_scope_holds",
+  "records": [
+    {
+      "course_id": "C_UK016_104",
+      "stored_course": {
+        "course_id": "C_UK016_104",
+        "university_id": "UK016",
+        "subject_id": null,
+        "title": "MSc Aviation Security (Part-time)",
+        "level": "PG",
+        "overview": "Part-time distance learning focusing on global threat assessments and aviation security protocols.",
+        "modules": "Threat Assessment, Security Tech, Risk Management, Thesis",
+        "entry_requirements": "2.2 Honours; Industry experience; IELTS 6.5 (6.0)",
+        "duration": "2 Years",
+        "location": "Distance Learning",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bucks.ac.uk",
+        "created_at": "2026-03-28T18:15:18.815092+00:00",
+        "updated_at": "2026-03-28T18:15:18.815116+00:00"
+      },
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-aviation-security",
+      "reviewed_award": "MSc Aviation Security",
+      "standard_duration": "Two Years",
+      "study_mode": "Part Time",
+      "delivery": "distance_learning",
+      "location": "Distance Learning",
+      "observed_standard_fees": [
+        {
+          "fee_year": "2027/28",
+          "amount": "6090.00",
+          "basis": "annual_tuition",
+          "scope": "standard_course",
+          "evidence": "Overseas/International, Academic Year 2027 - 2028: £6,090 per year"
+        }
+      ],
+      "source_sha256": "66f77c971c390e7b5067ab9d98541feedeb24b109a2ee49fa044417d2d8989a9",
+      "financial_section_sha256": "fbde256852c8ff6449f792ce29bdd07a78616ca0f691b6f359584f589ea7fa21",
+      "options": [
+        {
+          "month": "September",
+          "year": 2027,
+          "fee_year": "2027/28",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "september_exact_international_deadline_unpublished_no_visa_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": "6090.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "2027_28_terms_unpublished",
+            "alumni_25_percent": "distance_or_campus_scope_not_supported",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": null,
+            "example_net_if_alumni_all_conditions_confirmed": null,
+            "alumni_multiyear_fee_basis_requires_confirmation": true
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        }
+      ],
+      "outstanding_course_scope_reasons": [
+        "BNU states two years; UCAS has shown 18 months. Duration conflict requires separate confirmation. £6,090 is a 2027/28 annual observation, not a two-year total. Earlier £5,900 observation was 2026/27."
+      ]
+    },
+    {
+      "course_id": "C_UK016_18",
+      "stored_course": {
+        "course_id": "C_UK016_18",
+        "university_id": "UK016",
+        "subject_id": 33,
+        "title": "MSc Computer Science (Conversion)",
+        "level": "PG",
+        "overview": "Intensive pathway for non-computing graduates to enter the high-demand IT sector.",
+        "modules": "Programming, Database Design, Web Tech, Software Engineering",
+        "entry_requirements": "2.2 Honours (Any Subject); IELTS 6.5 (6.0)",
+        "duration": "1 Year",
+        "location": "High Wycombe",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bucks.ac.uk",
+        "created_at": "2026-03-28T18:15:16.380644+00:00",
+        "updated_at": "2026-03-28T18:15:16.380668+00:00"
+      },
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-computer-science-conversion",
+      "reviewed_award": "MSc Computer Science (Conversion)",
+      "standard_duration": "One Year",
+      "study_mode": "Full Time",
+      "delivery": "on_campus",
+      "location": "High Wycombe",
+      "observed_standard_fees": [
+        {
+          "fee_year": "2026/27",
+          "amount": "16280.00",
+          "basis": "annual_tuition",
+          "scope": "standard_course",
+          "evidence": "Overseas/International, Academic Year 2026 - 2027: £16,280 per year"
+        },
+        {
+          "fee_year": "2027/28",
+          "amount": "16280.00",
+          "basis": "annual_tuition",
+          "scope": "standard_course",
+          "evidence": "Overseas/International, Academic Year 2027 - 2028: £16,280 per year"
+        }
+      ],
+      "source_sha256": "9bcc4f32147fdf8226cb10a882a9c42a9542dfc19e086eaf1a84dfdfb68e84bd",
+      "financial_section_sha256": "0a8467535a6e9eb2422d565db430ae8daa7fd1ac749185a8ea70c08570ab13af",
+      "options": [
+        {
+          "month": "April",
+          "year": 2027,
+          "fee_year": "2026/27",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "published_april_dates_ahead_no_visa_applicability_and_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "conditional_2026_27_terms_match_course_scope_applicant_confirmation_required",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": "13280.00",
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        },
+        {
+          "month": "September",
+          "year": 2027,
+          "fee_year": "2027/28",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "september_exact_international_deadline_unpublished_no_visa_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "2027_28_terms_unpublished",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": null,
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        }
+      ],
+      "outstanding_course_scope_reasons": []
+    },
+    {
+      "course_id": "C_UK016_19",
+      "stored_course": {
+        "course_id": "C_UK016_19",
+        "university_id": "UK016",
+        "subject_id": 37,
+        "title": "MSc Cyber Security",
+        "level": "PG",
+        "overview": "Advanced technical study of network defense, ethical hacking, and information security.",
+        "modules": "Cryptography, Network Security, Incident Response, Digital Forensics",
+        "entry_requirements": "2.2 Honours (STEM); IELTS 6.5 (6.0)",
+        "duration": "1 Year",
+        "location": "High Wycombe",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bucks.ac.uk",
+        "created_at": "2026-03-28T18:15:16.405099+00:00",
+        "updated_at": "2026-03-28T18:15:16.405133+00:00"
+      },
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-cyber-security",
+      "reviewed_award": "MSc Cyber Security",
+      "standard_duration": "One Year",
+      "study_mode": "Full Time",
+      "delivery": "on_campus",
+      "location": "High Wycombe",
+      "observed_standard_fees": [
+        {
+          "fee_year": "2026/27",
+          "amount": "16280.00",
+          "basis": "annual_tuition_standard_one_year_only",
+          "scope": "standard_one_year_course",
+          "evidence": "(1-year programme) Home: £11,420 International: £16,280"
+        }
+      ],
+      "source_sha256": "36ab4bb549ff1f2e0812a9b5f8613ff847385b7335938abd5bb35d69c36d08f1",
+      "financial_section_sha256": "335a05c7da0b37022b3a78f2da6c8d43519ae6abbeb3b2d1985eafa41e013443",
+      "options": [
+        {
+          "month": "January",
+          "year": 2027,
+          "fee_year": "2026/27",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "published_international_deadline_passed_no_visa_cutoff_requires_confirmation",
+          "review_priority": "january_held_for_cutoff_confirmation",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition_standard_one_year_only",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "conditional_2026_27_terms_match_course_scope_applicant_confirmation_required",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": "13280.00",
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        },
+        {
+          "month": "April",
+          "year": 2027,
+          "fee_year": "2026/27",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "published_april_dates_ahead_no_visa_applicability_and_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition_standard_one_year_only",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "conditional_2026_27_terms_match_course_scope_applicant_confirmation_required",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": "13280.00",
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        },
+        {
+          "month": "September",
+          "year": 2027,
+          "fee_year": "2027/28",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "september_exact_international_deadline_unpublished_no_visa_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": null,
+          "currency": "GBP",
+          "fee_basis": null,
+          "tuition_assessment": "exact_year_standard_fee_not_published_in_reviewed_course_section",
+          "scholarship": {
+            "vc_postgraduate_3000": "2027_28_terms_unpublished",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": null,
+            "example_net_if_alumni_all_conditions_confirmed": null,
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        }
+      ],
+      "outstanding_course_scope_reasons": []
+    },
+    {
+      "course_id": "C_UK016_193",
+      "stored_course": {
+        "course_id": "C_UK016_193",
+        "university_id": "UK016",
+        "subject_id": 33,
+        "title": "MSc Computer Science (Conversion) (April Start)",
+        "level": "PG",
+        "overview": "April intake conversion pathway for non-computing graduates to enter the IT sector.",
+        "modules": "Programming, Database Design, Web Tech, Software Design",
+        "entry_requirements": "2.2 Honours (Any); IELTS 6.5 (6.0)",
+        "duration": "1 Year",
+        "location": "High Wycombe",
+        "start_year": 2026,
+        "start_month": "April",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "April",
+        "course_url": "www.bucks.ac.uk",
+        "created_at": "2026-03-28T18:15:21.162348+00:00",
+        "updated_at": "2026-03-28T18:15:21.162383+00:00"
+      },
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-computer-science-conversion",
+      "reviewed_award": "MSc Computer Science (Conversion)",
+      "standard_duration": "One Year",
+      "study_mode": "Full Time",
+      "delivery": "on_campus",
+      "location": "High Wycombe",
+      "observed_standard_fees": [
+        {
+          "fee_year": "2026/27",
+          "amount": "16280.00",
+          "basis": "annual_tuition",
+          "scope": "standard_course",
+          "evidence": "Overseas/International, Academic Year 2026 - 2027: £16,280 per year"
+        },
+        {
+          "fee_year": "2027/28",
+          "amount": "16280.00",
+          "basis": "annual_tuition",
+          "scope": "standard_course",
+          "evidence": "Overseas/International, Academic Year 2027 - 2028: £16,280 per year"
+        }
+      ],
+      "source_sha256": "9bcc4f32147fdf8226cb10a882a9c42a9542dfc19e086eaf1a84dfdfb68e84bd",
+      "financial_section_sha256": "0a8467535a6e9eb2422d565db430ae8daa7fd1ac749185a8ea70c08570ab13af",
+      "options": [
+        {
+          "month": "April",
+          "year": 2027,
+          "fee_year": "2026/27",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "published_april_dates_ahead_no_visa_applicability_and_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "conditional_2026_27_terms_match_course_scope_applicant_confirmation_required",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": "13280.00",
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        },
+        {
+          "month": "September",
+          "year": 2027,
+          "fee_year": "2027/28",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "september_exact_international_deadline_unpublished_no_visa_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "2027_28_terms_unpublished",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": null,
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        }
+      ],
+      "outstanding_course_scope_reasons": [
+        "Stored title names an April start. Other advertised starts require explicit month/title approval and must not silently replace it."
+      ]
+    },
+    {
+      "course_id": "C_UK016_195",
+      "stored_course": {
+        "course_id": "C_UK016_195",
+        "university_id": "UK016",
+        "subject_id": null,
+        "title": "MSc International Supply Chain Management (April Start)",
+        "level": "PG",
+        "overview": "April intake focused on strategic management of global logistics using big data and analytics.",
+        "modules": "Supply Chain Strategy, Operations, Data Analysis, Research Project",
+        "entry_requirements": "2.2 Honours; IELTS 6.5 (6.0)",
+        "duration": "1 Year",
+        "location": "High Wycombe",
+        "start_year": 2026,
+        "start_month": "April",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "April",
+        "course_url": "www.bucks.ac.uk",
+        "created_at": "2026-03-28T18:15:21.212267+00:00",
+        "updated_at": "2026-03-28T18:15:21.212300+00:00"
+      },
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-international-supply-chain-management",
+      "reviewed_award": "MSc International Supply Chain Management",
+      "standard_duration": "One Year",
+      "study_mode": "Full Time",
+      "delivery": "on_campus",
+      "location": "High Wycombe",
+      "observed_standard_fees": [
+        {
+          "fee_year": "2026/27",
+          "amount": "16280.00",
+          "basis": "annual_tuition_standard_one_year_only",
+          "scope": "standard_one_year_course",
+          "evidence": "(1-year programme): Home: £11,420 International: £16,280"
+        },
+        {
+          "fee_year": "2027/28",
+          "amount": "16280.00",
+          "basis": "annual_tuition_standard_one_year_only",
+          "scope": "standard_one_year_course",
+          "evidence": "(1-year programme): Home: £11,790 International: £16,280"
+        }
+      ],
+      "source_sha256": "13ce8e36ca439fc0434d667cda13ed36228569c8b58b35c252219c4c63765bf0",
+      "financial_section_sha256": "b20d83f9e8ca7267b1bb3d73a034bbb12a24d62225041cc889fea9142aa89114",
+      "options": [
+        {
+          "month": "April",
+          "year": 2027,
+          "fee_year": "2026/27",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "published_april_dates_ahead_no_visa_applicability_and_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition_standard_one_year_only",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "conditional_2026_27_terms_match_course_scope_applicant_confirmation_required",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": "13280.00",
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        },
+        {
+          "month": "September",
+          "year": 2027,
+          "fee_year": "2027/28",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "september_exact_international_deadline_unpublished_no_visa_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition_standard_one_year_only",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "2027_28_terms_unpublished",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": null,
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        }
+      ],
+      "outstanding_course_scope_reasons": [
+        "Stored title names an April start. Other advertised starts require explicit month/title approval and must not silently replace it."
+      ]
+    },
+    {
+      "course_id": "C_UK016_197",
+      "stored_course": {
+        "course_id": "C_UK016_197",
+        "university_id": "UK016",
+        "subject_id": null,
+        "title": "MPH Public Health (April Start)",
+        "level": "PG",
+        "overview": "April intake addressing global health inequalities and promoting population wellness.",
+        "modules": "Epidemiology, Health Promotion, Global Health, Social Policy",
+        "entry_requirements": "2.2 Honours (Health/Science); IELTS 6.5 (6.0)",
+        "duration": "1 Year",
+        "location": "High Wycombe",
+        "start_year": 2026,
+        "start_month": "April",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "April",
+        "course_url": "www.bucks.ac.uk",
+        "created_at": "2026-03-28T18:15:21.265277+00:00",
+        "updated_at": "2026-03-28T18:15:21.265316+00:00"
+      },
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/mph-public-health",
+      "reviewed_award": "MPH Public Health",
+      "standard_duration": "One Year",
+      "study_mode": "Full Time",
+      "delivery": "on_campus",
+      "location": "High Wycombe",
+      "observed_standard_fees": [
+        {
+          "fee_year": "2026/27",
+          "amount": "16280.00",
+          "basis": "annual_tuition",
+          "scope": "standard_course",
+          "evidence": "Overseas/International, Academic Year 2026 - 2027: £16,280 per year"
+        },
+        {
+          "fee_year": "2027/28",
+          "amount": "16280.00",
+          "basis": "annual_tuition",
+          "scope": "standard_course",
+          "evidence": "Overseas/International, Academic Year 2027 - 2028: £16,280 per year"
+        }
+      ],
+      "source_sha256": "55223d2a56945490d26b0071b77925ed3d072c7ad897b409d3eee506a8525295",
+      "financial_section_sha256": "0a8467535a6e9eb2422d565db430ae8daa7fd1ac749185a8ea70c08570ab13af",
+      "options": [
+        {
+          "month": "January",
+          "year": 2027,
+          "fee_year": "2026/27",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "published_international_deadline_passed_no_visa_cutoff_requires_confirmation",
+          "review_priority": "january_held_for_cutoff_confirmation",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "conditional_2026_27_terms_match_course_scope_applicant_confirmation_required",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": "13280.00",
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        },
+        {
+          "month": "April",
+          "year": 2027,
+          "fee_year": "2026/27",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "published_april_dates_ahead_no_visa_applicability_and_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "conditional_2026_27_terms_match_course_scope_applicant_confirmation_required",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": "13280.00",
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        },
+        {
+          "month": "September",
+          "year": 2027,
+          "fee_year": "2027/28",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "september_exact_international_deadline_unpublished_no_visa_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "2027_28_terms_unpublished",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": null,
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        }
+      ],
+      "outstanding_course_scope_reasons": [
+        "Stored title names an April start. Other advertised starts require explicit month/title approval and must not silently replace it."
+      ]
+    },
+    {
+      "course_id": "C_UK016_198",
+      "stored_course": {
+        "course_id": "C_UK016_198",
+        "university_id": "UK016",
+        "subject_id": null,
+        "title": "MSc Artificial Intelligence (April Start)",
+        "level": "PG",
+        "overview": "April intake focusing on machine learning, neural networks, and autonomous architecture.",
+        "modules": "Machine Learning, Data Science, AI Ethics, Master's Project",
+        "entry_requirements": "2.2 Honours (STEM); IELTS 6.5 (6.0)",
+        "duration": "1 Year",
+        "location": "High Wycombe",
+        "start_year": 2026,
+        "start_month": "April",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "April",
+        "course_url": "www.bucks.ac.uk",
+        "created_at": "2026-03-28T18:15:21.294115+00:00",
+        "updated_at": "2026-03-28T18:15:21.294139+00:00"
+      },
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-artificial-intelligence",
+      "reviewed_award": "MSc Artificial Intelligence",
+      "standard_duration": "One Year",
+      "study_mode": "Full Time",
+      "delivery": "on_campus",
+      "location": "High Wycombe",
+      "observed_standard_fees": [
+        {
+          "fee_year": "2026/27",
+          "amount": "16280.00",
+          "basis": "annual_tuition_standard_one_year_only",
+          "scope": "standard_one_year_course",
+          "evidence": "(1-year programme) Home: £11,420 International: £16,280"
+        }
+      ],
+      "source_sha256": "9c676faf23ec8237c377301348db66e45ab535c3022980311f2648d77ee50d78",
+      "financial_section_sha256": "d20e82ecbf6db0082b61aea43055333fa05e79e9510dde6ad7293546314f212c",
+      "options": [
+        {
+          "month": "January",
+          "year": 2027,
+          "fee_year": "2026/27",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "published_international_deadline_passed_no_visa_cutoff_requires_confirmation",
+          "review_priority": "january_held_for_cutoff_confirmation",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition_standard_one_year_only",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "conditional_2026_27_terms_match_course_scope_applicant_confirmation_required",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": "13280.00",
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        },
+        {
+          "month": "April",
+          "year": 2027,
+          "fee_year": "2026/27",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "published_april_dates_ahead_no_visa_applicability_and_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition_standard_one_year_only",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "conditional_2026_27_terms_match_course_scope_applicant_confirmation_required",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": "13280.00",
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        },
+        {
+          "month": "September",
+          "year": 2027,
+          "fee_year": "2027/28",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "september_exact_international_deadline_unpublished_no_visa_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": null,
+          "currency": "GBP",
+          "fee_basis": null,
+          "tuition_assessment": "exact_year_standard_fee_not_published_in_reviewed_course_section",
+          "scholarship": {
+            "vc_postgraduate_3000": "2027_28_terms_unpublished",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": null,
+            "example_net_if_alumni_all_conditions_confirmed": null,
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        }
+      ],
+      "outstanding_course_scope_reasons": [
+        "Stored title names an April start. Other advertised starts require explicit month/title approval and must not silently replace it."
+      ]
+    },
+    {
+      "course_id": "C_UK016_199",
+      "stored_course": {
+        "course_id": "C_UK016_199",
+        "university_id": "UK016",
+        "subject_id": 37,
+        "title": "MSc Cyber Security (April Start)",
+        "level": "PG",
+        "overview": "April intake for advanced network defense, ethical hacking, and information security.",
+        "modules": "Cryptography, Network Security, Incident Response, Research Project",
+        "entry_requirements": "2.2 Honours (STEM); IELTS 6.5 (6.0)",
+        "duration": "1 Year",
+        "location": "High Wycombe",
+        "start_year": 2026,
+        "start_month": "April",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "April",
+        "course_url": "www.bucks.ac.uk",
+        "created_at": "2026-03-28T18:15:21.324097+00:00",
+        "updated_at": "2026-03-28T18:15:21.324128+00:00"
+      },
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-cyber-security",
+      "reviewed_award": "MSc Cyber Security",
+      "standard_duration": "One Year",
+      "study_mode": "Full Time",
+      "delivery": "on_campus",
+      "location": "High Wycombe",
+      "observed_standard_fees": [
+        {
+          "fee_year": "2026/27",
+          "amount": "16280.00",
+          "basis": "annual_tuition_standard_one_year_only",
+          "scope": "standard_one_year_course",
+          "evidence": "(1-year programme) Home: £11,420 International: £16,280"
+        }
+      ],
+      "source_sha256": "36ab4bb549ff1f2e0812a9b5f8613ff847385b7335938abd5bb35d69c36d08f1",
+      "financial_section_sha256": "335a05c7da0b37022b3a78f2da6c8d43519ae6abbeb3b2d1985eafa41e013443",
+      "options": [
+        {
+          "month": "January",
+          "year": 2027,
+          "fee_year": "2026/27",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "published_international_deadline_passed_no_visa_cutoff_requires_confirmation",
+          "review_priority": "january_held_for_cutoff_confirmation",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition_standard_one_year_only",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "conditional_2026_27_terms_match_course_scope_applicant_confirmation_required",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": "13280.00",
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        },
+        {
+          "month": "April",
+          "year": 2027,
+          "fee_year": "2026/27",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "published_april_dates_ahead_no_visa_applicability_and_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition_standard_one_year_only",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "conditional_2026_27_terms_match_course_scope_applicant_confirmation_required",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": "13280.00",
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        },
+        {
+          "month": "September",
+          "year": 2027,
+          "fee_year": "2027/28",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "september_exact_international_deadline_unpublished_no_visa_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": null,
+          "currency": "GBP",
+          "fee_basis": null,
+          "tuition_assessment": "exact_year_standard_fee_not_published_in_reviewed_course_section",
+          "scholarship": {
+            "vc_postgraduate_3000": "2027_28_terms_unpublished",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": null,
+            "example_net_if_alumni_all_conditions_confirmed": null,
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        }
+      ],
+      "outstanding_course_scope_reasons": [
+        "Stored title names an April start. Other advertised starts require explicit month/title approval and must not silently replace it."
+      ]
+    },
+    {
+      "course_id": "C_UK016_20",
+      "stored_course": {
+        "course_id": "C_UK016_20",
+        "university_id": "UK016",
+        "subject_id": null,
+        "title": "MSc Artificial Intelligence",
+        "level": "PG",
+        "overview": "Exploring machine learning, robotics, and the ethical implementation of AI in business.",
+        "modules": "Machine Learning, Data Science, AI Ethics, Master's Project",
+        "entry_requirements": "2.2 Honours (STEM); IELTS 6.5 (6.0)",
+        "duration": "1 Year",
+        "location": "High Wycombe",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bucks.ac.uk",
+        "created_at": "2026-03-28T18:15:16.428530+00:00",
+        "updated_at": "2026-03-28T18:15:16.428553+00:00"
+      },
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-artificial-intelligence",
+      "reviewed_award": "MSc Artificial Intelligence",
+      "standard_duration": "One Year",
+      "study_mode": "Full Time",
+      "delivery": "on_campus",
+      "location": "High Wycombe",
+      "observed_standard_fees": [
+        {
+          "fee_year": "2026/27",
+          "amount": "16280.00",
+          "basis": "annual_tuition_standard_one_year_only",
+          "scope": "standard_one_year_course",
+          "evidence": "(1-year programme) Home: £11,420 International: £16,280"
+        }
+      ],
+      "source_sha256": "9c676faf23ec8237c377301348db66e45ab535c3022980311f2648d77ee50d78",
+      "financial_section_sha256": "d20e82ecbf6db0082b61aea43055333fa05e79e9510dde6ad7293546314f212c",
+      "options": [
+        {
+          "month": "January",
+          "year": 2027,
+          "fee_year": "2026/27",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "published_international_deadline_passed_no_visa_cutoff_requires_confirmation",
+          "review_priority": "january_held_for_cutoff_confirmation",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition_standard_one_year_only",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "conditional_2026_27_terms_match_course_scope_applicant_confirmation_required",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": "13280.00",
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        },
+        {
+          "month": "April",
+          "year": 2027,
+          "fee_year": "2026/27",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "published_april_dates_ahead_no_visa_applicability_and_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition_standard_one_year_only",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "conditional_2026_27_terms_match_course_scope_applicant_confirmation_required",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": "13280.00",
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        },
+        {
+          "month": "September",
+          "year": 2027,
+          "fee_year": "2027/28",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "september_exact_international_deadline_unpublished_no_visa_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": null,
+          "currency": "GBP",
+          "fee_basis": null,
+          "tuition_assessment": "exact_year_standard_fee_not_published_in_reviewed_course_section",
+          "scholarship": {
+            "vc_postgraduate_3000": "2027_28_terms_unpublished",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": null,
+            "example_net_if_alumni_all_conditions_confirmed": null,
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        }
+      ],
+      "outstanding_course_scope_reasons": []
+    },
+    {
+      "course_id": "C_UK016_21",
+      "stored_course": {
+        "course_id": "C_UK016_21",
+        "university_id": "UK016",
+        "subject_id": 84,
+        "title": "MSc Digital Marketing Leadership",
+        "level": "PG",
+        "overview": "Combining advanced marketing tactics with strategic leadership in a digital-first economy.",
+        "modules": "Content Strategy, Social Media, Branding, Market Research",
+        "entry_requirements": "2.2 Honours; IELTS 6.5 (6.0)",
+        "duration": "1 Year",
+        "location": "High Wycombe",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bucks.ac.uk",
+        "created_at": "2026-03-28T18:15:16.458675+00:00",
+        "updated_at": "2026-03-28T18:15:16.458698+00:00"
+      },
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-digital-marketing-leadership",
+      "reviewed_award": "MSc Digital Marketing Leadership",
+      "standard_duration": "One Year",
+      "study_mode": "Full Time",
+      "delivery": "on_campus",
+      "location": "High Wycombe / Nottingham",
+      "observed_standard_fees": [
+        {
+          "fee_year": "2027/28",
+          "amount": "16280.00",
+          "basis": "annual_tuition_standard_one_year_only",
+          "scope": "standard_one_year_course",
+          "evidence": "(1-year programme): Home: £11,790 International: £16,280"
+        }
+      ],
+      "source_sha256": "0df2b8d5144d4e069b8fc85d0cdf9ee3fafbf21062d2bccaa8f2c3ed04ec77a0",
+      "financial_section_sha256": "221bc497940774bfe4d8a07ad91a52db0a655a35c4e849bab4ec5023ff2e4450",
+      "options": [
+        {
+          "month": "April",
+          "year": 2027,
+          "fee_year": "2026/27",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "published_april_dates_ahead_no_visa_applicability_and_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": null,
+          "currency": "GBP",
+          "fee_basis": null,
+          "tuition_assessment": "exact_year_standard_fee_not_published_in_reviewed_course_section",
+          "scholarship": {
+            "vc_postgraduate_3000": "fee_year_or_mode_not_supported",
+            "alumni_25_percent": "distance_or_campus_scope_not_supported",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": null,
+            "example_net_if_alumni_all_conditions_confirmed": null,
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        },
+        {
+          "month": "September",
+          "year": 2027,
+          "fee_year": "2027/28",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "september_exact_international_deadline_unpublished_no_visa_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition_standard_one_year_only",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "2027_28_terms_unpublished",
+            "alumni_25_percent": "distance_or_campus_scope_not_supported",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": null,
+            "example_net_if_alumni_all_conditions_confirmed": null,
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        }
+      ],
+      "outstanding_course_scope_reasons": [
+        "Exact intake campus confirmation required. Alumni scheme is limited to High Wycombe/Uxbridge; Nottingham cannot inherit it."
+      ]
+    },
+    {
+      "course_id": "C_UK016_23",
+      "stored_course": {
+        "course_id": "C_UK016_23",
+        "university_id": "UK016",
+        "subject_id": 39,
+        "title": "MSc Data Science",
+        "level": "PG",
+        "overview": "Focusing on the extraction of insights from large data sets using AI and statistical tools.",
+        "modules": "Data Visualisation, SQL, Machine Learning, Statistical Modelling",
+        "entry_requirements": "2.2 Honours (STEM); IELTS 6.5 (6.0)",
+        "duration": "1 Year",
+        "location": "High Wycombe",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bucks.ac.uk",
+        "created_at": "2026-03-28T18:15:16.505932+00:00",
+        "updated_at": "2026-03-28T18:15:16.505956+00:00"
+      },
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-data-science",
+      "reviewed_award": "MSc Data Science",
+      "standard_duration": "One Year",
+      "study_mode": "Full Time",
+      "delivery": "on_campus",
+      "location": "High Wycombe",
+      "observed_standard_fees": [
+        {
+          "fee_year": "2026/27",
+          "amount": "16280.00",
+          "basis": "annual_tuition_standard_one_year_only",
+          "scope": "standard_one_year_course",
+          "evidence": "(1-year programme) Home: £11,790 International: £16,280"
+        }
+      ],
+      "source_sha256": "c9ae90e770ec575416220f432d10400a1f5ef2fa0c926597bfdf0aa002043f42",
+      "financial_section_sha256": "5541c2217a7e7a2cd9fe5562a142d844b9f3a315224a080c037bd1956ac3739e",
+      "options": [
+        {
+          "month": "January",
+          "year": 2027,
+          "fee_year": "2026/27",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "published_international_deadline_passed_no_visa_cutoff_requires_confirmation",
+          "review_priority": "january_held_for_cutoff_confirmation",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition_standard_one_year_only",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "conditional_2026_27_terms_match_course_scope_applicant_confirmation_required",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": "13280.00",
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        },
+        {
+          "month": "April",
+          "year": 2027,
+          "fee_year": "2026/27",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "published_april_dates_ahead_no_visa_applicability_and_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition_standard_one_year_only",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "conditional_2026_27_terms_match_course_scope_applicant_confirmation_required",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": "13280.00",
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        },
+        {
+          "month": "September",
+          "year": 2027,
+          "fee_year": "2027/28",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "september_exact_international_deadline_unpublished_no_visa_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": null,
+          "currency": "GBP",
+          "fee_basis": null,
+          "tuition_assessment": "exact_year_standard_fee_not_published_in_reviewed_course_section",
+          "scholarship": {
+            "vc_postgraduate_3000": "2027_28_terms_unpublished",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": null,
+            "example_net_if_alumni_all_conditions_confirmed": null,
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        }
+      ],
+      "outstanding_course_scope_reasons": []
+    },
+    {
+      "course_id": "C_UK016_24",
+      "stored_course": {
+        "course_id": "C_UK016_24",
+        "university_id": "UK016",
+        "subject_id": null,
+        "title": "MPH Public Health",
+        "level": "PG",
+        "overview": "Addressing population-level health issues and global wellness policies via research.",
+        "modules": "Epidemiology, Health Promotion, Global Health, Social Policy",
+        "entry_requirements": "2.2 Honours (Health/Science); IELTS 6.5 (6.0)",
+        "duration": "1 Year",
+        "location": "High Wycombe",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bucks.ac.uk",
+        "created_at": "2026-03-28T18:15:16.532390+00:00",
+        "updated_at": "2026-03-28T18:15:16.532413+00:00"
+      },
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/mph-public-health",
+      "reviewed_award": "MPH Public Health",
+      "standard_duration": "One Year",
+      "study_mode": "Full Time",
+      "delivery": "on_campus",
+      "location": "High Wycombe",
+      "observed_standard_fees": [
+        {
+          "fee_year": "2026/27",
+          "amount": "16280.00",
+          "basis": "annual_tuition",
+          "scope": "standard_course",
+          "evidence": "Overseas/International, Academic Year 2026 - 2027: £16,280 per year"
+        },
+        {
+          "fee_year": "2027/28",
+          "amount": "16280.00",
+          "basis": "annual_tuition",
+          "scope": "standard_course",
+          "evidence": "Overseas/International, Academic Year 2027 - 2028: £16,280 per year"
+        }
+      ],
+      "source_sha256": "55223d2a56945490d26b0071b77925ed3d072c7ad897b409d3eee506a8525295",
+      "financial_section_sha256": "0a8467535a6e9eb2422d565db430ae8daa7fd1ac749185a8ea70c08570ab13af",
+      "options": [
+        {
+          "month": "January",
+          "year": 2027,
+          "fee_year": "2026/27",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "published_international_deadline_passed_no_visa_cutoff_requires_confirmation",
+          "review_priority": "january_held_for_cutoff_confirmation",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "conditional_2026_27_terms_match_course_scope_applicant_confirmation_required",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": "13280.00",
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        },
+        {
+          "month": "April",
+          "year": 2027,
+          "fee_year": "2026/27",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "published_april_dates_ahead_no_visa_applicability_and_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "conditional_2026_27_terms_match_course_scope_applicant_confirmation_required",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": "13280.00",
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        },
+        {
+          "month": "September",
+          "year": 2027,
+          "fee_year": "2027/28",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "september_exact_international_deadline_unpublished_no_visa_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "2027_28_terms_unpublished",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": null,
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        }
+      ],
+      "outstanding_course_scope_reasons": []
+    },
+    {
+      "course_id": "C_UK016_25",
+      "stored_course": {
+        "course_id": "C_UK016_25",
+        "university_id": "UK016",
+        "subject_id": 116,
+        "title": "MSc Social Work",
+        "level": "PG",
+        "overview": "Professional training including clinical placements to qualify as a registered social worker.",
+        "modules": "Social Work Law, Safeguarding, Ethics, Practice Placement",
+        "entry_requirements": "2.1 Honours; Experience; IELTS 7.0 (7.0)",
+        "duration": "2 Years",
+        "location": "High Wycombe",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bucks.ac.uk",
+        "created_at": "2026-03-28T18:15:16.559539+00:00",
+        "updated_at": "2026-03-28T18:15:16.559561+00:00"
+      },
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-social-work",
+      "reviewed_award": "MSc Social Work",
+      "standard_duration": "Two Years",
+      "study_mode": "Full Time",
+      "delivery": "on_campus",
+      "location": "High Wycombe",
+      "observed_standard_fees": [
+        {
+          "fee_year": "2027/28",
+          "amount": "17850.00",
+          "basis": "annual_tuition",
+          "scope": "standard_course",
+          "evidence": "Overseas/International, Academic Year 2027 - 2028: £17,850 per year"
+        }
+      ],
+      "source_sha256": "75602e2125e974048c14489433a6a14140a6d0040c9a6f94cce41a6879146e5a",
+      "financial_section_sha256": "dc9037ffe1cfe6e1dbc249c854abf0177f2957ac117e77058f6b64a17d8da859",
+      "options": [
+        {
+          "month": "September",
+          "year": 2027,
+          "fee_year": "2027/28",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "september_exact_international_deadline_unpublished_no_visa_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": "17850.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "2027_28_terms_unpublished",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": null,
+            "example_net_if_alumni_all_conditions_confirmed": null,
+            "alumni_multiyear_fee_basis_requires_confirmation": true
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        }
+      ],
+      "outstanding_course_scope_reasons": [
+        "Two-year course: annual entry-year fee only; no two-year total or second-year scholarship amount inferred."
+      ]
+    },
+    {
+      "course_id": "C_UK016_36",
+      "stored_course": {
+        "course_id": "C_UK016_36",
+        "university_id": "UK016",
+        "subject_id": null,
+        "title": "MA Advanced 3D Animation",
+        "level": "PG",
+        "overview": "Master the art of high-end character animation and technical production for film and TV.",
+        "modules": "Animation Theory, Character Concept, CG Production, Master's Film",
+        "entry_requirements": "2.2 Honours; Portfolio; IELTS 6.5 (6.0)",
+        "duration": "1 Year",
+        "location": "High Wycombe",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bucks.ac.uk",
+        "created_at": "2026-03-28T18:15:16.835000+00:00",
+        "updated_at": "2026-03-28T18:15:16.835023+00:00"
+      },
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/ma-advanced-3d-animation",
+      "reviewed_award": "MA Advanced 3D Animation",
+      "standard_duration": "One Year",
+      "study_mode": "Full Time",
+      "delivery": "on_campus",
+      "location": "High Wycombe",
+      "observed_standard_fees": [
+        {
+          "fee_year": "2026/27",
+          "amount": "16280.00",
+          "basis": "annual_tuition",
+          "scope": "standard_course",
+          "evidence": "Overseas/International, Academic Year 2026 - 2027: £16,280 per year"
+        }
+      ],
+      "source_sha256": "bd69b07f87c642ab92d01e5a912572e1c0607138c72c039f562ea8d10f68948d",
+      "financial_section_sha256": "ed1abb1608433239267eee6558ec650070ad387da6acdffc853a98f940ec2594",
+      "options": [
+        {
+          "month": "September",
+          "year": 2027,
+          "fee_year": "2027/28",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "september_exact_international_deadline_unpublished_no_visa_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": null,
+          "currency": "GBP",
+          "fee_basis": null,
+          "tuition_assessment": "exact_year_standard_fee_not_published_in_reviewed_course_section",
+          "scholarship": {
+            "vc_postgraduate_3000": "2027_28_terms_unpublished",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": null,
+            "example_net_if_alumni_all_conditions_confirmed": null,
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        }
+      ],
+      "outstanding_course_scope_reasons": []
+    },
+    {
+      "course_id": "C_UK016_37",
+      "stored_course": {
+        "course_id": "C_UK016_37",
+        "university_id": "UK016",
+        "subject_id": null,
+        "title": "MA Advanced 3D Game Art",
+        "level": "PG",
+        "overview": "Advanced character and world-building for the global gaming and interactive media sectors.",
+        "modules": "Character Art, World Building, Engine Tech, Final Project",
+        "entry_requirements": "2.2 Honours; Portfolio; IELTS 6.5 (6.0)",
+        "duration": "1 Year",
+        "location": "High Wycombe",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bucks.ac.uk",
+        "created_at": "2026-03-28T18:15:16.861331+00:00",
+        "updated_at": "2026-03-28T18:15:16.861354+00:00"
+      },
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/ma-advanced-3d-game-art",
+      "reviewed_award": "MA Advanced 3D Game Art",
+      "standard_duration": "One Year",
+      "study_mode": "Full Time",
+      "delivery": "on_campus",
+      "location": "High Wycombe",
+      "observed_standard_fees": [
+        {
+          "fee_year": "2026/27",
+          "amount": "16280.00",
+          "basis": "annual_tuition",
+          "scope": "standard_course",
+          "evidence": "Overseas/International, Academic Year 2026 - 2027: £16,280 per year"
+        }
+      ],
+      "source_sha256": "d6e2f6289332119593ceb3f0fa0ac0845d8ec5646df20cc232ccaeb5c0b799f0",
+      "financial_section_sha256": "ed1abb1608433239267eee6558ec650070ad387da6acdffc853a98f940ec2594",
+      "options": [
+        {
+          "month": "September",
+          "year": 2027,
+          "fee_year": "2027/28",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "september_exact_international_deadline_unpublished_no_visa_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": null,
+          "currency": "GBP",
+          "fee_basis": null,
+          "tuition_assessment": "exact_year_standard_fee_not_published_in_reviewed_course_section",
+          "scholarship": {
+            "vc_postgraduate_3000": "2027_28_terms_unpublished",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": null,
+            "example_net_if_alumni_all_conditions_confirmed": null,
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        }
+      ],
+      "outstanding_course_scope_reasons": []
+    },
+    {
+      "course_id": "C_UK016_38",
+      "stored_course": {
+        "course_id": "C_UK016_38",
+        "university_id": "UK016",
+        "subject_id": null,
+        "title": "MA Filmmaking",
+        "level": "PG",
+        "overview": "High-level narrative and technical training for directors and producers in cinema.",
+        "modules": "Directing, Cinematography, Producing, Master's Film",
+        "entry_requirements": "2.2 Honours; Portfolio; IELTS 6.5 (6.0)",
+        "duration": "1 Year",
+        "location": "High Wycombe",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bucks.ac.uk",
+        "created_at": "2026-03-28T18:15:16.888722+00:00",
+        "updated_at": "2026-03-28T18:15:16.888746+00:00"
+      },
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/ma-filmmaking",
+      "reviewed_award": "MA Filmmaking",
+      "standard_duration": "One Year",
+      "study_mode": "Full Time",
+      "delivery": "on_campus",
+      "location": "High Wycombe",
+      "observed_standard_fees": [
+        {
+          "fee_year": "2026/27",
+          "amount": "16280.00",
+          "basis": "annual_tuition",
+          "scope": "standard_course",
+          "evidence": "Overseas/International, Academic Year 2026 - 2027: £16,280 per year"
+        }
+      ],
+      "source_sha256": "a365242b9a7e140bea6a564f4d820aec989fe6241aeee8f0179876802c3618b1",
+      "financial_section_sha256": "ed1abb1608433239267eee6558ec650070ad387da6acdffc853a98f940ec2594",
+      "options": [
+        {
+          "month": "September",
+          "year": 2027,
+          "fee_year": "2027/28",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "september_exact_international_deadline_unpublished_no_visa_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": null,
+          "currency": "GBP",
+          "fee_basis": null,
+          "tuition_assessment": "exact_year_standard_fee_not_published_in_reviewed_course_section",
+          "scholarship": {
+            "vc_postgraduate_3000": "2027_28_terms_unpublished",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": null,
+            "example_net_if_alumni_all_conditions_confirmed": null,
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        }
+      ],
+      "outstanding_course_scope_reasons": []
+    },
+    {
+      "course_id": "C_UK016_40",
+      "stored_course": {
+        "course_id": "C_UK016_40",
+        "university_id": "UK016",
+        "subject_id": 94,
+        "title": "MA Music and Audio Production",
+        "level": "PG",
+        "overview": "Advanced studio practice for producers seeking to challenge commercial sound conventions.",
+        "modules": "Mixing, Sound Design, Audio Theory, Master's Project",
+        "entry_requirements": "2.2 Honours; IELTS 6.5 (6.0)",
+        "duration": "1 Year",
+        "location": "High Wycombe",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bucks.ac.uk",
+        "created_at": "2026-03-28T18:15:16.935221+00:00",
+        "updated_at": "2026-03-28T18:15:16.935244+00:00"
+      },
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/ma-music-and-audio-production",
+      "reviewed_award": "MA Music and Audio Production",
+      "standard_duration": "One Year",
+      "study_mode": "Full Time",
+      "delivery": "on_campus",
+      "location": "High Wycombe",
+      "observed_standard_fees": [
+        {
+          "fee_year": "2026/27",
+          "amount": "16280.00",
+          "basis": "annual_tuition",
+          "scope": "standard_course",
+          "evidence": "Overseas/International, Academic Year 2026 - 2027: £16,280 per year"
+        }
+      ],
+      "source_sha256": "7059adcdef6c6a04fc301b7e43873f95c71cb6607c751f0bde901524bea4d13a",
+      "financial_section_sha256": "ed1abb1608433239267eee6558ec650070ad387da6acdffc853a98f940ec2594",
+      "options": [
+        {
+          "month": "September",
+          "year": 2027,
+          "fee_year": "2027/28",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "september_exact_international_deadline_unpublished_no_visa_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": null,
+          "currency": "GBP",
+          "fee_basis": null,
+          "tuition_assessment": "exact_year_standard_fee_not_published_in_reviewed_course_section",
+          "scholarship": {
+            "vc_postgraduate_3000": "2027_28_terms_unpublished",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": null,
+            "example_net_if_alumni_all_conditions_confirmed": null,
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        }
+      ],
+      "outstanding_course_scope_reasons": []
+    },
+    {
+      "course_id": "C_UK016_42",
+      "stored_course": {
+        "course_id": "C_UK016_42",
+        "university_id": "UK016",
+        "subject_id": null,
+        "title": "MA Special Effects for Film and TV",
+        "level": "PG",
+        "overview": "Focused on advanced prosthetic effects, character creation, and digital compositing.",
+        "modules": "Screen Effects, Mold Making, Character Design, Master's Project",
+        "entry_requirements": "2.2 Honours; Portfolio; IELTS 6.5 (6.0)",
+        "duration": "1 Year",
+        "location": "High Wycombe",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bucks.ac.uk",
+        "created_at": "2026-03-28T18:15:17.181584+00:00",
+        "updated_at": "2026-03-28T18:15:17.181611+00:00"
+      },
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/ma-special-effects-film-tv",
+      "reviewed_award": "MA Special Effects for Film & TV",
+      "standard_duration": "One Year",
+      "study_mode": "Full Time",
+      "delivery": "on_campus",
+      "location": "High Wycombe",
+      "observed_standard_fees": [
+        {
+          "fee_year": "2026/27",
+          "amount": "21060.00",
+          "basis": "annual_tuition_institution_charges_each_year",
+          "scope": "standard_course",
+          "evidence": "Overseas/International, Academic Year 2026 - 2027: £21,060"
+        }
+      ],
+      "source_sha256": "7be5d6d9295be5782d03763a53cf704729001f94aed9d7ffe0ed77aaad9ccf50",
+      "financial_section_sha256": "21008bdd0b2dbcbbbf9f5843e5da85fad584aef8dd99ac79b27193ff6ff321e6",
+      "options": [
+        {
+          "month": "September",
+          "year": 2027,
+          "fee_year": "2027/28",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "september_exact_international_deadline_unpublished_no_visa_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": null,
+          "currency": "GBP",
+          "fee_basis": null,
+          "tuition_assessment": "exact_year_standard_fee_not_published_in_reviewed_course_section",
+          "scholarship": {
+            "vc_postgraduate_3000": "2027_28_terms_unpublished",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": null,
+            "example_net_if_alumni_all_conditions_confirmed": null,
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        }
+      ],
+      "outstanding_course_scope_reasons": []
+    },
+    {
+      "course_id": "C_UK016_45",
+      "stored_course": {
+        "course_id": "C_UK016_45",
+        "university_id": "UK016",
+        "subject_id": null,
+        "title": "MSc Construction Project Management",
+        "level": "PG",
+        "overview": "Combining high-level engineering skills with strategic management of large-scale projects.",
+        "modules": "Project Strategy, Risk Management, Site Surveying, Structural Analysis",
+        "entry_requirements": "2.2 Honours; IELTS 6.0 (5.5)",
+        "duration": "1 Year",
+        "location": "High Wycombe",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bucks.ac.uk",
+        "created_at": "2026-03-28T18:15:17.253490+00:00",
+        "updated_at": "2026-03-28T18:15:17.253528+00:00"
+      },
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-construction-project-management",
+      "reviewed_award": "MSc Construction Project Management",
+      "standard_duration": "One Year",
+      "study_mode": "Full Time",
+      "delivery": "on_campus",
+      "location": "High Wycombe",
+      "observed_standard_fees": [
+        {
+          "fee_year": "2026/27",
+          "amount": "16280.00",
+          "basis": "annual_tuition_standard_one_year_only",
+          "scope": "standard_one_year_course",
+          "evidence": "(1-year programme) Home: £11,420 International: £16,280"
+        },
+        {
+          "fee_year": "2027/28",
+          "amount": "16280.00",
+          "basis": "annual_tuition_standard_one_year_only",
+          "scope": "standard_one_year_course",
+          "evidence": "(1-year programme) Home: £11,790 International: £16,280"
+        }
+      ],
+      "source_sha256": "0fb641e0ccaef326b58c0e5cf8829faf6bbce4ed910ef6b0cf1dc1d33d63f714",
+      "financial_section_sha256": "b6ac2772a423cbabeea00e172a2c373be1b7a27374bb9b952c205311a4ac2a4c",
+      "options": [
+        {
+          "month": "January",
+          "year": 2027,
+          "fee_year": "2026/27",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "published_international_deadline_passed_no_visa_cutoff_requires_confirmation",
+          "review_priority": "january_held_for_cutoff_confirmation",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition_standard_one_year_only",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "conditional_2026_27_terms_match_course_scope_applicant_confirmation_required",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": "13280.00",
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        },
+        {
+          "month": "April",
+          "year": 2027,
+          "fee_year": "2026/27",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "published_april_dates_ahead_no_visa_applicability_and_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition_standard_one_year_only",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "conditional_2026_27_terms_match_course_scope_applicant_confirmation_required",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": "13280.00",
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        },
+        {
+          "month": "September",
+          "year": 2027,
+          "fee_year": "2027/28",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "september_exact_international_deadline_unpublished_no_visa_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition_standard_one_year_only",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "2027_28_terms_unpublished",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": null,
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        }
+      ],
+      "outstanding_course_scope_reasons": []
+    },
+    {
+      "course_id": "C_UK016_46",
+      "stored_course": {
+        "course_id": "C_UK016_46",
+        "university_id": "UK016",
+        "subject_id": null,
+        "title": "MSc Sustainable Electrical Power Engineering",
+        "level": "PG",
+        "overview": "Advanced study of renewable energy, smart grids, and power system optimization.",
+        "modules": "Power Systems, Smart Grids, Renewable Energy, Master's Project",
+        "entry_requirements": "2.2 Honours (STEM); IELTS 6.0 (5.5)",
+        "duration": "1 Year",
+        "location": "High Wycombe",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bucks.ac.uk",
+        "created_at": "2026-03-28T18:15:17.281343+00:00",
+        "updated_at": "2026-03-28T18:15:17.281383+00:00"
+      },
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-sustainable-electrical-power-engineering",
+      "reviewed_award": "MSc Sustainable Electrical Power Engineering",
+      "standard_duration": "One Year",
+      "study_mode": "Full Time",
+      "delivery": "on_campus",
+      "location": "High Wycombe",
+      "observed_standard_fees": [
+        {
+          "fee_year": "2026/27",
+          "amount": "16280.00",
+          "basis": "annual_tuition",
+          "scope": "standard_course",
+          "evidence": "Overseas/International, Academic Year 2026 - 2027: £16,280 per year"
+        },
+        {
+          "fee_year": "2027/28",
+          "amount": "16280.00",
+          "basis": "annual_tuition",
+          "scope": "standard_course",
+          "evidence": "Overseas/International, Academic Year 2027 - 2028: £16,280 per year"
+        }
+      ],
+      "source_sha256": "4437473ecccd1df707d6588ba042377abe0c5daaa91d9460c0035f90083fc9b5",
+      "financial_section_sha256": "0a8467535a6e9eb2422d565db430ae8daa7fd1ac749185a8ea70c08570ab13af",
+      "options": [
+        {
+          "month": "January",
+          "year": 2027,
+          "fee_year": "2026/27",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "published_international_deadline_passed_no_visa_cutoff_requires_confirmation",
+          "review_priority": "january_held_for_cutoff_confirmation",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "conditional_2026_27_terms_match_course_scope_applicant_confirmation_required",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": "13280.00",
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        },
+        {
+          "month": "September",
+          "year": 2027,
+          "fee_year": "2027/28",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "september_exact_international_deadline_unpublished_no_visa_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "2027_28_terms_unpublished",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": null,
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        }
+      ],
+      "outstanding_course_scope_reasons": []
+    },
+    {
+      "course_id": "C_UK016_50",
+      "stored_course": {
+        "course_id": "C_UK016_50",
+        "university_id": "UK016",
+        "subject_id": null,
+        "title": "MSc Engineering Management",
+        "level": "PG",
+        "overview": "Strategically focused leadership degree for engineers to move into senior management.",
+        "modules": "Project Strategy, Operations, HR in Engineering, Final Project",
+        "entry_requirements": "2.2 Honours; IELTS 6.0 (5.5)",
+        "duration": "1 Year",
+        "location": "High Wycombe",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.bucks.ac.uk",
+        "created_at": "2026-03-28T18:15:17.381916+00:00",
+        "updated_at": "2026-03-28T18:15:17.381941+00:00"
+      },
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-engineering-management-ft",
+      "reviewed_award": "MSc Engineering Management",
+      "standard_duration": "One Year",
+      "study_mode": "Full Time",
+      "delivery": "on_campus",
+      "location": "High Wycombe",
+      "observed_standard_fees": [
+        {
+          "fee_year": "2026/27",
+          "amount": "16280.00",
+          "basis": "annual_tuition_standard_one_year_only",
+          "scope": "standard_one_year_course",
+          "evidence": "(1-year programme) Home: £11,420 International: £16,280"
+        },
+        {
+          "fee_year": "2027/28",
+          "amount": "16280.00",
+          "basis": "annual_tuition_standard_one_year_only",
+          "scope": "standard_one_year_course",
+          "evidence": "(1-year programme) Home: £11,790 International: £16,280"
+        }
+      ],
+      "source_sha256": "6759604d4fa4838a0a124a7c20abce632be696b40046334c2ca5be5b2cd7e684",
+      "financial_section_sha256": "3855c27a299386a0388c9dd786f4b059dd23646f770abf908ccfb507c24d4ccd",
+      "options": [
+        {
+          "month": "January",
+          "year": 2027,
+          "fee_year": "2026/27",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "published_international_deadline_passed_no_visa_cutoff_requires_confirmation",
+          "review_priority": "january_held_for_cutoff_confirmation",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition_standard_one_year_only",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "conditional_2026_27_terms_match_course_scope_applicant_confirmation_required",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": "13280.00",
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        },
+        {
+          "month": "April",
+          "year": 2027,
+          "fee_year": "2026/27",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "published_april_dates_ahead_no_visa_applicability_and_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition_standard_one_year_only",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "conditional_2026_27_terms_match_course_scope_applicant_confirmation_required",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": "13280.00",
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        },
+        {
+          "month": "September",
+          "year": 2027,
+          "fee_year": "2027/28",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "september_exact_international_deadline_unpublished_no_visa_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition_standard_one_year_only",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "2027_28_terms_unpublished",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": null,
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        }
+      ],
+      "outstanding_course_scope_reasons": []
+    },
+    {
+      "course_id": "C_UK016_64",
+      "stored_course": {
+        "course_id": "C_UK016_64",
+        "university_id": "UK016",
+        "subject_id": 58,
+        "title": "MSc Finance and Investment",
+        "level": "PG",
+        "overview": "April intake focusing on global asset management, risk strategy, and corporate finance.",
+        "modules": "Investment Analysis, Risk, Derivatives, Corporate Finance",
+        "entry_requirements": "2.2 Honours; IELTS 6.5 (6.0)",
+        "duration": "1 Year",
+        "location": "High Wycombe",
+        "start_year": 2026,
+        "start_month": "April",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "April",
+        "course_url": "www.bucks.ac.uk",
+        "created_at": "2026-03-28T18:15:17.776933+00:00",
+        "updated_at": "2026-03-28T18:15:17.776959+00:00"
+      },
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-finance-and-investment",
+      "reviewed_award": "MSc Finance and Investment",
+      "standard_duration": "One Year",
+      "study_mode": "Full Time",
+      "delivery": "on_campus",
+      "location": "High Wycombe",
+      "observed_standard_fees": [
+        {
+          "fee_year": "2026/27",
+          "amount": "16280.00",
+          "basis": "annual_tuition_standard_one_year_only",
+          "scope": "standard_one_year_course",
+          "evidence": "(1-year programme): Home: £13,540 International: £16,280"
+        },
+        {
+          "fee_year": "2027/28",
+          "amount": "16280.00",
+          "basis": "annual_tuition_standard_one_year_only",
+          "scope": "standard_one_year_course",
+          "evidence": "(1-year programme): Home: £13,975 International: £16,280"
+        }
+      ],
+      "source_sha256": "0d4c0348dcfcef28cf25d2aa4f67b547864eeceded4b09bd7d528cffe341f47a",
+      "financial_section_sha256": "05e0ef3c498f08fec2573ac3715a7720a24695e2f18b6da4505ab36af670559c",
+      "options": [
+        {
+          "month": "April",
+          "year": 2027,
+          "fee_year": "2026/27",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "published_april_dates_ahead_no_visa_applicability_and_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition_standard_one_year_only",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "conditional_2026_27_terms_match_course_scope_applicant_confirmation_required",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": "13280.00",
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        },
+        {
+          "month": "September",
+          "year": 2027,
+          "fee_year": "2027/28",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "september_exact_international_deadline_unpublished_no_visa_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition_standard_one_year_only",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "2027_28_terms_unpublished",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": null,
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        }
+      ],
+      "outstanding_course_scope_reasons": []
+    },
+    {
+      "course_id": "C_UK016_65",
+      "stored_course": {
+        "course_id": "C_UK016_65",
+        "university_id": "UK016",
+        "subject_id": null,
+        "title": "MSc International Business Management",
+        "level": "PG",
+        "overview": "April intake for global leadership training covering finance, marketing, and cross-cultural strategy.",
+        "modules": "Strategy, Global Trade, HR Management, Marketing",
+        "entry_requirements": "2.2 Honours; IELTS 6.5 (6.0)",
+        "duration": "1 Year",
+        "location": "High Wycombe",
+        "start_year": 2026,
+        "start_month": "April",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "April",
+        "course_url": "www.bucks.ac.uk",
+        "created_at": "2026-03-28T18:15:17.804355+00:00",
+        "updated_at": "2026-03-28T18:15:17.804379+00:00"
+      },
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-international-business-management",
+      "reviewed_award": "MSc International Business Management",
+      "standard_duration": "One Year",
+      "study_mode": "Full Time",
+      "delivery": "on_campus",
+      "location": "High Wycombe",
+      "observed_standard_fees": [
+        {
+          "fee_year": "2026/27",
+          "amount": "16280.00",
+          "basis": "annual_tuition",
+          "scope": "standard_course",
+          "evidence": "Overseas/International, Academic Year 2026 - 2027: £16,280 per year"
+        },
+        {
+          "fee_year": "2027/28",
+          "amount": "16280.00",
+          "basis": "annual_tuition",
+          "scope": "standard_course",
+          "evidence": "Overseas/International, Academic Year 2027 - 2028: £16,280 per year"
+        }
+      ],
+      "source_sha256": "5aa7dc07d99383ecf6793657f08eba056bc0a5fdaf20937bf9f84d046a9aca55",
+      "financial_section_sha256": "0a8467535a6e9eb2422d565db430ae8daa7fd1ac749185a8ea70c08570ab13af",
+      "options": [
+        {
+          "month": "April",
+          "year": 2027,
+          "fee_year": "2026/27",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "published_april_dates_ahead_no_visa_applicability_and_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "conditional_2026_27_terms_match_course_scope_applicant_confirmation_required",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": "13280.00",
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        },
+        {
+          "month": "September",
+          "year": 2027,
+          "fee_year": "2027/28",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "september_exact_international_deadline_unpublished_no_visa_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "2027_28_terms_unpublished",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": null,
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        }
+      ],
+      "outstanding_course_scope_reasons": []
+    },
+    {
+      "course_id": "C_UK016_66",
+      "stored_course": {
+        "course_id": "C_UK016_66",
+        "university_id": "UK016",
+        "subject_id": null,
+        "title": "MSc International Supply Chain Management",
+        "level": "PG",
+        "overview": "April intake focusing on the strategic management of global logistics and supply chains using big data.",
+        "modules": "Supply Chain Strategy, Operations, Data Analysis, Professional Project",
+        "entry_requirements": "2.2 Honours; IELTS 6.5 (6.0)",
+        "duration": "1 Year",
+        "location": "High Wycombe",
+        "start_year": 2026,
+        "start_month": "April",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "April",
+        "course_url": "www.bucks.ac.uk",
+        "created_at": "2026-03-28T18:15:17.828979+00:00",
+        "updated_at": "2026-03-28T18:15:17.829015+00:00"
+      },
+      "course_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-international-supply-chain-management",
+      "reviewed_award": "MSc International Supply Chain Management",
+      "standard_duration": "One Year",
+      "study_mode": "Full Time",
+      "delivery": "on_campus",
+      "location": "High Wycombe",
+      "observed_standard_fees": [
+        {
+          "fee_year": "2026/27",
+          "amount": "16280.00",
+          "basis": "annual_tuition_standard_one_year_only",
+          "scope": "standard_one_year_course",
+          "evidence": "(1-year programme): Home: £11,420 International: £16,280"
+        },
+        {
+          "fee_year": "2027/28",
+          "amount": "16280.00",
+          "basis": "annual_tuition_standard_one_year_only",
+          "scope": "standard_one_year_course",
+          "evidence": "(1-year programme): Home: £11,790 International: £16,280"
+        }
+      ],
+      "source_sha256": "13ce8e36ca439fc0434d667cda13ed36228569c8b58b35c252219c4c63765bf0",
+      "financial_section_sha256": "b20d83f9e8ca7267b1bb3d73a034bbb12a24d62225041cc889fea9142aa89114",
+      "options": [
+        {
+          "month": "April",
+          "year": 2027,
+          "fee_year": "2026/27",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "published_april_dates_ahead_no_visa_applicability_and_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition_standard_one_year_only",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "conditional_2026_27_terms_match_course_scope_applicant_confirmation_required",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": "13280.00",
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        },
+        {
+          "month": "September",
+          "year": 2027,
+          "fee_year": "2027/28",
+          "application_scope": "no_uk_study_visa_required_or_fully_online_only",
+          "application_route_evidence": "selectable_in_public_no_visa_form_20261111",
+          "deadline_assessment": "september_exact_international_deadline_unpublished_no_visa_cutoff_confirmation_required",
+          "review_priority": "future_april_or_september_option",
+          "gross_fee_amount": "16280.00",
+          "currency": "GBP",
+          "fee_basis": "annual_tuition_standard_one_year_only",
+          "tuition_assessment": "exact_year_standard_fee_observed",
+          "scholarship": {
+            "vc_postgraduate_3000": "2027_28_terms_unpublished",
+            "alumni_25_percent": "conditional_qualifying_bnu_graduate_and_direct_enrolment_confirmation_required",
+            "alternatives_must_not_stack": true,
+            "confirmed_applicant_deduction": null,
+            "example_net_if_vc_all_conditions_confirmed": null,
+            "example_net_if_alumni_all_conditions_confirmed": "12210.00",
+            "alumni_multiyear_fee_basis_requires_confirmation": false
+          },
+          "deposit": {
+            "amount": null,
+            "deadline": null,
+            "status": "offer_specific_no_universal_no_visa_amount_verified",
+            "ukvi_4000_or_50_to_100_policy_not_inherited": true
+          },
+          "intake_change_approved": false,
+          "import_authorised": false
+        }
+      ],
+      "outstanding_course_scope_reasons": []
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.bucks.ac.uk/courses/postgraduate/ma-advanced-3d-animation",
+      "captured_at": "2026-11-11T00:22:55.835486+00:00",
+      "status": 200,
+      "final_url": "https://www.bucks.ac.uk/courses/postgraduate/ma-advanced-3d-animation",
+      "sha256": "bd69b07f87c642ab92d01e5a912572e1c0607138c72c039f562ea8d10f68948d"
+    },
+    {
+      "url": "https://www.bucks.ac.uk/courses/postgraduate/ma-advanced-3d-game-art",
+      "captured_at": "2026-11-11T00:22:55.836544+00:00",
+      "status": 200,
+      "final_url": "https://www.bucks.ac.uk/courses/postgraduate/ma-advanced-3d-game-art",
+      "sha256": "d6e2f6289332119593ceb3f0fa0ac0845d8ec5646df20cc232ccaeb5c0b799f0"
+    },
+    {
+      "url": "https://www.bucks.ac.uk/courses/postgraduate/ma-filmmaking",
+      "captured_at": "2026-11-11T00:22:55.837279+00:00",
+      "status": 200,
+      "final_url": "https://www.bucks.ac.uk/courses/postgraduate/ma-filmmaking",
+      "sha256": "a365242b9a7e140bea6a564f4d820aec989fe6241aeee8f0179876802c3618b1"
+    },
+    {
+      "url": "https://www.bucks.ac.uk/courses/postgraduate/ma-music-and-audio-production",
+      "captured_at": "2026-11-11T00:22:55.841087+00:00",
+      "status": 200,
+      "final_url": "https://www.bucks.ac.uk/courses/postgraduate/ma-music-and-audio-production",
+      "sha256": "7059adcdef6c6a04fc301b7e43873f95c71cb6607c751f0bde901524bea4d13a"
+    },
+    {
+      "url": "https://www.bucks.ac.uk/courses/postgraduate/ma-special-effects-film-tv",
+      "captured_at": "2026-11-11T00:22:55.842496+00:00",
+      "status": 200,
+      "final_url": "https://www.bucks.ac.uk/courses/postgraduate/ma-special-effects-film-tv",
+      "sha256": "7be5d6d9295be5782d03763a53cf704729001f94aed9d7ffe0ed77aaad9ccf50"
+    },
+    {
+      "url": "https://www.bucks.ac.uk/courses/postgraduate/mph-public-health",
+      "captured_at": "2026-11-11T00:23:02.052311+00:00",
+      "status": 200,
+      "final_url": "https://www.bucks.ac.uk/courses/postgraduate/mph-public-health",
+      "sha256": "55223d2a56945490d26b0071b77925ed3d072c7ad897b409d3eee506a8525295"
+    },
+    {
+      "url": "https://www.bucks.ac.uk/courses/postgraduate/msc-artificial-intelligence",
+      "captured_at": "2026-11-11T00:23:02.058253+00:00",
+      "status": 200,
+      "final_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-artificial-intelligence",
+      "sha256": "9c676faf23ec8237c377301348db66e45ab535c3022980311f2648d77ee50d78"
+    },
+    {
+      "url": "https://www.bucks.ac.uk/courses/postgraduate/msc-aviation-security",
+      "captured_at": "2026-11-11T00:23:02.271557+00:00",
+      "status": 200,
+      "final_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-aviation-security",
+      "sha256": "66f77c971c390e7b5067ab9d98541feedeb24b109a2ee49fa044417d2d8989a9"
+    },
+    {
+      "url": "https://www.bucks.ac.uk/courses/postgraduate/msc-computer-science-conversion",
+      "captured_at": "2026-11-11T00:23:02.375549+00:00",
+      "status": 200,
+      "final_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-computer-science-conversion",
+      "sha256": "9bcc4f32147fdf8226cb10a882a9c42a9542dfc19e086eaf1a84dfdfb68e84bd"
+    },
+    {
+      "url": "https://www.bucks.ac.uk/courses/postgraduate/msc-construction-project-management",
+      "captured_at": "2026-11-11T00:23:02.584510+00:00",
+      "status": 200,
+      "final_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-construction-project-management",
+      "sha256": "0fb641e0ccaef326b58c0e5cf8829faf6bbce4ed910ef6b0cf1dc1d33d63f714"
+    },
+    {
+      "url": "https://www.bucks.ac.uk/courses/postgraduate/msc-cyber-security",
+      "captured_at": "2026-11-11T00:23:10.172290+00:00",
+      "status": 200,
+      "final_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-cyber-security",
+      "sha256": "36ab4bb549ff1f2e0812a9b5f8613ff847385b7335938abd5bb35d69c36d08f1"
+    },
+    {
+      "url": "https://www.bucks.ac.uk/courses/postgraduate/msc-data-science",
+      "captured_at": "2026-11-11T00:23:10.180329+00:00",
+      "status": 200,
+      "final_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-data-science",
+      "sha256": "c9ae90e770ec575416220f432d10400a1f5ef2fa0c926597bfdf0aa002043f42"
+    },
+    {
+      "url": "https://www.bucks.ac.uk/courses/postgraduate/msc-digital-marketing-leadership",
+      "captured_at": "2026-11-11T00:23:10.185365+00:00",
+      "status": 200,
+      "final_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-digital-marketing-leadership",
+      "sha256": "0df2b8d5144d4e069b8fc85d0cdf9ee3fafbf21062d2bccaa8f2c3ed04ec77a0"
+    },
+    {
+      "url": "https://www.bucks.ac.uk/courses/postgraduate/msc-engineering-management-ft",
+      "captured_at": "2026-11-11T00:23:10.227601+00:00",
+      "status": 200,
+      "final_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-engineering-management-ft",
+      "sha256": "6759604d4fa4838a0a124a7c20abce632be696b40046334c2ca5be5b2cd7e684"
+    },
+    {
+      "url": "https://www.bucks.ac.uk/courses/postgraduate/msc-finance-and-investment",
+      "captured_at": "2026-11-11T00:23:10.228610+00:00",
+      "status": 200,
+      "final_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-finance-and-investment",
+      "sha256": "0d4c0348dcfcef28cf25d2aa4f67b547864eeceded4b09bd7d528cffe341f47a"
+    },
+    {
+      "url": "https://www.bucks.ac.uk/courses/postgraduate/msc-international-business-management",
+      "captured_at": "2026-11-11T00:23:14.988382+00:00",
+      "status": 200,
+      "final_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-international-business-management",
+      "sha256": "5aa7dc07d99383ecf6793657f08eba056bc0a5fdaf20937bf9f84d046a9aca55"
+    },
+    {
+      "url": "https://www.bucks.ac.uk/courses/postgraduate/msc-international-supply-chain-management",
+      "captured_at": "2026-11-11T00:23:15.011782+00:00",
+      "status": 200,
+      "final_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-international-supply-chain-management",
+      "sha256": "13ce8e36ca439fc0434d667cda13ed36228569c8b58b35c252219c4c63765bf0"
+    },
+    {
+      "url": "https://www.bucks.ac.uk/courses/postgraduate/msc-social-work",
+      "captured_at": "2026-11-11T00:23:15.027519+00:00",
+      "status": 200,
+      "final_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-social-work",
+      "sha256": "75602e2125e974048c14489433a6a14140a6d0040c9a6f94cce41a6879146e5a"
+    },
+    {
+      "url": "https://www.bucks.ac.uk/courses/postgraduate/msc-sustainable-electrical-power-engineering",
+      "captured_at": "2026-11-11T00:23:15.027866+00:00",
+      "status": 200,
+      "final_url": "https://www.bucks.ac.uk/courses/postgraduate/msc-sustainable-electrical-power-engineering",
+      "sha256": "4437473ecccd1df707d6588ba042377abe0c5daaa91d9460c0035f90083fc9b5"
+    },
+    {
+      "url": "https://www.bucks.ac.uk/great-scholarships-2026-indonesia",
+      "captured_at": "2026-11-11T00:23:15.030994+00:00",
+      "status": 200,
+      "final_url": "https://www.bucks.ac.uk/great-scholarships-2026-indonesia",
+      "sha256": "ebb898c6c9fb88d65db027b665439c8c61dffa365129fbfcd1bd89d8fb745ac2"
+    },
+    {
+      "url": "https://www.bucks.ac.uk/international-students-tuition-fee-payments",
+      "captured_at": "2026-11-11T00:23:20.635304+00:00",
+      "status": 200,
+      "final_url": "https://www.bucks.ac.uk/international-students-tuition-fee-payments",
+      "sha256": "65b2c42df7c6e8dc3ebc5d23512465c8013ba6d1d0f9ba4bf9439a6df92f90f4"
+    },
+    {
+      "url": "https://www.bucks.ac.uk/life/fees-and-funding/financial-support-bursaries-and-scholarships/international",
+      "captured_at": "2026-11-11T00:23:20.661100+00:00",
+      "status": 200,
+      "final_url": "https://www.bucks.ac.uk/life/fees-and-funding/financial-support-bursaries-and-scholarships/international",
+      "sha256": "589364cf44f0a3c4eafc5f7d1d4c1dcf837b12e854fa975364b262634d6bed2d"
+    },
+    {
+      "url": "https://www.bucks.ac.uk/life/fees-and-funding/financial-support-bursaries-and-scholarships/postgraduate",
+      "captured_at": "2026-11-11T00:23:20.673091+00:00",
+      "status": 200,
+      "final_url": "https://www.bucks.ac.uk/life/fees-and-funding/financial-support-bursaries-and-scholarships/postgraduate",
+      "sha256": "8ed97bd26e9c8f3caf47a4d6482f0707ed5b548fb5f4a0c3daa7476c71d085e1"
+    },
+    {
+      "url": "https://www.bucks.ac.uk/study/international/already-applied",
+      "captured_at": "2026-11-11T00:23:20.707192+00:00",
+      "status": 200,
+      "final_url": "https://www.bucks.ac.uk/study/international/already-applied",
+      "sha256": "0f3c4feab90df558cdbaf02a14d8e838bb17e7b6ffdee33fd4d41505e92bced3"
+    },
+    {
+      "url": "https://www.bucks.ac.uk/study/fees-and-funding/fees-liability-and-instalment-dates",
+      "final_url": "https://www.bucks.ac.uk/study/fees-and-funding/fees-liability-and-instalment-dates",
+      "status": 200,
+      "sha256": "ead203461be4c22eee9d0a4168e7de7090addc2ea143d5ee6c6d31071136befe"
+    },
+    {
+      "url": "https://www.bucks.ac.uk/alumni/alumni-benefits-services",
+      "captured_at": "2026-11-11T00:24:49.374737+00:00",
+      "status": 200,
+      "final_url": "https://www.bucks.ac.uk/alumni/alumni-benefits-services",
+      "sha256": "400cb0772cdb74b98f8b57192cba8661d2efe657991236aec27a7f38440eaccf"
+    },
+    {
+      "url": "https://www.bucks.ac.uk/sites/default/files/2024-12/Debt%20management%20procedures%20for%20UK%20students%20and%20commercial%20customers%20December%202024.pdf",
+      "captured_at": "2026-11-11T00:24:49.375801+00:00",
+      "status": 200,
+      "final_url": "https://www.bucks.ac.uk/sites/default/files/2024-12/Debt%20management%20procedures%20for%20UK%20students%20and%20commercial%20customers%20December%202024.pdf",
+      "sha256": "95b1c5c650b5bf48a2209e2ac5fc451f7da6b8aefbd7108b765e5f70b4643429"
+    },
+    {
+      "url": "https://www.bucks.ac.uk/sites/default/files/2024-12/Debt%20management%20procedures%20for%20UKVI%20student%20route%20sponsored%20students%20December%202024.pdf",
+      "captured_at": "2026-11-11T00:24:49.376628+00:00",
+      "status": 200,
+      "final_url": "https://www.bucks.ac.uk/sites/default/files/2024-12/Debt%20management%20procedures%20for%20UKVI%20student%20route%20sponsored%20students%20December%202024.pdf",
+      "sha256": "94c3e27bc41eb6d507b101fbcf8f0aca68f27c481964ca4407608a6df65abda2"
+    }
+  ],
+  "saved_scholarship_page_questions": [
+    {
+      "question": "Does the exact offer confirm a January or April 2027 start in academic year 2026/27?",
+      "required_answer_for_vc": "Yes; September 2027 cannot use these terms."
+    },
+    {
+      "question": "Are you self-funded and assessed for Overseas tuition fees?",
+      "required_answer_for_vc": "Both confirmed."
+    },
+    {
+      "question": "Is the offered programme full-time, taught, at least one year long and charged at least GBP15000?",
+      "required_answer_for_vc": "All confirmed; MSc Nursing excluded."
+    },
+    {
+      "question": "Have you received another BNU scholarship, bursary or fee discount?",
+      "required_answer_for_vc": "No combination; confirm one applicable award."
+    },
+    {
+      "question": "Have you completed a full BNU undergraduate or top-up degree, and no previous BNU postgraduate degree?",
+      "required_answer_for_alumni": "Confirmed qualifying BNU graduate."
+    },
+    {
+      "question": "Will you enrol directly with BNU at High Wycombe or Uxbridge from January 2027 onward?",
+      "required_answer_for_alumni": "Confirmed campus and direct enrolment; partner, Nottingham and distance routes cannot inherit eligibility."
+    },
+    {
+      "question": "Does BNU confirm your specific award and how it applies across years?",
+      "required_answer": "Confirm before recording a numeric applicant deduction; never stack VC and alumni awards."
+    },
+    {
+      "question": "What deposit amount and deadline does your exact offer require, and what have you already paid?",
+      "required_answer": "Use the offer and confirmed payments; unknown amount stays null."
+    }
+  ],
+  "saved_future_display_messages": {
+    "scholarship": "Scholarship applicability awaiting confirmation. Visit the Scholarship page with your BNU offer letter.",
+    "deposit": "Confirm your deposit amount and deadline with BNU using your offer letter.",
+    "net_tuition": "Apply only the confirmed applicable scholarship; no universal discounted net quote is authorised by this review."
+  },
+  "portal_recheck": "50 exact course/intake options rechecked against current public no-visa form course lists and month exclusions on 11 November 2026; no application submitted."
+}

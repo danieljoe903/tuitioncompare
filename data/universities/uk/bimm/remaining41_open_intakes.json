@@ -1,0 +1,2099 @@
+{
+  "university_id": "UK010",
+  "assessment_date": "2026-10-31",
+  "first_time_sensitive_recheck_on": "2026-11-05",
+  "assessment_refresh_after": "2026-11-14",
+  "method": "Every retained record mapped to a current official catalogue/admissions/course evidence group, with targeted exact-course and linked awarding-university/CAO retrieval. This is not 41 independent original-HTML captures. Reviewer observations are paraphrases and inference limits are explicit. Running the command validates this dated assessment against the database; it does not fetch websites or schedule updates.",
+  "counts": {
+    "identity_campus_or_delivery_unconfirmed": 29,
+    "january_intake_unconfirmed": 2,
+    "past_2026_scope_next_intake_unconfirmed": 4,
+    "cao_opening_future_non_eu_window_unconfirmed": 3,
+    "dated_current_application_window_unconfirmed": 3
+  },
+  "assessed_records": 41,
+  "supported_exact_open_routes": 0,
+  "fee_import_proposals": 0,
+  "protected_verified_fee_count": 55,
+  "baseline_totals": {
+    "verified_fees": 55,
+    "pending_fee_reviews": 43,
+    "current_comparison_routes": 22,
+    "international_restricted": 2,
+    "retired_duplicates": 2,
+    "total_stored": 102
+  },
+  "separately_flagged_unresolved_ids": [
+    "C_UK010_46",
+    "C_UK010_86"
+  ],
+  "excluded_recent_imports": [
+    "C_UK010_29",
+    "C_UK010_79"
+  ],
+  "groups": {
+    "music_topups": {
+      "course_ids": [
+        "C_BIM010_01",
+        "C_BIM010_02",
+        "C_UK010_23",
+        "C_UK010_24"
+      ],
+      "count": 4,
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "finding": "Partner progression and named Level 6 top-ups exist, but exact equivalence to these four stored titles and an open dated cohort are unestablished. Do not substitute a full three-year degree or create the missing INTL fee row.",
+      "source_keys": [
+        "partnerships",
+        "uk_catalogue"
+      ],
+      "status": "exact_route_intake_unconfirmed",
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    "january_starts": {
+      "course_ids": [
+        "C_UK010_98",
+        "C_UK010_100"
+      ],
+      "count": 2,
+      "classification": "january_intake_unconfirmed",
+      "finding": "September admissions material does not establish either stored January-start option. Keep the month-specific records unresolved rather than relabelling them.",
+      "source_keys": [
+        "uk_admissions",
+        "uk_pmp",
+        "theatre",
+        "performers_2027"
+      ],
+      "status": "exact_route_intake_unconfirmed",
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    "animation_london": {
+      "course_ids": [
+        "C_UK010_15",
+        "C_UK010_28"
+      ],
+      "count": 2,
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "finding": "Neither exact London Animation award has an established dated current intake. BA Animation redirects to a general catalogue; the attempted CertHE URL was inaccessible. Historical applicant packs are not current cohort proof.",
+      "source_keys": [
+        "metstudios",
+        "animation_redirect",
+        "metstudios_2027"
+      ],
+      "status": "exact_route_intake_unconfirmed",
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    "learning_london": {
+      "course_ids": [
+        "C_UK010_21"
+      ],
+      "count": 1,
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "finding": "The named Learning & Teaching course is at Brighton/Bristol. No unambiguous stored London offer is established.",
+      "source_keys": [
+        "learning"
+      ],
+      "status": "exact_route_intake_unconfirmed",
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    "theatre_campus": {
+      "course_ids": [
+        "C_UK010_22",
+        "C_UK010_30"
+      ],
+      "count": 2,
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "finding": "The stored course/campus pairs do not match current delivery lists. Existing records already cover related routes; do not arbitrarily swap fields or introduce duplicates.",
+      "source_keys": [
+        "theatre",
+        "theatre_dance",
+        "performers_2027"
+      ],
+      "status": "exact_route_intake_unconfirmed",
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    "film_topup_london": {
+      "course_ids": [
+        "C_UK010_25"
+      ],
+      "count": 1,
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "finding": "Dated 2027 top-up options exist at four other campuses. The stored London offer remains unmatched; selecting a replacement campus is a separate identity decision.",
+      "source_keys": [
+        "film_topup"
+      ],
+      "status": "exact_route_intake_unconfirmed",
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    "generic_certhe_music": {
+      "course_ids": [
+        "C_UK010_26"
+      ],
+      "count": 1,
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "finding": "The published CertHE Music award has named pathways. The generic stored record does not establish which exact course/cohort should be selected; related Music Production is already represented elsewhere.",
+      "source_keys": [
+        "certhe_music",
+        "uk_catalogue"
+      ],
+      "status": "exact_route_intake_unconfirmed",
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    "vfx_named_route": {
+      "course_ids": [
+        "C_UK010_41"
+      ],
+      "count": 1,
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "finding": "The guide retains BDVF, but its VFX link redirects to integrated BDPP and the current UCAS route is integrated Digital Film Practice. Exact standalone VFX cohort remains unconfirmed.",
+      "source_keys": [
+        "dfp_course",
+        "dfp_guide",
+        "dfp_redirect",
+        "dfp_ucas"
+      ],
+      "status": "exact_route_intake_unconfirmed",
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    "berlin_past": {
+      "course_ids": [
+        "C_UK010_47",
+        "C_UK010_48",
+        "C_UK010_89",
+        "C_UK010_90"
+      ],
+      "count": 4,
+      "classification": "past_2026_scope_next_intake_unconfirmed",
+      "finding": "The four exact Berlin music scopes previously had historical 2026 evidence. Current admissions wording still dates 2026; no new dated open intake was established. Do not roll prices or funding into 2027.",
+      "source_keys": [
+        "berlin_apply",
+        "berlin_catalogue"
+      ],
+      "status": "past_intake_not_confirmed_open",
+      "next_action": "Recheck a newly dated Berlin admissions notice and matching course option; assess fees only after the intake gate passes."
+    },
+    "generic_dublin_music": {
+      "course_ids": [
+        "C_UK010_49"
+      ],
+      "count": 1,
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "finding": "Generic BA Music is not proven identical to a specific TU961 pathway. Preserve the existing title and legacy currency pending exact identity evidence.",
+      "source_keys": [
+        "dublin_catalogue",
+        "dublin_song",
+        "tu961"
+      ],
+      "status": "exact_route_intake_unconfirmed",
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    "other_performing_ba": {
+      "course_ids": [
+        "C_UK010_51",
+        "C_UK010_84",
+        "C_UK010_85"
+      ],
+      "count": 3,
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "finding": "Contemporary Dance and Theatre Production modules, diplomas and related courses do not establish the three exact stored BA awards at their campuses.",
+      "source_keys": [
+        "performers"
+      ],
+      "status": "exact_route_intake_unconfirmed",
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    "electronic_full_degrees": {
+      "course_ids": [
+        "C_UK010_59",
+        "C_UK010_60",
+        "C_UK010_61"
+      ],
+      "count": 3,
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "finding": "Current Music Production courses and partner Level 5/6 Electronic Music Production progression do not establish a newly open standalone full-degree intake for these exact stored titles.",
+      "source_keys": [
+        "partnerships",
+        "uk_catalogue"
+      ],
+      "status": "exact_route_intake_unconfirmed",
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    "online_degrees": {
+      "course_ids": [
+        "C_UK010_62",
+        "C_UK010_63",
+        "C_UK010_64",
+        "C_UK010_65",
+        "C_UK010_99"
+      ],
+      "count": 5,
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "finding": "Campus degree listings and online short courses do not establish these exact distance-learning honours degrees. Records 62/99 remain active unresolved duplicate candidates; no retirement is authorised by this assessment.",
+      "source_keys": [
+        "uk_catalogue",
+        "online_short"
+      ],
+      "status": "exact_route_intake_unconfirmed",
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    "management_titles": {
+      "course_ids": [
+        "C_UK010_74",
+        "C_UK010_75",
+        "C_UK010_82",
+        "C_UK010_83"
+      ],
+      "count": 4,
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "finding": "The related generic business MA advertises 2027 applications, but the four stored management titles/specialisms are not established as the exact same award and school. Do not treat a field of interest as a confirmed named programme.",
+      "source_keys": [
+        "business",
+        "performers"
+      ],
+      "status": "exact_route_intake_unconfirmed",
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    "dublin_tu961": {
+      "course_ids": [
+        "C_UK010_91",
+        "C_UK010_92",
+        "C_UK010_93"
+      ],
+      "count": 3,
+      "classification": "cao_opening_future_non_eu_window_unconfirmed",
+      "finding": "The linked CAO 2027 route opens on 5 November 2026 at noon, after this assessment. This is Irish/EU-route evidence; a separate current non-EU application window remains unconfirmed. The applied four-year detail corrections remain valid.",
+      "source_keys": [
+        "dublin_song",
+        "dublin_perf",
+        "dublin_prod",
+        "tu961",
+        "cao_2027",
+        "cao_october_notice"
+      ],
+      "status": "cao_route_not_yet_open_international_window_unconfirmed",
+      "next_action": "Recheck CAO/TU961 on or after 5 November and separately confirm the applicable international route. Opening date alone must not activate fees."
+    },
+    "dublin_other": {
+      "course_ids": [
+        "C_UK010_94",
+        "C_UK010_95",
+        "C_UK010_96"
+      ],
+      "count": 3,
+      "classification": "dated_current_application_window_unconfirmed",
+      "finding": "Diploma pages establish part-time study and the MA offers both modes. Undated Apply links and annual November wording do not establish an already open dated 2027 intake for these records.",
+      "source_keys": [
+        "dublin_apply",
+        "dublin_diploma_perf",
+        "dublin_diploma_prod",
+        "dublin_ma"
+      ],
+      "status": "exact_route_intake_unconfirmed",
+      "next_action": "Obtain a dated exact diploma/MA admissions window and select the correct mode/pathway before evaluating fee/funding terms."
+    },
+    "berlin_creative_ma": {
+      "course_ids": [
+        "C_UK010_97"
+      ],
+      "count": 1,
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "finding": "Production is a specialism of MA Popular Music Practice. No official equivalence to the stored MA Creative Music Production award, or dated open offer for that exact award, was established.",
+      "source_keys": [
+        "uk_pmp",
+        "berlin_catalogue"
+      ],
+      "status": "exact_route_intake_unconfirmed",
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    }
+  },
+  "records": [
+    {
+      "course_id": "C_BIM010_01",
+      "current_expected_course": {
+        "title": "BA (Hons) Creative Music Production (Top-up)",
+        "level": "TOPUP",
+        "is_active": true,
+        "course_url": "www.bimm.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "1 Year",
+        "location": "London Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "BA (Hons) Creative Music Production (Top-up)",
+      "group": "music_topups",
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "partnerships",
+        "uk_catalogue"
+      ],
+      "prior_reason_history": [
+        "Related course only: exact stored qualification/top-up/online route is not established; no fee transfer.",
+        "Stored duration differs from official candidate duration.",
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "No exact matched international fee approved; related-course or legacy amounts cannot substitute.",
+        "Official partnerships do establish specific stand-alone Level 6 music top-ups, but not the exact stored generic/Creative Music Production/Music Business top-up title. Confirm the named programme, partner-entry restrictions and dated cohort; do not transfer a three-year BA price. Missing INTL row for C_BIM010_02 stays missing."
+      ],
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    {
+      "course_id": "C_BIM010_02",
+      "current_expected_course": {
+        "title": "BA (Hons) Music Business (Top-up)",
+        "level": "TOPUP",
+        "is_active": true,
+        "course_url": "www.bimm.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "1 Year",
+        "location": "London Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "BA (Hons) Music Business (Top-up)",
+      "group": "music_topups",
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "partnerships",
+        "uk_catalogue"
+      ],
+      "prior_reason_history": [
+        "Related course only: exact stored qualification/top-up/online route is not established; no fee transfer.",
+        "Stored duration differs from official candidate duration.",
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "International tuition row is missing; any future creation requires guarded review.",
+        "No exact matched international fee approved; related-course or legacy amounts cannot substitute.",
+        "Official partnerships do establish specific stand-alone Level 6 music top-ups, but not the exact stored generic/Creative Music Production/Music Business top-up title. Confirm the named programme, partner-entry restrictions and dated cohort; do not transfer a three-year BA price. Missing INTL row for C_BIM010_02 stays missing."
+      ],
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    {
+      "course_id": "C_UK010_100",
+      "current_expected_course": {
+        "title": "MA Popular Music Practice (Jan Start)",
+        "level": "PG",
+        "is_active": true,
+        "course_url": "www.bimm.ac.uk",
+        "start_month": "January",
+        "start_year": 2026,
+        "intake_months": "January",
+        "duration": "1 Year",
+        "location": "London Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "MA Popular Music Practice (Jan Start)",
+      "group": "january_starts",
+      "classification": "january_intake_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "uk_admissions",
+        "uk_pmp",
+        "theatre",
+        "performers_2027"
+      ],
+      "prior_reason_history": [
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "Exact January intake not found; September availability does not verify January.",
+        "central_fee_requires_course_cohort_binding",
+        "Exact January intake remains unestablished. Semester dates containing January are not admissions starts. September routes already exist in the inventory; changing to September could create a duplicate and is not a supported correction.",
+        "This pass reassessed retained evidence; fresh exact-route web retrieval was incomplete. This is not proof that the university has no published evidence."
+      ],
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    {
+      "course_id": "C_UK010_15",
+      "current_expected_course": {
+        "title": "BA (Hons) Animation",
+        "level": "UG",
+        "is_active": true,
+        "course_url": "www.bimm.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "3 Years",
+        "location": "London Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "BA (Hons) Animation",
+      "group": "animation_london",
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "metstudios",
+        "animation_redirect",
+        "metstudios_2027"
+      ],
+      "prior_reason_history": [
+        "Animation has historical official listing but current course URL redirects to catalogue; dated London route and fee not established.",
+        "No exact matched international fee approved; related-course or legacy amounts cannot substitute.",
+        "Current MetStudios catalogue shows games routes and the historical Animation URL redirects to that catalogue. This does not prove permanent closure. Exact current dated London BA Animation / CertHE Animation is unestablished; do not substitute Games or a short certificate.",
+        "This pass reassessed retained evidence; fresh exact-route web retrieval was incomplete. This is not proof that the university has no published evidence."
+      ],
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    {
+      "course_id": "C_UK010_21",
+      "current_expected_course": {
+        "title": "MA Learning and Teaching in the Creative Industries",
+        "level": "PG",
+        "is_active": true,
+        "course_url": "www.bimm.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "1 Year",
+        "location": "London Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "MA Learning and Teaching in the Creative Industries",
+      "group": "learning_london",
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "learning"
+      ],
+      "prior_reason_history": [
+        "Stored campus/delivery is not listed for this candidate.",
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "central_fee_requires_course_cohort_binding",
+        "Official Learning and Teaching route is Brighton/Bristol, not stored London. Both campuses exist; do not pick one or change the course into an unrelated London MA merely to obtain a fee. Exact offered campus and cohort are required."
+      ],
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    {
+      "course_id": "C_UK010_22",
+      "current_expected_course": {
+        "title": "BA (Hons) Musical Theatre",
+        "level": "UG",
+        "is_active": true,
+        "course_url": "www.bimm.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "3 Years",
+        "location": "Essex Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "BA (Hons) Musical Theatre",
+      "group": "theatre_campus",
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "theatre",
+        "theatre_dance",
+        "performers_2027"
+      ],
+      "prior_reason_history": [
+        "Stored campus/delivery is not listed for this candidate.",
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "No exact matched international fee approved; related-course or legacy amounts cannot substitute.",
+        "Stored Musical Theatre Essex and Musical Theatre and Dance Manchester disagree with published delivery. Musical Theatre is Brighton/Manchester; Musical Theatre and Dance is Birmingham/Essex. Existing records already cover some routes; avoid arbitrary field swaps or introducing duplicates."
+      ],
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    {
+      "course_id": "C_UK010_23",
+      "current_expected_course": {
+        "title": "BA (Hons) Music (Top-Up)",
+        "level": "UG",
+        "is_active": true,
+        "course_url": "www.bimm.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "1 Year",
+        "location": "London Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "BA (Hons) Music (Top-Up)",
+      "group": "music_topups",
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "partnerships",
+        "uk_catalogue"
+      ],
+      "prior_reason_history": [
+        "Related course only: exact stored qualification/top-up/online route is not established; no fee transfer.",
+        "Stored duration differs from official candidate duration.",
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "No exact matched international fee approved; related-course or legacy amounts cannot substitute.",
+        "Official partnerships do establish specific stand-alone Level 6 music top-ups, but not the exact stored generic/Creative Music Production/Music Business top-up title. Confirm the named programme, partner-entry restrictions and dated cohort; do not transfer a three-year BA price. Missing INTL row for C_BIM010_02 stays missing."
+      ],
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    {
+      "course_id": "C_UK010_24",
+      "current_expected_course": {
+        "title": "BA (Hons) Music Production (Top-Up)",
+        "level": "UG",
+        "is_active": true,
+        "course_url": "www.bimm.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "1 Year",
+        "location": "London Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "BA (Hons) Music Production (Top-Up)",
+      "group": "music_topups",
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "partnerships",
+        "uk_catalogue"
+      ],
+      "prior_reason_history": [
+        "Related course only: exact stored qualification/top-up/online route is not established; no fee transfer.",
+        "Stored duration differs from official candidate duration.",
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "No exact matched international fee approved; related-course or legacy amounts cannot substitute.",
+        "Official partnerships do establish specific stand-alone Level 6 music top-ups, but not the exact stored generic/Creative Music Production/Music Business top-up title. Confirm the named programme, partner-entry restrictions and dated cohort; do not transfer a three-year BA price. Missing INTL row for C_BIM010_02 stays missing."
+      ],
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    {
+      "course_id": "C_UK010_25",
+      "current_expected_course": {
+        "title": "BA (Hons) Filmmaking (Top-Up)",
+        "level": "UG",
+        "is_active": true,
+        "course_url": "www.bimm.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "1 Year",
+        "location": "London Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "BA (Hons) Filmmaking (Top-Up)",
+      "group": "film_topup_london",
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "film_topup"
+      ],
+      "prior_reason_history": [
+        "Stored campus/delivery is not listed for this candidate.",
+        "Explicit study-mode confirmation for dated option remains to be obtained; duration alone is not mode proof.",
+        "Published dated option changes stored intake year; guarded acceptance required before import.",
+        "One-year Filmmaking top-up is published in Birmingham/Brighton/Manchester and Berlin, not London. UK programme price GBP15,950 and Berlin EUR16,950 are separate. Exact replacement campus is not determined; do not choose a location arbitrarily."
+      ],
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    {
+      "course_id": "C_UK010_26",
+      "current_expected_course": {
+        "title": "CertHE Music",
+        "level": "UG",
+        "is_active": true,
+        "course_url": "www.bimm.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "1 Year",
+        "location": "London Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "CertHE Music",
+      "group": "generic_certhe_music",
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "certhe_music",
+        "uk_catalogue"
+      ],
+      "prior_reason_history": [
+        "Official exit award depends on the named pathway; generic CertHE Music is not an exact title match.",
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "CertHE Music is generic; select the published performance/songwriting/production pathway.",
+        "central_fee_requires_course_cohort_binding",
+        "Generic CertHE Music could denote performance, songwriting or production. Exact named pathway/award must be selected before attaching a course fee and eligibility policy. A shared fee does not establish route identity.",
+        "This pass reassessed retained evidence; fresh exact-route web retrieval was incomplete. This is not proof that the university has no published evidence."
+      ],
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    {
+      "course_id": "C_UK010_28",
+      "current_expected_course": {
+        "title": "CertHE Animation",
+        "level": "UG",
+        "is_active": true,
+        "course_url": "www.bimm.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "1 Year",
+        "location": "London Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "CertHE Animation",
+      "group": "animation_london",
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "metstudios",
+        "animation_redirect",
+        "metstudios_2027"
+      ],
+      "prior_reason_history": [
+        "No current exact CertHE Animation found. Creative Technologies certificates are different awards.",
+        "No exact matched international fee approved; related-course or legacy amounts cannot substitute.",
+        "Current MetStudios catalogue shows games routes and the historical Animation URL redirects to that catalogue. This does not prove permanent closure. Exact current dated London BA Animation / CertHE Animation is unestablished; do not substitute Games or a short certificate.",
+        "This pass reassessed retained evidence; fresh exact-route web retrieval was incomplete. This is not proof that the university has no published evidence."
+      ],
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    {
+      "course_id": "C_UK010_30",
+      "current_expected_course": {
+        "title": "BA (Hons) Musical Theatre and Dance",
+        "level": "UG",
+        "is_active": true,
+        "course_url": "www.bimm.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "3 Years",
+        "location": "Manchester Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "BA (Hons) Musical Theatre and Dance",
+      "group": "theatre_campus",
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "theatre",
+        "theatre_dance",
+        "performers_2027"
+      ],
+      "prior_reason_history": [
+        "Stored campus/delivery is not listed for this candidate.",
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "No exact matched international fee approved; related-course or legacy amounts cannot substitute.",
+        "Stored Musical Theatre Essex and Musical Theatre and Dance Manchester disagree with published delivery. Musical Theatre is Brighton/Manchester; Musical Theatre and Dance is Birmingham/Essex. Existing records already cover some routes; avoid arbitrary field swaps or introducing duplicates."
+      ],
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    {
+      "course_id": "C_UK010_41",
+      "current_expected_course": {
+        "title": "BA (Hons) Digital Film Practice (Visual Effects)",
+        "level": "UG",
+        "is_active": true,
+        "course_url": "www.bimm.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "3 Years",
+        "location": "London Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "BA (Hons) Digital Film Practice (Visual Effects)",
+      "group": "vfx_named_route",
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "dfp_course",
+        "dfp_guide",
+        "dfp_redirect",
+        "dfp_ucas"
+      ],
+      "prior_reason_history": [
+        "Explicit study-mode confirmation for dated option remains to be obtained; duration alone is not mode proof.",
+        "Official UCAS guide lists BDVF (VFX) and BDPP (Post Production), but current shared page emphasises Post Production. Confirm named pathway option before using common price.",
+        "Published dated option changes stored intake year; guarded acceptance required before import.",
+        "BDVF VFX code is listed officially; current shared page emphasises Post Production. Confirm actual dated VFX option.",
+        "Current Digital Film Practice option BDPP explicitly focuses on integrated post-production including VFX. That does not establish a separate BDVF named VFX award or its 2027 availability. Do not attach the BDPP fee to this different stored route.",
+        "This pass reassessed retained evidence; fresh exact-route web retrieval was incomplete. This is not proof that the university has no published evidence."
+      ],
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    {
+      "course_id": "C_UK010_47",
+      "current_expected_course": {
+        "title": "BA (Hons) Music (Berlin)",
+        "level": "UG",
+        "is_active": true,
+        "course_url": "www.bimm.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "3 Years",
+        "location": "Berlin Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "BA (Hons) Music (Berlin)",
+      "group": "berlin_past",
+      "classification": "past_2026_scope_next_intake_unconfirmed",
+      "application_status": "past_intake_not_confirmed_open",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "The published September 2026 intake has begun. Current registration is not confirmed open. The next intake and matching fees and funding terms require verification.",
+      "source_keys": [
+        "berlin_apply",
+        "berlin_catalogue"
+      ],
+      "prior_reason_history": [
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "Destination country and currency must be scoped independently of the parent UK university before comparison/import.",
+        "Existing INTL tuition currency is GBP for an overseas-campus record; official candidate pricing uses EUR. No currency conversion or silent replacement approved.",
+        "Official Berlin course and 2026 annual international EUR16,950 price are supported. Exact course intake binding and country-aware comparison routing must be resolved before import/display; UK parent country must not turn a Berlin course into a UK destination. No currency conversion is proposed.",
+        "The explicit Berlin admissions notice covers September 2026 entry across all courses; the named official degree confirms Berlin, full-time, three years, and the 2026-only undergraduate international fee table names this award. Together these support the stored 2026 route, beyond relying on semester dates alone. Historical cohort only; no assertion applications remain open."
+      ],
+      "next_action": "Recheck a newly dated Berlin admissions notice and matching course option; assess fees only after the intake gate passes."
+    },
+    {
+      "course_id": "C_UK010_48",
+      "current_expected_course": {
+        "title": "BA (Hons) Music Production (Berlin)",
+        "level": "UG",
+        "is_active": true,
+        "course_url": "www.bimm.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "3 Years",
+        "location": "Berlin Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "BA (Hons) Music Production (Berlin)",
+      "group": "berlin_past",
+      "classification": "past_2026_scope_next_intake_unconfirmed",
+      "application_status": "past_intake_not_confirmed_open",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "The published September 2026 intake has begun. Current registration is not confirmed open. The next intake and matching fees and funding terms require verification.",
+      "source_keys": [
+        "berlin_apply",
+        "berlin_catalogue"
+      ],
+      "prior_reason_history": [
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "Destination country and currency must be scoped independently of the parent UK university before comparison/import.",
+        "Existing INTL tuition currency is GBP for an overseas-campus record; official candidate pricing uses EUR. No currency conversion or silent replacement approved.",
+        "Official Berlin course and 2026 annual international EUR16,950 price are supported. Exact course intake binding and country-aware comparison routing must be resolved before import/display; UK parent country must not turn a Berlin course into a UK destination. No currency conversion is proposed.",
+        "The explicit Berlin admissions notice covers September 2026 entry across all courses; the named official degree confirms Berlin, full-time, three years, and the 2026-only undergraduate international fee table names this award. Together these support the stored 2026 route, beyond relying on semester dates alone. Historical cohort only; no assertion applications remain open."
+      ],
+      "next_action": "Recheck a newly dated Berlin admissions notice and matching course option; assess fees only after the intake gate passes."
+    },
+    {
+      "course_id": "C_UK010_49",
+      "current_expected_course": {
+        "title": "BA (Hons) Music (Dublin)",
+        "level": "UG",
+        "is_active": true,
+        "course_url": "www.bimm.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "3 Years",
+        "location": "Dublin Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "BA (Hons) Music (Dublin)",
+      "group": "generic_dublin_music",
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "dublin_catalogue",
+        "dublin_song",
+        "tu961"
+      ],
+      "prior_reason_history": [
+        "Stored duration differs from official candidate duration.",
+        "Awarded by TU Dublin; page price has no independently established intake academic year.",
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "Generic BA Music Dublin is not equivalent to four-year TU Dublin Commercial Modern Music.",
+        "Destination country and currency must be scoped independently of the parent UK university before comparison/import.",
+        "Existing INTL tuition currency is GBP for an overseas-campus record; official candidate pricing uses EUR. No currency conversion or silent replacement approved.",
+        "Generic BA Music Dublin is not automatically the TU Dublin four-year Commercial Modern Music award. The stored GBP currency is also inconsistent with published Irish EUR pricing, but neither identity nor currency is silently replaced. Establish the exact award/pathway before any amount."
+      ],
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    {
+      "course_id": "C_UK010_51",
+      "current_expected_course": {
+        "title": "BA (Hons) Contemporary Dance (Brighton)",
+        "level": "UG",
+        "is_active": true,
+        "course_url": "www.performerscollege.co.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "3 Years",
+        "location": "Brighton Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "BA (Hons) Contemporary Dance (Brighton)",
+      "group": "other_performing_ba",
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "performers"
+      ],
+      "prior_reason_history": [
+        "Related course only: exact stored qualification/top-up/online route is not established; no fee transfer.",
+        "Stored campus/delivery is not listed for this candidate.",
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "No exact matched international fee approved; related-course or legacy amounts cannot substitute.",
+        "Contemporary Dance and Theatre Production are not proven to be the exact stored BA awards at these campuses. Staff subjects, modules, MA routes and the Trinity professional dance diploma are different evidence and cannot establish this honours degree."
+      ],
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    {
+      "course_id": "C_UK010_59",
+      "current_expected_course": {
+        "title": "BA (Hons) Electronic Music Production (Brighton)",
+        "level": "UG",
+        "is_active": true,
+        "course_url": "www.bimm.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "3 Years",
+        "location": "Brighton Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "BA (Hons) Electronic Music Production (Brighton)",
+      "group": "electronic_full_degrees",
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "partnerships",
+        "uk_catalogue"
+      ],
+      "prior_reason_history": [
+        "Related course only: exact stored qualification/top-up/online route is not established; no fee transfer.",
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "No exact matched international fee approved; related-course or legacy amounts cannot substitute.",
+        "Current catalogues list Music Production and partnership pages list older named top-ups. Neither proves the stored standalone Electronic Music Production full-degree route for the intended cohort. Historical existence is not a current fee-year match or a confirmed rename."
+      ],
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    {
+      "course_id": "C_UK010_60",
+      "current_expected_course": {
+        "title": "BA (Hons) Electronic Music Production (Bristol)",
+        "level": "UG",
+        "is_active": true,
+        "course_url": "www.bimm.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "3 Years",
+        "location": "Bristol Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "BA (Hons) Electronic Music Production (Bristol)",
+      "group": "electronic_full_degrees",
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "partnerships",
+        "uk_catalogue"
+      ],
+      "prior_reason_history": [
+        "Related course only: exact stored qualification/top-up/online route is not established; no fee transfer.",
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "No exact matched international fee approved; related-course or legacy amounts cannot substitute.",
+        "Current catalogues list Music Production and partnership pages list older named top-ups. Neither proves the stored standalone Electronic Music Production full-degree route for the intended cohort. Historical existence is not a current fee-year match or a confirmed rename."
+      ],
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    {
+      "course_id": "C_UK010_61",
+      "current_expected_course": {
+        "title": "BA (Hons) Electronic Music Production (Manchester)",
+        "level": "UG",
+        "is_active": true,
+        "course_url": "www.bimm.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "3 Years",
+        "location": "Manchester Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "BA (Hons) Electronic Music Production (Manchester)",
+      "group": "electronic_full_degrees",
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "partnerships",
+        "uk_catalogue"
+      ],
+      "prior_reason_history": [
+        "Related course only: exact stored qualification/top-up/online route is not established; no fee transfer.",
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "No exact matched international fee approved; related-course or legacy amounts cannot substitute.",
+        "Current catalogues list Music Production and partnership pages list older named top-ups. Neither proves the stored standalone Electronic Music Production full-degree route for the intended cohort. Historical existence is not a current fee-year match or a confirmed rename."
+      ],
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    {
+      "course_id": "C_UK010_62",
+      "current_expected_course": {
+        "title": "BMus (Hons) Popular Music Performance (Vocals) (Online)",
+        "level": "UG",
+        "is_active": true,
+        "course_url": "www.bimm.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "3 Years",
+        "location": "Distance Learning",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "BMus (Hons) Popular Music Performance (Vocals) (Online)",
+      "group": "online_degrees",
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "uk_catalogue",
+        "online_short"
+      ],
+      "prior_reason_history": [
+        "Related course only: exact stored qualification/top-up/online route is not established; no fee transfer.",
+        "Stored campus/delivery is not listed for this candidate.",
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "Potential duplicate pair C_UK010_62, C_UK010_99; compare full identity and links before retiring either.",
+        "No exact matched international fee approved; related-course or legacy amounts cannot substitute.",
+        "The two export records match apart from identifiers/timestamps. Exact online BMus degree remains unestablished; BIMM Pro short-course certificates do not establish this award. Check references before retiring a duplicate; do not import a campus fee or infer permanent course closure.",
+        "This pass reassessed retained evidence; fresh exact-route web retrieval was incomplete. This is not proof that the university has no published evidence.",
+        "The two export records match apart from identifiers/timestamps. Exact online BMus degree remains unestablished; BIMM Pro short-course certificates do not establish this award. Check references before retiring a duplicate; do not import a campus fee or infer permanent course closure. Both remain active. A matching export is insufficient for retirement without reference checks; online catalogue snippets must be attributed to the exact degree card, not neighbouring courses."
+      ],
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    {
+      "course_id": "C_UK010_63",
+      "current_expected_course": {
+        "title": "BA (Hons) Music Business (Online)",
+        "level": "UG",
+        "is_active": true,
+        "course_url": "www.bimm.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "3 Years",
+        "location": "Distance Learning",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "BA (Hons) Music Business (Online)",
+      "group": "online_degrees",
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "uk_catalogue",
+        "online_short"
+      ],
+      "prior_reason_history": [
+        "Related course only: exact stored qualification/top-up/online route is not established; no fee transfer.",
+        "Stored campus/delivery is not listed for this candidate.",
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "No exact matched international fee approved; related-course or legacy amounts cannot substitute.",
+        "Exact online full degree is not established from current official catalogue/online-short-course evidence. Remote auditions and blended tutorials do not prove distance-learning delivery; campus degree fees cannot be inherited.",
+        "This pass reassessed retained evidence; fresh exact-route web retrieval was incomplete. This is not proof that the university has no published evidence."
+      ],
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    {
+      "course_id": "C_UK010_64",
+      "current_expected_course": {
+        "title": "BA (Hons) Songwriting (Online)",
+        "level": "UG",
+        "is_active": true,
+        "course_url": "www.bimm.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "3 Years",
+        "location": "Distance Learning",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "BA (Hons) Songwriting (Online)",
+      "group": "online_degrees",
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "uk_catalogue",
+        "online_short"
+      ],
+      "prior_reason_history": [
+        "Related course only: exact stored qualification/top-up/online route is not established; no fee transfer.",
+        "Stored campus/delivery is not listed for this candidate.",
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "No exact matched international fee approved; related-course or legacy amounts cannot substitute.",
+        "Exact online full degree is not established from current official catalogue/online-short-course evidence. Remote auditions and blended tutorials do not prove distance-learning delivery; campus degree fees cannot be inherited.",
+        "This pass reassessed retained evidence; fresh exact-route web retrieval was incomplete. This is not proof that the university has no published evidence."
+      ],
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    {
+      "course_id": "C_UK010_65",
+      "current_expected_course": {
+        "title": "BA (Hons) Music Production (Online)",
+        "level": "UG",
+        "is_active": true,
+        "course_url": "www.bimm.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "3 Years",
+        "location": "Distance Learning",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "BA (Hons) Music Production (Online)",
+      "group": "online_degrees",
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "uk_catalogue",
+        "online_short"
+      ],
+      "prior_reason_history": [
+        "Related course only: exact stored qualification/top-up/online route is not established; no fee transfer.",
+        "Stored campus/delivery is not listed for this candidate.",
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "No exact matched international fee approved; related-course or legacy amounts cannot substitute.",
+        "Exact online full degree is not established from current official catalogue/online-short-course evidence. Remote auditions and blended tutorials do not prove distance-learning delivery; campus degree fees cannot be inherited.",
+        "This pass reassessed retained evidence; fresh exact-route web retrieval was incomplete. This is not proof that the university has no published evidence."
+      ],
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    {
+      "course_id": "C_UK010_74",
+      "current_expected_course": {
+        "title": "MA Music and Creative Industries Management (Manchester)",
+        "level": "PG",
+        "is_active": true,
+        "course_url": "www.bimm.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "1 Year",
+        "location": "Manchester Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "MA Music and Creative Industries Management (Manchester)",
+      "group": "management_titles",
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "business",
+        "performers"
+      ],
+      "prior_reason_history": [
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "MA Music and Creative Industries Management is not proven equivalent to MA Business for the Creative Industries.",
+        "central_fee_requires_course_cohort_binding",
+        "Generic MA Business for the Creative Industries does not establish the exact Music and Creative Industries Management / Performing Arts / Video Games award title and school. No official renaming/equivalence or dated named-pathway fee is established."
+      ],
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    {
+      "course_id": "C_UK010_75",
+      "current_expected_course": {
+        "title": "MA Music and Creative Industries Management (Brighton)",
+        "level": "PG",
+        "is_active": true,
+        "course_url": "www.bimm.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "1 Year",
+        "location": "Brighton Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "MA Music and Creative Industries Management (Brighton)",
+      "group": "management_titles",
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "business",
+        "performers"
+      ],
+      "prior_reason_history": [
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "MA Music and Creative Industries Management is not proven equivalent to MA Business for the Creative Industries.",
+        "central_fee_requires_course_cohort_binding",
+        "Generic MA Business for the Creative Industries does not establish the exact Music and Creative Industries Management / Performing Arts / Video Games award title and school. No official renaming/equivalence or dated named-pathway fee is established."
+      ],
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    {
+      "course_id": "C_UK010_82",
+      "current_expected_course": {
+        "title": "MA Business for the Creative Industries (Performing Arts)",
+        "level": "PG",
+        "is_active": true,
+        "course_url": "www.performerscollege.co.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "1 Year",
+        "location": "Birmingham Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "MA Business for the Creative Industries (Performing Arts)",
+      "group": "management_titles",
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "business",
+        "performers"
+      ],
+      "prior_reason_history": [
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "Performing Arts named award pathway must be verified, not inferred from generic MA Business.",
+        "central_fee_requires_course_cohort_binding",
+        "Generic MA Business for the Creative Industries does not establish the exact Music and Creative Industries Management / Performing Arts / Video Games award title and school. No official renaming/equivalence or dated named-pathway fee is established."
+      ],
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    {
+      "course_id": "C_UK010_83",
+      "current_expected_course": {
+        "title": "MA Business for the Creative Industries (Video Games)",
+        "level": "PG",
+        "is_active": true,
+        "course_url": "www.bimm.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "1 Year",
+        "location": "London Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "MA Business for the Creative Industries (Video Games)",
+      "group": "management_titles",
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "business",
+        "performers"
+      ],
+      "prior_reason_history": [
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "Video Games named award pathway and London school must be verified.",
+        "central_fee_requires_course_cohort_binding",
+        "Generic MA Business for the Creative Industries does not establish the exact Music and Creative Industries Management / Performing Arts / Video Games award title and school. No official renaming/equivalence or dated named-pathway fee is established."
+      ],
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    {
+      "course_id": "C_UK010_84",
+      "current_expected_course": {
+        "title": "BA (Hons) Contemporary Dance (Birmingham)",
+        "level": "UG",
+        "is_active": true,
+        "course_url": "www.performerscollege.co.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "3 Years",
+        "location": "Birmingham Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "BA (Hons) Contemporary Dance (Birmingham)",
+      "group": "other_performing_ba",
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "performers"
+      ],
+      "prior_reason_history": [
+        "Related course only: exact stored qualification/top-up/online route is not established; no fee transfer.",
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "No exact matched international fee approved; related-course or legacy amounts cannot substitute.",
+        "Contemporary Dance and Theatre Production are not proven to be the exact stored BA awards at these campuses. Staff subjects, modules, MA routes and the Trinity professional dance diploma are different evidence and cannot establish this honours degree."
+      ],
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    {
+      "course_id": "C_UK010_85",
+      "current_expected_course": {
+        "title": "BA (Hons) Theatre Production",
+        "level": "UG",
+        "is_active": true,
+        "course_url": "www.ictheatre.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "3 Years",
+        "location": "Brighton Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "BA (Hons) Theatre Production",
+      "group": "other_performing_ba",
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "performers"
+      ],
+      "prior_reason_history": [
+        "Related course only: exact stored qualification/top-up/online route is not established; no fee transfer.",
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "No exact matched international fee approved; related-course or legacy amounts cannot substitute.",
+        "Contemporary Dance and Theatre Production are not proven to be the exact stored BA awards at these campuses. Staff subjects, modules, MA routes and the Trinity professional dance diploma are different evidence and cannot establish this honours degree."
+      ],
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    {
+      "course_id": "C_UK010_89",
+      "current_expected_course": {
+        "title": "BMus (Hons) Popular Music Performance (Guitar) (Berlin)",
+        "level": "UG",
+        "is_active": true,
+        "course_url": "https://www.bimm-university.de/courses/bmus-hons-music-performance/",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "3 Years",
+        "location": "Berlin Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "BA (Hons) Popular Music Performance (Guitar) (Berlin)",
+      "group": "berlin_past",
+      "classification": "past_2026_scope_next_intake_unconfirmed",
+      "application_status": "past_intake_not_confirmed_open",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "The published September 2026 intake has begun. Current registration is not confirmed open. The next intake and matching fees and funding terms require verification.",
+      "source_keys": [
+        "berlin_apply",
+        "berlin_catalogue"
+      ],
+      "prior_reason_history": [
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "Stored BA differs from published BMus Popular Music Performance; qualification correction requires explicit route confirmation.",
+        "Destination country and currency must be scoped independently of the parent UK university before comparison/import.",
+        "Official Berlin course and 2026 annual international EUR16,950 price are supported. Exact course intake binding and country-aware comparison routing must be resolved before import/display; UK parent country must not turn a Berlin course into a UK destination. No currency conversion is proposed.",
+        "The explicit Berlin admissions notice covers September 2026 entry across all courses; the named official degree confirms Berlin, full-time, three years, and the 2026-only undergraduate international fee table names this award. Together these support the stored 2026 route, beyond relying on semester dates alone. Historical cohort only; no assertion applications remain open."
+      ],
+      "next_action": "Recheck a newly dated Berlin admissions notice and matching course option; assess fees only after the intake gate passes."
+    },
+    {
+      "course_id": "C_UK010_90",
+      "current_expected_course": {
+        "title": "BA (Hons) Music Business Events and Media (Berlin)",
+        "level": "UG",
+        "is_active": true,
+        "course_url": "www.bimm-institute.de",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "3 Years",
+        "location": "Berlin Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "BA (Hons) Music Business Events and Media (Berlin)",
+      "group": "berlin_past",
+      "classification": "past_2026_scope_next_intake_unconfirmed",
+      "application_status": "past_intake_not_confirmed_open",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "The published September 2026 intake has begun. Current registration is not confirmed open. The next intake and matching fees and funding terms require verification.",
+      "source_keys": [
+        "berlin_apply",
+        "berlin_catalogue"
+      ],
+      "prior_reason_history": [
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "Destination country and currency must be scoped independently of the parent UK university before comparison/import.",
+        "Official Berlin course and 2026 annual international EUR16,950 price are supported. Exact course intake binding and country-aware comparison routing must be resolved before import/display; UK parent country must not turn a Berlin course into a UK destination. No currency conversion is proposed.",
+        "The explicit Berlin admissions notice covers September 2026 entry across all courses; the named official degree confirms Berlin, full-time, three years, and the 2026-only undergraduate international fee table names this award. Together these support the stored 2026 route, beyond relying on semester dates alone. Historical cohort only; no assertion applications remain open."
+      ],
+      "next_action": "Recheck a newly dated Berlin admissions notice and matching course option; assess fees only after the intake gate passes."
+    },
+    {
+      "course_id": "C_UK010_91",
+      "current_expected_course": {
+        "title": "BA (Hons) Commercial Modern Music (Songwriting) (Dublin)",
+        "level": "UG",
+        "is_active": true,
+        "course_url": "https://www.bimm.ie/courses/ba-hons-commercial-modern-music-songwriting/",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "4 Years",
+        "location": "Dublin Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "BA (Hons) Commercial Modern Music (Songwriting) (Dublin)",
+      "group": "dublin_tu961",
+      "classification": "cao_opening_future_non_eu_window_unconfirmed",
+      "application_status": "cao_route_not_yet_open_international_window_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "The linked CAO application route is scheduled to open on 5 November 2026. Your applicable international application route and matching tuition remain awaiting verification.",
+      "source_keys": [
+        "dublin_song",
+        "dublin_perf",
+        "dublin_prod",
+        "tu961",
+        "cao_2027",
+        "cao_october_notice"
+      ],
+      "prior_reason_history": [
+        "Stored duration differs from official candidate duration.",
+        "Awarded by TU Dublin; page price has no independently established intake academic year.",
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "Destination country and currency must be scoped independently of the parent UK university before comparison/import.",
+        "Official TU Dublin-validated honours route is four years full-time. Correct the stored three-year duration. EUR13,500 annual international fee is published without an exact intake/academic year on the fee page. Country-aware IE routing and year binding are required before fee import.",
+        "The four-year full-time TU Dublin route correction is already applied and IE routing exists. Published EUR13500 annual fee still has no independently established academic year; retain fee-year confirmation only alongside exact pathway mapping. Do not use copyright or general academic calendar as fee-year evidence."
+      ],
+      "next_action": "Recheck CAO/TU961 on or after 5 November and separately confirm the applicable international route. Opening date alone must not activate fees."
+    },
+    {
+      "course_id": "C_UK010_92",
+      "current_expected_course": {
+        "title": "BA (Hons) Commercial Modern Music (Performance) (Dublin)",
+        "level": "UG",
+        "is_active": true,
+        "course_url": "https://www.bimm.ie/courses/ba-hons-commercial-modern-music/",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "4 Years",
+        "location": "Dublin Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "BA (Hons) Commercial Modern Music (Performance) (Dublin)",
+      "group": "dublin_tu961",
+      "classification": "cao_opening_future_non_eu_window_unconfirmed",
+      "application_status": "cao_route_not_yet_open_international_window_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "The linked CAO application route is scheduled to open on 5 November 2026. Your applicable international application route and matching tuition remain awaiting verification.",
+      "source_keys": [
+        "dublin_song",
+        "dublin_perf",
+        "dublin_prod",
+        "tu961",
+        "cao_2027",
+        "cao_october_notice"
+      ],
+      "prior_reason_history": [
+        "Stored duration differs from official candidate duration.",
+        "Awarded by TU Dublin; page price has no independently established intake academic year.",
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "Destination country and currency must be scoped independently of the parent UK university before comparison/import.",
+        "Official TU Dublin-validated honours route is four years full-time. Correct the stored three-year duration. EUR13,500 annual international fee is published without an exact intake/academic year on the fee page. Country-aware IE routing and year binding are required before fee import.",
+        "The four-year full-time TU Dublin route correction is already applied and IE routing exists. Published EUR13500 annual fee still has no independently established academic year; retain fee-year confirmation only alongside exact pathway mapping. Do not use copyright or general academic calendar as fee-year evidence."
+      ],
+      "next_action": "Recheck CAO/TU961 on or after 5 November and separately confirm the applicable international route. Opening date alone must not activate fees."
+    },
+    {
+      "course_id": "C_UK010_93",
+      "current_expected_course": {
+        "title": "BA (Hons) Commercial Modern Music (Production) (Dublin)",
+        "level": "UG",
+        "is_active": true,
+        "course_url": "https://www.bimm.ie/courses/ba-hons-commercial-modern-music-production/",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "4 Years",
+        "location": "Dublin Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "BA (Hons) Commercial Modern Music (Production) (Dublin)",
+      "group": "dublin_tu961",
+      "classification": "cao_opening_future_non_eu_window_unconfirmed",
+      "application_status": "cao_route_not_yet_open_international_window_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "The linked CAO application route is scheduled to open on 5 November 2026. Your applicable international application route and matching tuition remain awaiting verification.",
+      "source_keys": [
+        "dublin_song",
+        "dublin_perf",
+        "dublin_prod",
+        "tu961",
+        "cao_2027",
+        "cao_october_notice"
+      ],
+      "prior_reason_history": [
+        "Stored duration differs from official candidate duration.",
+        "Awarded by TU Dublin; page price has no independently established intake academic year.",
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "Destination country and currency must be scoped independently of the parent UK university before comparison/import.",
+        "Official TU Dublin-validated honours route is four years full-time. Correct the stored three-year duration. EUR13,500 annual international fee is published without an exact intake/academic year on the fee page. Country-aware IE routing and year binding are required before fee import.",
+        "The four-year full-time TU Dublin route correction is already applied and IE routing exists. Published EUR13500 annual fee still has no independently established academic year; retain fee-year confirmation only alongside exact pathway mapping. Do not use copyright or general academic calendar as fee-year evidence."
+      ],
+      "next_action": "Recheck CAO/TU961 on or after 5 November and separately confirm the applicable international route. Opening date alone must not activate fees."
+    },
+    {
+      "course_id": "C_UK010_94",
+      "current_expected_course": {
+        "title": "Foundation Diploma in Professional Musicianship (Dublin)",
+        "level": "UG",
+        "is_active": true,
+        "course_url": "www.bimm.ie",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "1 Year",
+        "location": "Dublin Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "Foundation Diploma in Professional Musicianship (Dublin)",
+      "group": "dublin_other",
+      "classification": "dated_current_application_window_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "dublin_apply",
+        "dublin_diploma_perf",
+        "dublin_diploma_prod",
+        "dublin_ma"
+      ],
+      "prior_reason_history": [
+        "Instrumental/singing pathway or Songwriting must be selected; nominal credits 60 CATS/30 ECTS, not a full-time BA foundation year.",
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "Destination country and currency must be scoped independently of the parent UK university before comparison/import.",
+        "Official foundation diploma is one year part-time, not a full-time BA foundation year. Preserve diploma qualification in metadata; fee page publishes EUR10,950 course fee and EUR300 acceptance deposit without a cohort-specific year. Professional Musicianship also requires instrumental/singing vs Songwriting pathway selection."
+      ],
+      "next_action": "Obtain a dated exact diploma/MA admissions window and select the correct mode/pathway before evaluating fee/funding terms."
+    },
+    {
+      "course_id": "C_UK010_95",
+      "current_expected_course": {
+        "title": "Foundation Diploma in Music and Audio Production (Dublin)",
+        "level": "UG",
+        "is_active": true,
+        "course_url": "www.bimm.ie",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "1 Year",
+        "location": "Dublin Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "Foundation Diploma in Music and Audio Production (Dublin)",
+      "group": "dublin_other",
+      "classification": "dated_current_application_window_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "dublin_apply",
+        "dublin_diploma_perf",
+        "dublin_diploma_prod",
+        "dublin_ma"
+      ],
+      "prior_reason_history": [
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "Destination country and currency must be scoped independently of the parent UK university before comparison/import.",
+        "Official foundation diploma is one year part-time, not a full-time BA foundation year. Preserve diploma qualification in metadata; fee page publishes EUR10,950 course fee and EUR300 acceptance deposit without a cohort-specific year. Professional Musicianship also requires instrumental/singing vs Songwriting pathway selection."
+      ],
+      "next_action": "Obtain a dated exact diploma/MA admissions window and select the correct mode/pathway before evaluating fee/funding terms."
+    },
+    {
+      "course_id": "C_UK010_96",
+      "current_expected_course": {
+        "title": "MA Popular Music Practice (Dublin)",
+        "level": "PG",
+        "is_active": true,
+        "course_url": "www.bimm.ie",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "1 Year",
+        "location": "Dublin Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "MA Popular Music Practice (Dublin)",
+      "group": "dublin_other",
+      "classification": "dated_current_application_window_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "dublin_apply",
+        "dublin_diploma_perf",
+        "dublin_diploma_prod",
+        "dublin_ma"
+      ],
+      "prior_reason_history": [
+        "Fee page not tied to exact intake year/mode; do not apply full-time amount to two-year part-time option.",
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "Destination country and currency must be scoped independently of the parent UK university before comparison/import.",
+        "MA is one year full-time or two years part-time. Stored one-year duration points to FT, but exact cohort fee-year/mode must be confirmed before using EUR16,950 annually. Creative Futures is conditional; EUR300 foundation/business deposit is not automatically applicable to this MA."
+      ],
+      "next_action": "Obtain a dated exact diploma/MA admissions window and select the correct mode/pathway before evaluating fee/funding terms."
+    },
+    {
+      "course_id": "C_UK010_97",
+      "current_expected_course": {
+        "title": "MA Creative Music Production (Berlin)",
+        "level": "PG",
+        "is_active": true,
+        "course_url": "www.bimm-institute.de",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "1 Year",
+        "location": "Berlin Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "MA Creative Music Production (Berlin)",
+      "group": "berlin_creative_ma",
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "uk_pmp",
+        "berlin_catalogue"
+      ],
+      "prior_reason_history": [
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "MA Creative Music Production is not proven equivalent to MA Popular Music Practice production specialism.",
+        "Destination country and currency must be scoped independently of the parent UK university before comparison/import.",
+        "MA Creative Music Production is not established as an official renamed MA Popular Music Practice production specialism. Keep the named award unresolved rather than transferring a related MA price."
+      ],
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    {
+      "course_id": "C_UK010_98",
+      "current_expected_course": {
+        "title": "BA (Hons) Musical Theatre (Brighton - Jan Start)",
+        "level": "UG",
+        "is_active": true,
+        "course_url": "www.performerscollege.co.uk",
+        "start_month": "January",
+        "start_year": 2026,
+        "intake_months": "January",
+        "duration": "3 Years",
+        "location": "Brighton Campus",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "BA (Hons) Musical Theatre (Brighton - Jan Start)",
+      "group": "january_starts",
+      "classification": "january_intake_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "uk_admissions",
+        "uk_pmp",
+        "theatre",
+        "performers_2027"
+      ],
+      "prior_reason_history": [
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "Exact January intake not found; September availability does not verify January.",
+        "No exact matched international fee approved; related-course or legacy amounts cannot substitute.",
+        "Exact January intake remains unestablished. Semester dates containing January are not admissions starts. September routes already exist in the inventory; changing to September could create a duplicate and is not a supported correction.",
+        "This pass reassessed retained evidence; fresh exact-route web retrieval was incomplete. This is not proof that the university has no published evidence."
+      ],
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    },
+    {
+      "course_id": "C_UK010_99",
+      "current_expected_course": {
+        "title": "BMus (Hons) Popular Music Performance (Vocals) (Online)",
+        "level": "UG",
+        "is_active": true,
+        "course_url": "www.bimm.ac.uk",
+        "start_month": "September",
+        "start_year": 2026,
+        "intake_months": "September",
+        "duration": "3 Years",
+        "location": "Distance Learning",
+        "work_placement": false,
+        "ucas_cao_code": ""
+      },
+      "historical_stored_title": "BMus (Hons) Popular Music Performance (Vocals) (Online)",
+      "group": "online_degrees",
+      "classification": "identity_campus_or_delivery_unconfirmed",
+      "application_status": "exact_route_intake_unconfirmed",
+      "exact_current_open_intake_confirmed": false,
+      "fee_funding_investigation_allowed": false,
+      "fee_import_approved": false,
+      "registration_message": "An open intake for this exact course, campus and study option has not yet been verified. Current tuition, scholarship deductions and deposit quotes remain unavailable.",
+      "source_keys": [
+        "uk_catalogue",
+        "online_short"
+      ],
+      "prior_reason_history": [
+        "Related course only: exact stored qualification/top-up/online route is not established; no fee transfer.",
+        "Stored campus/delivery is not listed for this candidate.",
+        "Exact course-specific intake year/admissions option not yet established; common calendar is context, not selected-option proof.",
+        "Potential duplicate pair C_UK010_62, C_UK010_99; compare full identity and links before retiring either.",
+        "No exact matched international fee approved; related-course or legacy amounts cannot substitute.",
+        "The two export records match apart from identifiers/timestamps. Exact online BMus degree remains unestablished; BIMM Pro short-course certificates do not establish this award. Check references before retiring a duplicate; do not import a campus fee or infer permanent course closure.",
+        "This pass reassessed retained evidence; fresh exact-route web retrieval was incomplete. This is not proof that the university has no published evidence.",
+        "The two export records match apart from identifiers/timestamps. Exact online BMus degree remains unestablished; BIMM Pro short-course certificates do not establish this award. Check references before retiring a duplicate; do not import a campus fee or infer permanent course closure. Both remain active. A matching export is insufficient for retirement without reference checks; online catalogue snippets must be attributed to the exact degree card, not neighbouring courses."
+      ],
+      "next_action": "Obtain official confirmation of the exact award, campus, delivery mode and current open intake before fee/funding review."
+    }
+  ],
+  "source_observations": {
+    "uk_catalogue": {
+      "url": "https://www.bimm.ac.uk/course-finder/",
+      "web_reference": "turn12view0",
+      "reviewed_on": "2026-10-31",
+      "access_method": "official_web_retrieval",
+      "finding": "Current music catalogue lists named campus degrees and three CertHE pathways; it does not establish the stored online degrees or generic top-up identities.",
+      "observation_sha256": "20d1deb820ca54a09c1dfc5c2ddb46f27380c8556c5b025e2397923fa395ee15"
+    },
+    "partnerships": {
+      "url": "https://www.bimm.ac.uk/international/partnerships/",
+      "web_reference": "turn19view0",
+      "reviewed_on": "2026-10-31",
+      "access_method": "official_web_retrieval",
+      "finding": "Named partner progression agreements include specified Level 5/6 entry and stand-alone top-ups. They do not establish an unrestricted, dated intake for the four generic stored music top-up records.",
+      "observation_sha256": "f89b61083bc96e06872711ae6ebad58a8f2eb0273c810b86486c0f49d6010558"
+    },
+    "uk_admissions": {
+      "url": "https://www.bimm.ac.uk/how-to-apply/applications/",
+      "web_reference": "turn11search2",
+      "reviewed_on": "2026-10-31",
+      "access_method": "official_web_retrieval",
+      "finding": "Published admissions guidance mixes 2027 placeholders and 2026 postgraduate text. It does not verify a January 2027 Popular Music Practice cohort.",
+      "observation_sha256": "fb2af76bb6f2d625dbd96d4a7dda7610d928f945bc25d8150fa06bdcc1ba98e4"
+    },
+    "uk_pmp": {
+      "url": "https://www.bimm.ac.uk/courses/ma-popular-music-practice/",
+      "web_reference": "turn14view0",
+      "reviewed_on": "2026-10-31",
+      "access_method": "official_web_retrieval",
+      "finding": "Named MA permits full-time or part-time campus study, with Production as a specialism. Neither the stored January start nor a separately named Creative Music Production MA is established.",
+      "observation_sha256": "e78ca78d37f2e9f04c7205a7de988edd0d7c71a088d499283cb5c066a8b453fd"
+    },
+    "learning": {
+      "url": "https://www.bimm.ac.uk/courses/ma-learning-teaching-creative-industries/",
+      "web_reference": "turn14view1",
+      "reviewed_on": "2026-10-31",
+      "access_method": "official_web_retrieval",
+      "finding": "Current course identifies Brighton/Bristol delivery and mode/pathway choices; stored London delivery is not established.",
+      "observation_sha256": "af77a761ecef3ac2b0991a8db162c81ba97904dd6a4a67c6e484aa3361f256b1"
+    },
+    "business": {
+      "url": "https://www.bimm.ac.uk/courses/ma-business-for-the-creative-industries/",
+      "web_reference": "turn14view2",
+      "reviewed_on": "2026-10-31",
+      "access_method": "official_web_retrieval",
+      "finding": "Generic MA Business for the Creative Industries advertises September 2027 applications. The four stored award/pathway identities are not proven equivalent by this wording.",
+      "observation_sha256": "8da3015dfd0812456972cc012ab7c19b203021a22a1af7ba3598b2839d9d3988"
+    },
+    "performers": {
+      "url": "https://performerscollege.ac.uk/course-finder/",
+      "web_reference": "turn19view2",
+      "reviewed_on": "2026-10-31",
+      "access_method": "official_web_retrieval",
+      "finding": "Current performing-arts catalogue distinguishes honours degrees, professional diplomas, postgraduate programmes and short courses; a module or related course cannot establish an exact different BA award.",
+      "observation_sha256": "85b818e758292f3d8823c6ce242cfde84f124d58484f9bceaef721ccdb25dc29"
+    },
+    "theatre": {
+      "url": "https://performerscollege.ac.uk/courses/ba-hons-musical-theatre/",
+      "web_reference": "turn18view0",
+      "reviewed_on": "2026-10-31",
+      "access_method": "official_web_retrieval",
+      "finding": "Musical Theatre is delivered at Brighton/Manchester. This does not establish stored Essex delivery or a January Brighton cohort.",
+      "observation_sha256": "606b7403f0eabd34e3474588f9c1749fe57aa23d2fef82178ddfd14da18bf34e"
+    },
+    "theatre_dance": {
+      "url": "https://performerscollege.ac.uk/courses/ba-hons-musical-theatre-dance/",
+      "web_reference": "turn18view1",
+      "reviewed_on": "2026-10-31",
+      "access_method": "official_web_retrieval",
+      "finding": "Musical Theatre and Dance is delivered at Birmingham/Essex; the stored Manchester combination remains unmatched.",
+      "observation_sha256": "1673a7357d14f18acaefdea2c6c1ce8b72f42b0ebfd612c3882d486b0e33e7b1"
+    },
+    "performers_2027": {
+      "url": "https://performerscollege.ac.uk/ucas/",
+      "web_reference": "turn11search3",
+      "reviewed_on": "2026-10-31",
+      "access_method": "official_web_retrieval",
+      "finding": "September 2027 applications are advertised for named performing-arts routes; this is not a January intake confirmation.",
+      "observation_sha256": "53d98221752d0f223e274ed7620f400ad0e5ee7c8282176135d0bb975b50d6f3"
+    },
+    "film_topup": {
+      "url": "https://www.metfilmschool.ac.uk/courses/undergraduate/ba-filmmaking-top-up/",
+      "web_reference": "turn14view3",
+      "reviewed_on": "2026-10-31",
+      "access_method": "official_web_retrieval",
+      "finding": "Dated 2027 Filmmaking Top-Up options identify Birmingham, Brighton, Manchester and Berlin, rather than the stored London campus.",
+      "observation_sha256": "6ab51a08edb281c5649da9327b731515f1158a3cede6e11807d570bc8895e813"
+    },
+    "certhe_music": {
+      "url": "https://www.bimm.ac.uk/courses/cert-he-popular-music-performance/",
+      "web_reference": "turn19view1",
+      "reviewed_on": "2026-10-31",
+      "access_method": "official_web_retrieval",
+      "finding": "Course specification distinguishes performance, songwriting and production CertHE Music exit pathways; generic stored CertHE Music still needs an exact selected pathway/cohort.",
+      "observation_sha256": "29ef7e0d6b52bede211bed51ad48f3615a0d223d77700cad7ae83fe88c066d00"
+    },
+    "metstudios": {
+      "url": "https://www.metstudios.ac.uk/courses/",
+      "web_reference": "turn22view2",
+      "reviewed_on": "2026-10-31",
+      "access_method": "official_web_retrieval",
+      "finding": "Current course catalogue lists game degrees and a short course. The BA Animation URL redirects here; that alone is not proof of permanent closure or a London 2027 intake.",
+      "observation_sha256": "ebef0bff94c288cd0e9c1e23681e0fe0b8c71fa1c5d5365de3e253b8442df39b"
+    },
+    "animation_redirect": {
+      "url": "https://www.metstudios.ac.uk/courses/undergraduate/ba-animation/",
+      "web_reference": "turn21view1",
+      "reviewed_on": "2026-10-31",
+      "access_method": "official_web_retrieval",
+      "finding": "Requested BA Animation page redirects to the general course catalogue, not an exact dated London course.",
+      "redirected_to": "https://www.metstudios.ac.uk/courses/",
+      "observation_sha256": "9ef6b55909ff59437d58d3eab3b6036537aeddd64473390a48907ff236c9e8fd"
+    },
+    "metstudios_2027": {
+      "url": "https://www.metstudios.ac.uk/ucas/",
+      "web_reference": "turn11search4",
+      "reviewed_on": "2026-10-31",
+      "access_method": "official_web_retrieval",
+      "finding": "2027 application advice identifies Brighton games degrees; it cannot certify the stored London Animation or CertHE award.",
+      "observation_sha256": "629900f15833c93e07f93922ccc61ba5a3829c74db5d78883668ab0368f96e23"
+    },
+    "dfp_course": {
+      "url": "https://www.metfilmschool.ac.uk/courses/undergraduate/ba-digital-film-practice/",
+      "web_reference": "turn15view0",
+      "reviewed_on": "2026-10-31",
+      "access_method": "official_web_retrieval",
+      "finding": "Current London programme is integrated post-production, code BDPP. VFX content does not establish the separate stored BDVF award.",
+      "observation_sha256": "78e175085b8a2f95b9289d200ebdfe4bf5be759a94e6395ea2369119f65b7567"
+    },
+    "dfp_guide": {
+      "url": "https://www.metfilmschool.ac.uk/ucas/",
+      "web_reference": "turn21view4",
+      "reviewed_on": "2026-10-31",
+      "access_method": "official_web_retrieval",
+      "finding": "Guide still lists separate BDVF and BDPP codes; inconsistent named-route evidence is retained.",
+      "observation_sha256": "d568b3e01f43faed59559079baf0bf0daa8417a5e72f39c6993e7c2333596b17"
+    },
+    "dfp_redirect": {
+      "url": "https://www.metfilmschool.ac.uk/courses/undergraduate/ba-digital-film-practice-visual-effects/",
+      "web_reference": "turn22view0",
+      "reviewed_on": "2026-10-31",
+      "access_method": "official_web_retrieval",
+      "finding": "VFX-specific link redirects to the integrated BDPP course page; no unambiguous separate VFX cohort is established.",
+      "redirected_to": "https://www.metfilmschool.ac.uk/courses/undergraduate/ba-digital-film-practice/",
+      "observation_sha256": "24155589cd8f707ee29e01b4987ff9316172c3eb35c144f25e584c4e91942f70"
+    },
+    "dfp_ucas": {
+      "url": "https://www.ucas.com/explore/courses/03dc4c6e-f881-4527-9337-1f53cfe02f44/course",
+      "web_reference": "turn22view1",
+      "reviewed_on": "2026-10-31",
+      "access_method": "official_web_retrieval",
+      "finding": "UCAS lists the integrated Digital Film Practice London course for September 2027. This is a related route, not proof of an independent BDVF offer.",
+      "observation_sha256": "88a978d36db2b0b73b8cbe305abe70f0c163d33f2ca9b677af643d14f4fcc6e9"
+    },
+    "berlin_apply": {
+      "url": "https://www.bimm-university.de/how-to-apply/",
+      "web_reference": "turn12view1",
+      "reviewed_on": "2026-10-31",
+      "access_method": "official_web_retrieval",
+      "finding": "The dated admissions notice remains 2026, with a recommended 12 August 2026 deadline. An undated general September invitation does not establish 2027 availability.",
+      "observation_sha256": "248d08a856d41c10e6fb8969a0a54b33da52424bc19e2251e7caada58b720a52"
+    },
+    "berlin_catalogue": {
+      "url": "https://www.bimm-university.de/course-finder/",
+      "web_reference": "turn12view2",
+      "reviewed_on": "2026-10-31",
+      "access_method": "official_web_retrieval",
+      "finding": "Berlin catalogue lists music degrees and MA Popular Music Practice, but listing a route does not establish that its next dated application cycle is open.",
+      "observation_sha256": "4009a0dfe36905812cba25940d77624278e475eb0087e8f55c4c29b61fd55c5c"
+    },
+    "dublin_catalogue": {
+      "url": "https://www.bimm.ie/course-finder/",
+      "web_reference": "turn13search1",
+      "reviewed_on": "2026-10-31",
+      "access_method": "official_web_retrieval",
+      "finding": "Dublin catalogue distinguishes named degrees, diplomas and short courses; a new 2027 short course cannot date all other course cards.",
+      "observation_sha256": "090ada8f89994bb3341cc67afb2c6a489e922935b7a9ddbbec7b3a98d52ce3b1"
+    },
+    "dublin_apply": {
+      "url": "https://www.bimm.ie/how-to-apply/",
+      "web_reference": "turn12view3",
+      "reviewed_on": "2026-10-31",
+      "access_method": "official_web_retrieval",
+      "finding": "Admissions guidance retains 2026 CAO/business wording. Foundation diplomas open from November without an exact year; this is not evidence they are already open on 31 October 2026.",
+      "observation_sha256": "1f4ba749b279c4931b5797748856c777f28bc122f08f9a8ea17c0d3f412a6dd0"
+    },
+    "dublin_song": {
+      "url": "https://www.bimm.ie/courses/ba-hons-commercial-modern-music-songwriting/",
+      "web_reference": "turn16view0",
+      "reviewed_on": "2026-10-31",
+      "access_method": "official_web_retrieval",
+      "finding": "Songwriting route identifies TU961, Dublin, full-time four years and links to TU Dublin; no separate current international window is established.",
+      "observation_sha256": "2e93febc7d3233e5107d436c501636b24a5861170c63031acd85cfa4e1bb3c2b"
+    },
+    "dublin_perf": {
+      "url": "https://www.bimm.ie/courses/ba-hons-commercial-modern-music/",
+      "web_reference": "turn16view1",
+      "reviewed_on": "2026-10-31",
+      "access_method": "official_web_retrieval",
+      "finding": "Instrument/vocal Commercial Modern Music identifies TU961 and four-year full-time study, with the awarding-university application link.",
+      "observation_sha256": "b97f8b931ed13d49bf2f0c8ee311ecaace7df2286087d033bff3e87c7677484f"
+    },
+    "dublin_prod": {
+      "url": "https://www.bimm.ie/courses/ba-hons-commercial-modern-music-production/",
+      "web_reference": "turn21view3",
+      "reviewed_on": "2026-10-31",
+      "access_method": "official_web_retrieval",
+      "finding": "Production pathway identifies TU961 and four-year full-time study, with an awarding-university application link.",
+      "observation_sha256": "26c7a903dbd8cc3f4cc09c9b2272386b0eca25267ae7d61c4d2df0e2652068b0"
+    },
+    "tu961": {
+      "url": "https://www.tudublin.ie/study/undergraduate/courses/commercial-modern-music-tu961/",
+      "web_reference": "turn17view2",
+      "reviewed_on": "2026-10-31",
+      "access_method": "official_web_retrieval",
+      "finding": "Awarding-university course page identifies Commercial Modern Music, TU961, with Irish/EU CAO application links. This does not establish a separate open non-EU 2027 application route.",
+      "observation_sha256": "0ae430b1c7263c4a02b951591b9d315a070205d199941e817f62c7e2e10acb5a"
+    },
+    "cao_2027": {
+      "url": "https://www.cao.ie/",
+      "web_reference": "turn18search4",
+      "reviewed_on": "2026-10-31",
+      "access_method": "official_web_retrieval",
+      "finding": "CAO states the 2027 application form opens on 5 November at noon, after this assessment date. This applies to the CAO route and does not decide separate non-EU admission eligibility.",
+      "observation_sha256": "267c3cca692ad65884bbdb1e96e87f5804e00eb3c2094c261ba35fa842445ae8"
+    },
+    "cao_october_notice": {
+      "url": "https://www2.cao.ie/schools_corr/2026/October-2026-GC-email.html",
+      "web_reference": "turn18search1",
+      "reviewed_on": "2026-10-31",
+      "access_method": "official_web_retrieval",
+      "finding": "Dated 2 October 2026 notice confirms the 2027 application season starts at noon on 5 November.",
+      "observation_sha256": "d43c50f46d0a34ccb90f2cddd7f2a9962711117179f53ed616524c73143ff0d9"
+    },
+    "dublin_diploma_perf": {
+      "url": "https://www.bimm.ie/courses/foundation-diploma-professional-musicianship/",
+      "web_reference": "turn17view0",
+      "reviewed_on": "2026-10-31",
+      "access_method": "official_web_retrieval",
+      "finding": "Professional Musicianship foundation diploma is one year part-time, with exact pathway selection still needed; it is not a BA foundation year.",
+      "observation_sha256": "478a8e45334e6d589465bc12fe2b6260438ca075ccd488b0445848d9f363edc4"
+    },
+    "dublin_diploma_prod": {
+      "url": "https://www.bimm.ie/courses/foundation-diploma-music-audio-production/",
+      "web_reference": "turn17view1",
+      "reviewed_on": "2026-10-31",
+      "access_method": "official_web_retrieval",
+      "finding": "Music and Audio Production foundation diploma is one year part-time; the course page does not date a currently open 2027 registration window.",
+      "observation_sha256": "b38897b10a6c3894d7f2827ef04514f653248b8863d06b9e169015af3032c331"
+    },
+    "dublin_ma": {
+      "url": "https://www.bimm.ie/courses/ma-popular-music-practice/",
+      "web_reference": "turn16view2",
+      "reviewed_on": "2026-10-31",
+      "access_method": "official_web_retrieval",
+      "finding": "Dublin MA Popular Music Practice supports one-year full-time/two-year part-time routes, but no dated open 2027 option is established.",
+      "observation_sha256": "bd2ff5ea1392d39a7482b5be56e2089b3a528777aad400bab1bb92dfab2fcc3d"
+    },
+    "online_short": {
+      "url": "https://www.bimm.ac.uk/document/bimm-pro-online-short-course-vocal-production/?v=1713874879",
+      "web_reference": "turn20search8",
+      "reviewed_on": "2026-10-31",
+      "access_method": "official_web_retrieval",
+      "finding": "Published BIMM Pro online training is an eight-week short course. It does not establish the stored online BA/BMus awards.",
+      "scope": "related_short_course_only_not_degree_evidence",
+      "observation_sha256": "157de0937505913ddfbff76e09858297d82580b395cf39f169fe17e7c3dce26f"
+    }
+  },
+  "retrieval_limitations": [
+    {
+      "url": "https://www.metstudios.ac.uk/course-finder/",
+      "outcome": "web_tool_inaccessible",
+      "effect": "Used the actual course catalogue linked from the official homepage."
+    },
+    {
+      "url": "https://www.metstudios.ac.uk/courses/undergraduate/cert-he-animation/",
+      "outcome": "web_tool_inaccessible",
+      "effect": "No closure inferred; exact London CertHE remains unconfirmed."
+    }
+  ],
+  "database_changes": false,
+  "combined_register_changed": false,
+  "permanent_closures_inferred": 0,
+  "automatic_year_rollovers": 0,
+  "fees_carried_forward": 0,
+  "notes": [
+    "No newly supported exact open intake passed the gate in this batch; no further fee/funding investigation or import is approved.",
+    "Related upcoming programmes are recorded as leads, not silently substituted for mismatched stored routes.",
+    "CAO opening applies to its application route, not blanket international eligibility.",
+    "Original 33 past-intake verified scopes and the 4 unverified Berlin records in this batch are distinct sets.",
+    "BIMM remains in progress. This assessment does not update the combined register."
+  ]
+}

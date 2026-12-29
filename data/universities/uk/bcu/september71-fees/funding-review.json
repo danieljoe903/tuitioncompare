@@ -1,0 +1,228 @@
+{
+  "assessment_date": "2026-11-03",
+  "scope_course_ids": [
+    "C_BCU012_01",
+    "C_UK012_01",
+    "C_UK012_02",
+    "C_UK012_03",
+    "C_UK012_04",
+    "C_UK012_05",
+    "C_UK012_06",
+    "C_UK012_07",
+    "C_UK012_08",
+    "C_UK012_09",
+    "C_UK012_10",
+    "C_UK012_11",
+    "C_UK012_113",
+    "C_UK012_12",
+    "C_UK012_121",
+    "C_UK012_126",
+    "C_UK012_127",
+    "C_UK012_128",
+    "C_UK012_129",
+    "C_UK012_130",
+    "C_UK012_132",
+    "C_UK012_14",
+    "C_UK012_144",
+    "C_UK012_145",
+    "C_UK012_147",
+    "C_UK012_148",
+    "C_UK012_15",
+    "C_UK012_150",
+    "C_UK012_160",
+    "C_UK012_166",
+    "C_UK012_167",
+    "C_UK012_168",
+    "C_UK012_170",
+    "C_UK012_18",
+    "C_UK012_20",
+    "C_UK012_21",
+    "C_UK012_24",
+    "C_UK012_25",
+    "C_UK012_29",
+    "C_UK012_30",
+    "C_UK012_32",
+    "C_UK012_34",
+    "C_UK012_37",
+    "C_UK012_38",
+    "C_UK012_41",
+    "C_UK012_42",
+    "C_UK012_45",
+    "C_UK012_47",
+    "C_UK012_48",
+    "C_UK012_49",
+    "C_UK012_52",
+    "C_UK012_54",
+    "C_UK012_57",
+    "C_UK012_59",
+    "C_UK012_60",
+    "C_UK012_61",
+    "C_UK012_63",
+    "C_UK012_66",
+    "C_UK012_67",
+    "C_UK012_69",
+    "C_UK012_71",
+    "C_UK012_72",
+    "C_UK012_73",
+    "C_UK012_76",
+    "C_UK012_77",
+    "C_UK012_78",
+    "C_UK012_79",
+    "C_UK012_80",
+    "C_UK012_95",
+    "C_UK012_96",
+    "C_UK012_99"
+  ],
+  "academic_year": "2027/28",
+  "intake": "September 2027",
+  "confirmed_applicant_awards": 0,
+  "scholarship_deductions_inferred": 0,
+  "numeric_applicant_deposit_quotes": 0,
+  "international_scholarships": {
+    "source_keys": [
+      "b72f6e32ee3c725c",
+      "311a56fd8457f997"
+    ],
+    "status": "September2027_not_covered_by_published_2026_27_terms",
+    "prior_cohort_context": "Current UG scheme splits GBP5,000 across years1/2; current PG scheme offers GBP3,000. Both name September2026/January2027. Neither is approved for these September2027 records.",
+    "deduction_authorized": false
+  },
+  "graduate_scholarship": {
+    "source_key": "00f4795e668cd24e",
+    "candidate_postgraduate_ids": [
+      "C_UK012_121",
+      "C_UK012_160",
+      "C_UK012_47",
+      "C_UK012_48",
+      "C_UK012_49",
+      "C_UK012_52",
+      "C_UK012_54",
+      "C_UK012_57",
+      "C_UK012_59",
+      "C_UK012_60",
+      "C_UK012_61",
+      "C_UK012_63",
+      "C_UK012_66",
+      "C_UK012_67",
+      "C_UK012_69",
+      "C_UK012_71",
+      "C_UK012_76",
+      "C_UK012_77",
+      "C_UK012_78",
+      "C_UK012_79",
+      "C_UK012_80",
+      "C_UK012_95",
+      "C_UK012_96"
+    ],
+    "advertised_percent": "20",
+    "headline_scope": "2026/27 and2027/28",
+    "eligibility_body_scope": "2026/27",
+    "status": "cohort_wording_conflict_requires_BCU_confirmation",
+    "conditions": "Eligible full BCU award, eligible first postgraduate enrolment, self-funded status, course/exclusion and offer/invoice confirmation; pre2012 processing differs.",
+    "stacking": "Larger eligible BCU tuition award only; do not add two tuition awards.",
+    "deduction_authorized": false
+  },
+  "excluded_or_separate_support": [
+    {
+      "scheme": "BCU Travel Bursary",
+      "source_key": "8fac6e0b4c96f60a",
+      "status": "home_fee_status_required_and_travel_cash_not_tuition_discount",
+      "deduction_authorized": false
+    },
+    {
+      "scheme": "Accelerate Travel Bursary",
+      "source_key": "084b319a711a6c88",
+      "status": "home_status_required_and_travel_cash_not_tuition_discount",
+      "deduction_authorized": false
+    },
+    {
+      "scheme": "Henderson Scholarship",
+      "source_key": "afafd3572959123c",
+      "status": "international_students_explicitly_excluded",
+      "deduction_authorized": false
+    },
+    {
+      "scheme": "Sport Scholarship",
+      "source_key": "c6a824115d4fe2e6",
+      "status": "competitive_performance_support_explicitly_not_tuition_discount",
+      "stacking_note": "Sport page permits combination with another BCU scholarship; this is separate from the one-tuition-award rule.",
+      "deduction_authorized": false
+    },
+    {
+      "scheme": "NHS funding / loans",
+      "source_key": "4594508973b3806d",
+      "status": "eligibility_and_2027_28_scope_not_established_for_these_international_applicants; maintenance_and_loans_not_automatic_tuition_deductions",
+      "deduction_authorized": false
+    },
+    {
+      "scheme": "US Federal Loans",
+      "source_key": "13b18dde0e417ea4",
+      "status": "separate_applicant_audition_loan_and_academic_year_checks_required; repayable_loan_not_scholarship_discount",
+      "deduction_authorized": false
+    }
+  ],
+  "deposits": {
+    "source_keys": [
+      "d60631a0b8bde433",
+      "1ca9f2bfbef2b2d9"
+    ],
+    "status": "current_general_regional_guidance_only;September2027_offer_amount_deadline_and_scope_unconfirmed",
+    "gross_fee_basis": true,
+    "tuition_credit_not_extra_fee": true,
+    "policy_context": "Published pre-interview and CAS stages differ by country/region. Some require full gross tuition, others50%; initial payments must be credited from actual receipts.",
+    "conflicts": [
+      "Generic50% language versus regional full-fee requirement",
+      "Punjab/Haryana50% initial amount versus text subtractingGBP1,000",
+      "GBP1,000 subtraction where no actual payment is established",
+      "Nine/ten-week payment enforcement wording"
+    ],
+    "no_january_deadline_rollforward": true,
+    "numeric_quote_authorized": false,
+    "refund_quote_authorized": false
+  },
+  "scholarship_page_questions": [
+    {
+      "question": "Which exact course, September2027 option, fee year, mode, delivery and duration does the offer cover?",
+      "answer_guidance": "Match the captured international option; placements, top-ups and foundation years have separate scopes."
+    },
+    {
+      "question": "What domicile and international admissions category has BCU confirmed?",
+      "answer_guidance": "September2027 international deadlines are not yet published; generic UCAS and PG advice do not replace applicant-specific confirmation."
+    },
+    {
+      "question": "Does the course accept applications, use UCAS, or only collect interest?",
+      "answer_guidance": "International Finance Top-up and MFA Acting currently show register-interest only. BA Acting and Stage Management use different UCAS systems."
+    },
+    {
+      "question": "Has BCU published and confirmed a scholarship covering2027/28 for this offer?",
+      "answer_guidance": "Do not inherit the2026/27 international schemes or saved legacy deductions."
+    },
+    {
+      "question": "Is the applicant an eligible BCU graduate and has BCU resolved the2027/28 eligibility wording?",
+      "answer_guidance": "Headline includes2027/28 but detailed body names2026/27; no20% deduction without clarified scheme and individual confirmation."
+    },
+    {
+      "question": "Is the support a tuition discount, maintenance/travel cash, performance support or a loan?",
+      "answer_guidance": "Only a confirmed tuition reduction may reduce net tuition; travel/sport/loans are not automatic deductions."
+    },
+    {
+      "question": "Does the applicant satisfy fee status, prior-study, course/exclusion and enrolment conditions?",
+      "answer_guidance": "Home-only bursaries and Henderson cannot be assumed for international fee payers."
+    },
+    {
+      "question": "Is another award present and what stacking rule applies to these specific schemes?",
+      "answer_guidance": "Do not stack tuition awards. Sport support has its own combination rule and supplies no tuition discount."
+    },
+    {
+      "question": "What applying-from country/region, actual credited payments, offer deposit balance and deadline has BCU confirmed?",
+      "answer_guidance": "Payment classification differs from domicile. Resolve contradictory wording; no blanket50% amount or invented prior payment."
+    },
+    {
+      "question": "Is the fee still current, and has BCU confirmed open capacity and all audition/interview/CAS stages?",
+      "answer_guidance": "Refresh dated evidence; no deadline-day extension or whole-course total guarantee."
+    }
+  ],
+  "comparison_questions_added": false,
+  "funding_rules_written": false,
+  "deposit_policies_written": false
+}

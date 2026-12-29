@@ -1,0 +1,33 @@
+{
+  "university_id": "UK020",
+  "university": "City St George’s, University of London",
+  "review_date": "2026-12-15",
+  "batch": "11",
+  "database_write_performed": false,
+  "included_course_ids": [
+    "C_UK020_126",
+    "C_UK020_127",
+    "C_UK020_128",
+    "C_UK020_130",
+    "C_UK020_131"
+  ],
+  "included_course_count": 5,
+  "tuition_rows_added_or_updated": 10,
+  "deadline_exclusion_window": "2026-12-15 through 2027-01-10 inclusive. The five routes start September 2027; Bayes applications are rolling and registration is required at least five days before induction. No application/registration date falls in the excluded window. Scholarship deadlines are separate.",
+  "financial_policy": "2027/28 annual HOME and INTL gross tuition is stored. Conditional scholarship options are noted in the review ledger, but no applicant-specific award is confirmed, so scholarship deduction is £0 and net equals gross. Confirmed full-time Bayes deposit is £2,000 for all five routes.",
+  "excluded_or_pending": [
+    "C_UK020_129 remains pending because its claimed January 2027 entry and 2027/28 intake/fee are not confirmed. C_UK020_132–133 retain distinct online February 2027 courses and fees; keep separate for further financial/deadline reconciliation."
+  ],
+  "files": {
+    "courses": "uk020_courses_import.csv",
+    "tuition": "uk020_tuition_import.csv",
+    "verification_ledger": "uk020_course_verification_ledger_batch11.csv"
+  },
+  "courses_sha256": "7dbe45898f4d981f4689fc5ca7ae750e089db8f7a0b85553c0639d73bd631a7f",
+  "tuition_sha256": "bed1868fce69048e085141cc7e8d72600a428a5e05d7646825ebabbe0e2d5377",
+  "ledger_sha256": "4a5e02759e4b67a17a5b172a72a6316eed74be4efebf116d2545a50f267e12e9",
+  "database_import_command": "python manage.py import_uk020_verified_batch11 [--apply]",
+  "importer_sha256": "9b97cbb32bdd530d8cec6b1bb974ead3d5743ceb353de100020b61cdf45c8ecd",
+  "importer_path": "app/scraping/uk/city_st_georges/commands/import_uk020_verified_batch11.py",
+  "django_command_adapter_path": "app/management/commands/import_uk020_verified_batch11.py"
+}

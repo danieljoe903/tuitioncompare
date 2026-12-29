@@ -1,0 +1,3489 @@
+{
+  "university_id": "UK015",
+  "assessed": 10,
+  "assessment_date": "2026-11-08",
+  "expires_on": "2026-11-14",
+  "records": [
+    {
+      "course_id": "C_UK015_42",
+      "before_course": {
+        "course_id": "C_UK015_42",
+        "university_id": "UK015",
+        "subject_id": 33,
+        "title": "BSc (Hons) Computer Science (with Placement Year)",
+        "level": "UG",
+        "overview": "Extended degree with a one-year integrated industry placement in software engineering or IT.",
+        "modules": "Programming, Algorithms, Placement Year, Software Design",
+        "entry_requirements": "UCAS 128 (ABB); IELTS 6.5 (6.0)",
+        "duration": "4 Years",
+        "location": "Uxbridge Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.brunel.ac.uk",
+        "created_at": "2026-03-28T18:15:14.352548+00:00",
+        "updated_at": "2026-03-28T18:15:14.352595+00:00"
+      },
+      "proposed_course": {
+        "course_id": "C_UK015_42",
+        "university_id": "UK015",
+        "subject_id": 33,
+        "title": "BSc (Hons) Computer Science (with Placement Year)",
+        "level": "UG",
+        "overview": "Extended degree with a one-year integrated industry placement in software engineering or IT.",
+        "modules": "Programming, Algorithms, Placement Year, Software Design",
+        "entry_requirements": "UCAS 128 (ABB); IELTS 6.5 (6.0)",
+        "duration": "4 Years",
+        "location": "Uxbridge Campus",
+        "start_year": 2027,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": true,
+        "intake_months": "September",
+        "course_url": "https://www.brunel.ac.uk/study/courses/computer-science-bsc",
+        "created_at": "2026-03-28T18:15:14.352548+00:00",
+        "updated_at": "2026-03-28T18:15:14.352595+00:00"
+      },
+      "changed_course_fields": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "work_placement": {
+          "before": false,
+          "after": true
+        },
+        "course_url": {
+          "before": "www.brunel.ac.uk",
+          "after": "https://www.brunel.ac.uk/study/courses/computer-science-bsc"
+        }
+      },
+      "source_key": "captures/computer-science-bsc",
+      "pinned_facts": {
+        "title": "Computer Science BSc (Hons)",
+        "courseStudyMode": [
+          {
+            "duration": "3 years",
+            "hideFromGlanceBar": false,
+            "mode": "full-time",
+            "startDates": [
+              {
+                "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+                "key": "0/2/24/919/920",
+                "hasChildren": false,
+                "name": "September",
+                "children": []
+              }
+            ]
+          },
+          {
+            "duration": "4 years",
+            "hideFromGlanceBar": false,
+            "mode": "full-time thick-sandwich",
+            "startDates": [
+              {
+                "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+                "key": "0/2/24/919/920",
+                "hasChildren": false,
+                "name": "September",
+                "children": []
+              }
+            ]
+          }
+        ],
+        "startDate": [
+          {
+            "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+            "key": "0/2/24/919/920",
+            "hasChildren": false,
+            "name": "September",
+            "children": []
+          }
+        ],
+        "studyMode": [
+          {
+            "path": "Root/StructuredContent/Courses/StudyMode/Full-Time",
+            "key": "0/2/24/834/837",
+            "hasChildren": false,
+            "name": "Full-Time",
+            "children": []
+          },
+          {
+            "path": "Root/StructuredContent/Courses/StudyMode/Full-Time+Placement",
+            "key": "0/2/24/834/838",
+            "hasChildren": false,
+            "name": "Full-Time+Placement",
+            "children": []
+          }
+        ],
+        "location": [
+          {
+            "location": {
+              "lon": -0.4712289999999939,
+              "lat": 51.5328677
+            },
+            "title": "Brunel University London campus "
+          }
+        ],
+        "level": [
+          {
+            "path": "Root/StructuredContent/Courses/CourseLevel/Undergraduate",
+            "key": "0/2/24/28/43",
+            "hasChildren": false,
+            "name": "Undergraduate",
+            "children": []
+          }
+        ],
+        "applicationLinks": [
+          {
+            "type": "agentLinks",
+            "value": {
+              "internationalCompressedSandwich": null,
+              "internationalFullTime": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=CMPSCI1FTD&code2=0001",
+              "internationalPartTime": null,
+              "internationalThickSandwich": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=CMPSCI1SKD&code2=0001",
+              "internationalThinSandwich": null
+            }
+          }
+        ],
+        "tuitionFees": [
+          {
+            "academicYear": "2027/28",
+            "displayAutomatedFeesYesNo": true,
+            "feeNote": null,
+            "fees": [
+              {
+                "fee": 10050,
+                "feeType": "UG UK / EU",
+                "title": "UG Home - 10050"
+              },
+              {
+                "fee": 17920,
+                "feeType": "UG International",
+                "title": "UG Int - Overseas Low - 17920"
+              }
+            ],
+            "partTimeFeeValueOverrideInt": null,
+            "partTimeFeeValueOverrideUKEU": null,
+            "title": "Computer Science BSc Fees 2027/28"
+          }
+        ],
+        "ucasPGCode": "G402",
+        "ucasPGPlacementCode": "G407",
+        "professionalStartDate": null,
+        "professionalCourseApplicationLinks": [],
+        "professionalFees": null
+      },
+      "qualification": "Computer Science BSc (Hons)",
+      "exact_option": {
+        "start_month": "September",
+        "start_year": 2027,
+        "academic_year": "2027/28",
+        "duration": "4 years",
+        "mode": "full-time thick-sandwich",
+        "work_placement": true,
+        "application_link": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=CMPSCI1SKD&code2=0001",
+        "source_key": "captures/computer-science-bsc",
+        "import_approved": false
+      },
+      "exact_application_link": {
+        "raw_url": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=CMPSCI1SKD&code2=0001",
+        "url": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=CMPSCI1SKD&code2=0001",
+        "option_title": "agentLinks.internationalThickSandwich"
+      },
+      "academic_year": "2027/28",
+      "study_year": 1,
+      "fee_basis": "annual_tuition",
+      "gross_annual_tuition_gbp": "17920.00",
+      "study_mode": "full_time",
+      "delivery": "on_campus",
+      "work_placement": true,
+      "conditional_net_previews": [
+        {
+          "scheme": "eu_ug",
+          "deduction_gbp": "5000.00",
+          "conditional_net_annual_tuition_gbp": "12920.00",
+          "arithmetic_net_before_source_resolution": null,
+          "published_net_if_conflicting": null,
+          "status": "illustrative_if_all_scheme_conditions_confirmed",
+          "applicant_award_confirmed": false,
+          "not_additive": true,
+          "study_year": 1,
+          "placement_year_calculation_approved": false
+        },
+        {
+          "scheme": "beaconhouse_ug",
+          "deduction_gbp": "3584.00",
+          "conditional_net_annual_tuition_gbp": "14336.00",
+          "arithmetic_net_before_source_resolution": null,
+          "published_net_if_conflicting": null,
+          "status": "illustrative_if_all_scheme_conditions_confirmed",
+          "applicant_award_confirmed": false,
+          "not_additive": true,
+          "study_year": 1,
+          "placement_year_calculation_approved": false
+        }
+      ],
+      "scholarship_quote_approved": false,
+      "deposit_quote": null,
+      "legacy_scholarship_inheritance": false,
+      "legacy_deposit_inheritance": false,
+      "requires_separate_intake_approval": true,
+      "requires_separate_placement_flag_approval": true,
+      "import_authorized": false,
+      "portal_application_submitted": false,
+      "application_status": "exact_option_advertised_subject_to_capacity_offer_and_visa",
+      "placement_year_fee_quote": null,
+      "whole_programme_total_quote": null,
+      "future_year_fee_quote": null
+    },
+    {
+      "course_id": "C_UK015_43",
+      "before_course": {
+        "course_id": "C_UK015_43",
+        "university_id": "UK015",
+        "subject_id": null,
+        "title": "BSc (Hons) Business and Management (with Placement Year)",
+        "level": "UG",
+        "overview": "Includes a supervised one-year industry placement to gain professional experience in corporate leadership.",
+        "modules": "Strategic Planning, Marketing, Placement Year, HR Management",
+        "entry_requirements": "UCAS 120 (BBB); IELTS 6.5 (6.0)",
+        "duration": "4 Years",
+        "location": "Uxbridge Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.brunel.ac.uk",
+        "created_at": "2026-03-28T18:15:14.386223+00:00",
+        "updated_at": "2026-03-28T18:15:14.386270+00:00"
+      },
+      "proposed_course": {
+        "course_id": "C_UK015_43",
+        "university_id": "UK015",
+        "subject_id": null,
+        "title": "BSc (Hons) Business and Management (with Placement Year)",
+        "level": "UG",
+        "overview": "Includes a supervised one-year industry placement to gain professional experience in corporate leadership.",
+        "modules": "Strategic Planning, Marketing, Placement Year, HR Management",
+        "entry_requirements": "UCAS 120 (BBB); IELTS 6.5 (6.0)",
+        "duration": "4 Years",
+        "location": "Uxbridge Campus",
+        "start_year": 2027,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": true,
+        "intake_months": "September",
+        "course_url": "https://www.brunel.ac.uk/study/courses/business-and-management-bsc",
+        "created_at": "2026-03-28T18:15:14.386223+00:00",
+        "updated_at": "2026-03-28T18:15:14.386270+00:00"
+      },
+      "changed_course_fields": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "work_placement": {
+          "before": false,
+          "after": true
+        },
+        "course_url": {
+          "before": "www.brunel.ac.uk",
+          "after": "https://www.brunel.ac.uk/study/courses/business-and-management-bsc"
+        }
+      },
+      "source_key": "captures/business-and-management-bsc",
+      "pinned_facts": {
+        "title": "Business and Management BSc (Hons)",
+        "courseStudyMode": [
+          {
+            "duration": "3 years",
+            "hideFromGlanceBar": false,
+            "mode": "full-time",
+            "startDates": [
+              {
+                "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+                "key": "0/2/24/919/920",
+                "hasChildren": false,
+                "name": "September",
+                "children": []
+              }
+            ]
+          },
+          {
+            "duration": "4 years",
+            "hideFromGlanceBar": false,
+            "mode": "full-time thick-sandwich",
+            "startDates": [
+              {
+                "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+                "key": "0/2/24/919/920",
+                "hasChildren": false,
+                "name": "September",
+                "children": []
+              }
+            ]
+          }
+        ],
+        "startDate": [
+          {
+            "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+            "key": "0/2/24/919/920",
+            "hasChildren": false,
+            "name": "September",
+            "children": []
+          }
+        ],
+        "studyMode": [
+          {
+            "path": "Root/StructuredContent/Courses/StudyMode/Full-Time",
+            "key": "0/2/24/834/837",
+            "hasChildren": false,
+            "name": "Full-Time",
+            "children": []
+          },
+          {
+            "path": "Root/StructuredContent/Courses/StudyMode/Full-Time+Placement",
+            "key": "0/2/24/834/838",
+            "hasChildren": false,
+            "name": "Full-Time+Placement",
+            "children": []
+          }
+        ],
+        "location": [
+          {
+            "location": {
+              "lon": -0.4716396331787109,
+              "lat": 51.53256182151333
+            },
+            "title": "Brunel University London Campus"
+          }
+        ],
+        "level": [
+          {
+            "path": "Root/StructuredContent/Courses/CourseLevel/Undergraduate",
+            "key": "0/2/24/28/43",
+            "hasChildren": false,
+            "name": "Undergraduate",
+            "children": []
+          }
+        ],
+        "applicationLinks": [
+          {
+            "type": "agentLinks",
+            "value": {
+              "internationalCompressedSandwich": null,
+              "internationalFullTime": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=BUSMGT1FTD&code2=0001",
+              "internationalPartTime": null,
+              "internationalThickSandwich": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=BUSMGT1SKD&code2=0001",
+              "internationalThinSandwich": null
+            }
+          }
+        ],
+        "tuitionFees": [
+          {
+            "academicYear": "2027/28",
+            "displayAutomatedFeesYesNo": true,
+            "feeNote": null,
+            "fees": [
+              {
+                "fee": 10050,
+                "feeType": "UG UK / EU",
+                "title": "UG Home - 10050"
+              },
+              {
+                "fee": 19895,
+                "feeType": "UG International",
+                "title": "UG Int - Overseas Middle - 19895"
+              }
+            ],
+            "partTimeFeeValueOverrideInt": null,
+            "partTimeFeeValueOverrideUKEU": null,
+            "title": "Business and Management BSc Fees 2027/28"
+          }
+        ],
+        "ucasPGCode": "N100",
+        "ucasPGPlacementCode": "N221",
+        "professionalStartDate": null,
+        "professionalCourseApplicationLinks": [],
+        "professionalFees": null
+      },
+      "qualification": "Business and Management BSc (Hons)",
+      "exact_option": {
+        "start_month": "September",
+        "start_year": 2027,
+        "academic_year": "2027/28",
+        "duration": "4 years",
+        "mode": "full-time thick-sandwich",
+        "work_placement": true,
+        "application_link": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=BUSMGT1SKD&code2=0001",
+        "source_key": "captures/business-and-management-bsc",
+        "import_approved": false
+      },
+      "exact_application_link": {
+        "raw_url": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=BUSMGT1SKD&code2=0001",
+        "url": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=BUSMGT1SKD&code2=0001",
+        "option_title": "agentLinks.internationalThickSandwich"
+      },
+      "academic_year": "2027/28",
+      "study_year": 1,
+      "fee_basis": "annual_tuition",
+      "gross_annual_tuition_gbp": "19895.00",
+      "study_mode": "full_time",
+      "delivery": "on_campus",
+      "work_placement": true,
+      "conditional_net_previews": [
+        {
+          "scheme": "eu_ug",
+          "deduction_gbp": "5000.00",
+          "conditional_net_annual_tuition_gbp": "14895.00",
+          "arithmetic_net_before_source_resolution": null,
+          "published_net_if_conflicting": null,
+          "status": "illustrative_if_all_scheme_conditions_confirmed",
+          "applicant_award_confirmed": false,
+          "not_additive": true,
+          "study_year": 1,
+          "placement_year_calculation_approved": false
+        },
+        {
+          "scheme": "beaconhouse_ug",
+          "deduction_gbp": "3979.00",
+          "conditional_net_annual_tuition_gbp": "15916.00",
+          "arithmetic_net_before_source_resolution": null,
+          "published_net_if_conflicting": null,
+          "status": "illustrative_if_all_scheme_conditions_confirmed",
+          "applicant_award_confirmed": false,
+          "not_additive": true,
+          "study_year": 1,
+          "placement_year_calculation_approved": false
+        }
+      ],
+      "scholarship_quote_approved": false,
+      "deposit_quote": null,
+      "legacy_scholarship_inheritance": false,
+      "legacy_deposit_inheritance": false,
+      "requires_separate_intake_approval": true,
+      "requires_separate_placement_flag_approval": true,
+      "import_authorized": false,
+      "portal_application_submitted": false,
+      "application_status": "exact_option_advertised_subject_to_capacity_offer_and_visa",
+      "placement_year_fee_quote": null,
+      "whole_programme_total_quote": null,
+      "future_year_fee_quote": null
+    },
+    {
+      "course_id": "C_UK015_44",
+      "before_course": {
+        "course_id": "C_UK015_44",
+        "university_id": "UK015",
+        "subject_id": 79,
+        "title": "LLB (Hons) Law (with Placement Year)",
+        "level": "UG",
+        "overview": "Extended qualifying law degree with a one-year integrated professional legal placement.",
+        "modules": "Criminal Law, Contract Law, Placement Year, Public Law",
+        "entry_requirements": "UCAS 128 (ABB); IELTS 6.5 (6.0)",
+        "duration": "4 Years",
+        "location": "Uxbridge Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.brunel.ac.uk",
+        "created_at": "2026-03-28T18:15:14.419521+00:00",
+        "updated_at": "2026-03-28T18:15:14.419549+00:00"
+      },
+      "proposed_course": {
+        "course_id": "C_UK015_44",
+        "university_id": "UK015",
+        "subject_id": 79,
+        "title": "LLB (Hons) Law (with Placement Year)",
+        "level": "UG",
+        "overview": "Extended qualifying law degree with a one-year integrated professional legal placement.",
+        "modules": "Criminal Law, Contract Law, Placement Year, Public Law",
+        "entry_requirements": "UCAS 128 (ABB); IELTS 6.5 (6.0)",
+        "duration": "4 Years",
+        "location": "Uxbridge Campus",
+        "start_year": 2027,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": true,
+        "intake_months": "September",
+        "course_url": "https://www.brunel.ac.uk/study/courses/law-llb",
+        "created_at": "2026-03-28T18:15:14.419521+00:00",
+        "updated_at": "2026-03-28T18:15:14.419549+00:00"
+      },
+      "changed_course_fields": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "work_placement": {
+          "before": false,
+          "after": true
+        },
+        "course_url": {
+          "before": "www.brunel.ac.uk",
+          "after": "https://www.brunel.ac.uk/study/courses/law-llb"
+        }
+      },
+      "source_key": "captures/law-llb",
+      "pinned_facts": {
+        "title": "Law LLB (Hons)",
+        "courseStudyMode": [
+          {
+            "duration": "3 years",
+            "hideFromGlanceBar": false,
+            "mode": "full-time",
+            "startDates": [
+              {
+                "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+                "key": "0/2/24/919/920",
+                "hasChildren": false,
+                "name": "September",
+                "children": []
+              }
+            ]
+          },
+          {
+            "duration": "4 years",
+            "hideFromGlanceBar": false,
+            "mode": "full-time thick-sandwich",
+            "startDates": [
+              {
+                "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+                "key": "0/2/24/919/920",
+                "hasChildren": false,
+                "name": "September",
+                "children": []
+              }
+            ]
+          }
+        ],
+        "startDate": [
+          {
+            "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+            "key": "0/2/24/919/920",
+            "hasChildren": false,
+            "name": "September",
+            "children": []
+          }
+        ],
+        "studyMode": [
+          {
+            "path": "Root/StructuredContent/Courses/StudyMode/Full-Time",
+            "key": "0/2/24/834/837",
+            "hasChildren": false,
+            "name": "Full-Time",
+            "children": []
+          },
+          {
+            "path": "Root/StructuredContent/Courses/StudyMode/Full-Time+Placement",
+            "key": "0/2/24/834/838",
+            "hasChildren": false,
+            "name": "Full-Time+Placement",
+            "children": []
+          }
+        ],
+        "location": [
+          {
+            "location": {
+              "lon": -0.4712289999999939,
+              "lat": 51.5328677
+            },
+            "title": "Brunel University of London Campus"
+          }
+        ],
+        "level": [
+          {
+            "path": "Root/StructuredContent/Courses/CourseLevel/Undergraduate",
+            "key": "0/2/24/28/43",
+            "hasChildren": false,
+            "name": "Undergraduate",
+            "children": []
+          }
+        ],
+        "applicationLinks": [
+          {
+            "type": "agentLinks",
+            "value": {
+              "internationalCompressedSandwich": null,
+              "internationalFullTime": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=LAW2FTD&code2=0001",
+              "internationalPartTime": null,
+              "internationalThickSandwich": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=LAW2SKD&code2=0001",
+              "internationalThinSandwich": null
+            }
+          }
+        ],
+        "tuitionFees": [
+          {
+            "academicYear": "2027/28",
+            "displayAutomatedFeesYesNo": true,
+            "feeNote": null,
+            "fees": [
+              {
+                "fee": 10050,
+                "feeType": "UG UK / EU",
+                "title": "UG Home - 10050"
+              },
+              {
+                "fee": 17920,
+                "feeType": "UG International",
+                "title": "UG Int - Overseas Low - 17920"
+              }
+            ],
+            "partTimeFeeValueOverrideInt": null,
+            "partTimeFeeValueOverrideUKEU": null,
+            "title": "Law LLB Fees 2027/28"
+          }
+        ],
+        "ucasPGCode": "M103",
+        "ucasPGPlacementCode": "M101",
+        "professionalStartDate": null,
+        "professionalCourseApplicationLinks": [],
+        "professionalFees": null
+      },
+      "qualification": "Law LLB (Hons)",
+      "exact_option": {
+        "start_month": "September",
+        "start_year": 2027,
+        "academic_year": "2027/28",
+        "duration": "4 years",
+        "mode": "full-time thick-sandwich",
+        "work_placement": true,
+        "application_link": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=LAW2SKD&code2=0001",
+        "source_key": "captures/law-llb",
+        "import_approved": false
+      },
+      "exact_application_link": {
+        "raw_url": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=LAW2SKD&code2=0001",
+        "url": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=LAW2SKD&code2=0001",
+        "option_title": "agentLinks.internationalThickSandwich"
+      },
+      "academic_year": "2027/28",
+      "study_year": 1,
+      "fee_basis": "annual_tuition",
+      "gross_annual_tuition_gbp": "17920.00",
+      "study_mode": "full_time",
+      "delivery": "on_campus",
+      "work_placement": true,
+      "conditional_net_previews": [
+        {
+          "scheme": "eu_ug",
+          "deduction_gbp": "5000.00",
+          "conditional_net_annual_tuition_gbp": "12920.00",
+          "arithmetic_net_before_source_resolution": null,
+          "published_net_if_conflicting": null,
+          "status": "illustrative_if_all_scheme_conditions_confirmed",
+          "applicant_award_confirmed": false,
+          "not_additive": true,
+          "study_year": 1,
+          "placement_year_calculation_approved": false
+        },
+        {
+          "scheme": "beaconhouse_ug",
+          "deduction_gbp": "3584.00",
+          "conditional_net_annual_tuition_gbp": "14336.00",
+          "arithmetic_net_before_source_resolution": null,
+          "published_net_if_conflicting": null,
+          "status": "illustrative_if_all_scheme_conditions_confirmed",
+          "applicant_award_confirmed": false,
+          "not_additive": true,
+          "study_year": 1,
+          "placement_year_calculation_approved": false
+        }
+      ],
+      "scholarship_quote_approved": false,
+      "deposit_quote": null,
+      "legacy_scholarship_inheritance": false,
+      "legacy_deposit_inheritance": false,
+      "requires_separate_intake_approval": true,
+      "requires_separate_placement_flag_approval": true,
+      "import_authorized": false,
+      "portal_application_submitted": false,
+      "application_status": "exact_option_advertised_subject_to_capacity_offer_and_visa",
+      "placement_year_fee_quote": null,
+      "whole_programme_total_quote": null,
+      "future_year_fee_quote": null
+    },
+    {
+      "course_id": "C_UK015_63",
+      "before_course": {
+        "course_id": "C_UK015_63",
+        "university_id": "UK015",
+        "subject_id": null,
+        "title": "MSc Automotive and Motorsport Engineering",
+        "level": "PG",
+        "overview": "Focusing on vehicle dynamics, propulsion systems, and high-performance vehicle design.",
+        "modules": "Vehicle Dynamics, Propulsion Systems, Advanced CAD, Research Thesis",
+        "entry_requirements": "2.2 Honours (Engineering); IELTS 6.0 (5.5)",
+        "duration": "1 Year",
+        "location": "Uxbridge Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.brunel.ac.uk",
+        "created_at": "2026-03-28T18:15:14.924041+00:00",
+        "updated_at": "2026-03-28T18:15:14.924065+00:00"
+      },
+      "proposed_course": {
+        "course_id": "C_UK015_63",
+        "university_id": "UK015",
+        "subject_id": null,
+        "title": "MSc Automotive and Motorsport Engineering",
+        "level": "PG",
+        "overview": "Focusing on vehicle dynamics, propulsion systems, and high-performance vehicle design.",
+        "modules": "Vehicle Dynamics, Propulsion Systems, Advanced CAD, Research Thesis",
+        "entry_requirements": "2.2 Honours (Engineering); IELTS 6.0 (5.5)",
+        "duration": "1 Year",
+        "location": "Uxbridge Campus",
+        "start_year": 2027,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "https://www.brunel.ac.uk/study/courses/automotive-and-motorsport-engineering-msc",
+        "created_at": "2026-03-28T18:15:14.924041+00:00",
+        "updated_at": "2026-03-28T18:15:14.924065+00:00"
+      },
+      "changed_course_fields": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "course_url": {
+          "before": "www.brunel.ac.uk",
+          "after": "https://www.brunel.ac.uk/study/courses/automotive-and-motorsport-engineering-msc"
+        }
+      },
+      "source_key": "captures/automotive-and-motorsport-engineering-msc",
+      "pinned_facts": {
+        "title": "Automotive and Motorsport Engineering MSc",
+        "courseStudyMode": [
+          {
+            "duration": "1 year",
+            "hideFromGlanceBar": false,
+            "mode": "full-time",
+            "startDates": [
+              {
+                "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+                "key": "0/2/24/919/920",
+                "hasChildren": false,
+                "name": "September",
+                "children": []
+              }
+            ]
+          },
+          {
+            "duration": "2 years with placement year",
+            "hideFromGlanceBar": false,
+            "mode": "full-time",
+            "startDates": [
+              {
+                "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+                "key": "0/2/24/919/920",
+                "hasChildren": false,
+                "name": "September",
+                "children": []
+              }
+            ]
+          },
+          {
+            "duration": "16 months with internship",
+            "hideFromGlanceBar": false,
+            "mode": "full-time",
+            "startDates": [
+              {
+                "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+                "key": "0/2/24/919/920",
+                "hasChildren": false,
+                "name": "September",
+                "children": []
+              }
+            ]
+          }
+        ],
+        "startDate": [
+          {
+            "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+            "key": "0/2/24/919/920",
+            "hasChildren": false,
+            "name": "September",
+            "children": []
+          }
+        ],
+        "studyMode": [
+          {
+            "path": "Root/StructuredContent/Courses/StudyMode/Full-Time",
+            "key": "0/2/24/834/837",
+            "hasChildren": false,
+            "name": "Full-Time",
+            "children": []
+          },
+          {
+            "path": "Root/StructuredContent/Courses/StudyMode/Full-Time+Placement",
+            "key": "0/2/24/834/838",
+            "hasChildren": false,
+            "name": "Full-Time+Placement",
+            "children": []
+          }
+        ],
+        "location": [
+          {
+            "location": {
+              "lon": -0.4716396331787109,
+              "lat": 51.53256182151333
+            },
+            "title": "Brunel University London campus"
+          }
+        ],
+        "level": [
+          {
+            "path": "Root/StructuredContent/Courses/CourseLevel/Postgraduate",
+            "key": "0/2/24/28/44",
+            "hasChildren": false,
+            "name": "Postgraduate",
+            "children": []
+          }
+        ],
+        "applicationLinks": [
+          {
+            "type": "pgLinks",
+            "value": {
+              "linkURL": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=AUMOEN22FTD&code2=0001",
+              "title": "Apply full-time"
+            }
+          },
+          {
+            "type": "pgLinks",
+            "value": {
+              "linkURL": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=AUMOEN22FPD&code2=0001",
+              "title": "Apply full-time with internship"
+            }
+          },
+          {
+            "type": "pgLinks",
+            "value": {
+              "linkURL": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=AUMOEN22EPFPD&code2=0001",
+              "title": "Apply full-time with placement year"
+            }
+          }
+        ],
+        "tuitionFees": [
+          {
+            "academicYear": "2027/28",
+            "displayAutomatedFeesYesNo": true,
+            "feeNote": null,
+            "fees": [
+              {
+                "fee": 12485,
+                "feeType": "PG UK / EU",
+                "title": "PG UK - Home Band 1 - 12485"
+              },
+              {
+                "fee": 25535,
+                "feeType": "PG International",
+                "title": "PG Int - Overseas High  - 25535"
+              }
+            ],
+            "partTimeFeeValueOverrideInt": null,
+            "partTimeFeeValueOverrideUKEU": null,
+            "title": "Automotive and Motorsport Engineering MSc Fees 2027/28"
+          }
+        ],
+        "ucasPGCode": "H330PSAUTMTE",
+        "ucasPGPlacementCode": null,
+        "professionalStartDate": null,
+        "professionalCourseApplicationLinks": [],
+        "professionalFees": null
+      },
+      "qualification": "Automotive and Motorsport Engineering MSc",
+      "exact_option": {
+        "start_month": "September",
+        "start_year": 2027,
+        "academic_year": "2027/28",
+        "duration": "1 year",
+        "mode": "full-time",
+        "work_placement": false,
+        "application_link": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=AUMOEN22FTD&code2=0001",
+        "source_key": "captures/automotive-and-motorsport-engineering-msc",
+        "import_approved": false
+      },
+      "exact_application_link": {
+        "raw_url": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=AUMOEN22FTD&code2=0001",
+        "url": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=AUMOEN22FTD&code2=0001",
+        "option_title": "Apply full-time"
+      },
+      "academic_year": "2027/28",
+      "study_year": 1,
+      "fee_basis": "annual_tuition",
+      "gross_annual_tuition_gbp": "25535.00",
+      "study_mode": "full_time",
+      "delivery": "on_campus",
+      "work_placement": false,
+      "conditional_net_previews": [
+        {
+          "scheme": "pg_excellence",
+          "deduction_gbp": "6000.00",
+          "conditional_net_annual_tuition_gbp": "19535.00",
+          "arithmetic_net_before_source_resolution": null,
+          "published_net_if_conflicting": null,
+          "status": "illustrative_if_all_scheme_conditions_confirmed",
+          "applicant_award_confirmed": false,
+          "not_additive": true,
+          "study_year": 1,
+          "placement_year_calculation_approved": false
+        },
+        {
+          "scheme": "pg_bursary",
+          "deduction_gbp": "4000.00",
+          "conditional_net_annual_tuition_gbp": "21535.00",
+          "arithmetic_net_before_source_resolution": null,
+          "published_net_if_conflicting": null,
+          "status": "illustrative_if_all_scheme_conditions_confirmed",
+          "applicant_award_confirmed": false,
+          "not_additive": true,
+          "study_year": 1,
+          "placement_year_calculation_approved": false
+        },
+        {
+          "scheme": "graduate_standalone",
+          "deduction_gbp": "3830.25",
+          "conditional_net_annual_tuition_gbp": "21704.75",
+          "arithmetic_net_before_source_resolution": null,
+          "published_net_if_conflicting": null,
+          "status": "illustrative_if_all_scheme_conditions_confirmed",
+          "applicant_award_confirmed": false,
+          "not_additive": true,
+          "study_year": 1,
+          "placement_year_calculation_approved": false
+        }
+      ],
+      "scholarship_quote_approved": false,
+      "deposit_quote": null,
+      "legacy_scholarship_inheritance": false,
+      "legacy_deposit_inheritance": false,
+      "requires_separate_intake_approval": true,
+      "requires_separate_placement_flag_approval": false,
+      "import_authorized": false,
+      "portal_application_submitted": false,
+      "application_status": "exact_option_advertised_subject_to_capacity_offer_and_visa",
+      "placement_year_fee_quote": null,
+      "whole_programme_total_quote": null,
+      "future_year_fee_quote": null
+    },
+    {
+      "course_id": "C_UK015_84",
+      "before_course": {
+        "course_id": "C_UK015_84",
+        "university_id": "UK015",
+        "subject_id": 41,
+        "title": "BSc (Hons) Product Design Engineering (with Placement)",
+        "level": "UG",
+        "overview": "Includes a one-year professional industry placement in product development and manufacturing.",
+        "modules": "Electronics, CAD, Prototyping, Professional Placement Year",
+        "entry_requirements": "UCAS 128 (ABB); Portfolio; IELTS 6.5 (6.0)",
+        "duration": "4 Years",
+        "location": "Uxbridge Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.brunel.ac.uk",
+        "created_at": "2026-03-28T18:15:15.478269+00:00",
+        "updated_at": "2026-03-28T18:15:15.478307+00:00"
+      },
+      "proposed_course": {
+        "course_id": "C_UK015_84",
+        "university_id": "UK015",
+        "subject_id": 41,
+        "title": "BSc (Hons) Product Design Engineering (with Placement)",
+        "level": "UG",
+        "overview": "Includes a one-year professional industry placement in product development and manufacturing.",
+        "modules": "Electronics, CAD, Prototyping, Professional Placement Year",
+        "entry_requirements": "UCAS 128 (ABB); Portfolio; IELTS 6.5 (6.0)",
+        "duration": "4 Years",
+        "location": "Uxbridge Campus",
+        "start_year": 2027,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": true,
+        "intake_months": "September",
+        "course_url": "https://www.brunel.ac.uk/study/courses/product-design-engineering-bsc",
+        "created_at": "2026-03-28T18:15:15.478269+00:00",
+        "updated_at": "2026-03-28T18:15:15.478307+00:00"
+      },
+      "changed_course_fields": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "work_placement": {
+          "before": false,
+          "after": true
+        },
+        "course_url": {
+          "before": "www.brunel.ac.uk",
+          "after": "https://www.brunel.ac.uk/study/courses/product-design-engineering-bsc"
+        }
+      },
+      "source_key": "captures/product-design-engineering-bsc",
+      "pinned_facts": {
+        "title": "Product Design Engineering BSc (Hons)",
+        "courseStudyMode": [
+          {
+            "duration": "3 years",
+            "hideFromGlanceBar": false,
+            "mode": "full-time",
+            "startDates": [
+              {
+                "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+                "key": "0/2/24/919/920",
+                "hasChildren": false,
+                "name": "September",
+                "children": []
+              }
+            ]
+          },
+          {
+            "duration": "4 years",
+            "hideFromGlanceBar": false,
+            "mode": "full-time thick-sandwich",
+            "startDates": [
+              {
+                "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+                "key": "0/2/24/919/920",
+                "hasChildren": false,
+                "name": "September",
+                "children": []
+              }
+            ]
+          }
+        ],
+        "startDate": [
+          {
+            "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+            "key": "0/2/24/919/920",
+            "hasChildren": false,
+            "name": "September",
+            "children": []
+          }
+        ],
+        "studyMode": [
+          {
+            "path": "Root/StructuredContent/Courses/StudyMode/Full-Time",
+            "key": "0/2/24/834/837",
+            "hasChildren": false,
+            "name": "Full-Time",
+            "children": []
+          },
+          {
+            "path": "Root/StructuredContent/Courses/StudyMode/Full-Time+Placement",
+            "key": "0/2/24/834/838",
+            "hasChildren": false,
+            "name": "Full-Time+Placement",
+            "children": []
+          }
+        ],
+        "location": [
+          {
+            "location": {
+              "lon": -0.4716396331787109,
+              "lat": 51.53256182151333
+            },
+            "title": "Brunel University London campus"
+          }
+        ],
+        "level": [
+          {
+            "path": "Root/StructuredContent/Courses/CourseLevel/Undergraduate",
+            "key": "0/2/24/28/43",
+            "hasChildren": false,
+            "name": "Undergraduate",
+            "children": []
+          }
+        ],
+        "applicationLinks": [
+          {
+            "type": "agentLinks",
+            "value": {
+              "internationalCompressedSandwich": null,
+              "internationalFullTime": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=PRODESENGBFTD&code2=0001",
+              "internationalPartTime": null,
+              "internationalThickSandwich": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=PRODESENGBSKD&code2=0001 ",
+              "internationalThinSandwich": null
+            }
+          }
+        ],
+        "tuitionFees": [
+          {
+            "academicYear": "2027/28",
+            "displayAutomatedFeesYesNo": true,
+            "feeNote": null,
+            "fees": [
+              {
+                "fee": 10050,
+                "feeType": "UG UK / EU",
+                "title": "UG Home - 10050"
+              },
+              {
+                "fee": 22445,
+                "feeType": "UG International",
+                "title": "UG Int - Overseas High -22445"
+              }
+            ],
+            "partTimeFeeValueOverrideInt": null,
+            "partTimeFeeValueOverrideUKEU": null,
+            "title": "Product Design Engineering BSc Fees 2027/28"
+          }
+        ],
+        "ucasPGCode": "W2H1",
+        "ucasPGPlacementCode": "BSc: W2HP",
+        "professionalStartDate": null,
+        "professionalCourseApplicationLinks": [],
+        "professionalFees": null
+      },
+      "qualification": "Product Design Engineering BSc (Hons)",
+      "exact_option": {
+        "start_month": "September",
+        "start_year": 2027,
+        "academic_year": "2027/28",
+        "duration": "4 years",
+        "mode": "full-time thick-sandwich",
+        "work_placement": true,
+        "application_link": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=PRODESENGBSKD&code2=0001 ",
+        "source_key": "captures/product-design-engineering-bsc",
+        "import_approved": false
+      },
+      "exact_application_link": {
+        "raw_url": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=PRODESENGBSKD&code2=0001 ",
+        "url": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=PRODESENGBSKD&code2=0001",
+        "option_title": "agentLinks.internationalThickSandwich"
+      },
+      "academic_year": "2027/28",
+      "study_year": 1,
+      "fee_basis": "annual_tuition",
+      "gross_annual_tuition_gbp": "22445.00",
+      "study_mode": "full_time",
+      "delivery": "on_campus",
+      "work_placement": true,
+      "conditional_net_previews": [
+        {
+          "scheme": "eu_ug",
+          "deduction_gbp": "5000.00",
+          "conditional_net_annual_tuition_gbp": null,
+          "arithmetic_net_before_source_resolution": "17445.00",
+          "published_net_if_conflicting": "17455.00",
+          "status": "published_net_arithmetic_conflict_hold",
+          "applicant_award_confirmed": false,
+          "not_additive": true,
+          "study_year": 1,
+          "placement_year_calculation_approved": false
+        },
+        {
+          "scheme": "beaconhouse_ug",
+          "deduction_gbp": "4489.00",
+          "conditional_net_annual_tuition_gbp": "17956.00",
+          "arithmetic_net_before_source_resolution": null,
+          "published_net_if_conflicting": null,
+          "status": "illustrative_if_all_scheme_conditions_confirmed",
+          "applicant_award_confirmed": false,
+          "not_additive": true,
+          "study_year": 1,
+          "placement_year_calculation_approved": false
+        }
+      ],
+      "scholarship_quote_approved": false,
+      "deposit_quote": null,
+      "legacy_scholarship_inheritance": false,
+      "legacy_deposit_inheritance": false,
+      "requires_separate_intake_approval": true,
+      "requires_separate_placement_flag_approval": true,
+      "import_authorized": false,
+      "portal_application_submitted": false,
+      "application_status": "exact_option_advertised_subject_to_capacity_offer_and_visa",
+      "placement_year_fee_quote": null,
+      "whole_programme_total_quote": null,
+      "future_year_fee_quote": null
+    },
+    {
+      "course_id": "C_UK015_85",
+      "before_course": {
+        "course_id": "C_UK015_85",
+        "university_id": "UK015",
+        "subject_id": null,
+        "title": "BEng (Hons) Aerospace Engineering (with Placement)",
+        "level": "UG",
+        "overview": "Four-year degree with an integrated industrial placement in the aviation or defense sector.",
+        "modules": "Aerodynamics, Propulsion, Aircraft Structures, Placement Year",
+        "entry_requirements": "UCAS 128 (ABB); IELTS 6.0 (5.5)",
+        "duration": "4 Years",
+        "location": "Uxbridge Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.brunel.ac.uk",
+        "created_at": "2026-03-28T18:15:15.505465+00:00",
+        "updated_at": "2026-03-28T18:15:15.505504+00:00"
+      },
+      "proposed_course": {
+        "course_id": "C_UK015_85",
+        "university_id": "UK015",
+        "subject_id": null,
+        "title": "BEng (Hons) Aerospace Engineering (with Placement)",
+        "level": "UG",
+        "overview": "Four-year degree with an integrated industrial placement in the aviation or defense sector.",
+        "modules": "Aerodynamics, Propulsion, Aircraft Structures, Placement Year",
+        "entry_requirements": "UCAS 128 (ABB); IELTS 6.0 (5.5)",
+        "duration": "4 Years",
+        "location": "Uxbridge Campus",
+        "start_year": 2027,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": true,
+        "intake_months": "September",
+        "course_url": "https://www.brunel.ac.uk/study/courses/aerospace-engineering-beng",
+        "created_at": "2026-03-28T18:15:15.505465+00:00",
+        "updated_at": "2026-03-28T18:15:15.505504+00:00"
+      },
+      "changed_course_fields": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "work_placement": {
+          "before": false,
+          "after": true
+        },
+        "course_url": {
+          "before": "www.brunel.ac.uk",
+          "after": "https://www.brunel.ac.uk/study/courses/aerospace-engineering-beng"
+        }
+      },
+      "source_key": "captures/aerospace-engineering-beng",
+      "pinned_facts": {
+        "title": "Aerospace Engineering BEng (Hons)",
+        "courseStudyMode": [
+          {
+            "duration": "3 years",
+            "hideFromGlanceBar": false,
+            "mode": "full-time",
+            "startDates": [
+              {
+                "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+                "key": "0/2/24/919/920",
+                "hasChildren": false,
+                "name": "September",
+                "children": []
+              }
+            ]
+          },
+          {
+            "duration": "4 years",
+            "hideFromGlanceBar": false,
+            "mode": "full-time thick-sandwich",
+            "startDates": [
+              {
+                "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+                "key": "0/2/24/919/920",
+                "hasChildren": false,
+                "name": "September",
+                "children": []
+              }
+            ]
+          }
+        ],
+        "startDate": [
+          {
+            "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+            "key": "0/2/24/919/920",
+            "hasChildren": false,
+            "name": "September",
+            "children": []
+          }
+        ],
+        "studyMode": [
+          {
+            "path": "Root/StructuredContent/Courses/StudyMode/Full-Time",
+            "key": "0/2/24/834/837",
+            "hasChildren": false,
+            "name": "Full-Time",
+            "children": []
+          },
+          {
+            "path": "Root/StructuredContent/Courses/StudyMode/Full-Time+Placement",
+            "key": "0/2/24/834/838",
+            "hasChildren": false,
+            "name": "Full-Time+Placement",
+            "children": []
+          }
+        ],
+        "location": [
+          {
+            "location": {
+              "lon": -0.4716396331787109,
+              "lat": 51.53256182151333
+            },
+            "title": "Brunel University London campus"
+          }
+        ],
+        "level": [
+          {
+            "path": "Root/StructuredContent/Courses/CourseLevel/Undergraduate",
+            "key": "0/2/24/28/43",
+            "hasChildren": false,
+            "name": "Undergraduate",
+            "children": []
+          }
+        ],
+        "applicationLinks": [
+          {
+            "type": "agentLinks",
+            "value": {
+              "internationalCompressedSandwich": null,
+              "internationalFullTime": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=AERENG22FTD&code2=0001",
+              "internationalPartTime": null,
+              "internationalThickSandwich": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=AERENG22SKD&code2=0001",
+              "internationalThinSandwich": null
+            }
+          }
+        ],
+        "tuitionFees": [
+          {
+            "academicYear": "2027/28",
+            "displayAutomatedFeesYesNo": true,
+            "feeNote": null,
+            "fees": [
+              {
+                "fee": 10050,
+                "feeType": "UG UK / EU",
+                "title": "UG Home - 10050"
+              },
+              {
+                "fee": 22445,
+                "feeType": "UG International",
+                "title": "UG Int - Overseas High -22445"
+              }
+            ],
+            "partTimeFeeValueOverrideInt": null,
+            "partTimeFeeValueOverrideUKEU": null,
+            "title": "Aerospace Engineering BEng Fees 2027/28"
+          }
+        ],
+        "ucasPGCode": "H402",
+        "ucasPGPlacementCode": "H401",
+        "professionalStartDate": null,
+        "professionalCourseApplicationLinks": [],
+        "professionalFees": null
+      },
+      "qualification": "Aerospace Engineering BEng (Hons)",
+      "exact_option": {
+        "start_month": "September",
+        "start_year": 2027,
+        "academic_year": "2027/28",
+        "duration": "4 years",
+        "mode": "full-time thick-sandwich",
+        "work_placement": true,
+        "application_link": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=AERENG22SKD&code2=0001",
+        "source_key": "captures/aerospace-engineering-beng",
+        "import_approved": false
+      },
+      "exact_application_link": {
+        "raw_url": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=AERENG22SKD&code2=0001",
+        "url": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=AERENG22SKD&code2=0001",
+        "option_title": "agentLinks.internationalThickSandwich"
+      },
+      "academic_year": "2027/28",
+      "study_year": 1,
+      "fee_basis": "annual_tuition",
+      "gross_annual_tuition_gbp": "22445.00",
+      "study_mode": "full_time",
+      "delivery": "on_campus",
+      "work_placement": true,
+      "conditional_net_previews": [
+        {
+          "scheme": "eu_ug",
+          "deduction_gbp": "5000.00",
+          "conditional_net_annual_tuition_gbp": null,
+          "arithmetic_net_before_source_resolution": "17445.00",
+          "published_net_if_conflicting": "17455.00",
+          "status": "published_net_arithmetic_conflict_hold",
+          "applicant_award_confirmed": false,
+          "not_additive": true,
+          "study_year": 1,
+          "placement_year_calculation_approved": false
+        },
+        {
+          "scheme": "beaconhouse_ug",
+          "deduction_gbp": "4489.00",
+          "conditional_net_annual_tuition_gbp": "17956.00",
+          "arithmetic_net_before_source_resolution": null,
+          "published_net_if_conflicting": null,
+          "status": "illustrative_if_all_scheme_conditions_confirmed",
+          "applicant_award_confirmed": false,
+          "not_additive": true,
+          "study_year": 1,
+          "placement_year_calculation_approved": false
+        }
+      ],
+      "scholarship_quote_approved": false,
+      "deposit_quote": null,
+      "legacy_scholarship_inheritance": false,
+      "legacy_deposit_inheritance": false,
+      "requires_separate_intake_approval": true,
+      "requires_separate_placement_flag_approval": true,
+      "import_authorized": false,
+      "portal_application_submitted": false,
+      "application_status": "exact_option_advertised_subject_to_capacity_offer_and_visa",
+      "placement_year_fee_quote": null,
+      "whole_programme_total_quote": null,
+      "future_year_fee_quote": null
+    },
+    {
+      "course_id": "C_UK015_86",
+      "before_course": {
+        "course_id": "C_UK015_86",
+        "university_id": "UK015",
+        "subject_id": 119,
+        "title": "BSc (Hons) Sport, Health and Exercise Sciences (with Placement)",
+        "level": "UG",
+        "overview": "Includes a one-year professional industry placement in sports performance or clinical health.",
+        "modules": "Exercise Physiology, Biomechanics, Placement Year, Nutrition",
+        "entry_requirements": "UCAS 112 (BBC); IELTS 6.5 (6.0)",
+        "duration": "4 Years",
+        "location": "Uxbridge Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.brunel.ac.uk",
+        "created_at": "2026-03-28T18:15:15.536863+00:00",
+        "updated_at": "2026-03-28T18:15:15.536899+00:00"
+      },
+      "proposed_course": {
+        "course_id": "C_UK015_86",
+        "university_id": "UK015",
+        "subject_id": 119,
+        "title": "BSc (Hons) Sport, Health and Exercise Sciences (with Placement)",
+        "level": "UG",
+        "overview": "Includes a one-year professional industry placement in sports performance or clinical health.",
+        "modules": "Exercise Physiology, Biomechanics, Placement Year, Nutrition",
+        "entry_requirements": "UCAS 112 (BBC); IELTS 6.5 (6.0)",
+        "duration": "4 Years",
+        "location": "Uxbridge Campus",
+        "start_year": 2027,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": true,
+        "intake_months": "September",
+        "course_url": "https://www.brunel.ac.uk/study/courses/sport-health-and-exercise-sciences-bsc",
+        "created_at": "2026-03-28T18:15:15.536863+00:00",
+        "updated_at": "2026-03-28T18:15:15.536899+00:00"
+      },
+      "changed_course_fields": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "work_placement": {
+          "before": false,
+          "after": true
+        },
+        "course_url": {
+          "before": "www.brunel.ac.uk",
+          "after": "https://www.brunel.ac.uk/study/courses/sport-health-and-exercise-sciences-bsc"
+        }
+      },
+      "source_key": "captures/sport-health-and-exercise-sciences-bsc",
+      "pinned_facts": {
+        "title": "Sport, Health and Exercise Sciences BSc (Hons)",
+        "courseStudyMode": [
+          {
+            "duration": "3 years",
+            "hideFromGlanceBar": false,
+            "mode": "full-time",
+            "startDates": [
+              {
+                "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+                "key": "0/2/24/919/920",
+                "hasChildren": false,
+                "name": "September",
+                "children": []
+              }
+            ]
+          },
+          {
+            "duration": "4 years",
+            "hideFromGlanceBar": false,
+            "mode": "full-time thick-sandwich",
+            "startDates": [
+              {
+                "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+                "key": "0/2/24/919/920",
+                "hasChildren": false,
+                "name": "September",
+                "children": []
+              }
+            ]
+          }
+        ],
+        "startDate": [
+          {
+            "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+            "key": "0/2/24/919/920",
+            "hasChildren": false,
+            "name": "September",
+            "children": []
+          }
+        ],
+        "studyMode": [
+          {
+            "path": "Root/StructuredContent/Courses/StudyMode/Full-Time",
+            "key": "0/2/24/834/837",
+            "hasChildren": false,
+            "name": "Full-Time",
+            "children": []
+          },
+          {
+            "path": "Root/StructuredContent/Courses/StudyMode/Full-Time+Placement",
+            "key": "0/2/24/834/838",
+            "hasChildren": false,
+            "name": "Full-Time+Placement",
+            "children": []
+          }
+        ],
+        "location": [
+          {
+            "location": {
+              "lon": -0.4712289999999939,
+              "lat": 51.5328677
+            },
+            "title": "Brunel University of London Campus "
+          }
+        ],
+        "level": [
+          {
+            "path": "Root/StructuredContent/Courses/CourseLevel/Undergraduate",
+            "key": "0/2/24/28/43",
+            "hasChildren": false,
+            "name": "Undergraduate",
+            "children": []
+          }
+        ],
+        "applicationLinks": [
+          {
+            "type": "agentLinks",
+            "value": {
+              "internationalCompressedSandwich": null,
+              "internationalFullTime": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=SPHEEXSCFTD&code2=0001",
+              "internationalPartTime": null,
+              "internationalThickSandwich": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=SPHEEXSCSKD&code2=0001",
+              "internationalThinSandwich": null
+            }
+          }
+        ],
+        "tuitionFees": [
+          {
+            "academicYear": "2027/28",
+            "displayAutomatedFeesYesNo": true,
+            "feeNote": null,
+            "fees": [
+              {
+                "fee": 10050,
+                "feeType": "UG UK / EU",
+                "title": "UG Home - 10050"
+              },
+              {
+                "fee": 17920,
+                "feeType": "UG International",
+                "title": "UG Int - Overseas Low - 17920"
+              }
+            ],
+            "partTimeFeeValueOverrideInt": null,
+            "partTimeFeeValueOverrideUKEU": null,
+            "title": "Sport, Health and Exercise Sciences BSc Fees 2027/28"
+          }
+        ],
+        "ucasPGCode": "C607",
+        "ucasPGPlacementCode": " C63P, C609",
+        "professionalStartDate": null,
+        "professionalCourseApplicationLinks": [],
+        "professionalFees": null
+      },
+      "qualification": "Sport, Health and Exercise Sciences BSc (Hons)",
+      "exact_option": {
+        "start_month": "September",
+        "start_year": 2027,
+        "academic_year": "2027/28",
+        "duration": "4 years",
+        "mode": "full-time thick-sandwich",
+        "work_placement": true,
+        "application_link": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=SPHEEXSCSKD&code2=0001",
+        "source_key": "captures/sport-health-and-exercise-sciences-bsc",
+        "import_approved": false
+      },
+      "exact_application_link": {
+        "raw_url": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=SPHEEXSCSKD&code2=0001",
+        "url": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=SPHEEXSCSKD&code2=0001",
+        "option_title": "agentLinks.internationalThickSandwich"
+      },
+      "academic_year": "2027/28",
+      "study_year": 1,
+      "fee_basis": "annual_tuition",
+      "gross_annual_tuition_gbp": "17920.00",
+      "study_mode": "full_time",
+      "delivery": "on_campus",
+      "work_placement": true,
+      "conditional_net_previews": [
+        {
+          "scheme": "eu_ug",
+          "deduction_gbp": "5000.00",
+          "conditional_net_annual_tuition_gbp": "12920.00",
+          "arithmetic_net_before_source_resolution": null,
+          "published_net_if_conflicting": null,
+          "status": "illustrative_if_all_scheme_conditions_confirmed",
+          "applicant_award_confirmed": false,
+          "not_additive": true,
+          "study_year": 1,
+          "placement_year_calculation_approved": false
+        },
+        {
+          "scheme": "beaconhouse_ug",
+          "deduction_gbp": "3584.00",
+          "conditional_net_annual_tuition_gbp": "14336.00",
+          "arithmetic_net_before_source_resolution": null,
+          "published_net_if_conflicting": null,
+          "status": "illustrative_if_all_scheme_conditions_confirmed",
+          "applicant_award_confirmed": false,
+          "not_additive": true,
+          "study_year": 1,
+          "placement_year_calculation_approved": false
+        }
+      ],
+      "scholarship_quote_approved": false,
+      "deposit_quote": null,
+      "legacy_scholarship_inheritance": false,
+      "legacy_deposit_inheritance": false,
+      "requires_separate_intake_approval": true,
+      "requires_separate_placement_flag_approval": true,
+      "import_authorized": false,
+      "portal_application_submitted": false,
+      "application_status": "exact_option_advertised_subject_to_capacity_offer_and_visa",
+      "placement_year_fee_quote": null,
+      "whole_programme_total_quote": null,
+      "future_year_fee_quote": null
+    },
+    {
+      "course_id": "C_UK015_96",
+      "before_course": {
+        "course_id": "C_UK015_96",
+        "university_id": "UK015",
+        "subject_id": 33,
+        "title": "MSc Artificial Intelligence (with Placement)",
+        "level": "PG",
+        "overview": "Masters including a one-year professional industry placement in AI or machine learning.",
+        "modules": "Neural Networks, Machine Learning, Professional Placement, AI Ethics",
+        "entry_requirements": "2.2 Honours (STEM); IELTS 6.5 (6.0)",
+        "duration": "2 Years",
+        "location": "Uxbridge Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.brunel.ac.uk",
+        "created_at": "2026-03-28T18:15:15.811961+00:00",
+        "updated_at": "2026-03-28T18:15:15.812004+00:00"
+      },
+      "proposed_course": {
+        "course_id": "C_UK015_96",
+        "university_id": "UK015",
+        "subject_id": 33,
+        "title": "MSc Artificial Intelligence (with Placement)",
+        "level": "PG",
+        "overview": "Masters including a one-year professional industry placement in AI or machine learning.",
+        "modules": "Neural Networks, Machine Learning, Professional Placement, AI Ethics",
+        "entry_requirements": "2.2 Honours (STEM); IELTS 6.5 (6.0)",
+        "duration": "2 Years",
+        "location": "Uxbridge Campus",
+        "start_year": 2027,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": true,
+        "intake_months": "September",
+        "course_url": "https://www.brunel.ac.uk/study/courses/artificial-intelligence-msc",
+        "created_at": "2026-03-28T18:15:15.811961+00:00",
+        "updated_at": "2026-03-28T18:15:15.812004+00:00"
+      },
+      "changed_course_fields": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "work_placement": {
+          "before": false,
+          "after": true
+        },
+        "course_url": {
+          "before": "www.brunel.ac.uk",
+          "after": "https://www.brunel.ac.uk/study/courses/artificial-intelligence-msc"
+        }
+      },
+      "source_key": "captures/artificial-intelligence-msc",
+      "pinned_facts": {
+        "title": "Artificial Intelligence MSc",
+        "courseStudyMode": [
+          {
+            "duration": "1 year",
+            "hideFromGlanceBar": false,
+            "mode": "full-time",
+            "startDates": [
+              {
+                "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+                "key": "0/2/24/919/920",
+                "hasChildren": false,
+                "name": "September",
+                "children": []
+              }
+            ]
+          },
+          {
+            "duration": "2 years",
+            "hideFromGlanceBar": false,
+            "mode": "full-time thick-sandwich",
+            "startDates": [
+              {
+                "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+                "key": "0/2/24/919/920",
+                "hasChildren": false,
+                "name": "September",
+                "children": []
+              }
+            ]
+          },
+          {
+            "duration": "2 years",
+            "hideFromGlanceBar": false,
+            "mode": "part-time",
+            "startDates": [
+              {
+                "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+                "key": "0/2/24/919/920",
+                "hasChildren": false,
+                "name": "September",
+                "children": []
+              }
+            ]
+          },
+          {
+            "duration": "15 months",
+            "hideFromGlanceBar": false,
+            "mode": "full-time",
+            "startDates": [
+              {
+                "path": "Root/StructuredContent/Courses/CourseStartDate/January",
+                "key": "0/2/24/919/1190",
+                "hasChildren": false,
+                "name": "January",
+                "children": []
+              }
+            ]
+          },
+          {
+            "duration": "27 months",
+            "hideFromGlanceBar": false,
+            "mode": "full-time thick-sandwich",
+            "startDates": [
+              {
+                "path": "Root/StructuredContent/Courses/CourseStartDate/January",
+                "key": "0/2/24/919/1190",
+                "hasChildren": false,
+                "name": "January",
+                "children": []
+              }
+            ]
+          },
+          {
+            "duration": "3 years (staged study) ",
+            "hideFromGlanceBar": false,
+            "mode": "part-time",
+            "startDates": [
+              {
+                "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+                "key": "0/2/24/919/920",
+                "hasChildren": false,
+                "name": "September",
+                "children": []
+              }
+            ]
+          }
+        ],
+        "startDate": [
+          {
+            "path": "Root/StructuredContent/Courses/CourseStartDate/January",
+            "key": "0/2/24/919/1190",
+            "hasChildren": false,
+            "name": "January",
+            "children": []
+          },
+          {
+            "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+            "key": "0/2/24/919/920",
+            "hasChildren": false,
+            "name": "September",
+            "children": []
+          }
+        ],
+        "studyMode": [
+          {
+            "path": "Root/StructuredContent/Courses/StudyMode/Part-Time",
+            "key": "0/2/24/834/836",
+            "hasChildren": false,
+            "name": "Part-Time",
+            "children": []
+          },
+          {
+            "path": "Root/StructuredContent/Courses/StudyMode/Full-Time",
+            "key": "0/2/24/834/837",
+            "hasChildren": false,
+            "name": "Full-Time",
+            "children": []
+          },
+          {
+            "path": "Root/StructuredContent/Courses/StudyMode/Full-Time+Placement",
+            "key": "0/2/24/834/838",
+            "hasChildren": false,
+            "name": "Full-Time+Placement",
+            "children": []
+          }
+        ],
+        "location": [
+          {
+            "location": {
+              "lon": -0.4716396331787109,
+              "lat": 51.53256182151333
+            },
+            "title": "Brunel University London campus"
+          }
+        ],
+        "level": [
+          {
+            "path": "Root/StructuredContent/Courses/CourseLevel/Postgraduate",
+            "key": "0/2/24/28/44",
+            "hasChildren": false,
+            "name": "Postgraduate",
+            "children": []
+          }
+        ],
+        "applicationLinks": [
+          {
+            "type": "pgLinks",
+            "value": {
+              "linkURL": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=ARTINTELLFTD&code2=0001",
+              "title": "Apply full-time MSc (September)"
+            }
+          },
+          {
+            "type": "pgLinks",
+            "value": {
+              "linkURL": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=ARTINTELLEFTD&code2=0001",
+              "title": "Apply full-time MSc (January)"
+            }
+          },
+          {
+            "type": "pgLinks",
+            "value": {
+              "linkURL": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=ARTINTELLEPFPD&code2=0001",
+              "title": "Apply full-time MSc with Placement (September)"
+            }
+          },
+          {
+            "type": "pgLinks",
+            "value": {
+              "linkURL": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=ARTINTELLEEPFPD&code2=0001",
+              "title": "Apply full-time MSc with Placement (January)"
+            }
+          },
+          {
+            "type": "pgLinks",
+            "value": {
+              "linkURL": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=ARTINTELLPTD&code2=0001",
+              "title": "Apply part-time MSc (September)"
+            }
+          },
+          {
+            "type": "pgLinks",
+            "value": {
+              "linkURL": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=ARTINTEL1MSCPTD&code2=0001",
+              "title": "Apply part-time MSc - staged master's (September) "
+            }
+          },
+          {
+            "type": "pgLinks",
+            "value": {
+              "linkURL": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=ARTINTEL1DIPPTD&code2=0001",
+              "title": "Apply part-time PGDip - staged master's (September)"
+            }
+          },
+          {
+            "type": "pgLinks",
+            "value": {
+              "linkURL": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=ARTINTEL1CERPTD&code2=0001",
+              "title": "Apply part-time PGCert - staged master's (September)"
+            }
+          }
+        ],
+        "tuitionFees": [
+          {
+            "academicYear": "2027/28",
+            "displayAutomatedFeesYesNo": true,
+            "feeNote": "<p><strong>2026/7 Staged Master UK/EU</strong>: &pound;4,810</p>\n<p><strong>2026/7 Staged Master International</strong>: &pound;8,265</p>",
+            "fees": [
+              {
+                "fee": 12485,
+                "feeType": "PG UK / EU",
+                "title": "PG UK - Home Band 1 - 12485"
+              },
+              {
+                "fee": 25535,
+                "feeType": "PG International",
+                "title": "PG Int - Overseas High  - 25535"
+              }
+            ],
+            "partTimeFeeValueOverrideInt": 12765,
+            "partTimeFeeValueOverrideUKEU": 6240,
+            "title": "Artificial Intelligence PGCert, PGDip and MSc Fees 2027/28"
+          }
+        ],
+        "ucasPGCode": "3CE5PARTINTE",
+        "ucasPGPlacementCode": null,
+        "professionalStartDate": null,
+        "professionalCourseApplicationLinks": [],
+        "professionalFees": null
+      },
+      "qualification": "Artificial Intelligence MSc",
+      "exact_option": {
+        "start_month": "September",
+        "start_year": 2027,
+        "academic_year": "2027/28",
+        "duration": "2 years",
+        "mode": "full-time thick-sandwich",
+        "work_placement": true,
+        "application_link": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=ARTINTELLEPFPD&code2=0001",
+        "source_key": "captures/artificial-intelligence-msc",
+        "import_approved": false
+      },
+      "exact_application_link": {
+        "raw_url": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=ARTINTELLEPFPD&code2=0001",
+        "url": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=ARTINTELLEPFPD&code2=0001",
+        "option_title": "Apply full-time MSc with Placement (September)"
+      },
+      "academic_year": "2027/28",
+      "study_year": 1,
+      "fee_basis": "annual_tuition",
+      "gross_annual_tuition_gbp": "25535.00",
+      "study_mode": "full_time",
+      "delivery": "on_campus",
+      "work_placement": true,
+      "conditional_net_previews": [
+        {
+          "scheme": "pg_excellence",
+          "deduction_gbp": "6000.00",
+          "conditional_net_annual_tuition_gbp": "19535.00",
+          "arithmetic_net_before_source_resolution": null,
+          "published_net_if_conflicting": null,
+          "status": "illustrative_if_all_scheme_conditions_confirmed",
+          "applicant_award_confirmed": false,
+          "not_additive": true,
+          "study_year": 1,
+          "placement_year_calculation_approved": false
+        },
+        {
+          "scheme": "pg_bursary",
+          "deduction_gbp": "4000.00",
+          "conditional_net_annual_tuition_gbp": "21535.00",
+          "arithmetic_net_before_source_resolution": null,
+          "published_net_if_conflicting": null,
+          "status": "illustrative_if_all_scheme_conditions_confirmed",
+          "applicant_award_confirmed": false,
+          "not_additive": true,
+          "study_year": 1,
+          "placement_year_calculation_approved": false
+        },
+        {
+          "scheme": "graduate_standalone",
+          "deduction_gbp": "3830.25",
+          "conditional_net_annual_tuition_gbp": "21704.75",
+          "arithmetic_net_before_source_resolution": null,
+          "published_net_if_conflicting": null,
+          "status": "illustrative_if_all_scheme_conditions_confirmed",
+          "applicant_award_confirmed": false,
+          "not_additive": true,
+          "study_year": 1,
+          "placement_year_calculation_approved": false
+        }
+      ],
+      "scholarship_quote_approved": false,
+      "deposit_quote": null,
+      "legacy_scholarship_inheritance": false,
+      "legacy_deposit_inheritance": false,
+      "requires_separate_intake_approval": true,
+      "requires_separate_placement_flag_approval": true,
+      "import_authorized": false,
+      "portal_application_submitted": false,
+      "application_status": "exact_option_advertised_subject_to_capacity_offer_and_visa",
+      "placement_year_fee_quote": null,
+      "whole_programme_total_quote": null,
+      "future_year_fee_quote": null
+    },
+    {
+      "course_id": "C_UK015_97",
+      "before_course": {
+        "course_id": "C_UK015_97",
+        "university_id": "UK015",
+        "subject_id": null,
+        "title": "MSc Management (with Placement)",
+        "level": "PG",
+        "overview": "Masters including a one-year professional industry placement in global management or marketing.",
+        "modules": "Strategic Planning, Finance, Marketing, Professional Placement",
+        "entry_requirements": "2.2 Honours; IELTS 6.5 (6.0)",
+        "duration": "2 Years",
+        "location": "Uxbridge Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.brunel.ac.uk",
+        "created_at": "2026-03-28T18:15:15.837397+00:00",
+        "updated_at": "2026-03-28T18:15:15.837438+00:00"
+      },
+      "proposed_course": {
+        "course_id": "C_UK015_97",
+        "university_id": "UK015",
+        "subject_id": null,
+        "title": "MSc Management (with Placement)",
+        "level": "PG",
+        "overview": "Masters including a one-year professional industry placement in global management or marketing.",
+        "modules": "Strategic Planning, Finance, Marketing, Professional Placement",
+        "entry_requirements": "2.2 Honours; IELTS 6.5 (6.0)",
+        "duration": "2 Years",
+        "location": "Uxbridge Campus",
+        "start_year": 2027,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": true,
+        "intake_months": "September",
+        "course_url": "https://www.brunel.ac.uk/study/courses/management-msc",
+        "created_at": "2026-03-28T18:15:15.837397+00:00",
+        "updated_at": "2026-03-28T18:15:15.837438+00:00"
+      },
+      "changed_course_fields": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "work_placement": {
+          "before": false,
+          "after": true
+        },
+        "course_url": {
+          "before": "www.brunel.ac.uk",
+          "after": "https://www.brunel.ac.uk/study/courses/management-msc"
+        }
+      },
+      "source_key": "captures/management-msc",
+      "pinned_facts": {
+        "title": "Management MSc",
+        "courseStudyMode": [
+          {
+            "duration": "1 year",
+            "hideFromGlanceBar": false,
+            "mode": "full-time",
+            "startDates": [
+              {
+                "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+                "key": "0/2/24/919/920",
+                "hasChildren": false,
+                "name": "September",
+                "children": []
+              }
+            ]
+          },
+          {
+            "duration": "16 months",
+            "hideFromGlanceBar": false,
+            "mode": "full-time thin-sandwich",
+            "startDates": [
+              {
+                "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+                "key": "0/2/24/919/920",
+                "hasChildren": false,
+                "name": "September",
+                "children": []
+              }
+            ]
+          },
+          {
+            "duration": "2 years",
+            "hideFromGlanceBar": false,
+            "mode": "full-time thick-sandwich",
+            "startDates": [
+              {
+                "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+                "key": "0/2/24/919/920",
+                "hasChildren": false,
+                "name": "September",
+                "children": []
+              }
+            ]
+          },
+          {
+            "duration": "15 months",
+            "hideFromGlanceBar": false,
+            "mode": "full-time",
+            "startDates": [
+              {
+                "path": "Root/StructuredContent/Courses/CourseStartDate/January",
+                "key": "0/2/24/919/1190",
+                "hasChildren": false,
+                "name": "January",
+                "children": []
+              }
+            ]
+          },
+          {
+            "duration": "19 months",
+            "hideFromGlanceBar": false,
+            "mode": "full-time thin-sandwich",
+            "startDates": [
+              {
+                "path": "Root/StructuredContent/Courses/CourseStartDate/January",
+                "key": "0/2/24/919/1190",
+                "hasChildren": false,
+                "name": "January",
+                "children": []
+              }
+            ]
+          },
+          {
+            "duration": "27 months",
+            "hideFromGlanceBar": false,
+            "mode": "full-time thick-sandwich",
+            "startDates": [
+              {
+                "path": "Root/StructuredContent/Courses/CourseStartDate/January",
+                "key": "0/2/24/919/1190",
+                "hasChildren": false,
+                "name": "January",
+                "children": []
+              }
+            ]
+          }
+        ],
+        "startDate": [
+          {
+            "path": "Root/StructuredContent/Courses/CourseStartDate/January",
+            "key": "0/2/24/919/1190",
+            "hasChildren": false,
+            "name": "January",
+            "children": []
+          },
+          {
+            "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+            "key": "0/2/24/919/920",
+            "hasChildren": false,
+            "name": "September",
+            "children": []
+          }
+        ],
+        "studyMode": [
+          {
+            "path": "Root/StructuredContent/Courses/StudyMode/Full-Time",
+            "key": "0/2/24/834/837",
+            "hasChildren": false,
+            "name": "Full-Time",
+            "children": []
+          },
+          {
+            "path": "Root/StructuredContent/Courses/StudyMode/Full-Time+Placement",
+            "key": "0/2/24/834/838",
+            "hasChildren": false,
+            "name": "Full-Time+Placement",
+            "children": []
+          }
+        ],
+        "location": [
+          {
+            "location": {
+              "lon": -0.4716396331787109,
+              "lat": 51.53256182151333
+            },
+            "title": "Brunel University London Campus"
+          }
+        ],
+        "level": [
+          {
+            "path": "Root/StructuredContent/Courses/CourseLevel/Postgraduate",
+            "key": "0/2/24/28/44",
+            "hasChildren": false,
+            "name": "Postgraduate",
+            "children": []
+          }
+        ],
+        "applicationLinks": [
+          {
+            "type": "pgLinks",
+            "value": {
+              "linkURL": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MANMGTFTD&code2=0001",
+              "title": "Full-time (Sept)"
+            }
+          },
+          {
+            "type": "pgLinks",
+            "value": {
+              "linkURL": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MANMGTEPFPD&code2=0001",
+              "title": "Full-time, Sept, extended placement (1 year)"
+            }
+          },
+          {
+            "type": "pgLinks",
+            "value": {
+              "linkURL": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MANMGTFPD&code2=0001",
+              "title": "Full-time, Sept with placement (6-12 weeks)"
+            }
+          },
+          {
+            "type": "pgLinks",
+            "value": {
+              "linkURL": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MANMGTEFTD&code2=0001",
+              "title": "Full-time (Jan)"
+            }
+          },
+          {
+            "type": "pgLinks",
+            "value": {
+              "linkURL": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MANMGTEEPFPD&code2=0001",
+              "title": "Full-time, Jan, extended placement (1 year)"
+            }
+          },
+          {
+            "type": "pgLinks",
+            "value": {
+              "linkURL": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MANMGTEFPD&code2=0001",
+              "title": "Full-time, Jan, with placement (6-12 weeks)"
+            }
+          }
+        ],
+        "tuitionFees": [
+          {
+            "academicYear": "2027/28",
+            "displayAutomatedFeesYesNo": true,
+            "feeNote": null,
+            "fees": [
+              {
+                "fee": 14865,
+                "feeType": "PG UK / EU",
+                "title": "PG UK - Home Band 3 - 14865"
+              },
+              {
+                "fee": 25535,
+                "feeType": "PG International",
+                "title": "PG Int - Overseas High  - 25535"
+              }
+            ],
+            "partTimeFeeValueOverrideInt": null,
+            "partTimeFeeValueOverrideUKEU": null,
+            "title": "Management MSc Fees 2027/28"
+          }
+        ],
+        "ucasPGCode": "N200PMANMGT",
+        "ucasPGPlacementCode": null,
+        "professionalStartDate": null,
+        "professionalCourseApplicationLinks": [],
+        "professionalFees": null
+      },
+      "qualification": "Management MSc",
+      "exact_option": {
+        "start_month": "September",
+        "start_year": 2027,
+        "academic_year": "2027/28",
+        "duration": "2 years",
+        "mode": "full-time thick-sandwich",
+        "work_placement": true,
+        "application_link": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MANMGTEPFPD&code2=0001",
+        "source_key": "captures/management-msc",
+        "import_approved": false
+      },
+      "exact_application_link": {
+        "raw_url": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MANMGTEPFPD&code2=0001",
+        "url": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=MANMGTEPFPD&code2=0001",
+        "option_title": "Full-time, Sept, extended placement (1 year)"
+      },
+      "academic_year": "2027/28",
+      "study_year": 1,
+      "fee_basis": "annual_tuition",
+      "gross_annual_tuition_gbp": "25535.00",
+      "study_mode": "full_time",
+      "delivery": "on_campus",
+      "work_placement": true,
+      "conditional_net_previews": [
+        {
+          "scheme": "pg_excellence",
+          "deduction_gbp": "6000.00",
+          "conditional_net_annual_tuition_gbp": "19535.00",
+          "arithmetic_net_before_source_resolution": null,
+          "published_net_if_conflicting": null,
+          "status": "illustrative_if_all_scheme_conditions_confirmed",
+          "applicant_award_confirmed": false,
+          "not_additive": true,
+          "study_year": 1,
+          "placement_year_calculation_approved": false
+        },
+        {
+          "scheme": "pg_bursary",
+          "deduction_gbp": "4000.00",
+          "conditional_net_annual_tuition_gbp": "21535.00",
+          "arithmetic_net_before_source_resolution": null,
+          "published_net_if_conflicting": null,
+          "status": "illustrative_if_all_scheme_conditions_confirmed",
+          "applicant_award_confirmed": false,
+          "not_additive": true,
+          "study_year": 1,
+          "placement_year_calculation_approved": false
+        },
+        {
+          "scheme": "graduate_standalone",
+          "deduction_gbp": "3830.25",
+          "conditional_net_annual_tuition_gbp": "21704.75",
+          "arithmetic_net_before_source_resolution": null,
+          "published_net_if_conflicting": null,
+          "status": "illustrative_if_all_scheme_conditions_confirmed",
+          "applicant_award_confirmed": false,
+          "not_additive": true,
+          "study_year": 1,
+          "placement_year_calculation_approved": false
+        }
+      ],
+      "scholarship_quote_approved": false,
+      "deposit_quote": null,
+      "legacy_scholarship_inheritance": false,
+      "legacy_deposit_inheritance": false,
+      "requires_separate_intake_approval": true,
+      "requires_separate_placement_flag_approval": true,
+      "import_authorized": false,
+      "portal_application_submitted": false,
+      "application_status": "exact_option_advertised_subject_to_capacity_offer_and_visa",
+      "placement_year_fee_quote": null,
+      "whole_programme_total_quote": null,
+      "future_year_fee_quote": null
+    },
+    {
+      "course_id": "C_UK015_98",
+      "before_course": {
+        "course_id": "C_UK015_98",
+        "university_id": "UK015",
+        "subject_id": null,
+        "title": "MSc Sustainable Electrical Power (with Placement)",
+        "level": "PG",
+        "overview": "Masters including a one-year industrial placement in renewable energy or smart grid tech.",
+        "modules": "Power Systems, Smart Grids, Professional Placement, Research Project",
+        "entry_requirements": "2.2 Honours (Engineering); IELTS 6.0 (5.5)",
+        "duration": "2 Years",
+        "location": "Uxbridge Campus",
+        "start_year": 2026,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": false,
+        "intake_months": "September",
+        "course_url": "www.brunel.ac.uk",
+        "created_at": "2026-03-28T18:15:15.864492+00:00",
+        "updated_at": "2026-03-28T18:15:15.864533+00:00"
+      },
+      "proposed_course": {
+        "course_id": "C_UK015_98",
+        "university_id": "UK015",
+        "subject_id": null,
+        "title": "MSc Sustainable Electrical Power (with Placement)",
+        "level": "PG",
+        "overview": "Masters including a one-year industrial placement in renewable energy or smart grid tech.",
+        "modules": "Power Systems, Smart Grids, Professional Placement, Research Project",
+        "entry_requirements": "2.2 Honours (Engineering); IELTS 6.0 (5.5)",
+        "duration": "2 Years",
+        "location": "Uxbridge Campus",
+        "start_year": 2027,
+        "start_month": "September",
+        "is_active": true,
+        "ucas_cao_code": "",
+        "work_placement": true,
+        "intake_months": "September",
+        "course_url": "https://www.brunel.ac.uk/study/courses/sustainable-electrical-power-msc",
+        "created_at": "2026-03-28T18:15:15.864492+00:00",
+        "updated_at": "2026-03-28T18:15:15.864533+00:00"
+      },
+      "changed_course_fields": {
+        "start_year": {
+          "before": 2026,
+          "after": 2027
+        },
+        "work_placement": {
+          "before": false,
+          "after": true
+        },
+        "course_url": {
+          "before": "www.brunel.ac.uk",
+          "after": "https://www.brunel.ac.uk/study/courses/sustainable-electrical-power-msc"
+        }
+      },
+      "source_key": "captures/sustainable-electrical-power-msc",
+      "pinned_facts": {
+        "title": "Sustainable Electrical Power MSc",
+        "courseStudyMode": [
+          {
+            "duration": "1 year",
+            "hideFromGlanceBar": false,
+            "mode": "full-time",
+            "startDates": [
+              {
+                "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+                "key": "0/2/24/919/920",
+                "hasChildren": false,
+                "name": "September",
+                "children": []
+              }
+            ]
+          },
+          {
+            "duration": "15 months",
+            "hideFromGlanceBar": false,
+            "mode": "full-time",
+            "startDates": [
+              {
+                "path": "Root/StructuredContent/Courses/CourseStartDate/January",
+                "key": "0/2/24/919/1190",
+                "hasChildren": false,
+                "name": "January",
+                "children": []
+              }
+            ]
+          },
+          {
+            "duration": "2 years",
+            "hideFromGlanceBar": false,
+            "mode": "part-time",
+            "startDates": [
+              {
+                "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+                "key": "0/2/24/919/920",
+                "hasChildren": false,
+                "name": "September",
+                "children": []
+              }
+            ]
+          },
+          {
+            "duration": "2 years",
+            "hideFromGlanceBar": false,
+            "mode": "full-time thick-sandwich",
+            "startDates": [
+              {
+                "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+                "key": "0/2/24/919/920",
+                "hasChildren": false,
+                "name": "September",
+                "children": []
+              }
+            ]
+          },
+          {
+            "duration": "27 months",
+            "hideFromGlanceBar": false,
+            "mode": "full-time thick-sandwich",
+            "startDates": [
+              {
+                "path": "Root/StructuredContent/Courses/CourseStartDate/January",
+                "key": "0/2/24/919/1190",
+                "hasChildren": false,
+                "name": "January",
+                "children": []
+              }
+            ]
+          }
+        ],
+        "startDate": [
+          {
+            "path": "Root/StructuredContent/Courses/CourseStartDate/January",
+            "key": "0/2/24/919/1190",
+            "hasChildren": false,
+            "name": "January",
+            "children": []
+          },
+          {
+            "path": "Root/StructuredContent/Courses/CourseStartDate/September",
+            "key": "0/2/24/919/920",
+            "hasChildren": false,
+            "name": "September",
+            "children": []
+          }
+        ],
+        "studyMode": [
+          {
+            "path": "Root/StructuredContent/Courses/StudyMode/Part-Time",
+            "key": "0/2/24/834/836",
+            "hasChildren": false,
+            "name": "Part-Time",
+            "children": []
+          },
+          {
+            "path": "Root/StructuredContent/Courses/StudyMode/Full-Time",
+            "key": "0/2/24/834/837",
+            "hasChildren": false,
+            "name": "Full-Time",
+            "children": []
+          },
+          {
+            "path": "Root/StructuredContent/Courses/StudyMode/Full-Time+Placement",
+            "key": "0/2/24/834/838",
+            "hasChildren": false,
+            "name": "Full-Time+Placement",
+            "children": []
+          }
+        ],
+        "location": [
+          {
+            "location": {
+              "lon": -0.4716396331787109,
+              "lat": 51.53256182151333
+            },
+            "title": "Brunel University London campus"
+          }
+        ],
+        "level": [
+          {
+            "path": "Root/StructuredContent/Courses/CourseLevel/Postgraduate",
+            "key": "0/2/24/28/44",
+            "hasChildren": false,
+            "name": "Postgraduate",
+            "children": []
+          }
+        ],
+        "applicationLinks": [
+          {
+            "type": "pgLinks",
+            "value": {
+              "linkURL": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=SUELPO22FTD&code2=0001",
+              "title": "Full-time September"
+            }
+          },
+          {
+            "type": "pgLinks",
+            "value": {
+              "linkURL": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=SUELPWREPFPD&code2=0001",
+              "title": "Full-time September (with Placement)"
+            }
+          },
+          {
+            "type": "pgLinks",
+            "value": {
+              "linkURL": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=SUELPO22PTD&code2=0001",
+              "title": "Part-time September"
+            }
+          },
+          {
+            "type": "pgLinks",
+            "value": {
+              "linkURL": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=SUELPO22EFTD&code2=0001",
+              "title": "Full-time January"
+            }
+          },
+          {
+            "type": "pgLinks",
+            "value": {
+              "linkURL": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=SUELPWREEPFPD&code2=0001",
+              "title": "Full-time January (with Placement)"
+            }
+          }
+        ],
+        "tuitionFees": [
+          {
+            "academicYear": "2027/28",
+            "displayAutomatedFeesYesNo": true,
+            "feeNote": null,
+            "fees": [
+              {
+                "fee": 12485,
+                "feeType": "PG UK / EU",
+                "title": "PG UK - Home Band 1 - 12485"
+              },
+              {
+                "fee": 25535,
+                "feeType": "PG International",
+                "title": "PGT Overseas High 25535"
+              }
+            ],
+            "partTimeFeeValueOverrideInt": null,
+            "partTimeFeeValueOverrideUKEU": null,
+            "title": "Sustainable Electrical Power MSc Fees2027/28"
+          }
+        ],
+        "ucasPGCode": "H630PSSUELPW",
+        "ucasPGPlacementCode": null,
+        "professionalStartDate": null,
+        "professionalCourseApplicationLinks": [],
+        "professionalFees": null
+      },
+      "qualification": "Sustainable Electrical Power MSc",
+      "exact_option": {
+        "start_month": "September",
+        "start_year": 2027,
+        "academic_year": "2027/28",
+        "duration": "2 years",
+        "mode": "full-time thick-sandwich",
+        "work_placement": true,
+        "application_link": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=SUELPWREPFPD&code2=0001",
+        "source_key": "captures/sustainable-electrical-power-msc",
+        "import_approved": false
+      },
+      "exact_application_link": {
+        "raw_url": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=SUELPWREPFPD&code2=0001",
+        "url": "https://evision.brunel.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=SUELPWREPFPD&code2=0001",
+        "option_title": "Full-time September (with Placement)"
+      },
+      "academic_year": "2027/28",
+      "study_year": 1,
+      "fee_basis": "annual_tuition",
+      "gross_annual_tuition_gbp": "25535.00",
+      "study_mode": "full_time",
+      "delivery": "on_campus",
+      "work_placement": true,
+      "conditional_net_previews": [
+        {
+          "scheme": "pg_excellence",
+          "deduction_gbp": "6000.00",
+          "conditional_net_annual_tuition_gbp": "19535.00",
+          "arithmetic_net_before_source_resolution": null,
+          "published_net_if_conflicting": null,
+          "status": "illustrative_if_all_scheme_conditions_confirmed",
+          "applicant_award_confirmed": false,
+          "not_additive": true,
+          "study_year": 1,
+          "placement_year_calculation_approved": false
+        },
+        {
+          "scheme": "pg_bursary",
+          "deduction_gbp": "4000.00",
+          "conditional_net_annual_tuition_gbp": "21535.00",
+          "arithmetic_net_before_source_resolution": null,
+          "published_net_if_conflicting": null,
+          "status": "illustrative_if_all_scheme_conditions_confirmed",
+          "applicant_award_confirmed": false,
+          "not_additive": true,
+          "study_year": 1,
+          "placement_year_calculation_approved": false
+        },
+        {
+          "scheme": "graduate_standalone",
+          "deduction_gbp": "3830.25",
+          "conditional_net_annual_tuition_gbp": "21704.75",
+          "arithmetic_net_before_source_resolution": null,
+          "published_net_if_conflicting": null,
+          "status": "illustrative_if_all_scheme_conditions_confirmed",
+          "applicant_award_confirmed": false,
+          "not_additive": true,
+          "study_year": 1,
+          "placement_year_calculation_approved": false
+        }
+      ],
+      "scholarship_quote_approved": false,
+      "deposit_quote": null,
+      "legacy_scholarship_inheritance": false,
+      "legacy_deposit_inheritance": false,
+      "requires_separate_intake_approval": true,
+      "requires_separate_placement_flag_approval": true,
+      "import_authorized": false,
+      "portal_application_submitted": false,
+      "application_status": "exact_option_advertised_subject_to_capacity_offer_and_visa",
+      "placement_year_fee_quote": null,
+      "whole_programme_total_quote": null,
+      "future_year_fee_quote": null
+    }
+  ],
+  "sources": {
+    "captures/aerospace-engineering-beng": {
+      "url": "https://www.brunel.ac.uk/study/courses/aerospace-engineering-beng",
+      "final_url": "https://www.brunel.ac.uk/study/courses/aerospace-engineering-beng",
+      "status": 200,
+      "captured_at": "2026-11-08T21:35:27.764485+00:00",
+      "file": "sources/captures__aerospace-engineering-beng.html",
+      "sha256": "a178590350e4fbe33cc11ab3fd420f57612de421936bd32975936d798bef14f5",
+      "kind": "course"
+    },
+    "captures/artificial-intelligence-msc": {
+      "url": "https://www.brunel.ac.uk/study/courses/artificial-intelligence-msc",
+      "final_url": "https://www.brunel.ac.uk/study/courses/artificial-intelligence-msc",
+      "status": 200,
+      "captured_at": "2026-11-08T21:35:58.835252+00:00",
+      "file": "sources/captures__artificial-intelligence-msc.html",
+      "sha256": "eb934ce735b05f5e6641b637b12b774072d5277b20e4a2e0c5497293cde70728",
+      "kind": "course"
+    },
+    "captures/automotive-and-motorsport-engineering-msc": {
+      "url": "https://www.brunel.ac.uk/study/courses/automotive-and-motorsport-engineering-msc",
+      "final_url": "https://www.brunel.ac.uk/study/courses/automotive-and-motorsport-engineering-msc",
+      "status": 200,
+      "captured_at": "2026-11-08T21:35:06.982221+00:00",
+      "file": "sources/captures__automotive-and-motorsport-engineering-msc.html",
+      "sha256": "0bff25b2f50b4afbc90f318e7bd3b70c37182af44f37a69bd318c649ea5af15a",
+      "kind": "course"
+    },
+    "captures/business-and-management-bsc": {
+      "url": "https://www.brunel.ac.uk/study/courses/business-and-management-bsc",
+      "final_url": "https://www.brunel.ac.uk/study/courses/business-and-management-bsc",
+      "status": 200,
+      "captured_at": "2026-11-08T21:35:58.957466+00:00",
+      "file": "sources/captures__business-and-management-bsc.html",
+      "sha256": "9798a5fb239f5ae19f67d0ba710ef36cf9cd824bd043f4563276db254f774247",
+      "kind": "course"
+    },
+    "captures/computer-science-bsc": {
+      "url": "https://www.brunel.ac.uk/study/courses/computer-science-bsc",
+      "final_url": "https://www.brunel.ac.uk/study/courses/computer-science-bsc",
+      "status": 200,
+      "file": "sources/captures__computer-science-bsc.html",
+      "sha256": "eb83204029bd85ff1c5b0cd236e47692a10bd52efc6e1fcb1cdc5c89d5cdcba9",
+      "captured_at": "2026-11-08T21:36:59.499454+00:00",
+      "kind": "course"
+    },
+    "captures/law-llb": {
+      "url": "https://www.brunel.ac.uk/study/courses/law-llb",
+      "final_url": "https://www.brunel.ac.uk/study/courses/law-llb",
+      "status": 200,
+      "captured_at": "2026-11-08T21:35:30.423633+00:00",
+      "file": "sources/captures__law-llb.html",
+      "sha256": "8bf819100f570182b8818f8c26a3b3e2587d69ee96b1931e6878d784bc5b968a",
+      "kind": "course"
+    },
+    "captures/management-msc": {
+      "url": "https://www.brunel.ac.uk/study/courses/management-msc",
+      "final_url": "https://www.brunel.ac.uk/study/courses/management-msc",
+      "status": 200,
+      "captured_at": "2026-11-08T21:36:11.518771+00:00",
+      "file": "sources/captures__management-msc.html",
+      "sha256": "279c7e23754cd3b699281314e1505b77d7eb12a5a9dbb208b6a2cd2446135eec",
+      "kind": "course"
+    },
+    "captures/product-design-engineering-bsc": {
+      "url": "https://www.brunel.ac.uk/study/courses/product-design-engineering-bsc",
+      "final_url": "https://www.brunel.ac.uk/study/courses/product-design-engineering-bsc",
+      "status": 200,
+      "captured_at": "2026-11-08T21:35:13.632819+00:00",
+      "file": "sources/captures__product-design-engineering-bsc.html",
+      "sha256": "d40a5c1a75dbd06570fb993e1547467cbde05ea84f9a6e42a1583792a75e71f5",
+      "kind": "course"
+    },
+    "captures/sport-health-and-exercise-sciences-bsc": {
+      "url": "https://www.brunel.ac.uk/study/courses/sport-health-and-exercise-sciences-bsc",
+      "final_url": "https://www.brunel.ac.uk/study/courses/sport-health-and-exercise-sciences-bsc",
+      "status": 200,
+      "captured_at": "2026-11-08T21:35:21.733870+00:00",
+      "file": "sources/captures__sport-health-and-exercise-sciences-bsc.html",
+      "sha256": "9b02f0374b0ce430813a441d26615d79db66d9890fdffd7aa07afaf9c8ea9b4a",
+      "kind": "course"
+    },
+    "captures/sustainable-electrical-power-msc": {
+      "url": "https://www.brunel.ac.uk/study/courses/sustainable-electrical-power-msc",
+      "final_url": "https://www.brunel.ac.uk/study/courses/sustainable-electrical-power-msc",
+      "status": 200,
+      "captured_at": "2026-11-08T21:35:32.698429+00:00",
+      "file": "sources/captures__sustainable-electrical-power-msc.html",
+      "sha256": "450c7f3c0f0233b3bbd9ba620a3fda5a5a870f4c0eff35428146aa6a4bbb2cfc",
+      "kind": "course"
+    },
+    "policies/beaconhouse": {
+      "url": "https://www.brunel.ac.uk/scholarships/beaconhouse-school-discount",
+      "final_url": "https://www.brunel.ac.uk/scholarships/beaconhouse-school-discount",
+      "status": 200,
+      "sha256": "52db93108ffdca5297ab7e0a8edac3d0ba99cc69141511b318348157041bf82a",
+      "captured_at": "2026-11-07T15:17:01.067383+00:00",
+      "file": "sources/policies__beaconhouse.html",
+      "kind": "policy"
+    },
+    "policies/deposits": {
+      "url": "https://www.brunel.ac.uk/about/admissions/Deposits-and-tuition-fee-instalments",
+      "final_url": "https://www.brunel.ac.uk/about/admissions/Deposits-and-tuition-fee-instalments",
+      "status": 200,
+      "sha256": "5042092833ad1af373c5c0ea9d09a6666f69071c2f0df4c0b234c6124cedf4fd",
+      "captured_at": "2026-11-07T15:16:10.313463+00:00",
+      "file": "sources/policies__deposits.html",
+      "kind": "policy"
+    },
+    "policies/eu-ug-2027": {
+      "url": "https://www.brunel.ac.uk/scholarships/eu-undergraduate-discount",
+      "final_url": "https://www.brunel.ac.uk/scholarships/eu-undergraduate-discount",
+      "status": 200,
+      "sha256": "001977070ef7e65b65c91a4dbdc1227c7248419e6115d922d43b10eb0ff8be59",
+      "captured_at": "2026-11-07T15:17:01.073991+00:00",
+      "file": "sources/policies__eu-ug-2027.html",
+      "kind": "policy"
+    },
+    "policies/family": {
+      "url": "https://www.brunel.ac.uk/scholarships/brunel-family-discount",
+      "final_url": "https://www.brunel.ac.uk/scholarships/brunel-family-discount",
+      "status": 200,
+      "sha256": "558826c758916dd60f692c7f7387179c47277595bcd7fb5d42d291ae74d80e69",
+      "captured_at": "2026-11-07T15:17:01.074298+00:00",
+      "file": "sources/policies__family.html",
+      "kind": "policy"
+    },
+    "policies/graduate-discount": {
+      "url": "https://www.brunel.ac.uk/scholarships/brunel-graduate-discount",
+      "final_url": "https://www.brunel.ac.uk/scholarships/brunel-graduate-discount",
+      "status": 200,
+      "sha256": "f1f9aaeab6d586eca2e3a4d28a8d597eaefcec3e6d96d9267306b21a296e9073",
+      "captured_at": "2026-11-07T15:16:10.142714+00:00",
+      "file": "sources/policies__graduate-discount.html",
+      "kind": "policy"
+    },
+    "policies/great-2027": {
+      "url": "https://www.brunel.ac.uk/scholarships/great-scholarships-2027",
+      "final_url": "https://www.brunel.ac.uk/scholarships/great-scholarships-2027",
+      "status": 200,
+      "sha256": "d690670f4d5f133ca50da375006951ca8ccf50d19675fdd878c2995aa1339004",
+      "captured_at": "2026-11-07T15:17:01.067573+00:00",
+      "file": "sources/policies__great-2027.html",
+      "kind": "policy"
+    },
+    "policies/legacy109-url": {
+      "url": "https://www.brunel.ac.uk/scholarships/postgraduate-academic-excellence-scholarship",
+      "final_url": "https://www.brunel.ac.uk/scholarships/postgraduate-academic-excellence-scholarship",
+      "status": 200,
+      "sha256": "88a7c18677e4eab1d842c2a6b163678ff2152fc9fcad64fbaf8e1e7eb1fd870c",
+      "captured_at": "2026-11-07T15:16:16.237435+00:00",
+      "file": "sources/policies__legacy109-url.html",
+      "kind": "policy"
+    },
+    "policies/payments": {
+      "url": "https://www.brunel.ac.uk/international/fees-and-funding/making-a-payment",
+      "final_url": "https://www.brunel.ac.uk/international/fees-and-funding/making-a-payment",
+      "status": 200,
+      "sha256": "6ce012e1ac595a0f29b9dfaac07d2ebf4a437e38e7f7e84848fc2afbcfc7fd9a",
+      "captured_at": "2026-11-07T15:16:10.331591+00:00",
+      "file": "sources/policies__payments.html",
+      "kind": "policy"
+    },
+    "policies/pg-applications": {
+      "url": "https://www.brunel.ac.uk/study/applicants/postgraduate-courses-how-to-apply/postgraduate-courses",
+      "final_url": "https://www.brunel.ac.uk/study/applicants/postgraduate-courses-how-to-apply/postgraduate-courses",
+      "status": 200,
+      "sha256": "f555435daca74682b8c4e6ba05a78ea7c9df28f85049ae5f4dcfcdca7adbf4de",
+      "captured_at": "2026-11-07T15:16:10.448880+00:00",
+      "file": "sources/policies__pg-applications.html",
+      "kind": "policy"
+    },
+    "policies/pg-bursary-2027": {
+      "url": "https://www.brunel.ac.uk/scholarships/the-postgraduate-international-bursary-terms-and-conditions-202728",
+      "final_url": "https://www.brunel.ac.uk/scholarships/the-postgraduate-international-bursary-terms-and-conditions-202728",
+      "status": 200,
+      "sha256": "480fc57122b445d2d397067ffd8ddc1baaa3e063ff0ce562c86d4bc21e21b969",
+      "captured_at": "2026-11-07T15:16:10.464240+00:00",
+      "file": "sources/policies__pg-bursary-2027.html",
+      "kind": "policy"
+    },
+    "policies/pg-excellence-2027": {
+      "url": "https://www.brunel.ac.uk/scholarships/vice-chancellors-postgraduate-international-excellence-award-terms-and-conditions-202728",
+      "final_url": "https://www.brunel.ac.uk/scholarships/vice-chancellors-postgraduate-international-excellence-award-terms-and-conditions-202728",
+      "status": 200,
+      "sha256": "52f84c627e0ee81bed207e7fc3e92fee0f2dd3c059e73fc1ebb69239839a1a67",
+      "captured_at": "2026-11-07T15:16:10.466351+00:00",
+      "file": "sources/policies__pg-excellence-2027.html",
+      "kind": "policy"
+    },
+    "policies/scholarships": {
+      "url": "https://www.brunel.ac.uk/scholarships/home",
+      "final_url": "https://www.brunel.ac.uk/scholarships/home",
+      "status": 200,
+      "sha256": "0ab811f6250882edff2d0a0660862b2641695e74f081433105be738bd888e894",
+      "captured_at": "2026-11-08T20:04:29.352531+00:00",
+      "file": "sources/policies__scholarships.html",
+      "kind": "policy"
+    },
+    "policies/ug-applications": {
+      "url": "https://www.brunel.ac.uk/international/applicants/how-to-apply-international-students/how-to-apply-for-an-undergraduate-course",
+      "final_url": "https://www.brunel.ac.uk/international/applicants/how-to-apply-international-students/how-to-apply-for-an-undergraduate-course",
+      "status": 200,
+      "sha256": "f1630b0e16e6e7e7eb513ede629f02774dcf3782724c5fb46056c05fdfdfcddd",
+      "captured_at": "2026-11-07T15:16:10.331928+00:00",
+      "file": "sources/policies__ug-applications.html",
+      "kind": "policy"
+    }
+  },
+  "schemes": {
+    "pg_excellence": {
+      "amount": "6000.00",
+      "kind": "fixed",
+      "levels": [
+        "PG"
+      ],
+      "source": "policies/pg-excellence-2027",
+      "intake": "September 2027",
+      "academic_year": "2027/28",
+      "study_year": 1,
+      "degree_classification": "uk_2_1_or_above_confirmed_equivalent",
+      "deposit_received_by": "2027-09-01",
+      "minimum_received_deposit": "5000.00",
+      "requirements": [
+        "overseas_fee_status_confirmed",
+        "fully_self_funded",
+        "qualifying_offer",
+        "offer_conditions_met",
+        "not_pathway_or_progression",
+        "not_online_or_distance",
+        "full_time",
+        "fully_enrolled_for_final_award"
+      ],
+      "stacking": "Do not combine with PG bursary. Alumni stacking remains held due conflicting current pages."
+    },
+    "pg_bursary": {
+      "amount": "4000.00",
+      "kind": "fixed",
+      "levels": [
+        "PG"
+      ],
+      "source": "policies/pg-bursary-2027",
+      "intake": "September 2027",
+      "academic_year": "2027/28",
+      "study_year": 1,
+      "degree_classification": "uk_2_2_or_published_alternative_confirmed_by_admissions",
+      "deposit_received_by": "2027-09-01",
+      "minimum_received_deposit": "5000.00",
+      "requirements": [
+        "overseas_fee_status_confirmed",
+        "fully_self_funded",
+        "qualifying_offer",
+        "offer_conditions_met",
+        "not_pathway_or_progression",
+        "not_online_or_distance",
+        "full_time",
+        "fully_enrolled_for_final_award"
+      ],
+      "stacking": "Do not combine with excellence award. Alumni stacking held due conflicting current pages."
+    },
+    "eu_ug": {
+      "amount": "5000.00",
+      "kind": "fixed",
+      "levels": [
+        "UG"
+      ],
+      "source": "policies/eu-ug-2027",
+      "intake": "September 2027",
+      "academic_year": "2027/28",
+      "study_year": 1,
+      "requirements": [
+        "EU_national",
+        "currently_living_UK_or_EU",
+        "requires_visa",
+        "overseas_fee_status_confirmed",
+        "qualifying_UG_offer",
+        "not_medicine",
+        "not_placement_year",
+        "university_offer_assessment"
+      ],
+      "stacking": "No combined award projection prepared; award-specific combination terms require separate review."
+    },
+    "beaconhouse_ug": {
+      "percentage": "20",
+      "kind": "percentage",
+      "levels": [
+        "UG"
+      ],
+      "source": "policies/beaconhouse",
+      "intake": "September 2027",
+      "academic_year": "2027/28",
+      "study_year": 1,
+      "requirements": [
+        "current_Beaconhouse_student_in_Pakistan",
+        "direct_year_one_entry",
+        "offer_entry_conditions_met",
+        "not_medicine",
+        "not_pathway_entry"
+      ],
+      "stacking": "Cannot combine with any other University award or discount; do not sum alternatives."
+    },
+    "graduate_standalone": {
+      "percentage": "15",
+      "kind": "percentage",
+      "levels": [
+        "PG"
+      ],
+      "source": "policies/graduate-discount",
+      "intake": "September 2027",
+      "academic_year": "2027/28",
+      "study_year": 1,
+      "requirements": [
+        "Brunel_alumni_achieved_intended_award",
+        "subsequent_qualifying_degree",
+        "self_funded",
+        "university_assessment_at_registration",
+        "no_PG_bursary_or_excellence_or_MBA_award_combination"
+      ],
+      "stacking": "Standalone preview only. Current graduate terms exclude bursary/excellence recipients while those scheme pages allow graduate stacking: unresolved conflict."
+    }
+  },
+  "questions_sha256": "c131d6cb0e2b6b03a367eec003bcd7d2962673cba8fb582865a4e7917e811b8d",
+  "prior_review_sha256": "dd6fe3de5bb520500bc1f359d75f5b1c9e69b7e8588dd9718f4fecff5903114c",
+  "owned41_plan_sha256": "16daf8fbd75ec814683c1bfed0697a97b75e371f4853f8f9549697985c3a522f",
+  "level_counts": {
+    "UG": 6,
+    "PG": 4
+  },
+  "application_guidance": {
+    "pg_recommended_apply_by": "2027-07-16",
+    "ug_international_apply_by": "2027-08-20",
+    "earlier_course_capacity_and_offer_conditions_override": true
+  },
+  "deposit_policy": {
+    "published_ordinary_deposit_gbp": "5000.00",
+    "personal_amount_and_deadline": "Offer email controls; general28days guidance is not a dated personal deadline.",
+    "pre_registration_instalment": "50% including deposit, after applicable awarded reductions",
+    "applicant_balance": null,
+    "additional_to_tuition": false,
+    "offer_and_payments_required": true
+  },
+  "funding_holds": {
+    "eu_ug_high_band": "Two of these ten EU net projections are held: GBP22445 minus GBP5000 is GBP17445 but the published table prints GBP17455. The seven owned41 EU holds remain unchanged.",
+    "alumni_combination": "Conflicting current terms: do not combine with PG bursary/excellence until clarified.",
+    "family": "Current dates cover January/May2027; exact September2027 scheme scope/deadline not established.",
+    "GREAT": "None of these ten exact awards appears in the published eligible-course list; no GBP12000 subtraction.",
+    "UG_2026_awards": "Anniversary and UG excellence are2026/27 cohorts; do not carry to2027/28.",
+    "legacy109": "Stored UG international GBP6000 points to HomePG15% scheme; never inherit.",
+    "other_funding": "Sports, asylum or other awards need separate exact applicant/award evidence; no general deduction inferred.",
+    "placement_phase": "First-year preparation only. No placement-year fee/award, future-year amount or programme total inferred; extended-placement duration is not multiplied by the annual fee."
+  },
+  "other55_preserved": [
+    {
+      "course_id": "C_BRU015_RES_01",
+      "classification": "no_exact_current_mres_admissions_route_established",
+      "reason": "No exact current MRes subject/award found in the reviewed complete catalogue. Other MRes subjects cannot substitute; this is not a confirmed closure.",
+      "original_classification": "no_exact_current_mres_admissions_route_established",
+      "original_reason": "No exact current MRes subject/award found in the reviewed complete catalogue. Other MRes subjects cannot substitute; this is not a confirmed closure."
+    },
+    {
+      "course_id": "C_BRU015_RES_02",
+      "classification": "no_exact_current_mres_admissions_route_established",
+      "reason": "No exact current MRes subject/award found in the reviewed complete catalogue. Other MRes subjects cannot substitute; this is not a confirmed closure.",
+      "original_classification": "no_exact_current_mres_admissions_route_established",
+      "original_reason": "No exact current MRes subject/award found in the reviewed complete catalogue. Other MRes subjects cannot substitute; this is not a confirmed closure."
+    },
+    {
+      "course_id": "C_BRU015_RES_03",
+      "classification": "terminal_mphil_award_duration_and_intake_unconfirmed",
+      "reason": "Stored MPhil is classified MRES; a PhD subject page does not establish a terminal MPhil award, duration or open exact intake.",
+      "original_classification": "terminal_mphil_award_duration_and_intake_unconfirmed",
+      "original_reason": "Stored MPhil is classified MRES; a PhD subject page does not establish a terminal MPhil award, duration or open exact intake."
+    },
+    {
+      "course_id": "C_BRU015_RES_04",
+      "classification": "terminal_mphil_award_duration_and_intake_unconfirmed",
+      "reason": "Stored MPhil is classified MRES; a PhD subject page does not establish a terminal MPhil award, duration or open exact intake.",
+      "original_classification": "terminal_mphil_award_duration_and_intake_unconfirmed",
+      "original_reason": "Stored MPhil is classified MRES; a PhD subject page does not establish a terminal MPhil award, duration or open exact intake."
+    },
+    {
+      "course_id": "C_BRU015_RES_05",
+      "classification": "no_exact_current_mres_admissions_route_established",
+      "reason": "No exact current MRes subject/award found in the reviewed complete catalogue. Other MRes subjects cannot substitute; this is not a confirmed closure.",
+      "original_classification": "no_exact_current_mres_admissions_route_established",
+      "original_reason": "No exact current MRes subject/award found in the reviewed complete catalogue. Other MRes subjects cannot substitute; this is not a confirmed closure."
+    },
+    {
+      "course_id": "C_BRU015_RES_06",
+      "classification": "no_exact_current_mres_admissions_route_established",
+      "reason": "No exact current MRes subject/award found in the reviewed complete catalogue. Other MRes subjects cannot substitute; this is not a confirmed closure.",
+      "original_classification": "no_exact_current_mres_admissions_route_established",
+      "original_reason": "No exact current MRes subject/award found in the reviewed complete catalogue. Other MRes subjects cannot substitute; this is not a confirmed closure."
+    },
+    {
+      "course_id": "C_UK015_03",
+      "classification": "title_pathway_qualification_or_level_mapping_confirmation_required",
+      "reason": "Biomedical Sciences plural versus current Biomedical Science singular; check historical identity and exact UCAS codes.",
+      "original_classification": "title_pathway_qualification_or_level_mapping_confirmation_required",
+      "original_reason": "Biomedical Sciences plural versus current Biomedical Science singular; check historical identity and exact UCAS codes."
+    },
+    {
+      "course_id": "C_UK015_04",
+      "classification": "no_exact_current_admissions_route_established",
+      "reason": "No exact current course/award admissions route established in the reviewed catalogue and relevant subject listings. Historical programme specifications, examiner lists or nearby awards do not establish a new intake. Not a confirmed withdrawal.",
+      "original_classification": "no_exact_current_admissions_route_established",
+      "original_reason": "No exact current course/award admissions route established in the reviewed catalogue and relevant subject listings. Historical programme specifications, examiner lists or nearby awards do not establish a new intake. Not a confirmed withdrawal."
+    },
+    {
+      "course_id": "C_UK015_100",
+      "classification": "january_exact_intake_not_advertised_current_page",
+      "reason": "Current course page advertises September, not the stored January route. No automatic month/year change; September alternative needs separate approval.",
+      "original_classification": "january_exact_intake_not_advertised_current_page",
+      "original_reason": "Current course page advertises September, not the stored January route. No automatic month/year change; September alternative needs separate approval."
+    },
+    {
+      "course_id": "C_UK015_11",
+      "classification": "title_pathway_qualification_or_level_mapping_confirmation_required",
+      "reason": "Stored Economics and Finance differs from Economics and Business Finance; confirm mapping.",
+      "original_classification": "title_pathway_qualification_or_level_mapping_confirmation_required",
+      "original_reason": "Stored Economics and Finance differs from Economics and Business Finance; confirm mapping."
+    },
+    {
+      "course_id": "C_UK015_18",
+      "classification": "no_exact_current_admissions_route_established",
+      "reason": "No exact current course/award admissions route established in the reviewed catalogue and relevant subject listings. Historical programme specifications, examiner lists or nearby awards do not establish a new intake. Not a confirmed withdrawal.",
+      "original_classification": "no_exact_current_admissions_route_established",
+      "original_reason": "No exact current course/award admissions route established in the reviewed catalogue and relevant subject listings. Historical programme specifications, examiner lists or nearby awards do not establish a new intake. Not a confirmed withdrawal."
+    },
+    {
+      "course_id": "C_UK015_21",
+      "classification": "title_pathway_qualification_or_level_mapping_confirmation_required",
+      "reason": "Stored Public Health differs from Public Health and Health Promotion; confirm mapping.",
+      "original_classification": "title_pathway_qualification_or_level_mapping_confirmation_required",
+      "original_reason": "Stored Public Health differs from Public Health and Health Promotion; confirm mapping."
+    },
+    {
+      "course_id": "C_UK015_22",
+      "classification": "september_future_fee_year_not_established",
+      "reason": "MBA page currently publishes2026/27 tuition only. This cannot establish September2027 tuition; MBA-specific application and funding terms also need separate review.",
+      "original_classification": "september_future_fee_year_not_established",
+      "original_reason": "MBA page currently publishes2026/27 tuition only. This cannot establish September2027 tuition; MBA-specific application and funding terms also need separate review."
+    },
+    {
+      "course_id": "C_UK015_26",
+      "classification": "title_pathway_qualification_or_level_mapping_confirmation_required",
+      "reason": "Stored BA Politics and International Relations differs from BSc International Politics; qualification and subject need confirmation.",
+      "original_classification": "title_pathway_qualification_or_level_mapping_confirmation_required",
+      "original_reason": "Stored BA Politics and International Relations differs from BSc International Politics; qualification and subject need confirmation."
+    },
+    {
+      "course_id": "C_UK015_27",
+      "classification": "title_pathway_qualification_or_level_mapping_confirmation_required",
+      "reason": "Current Sociology and Criminology reverses stored subject order; confirm original record mapping.",
+      "original_classification": "title_pathway_qualification_or_level_mapping_confirmation_required",
+      "original_reason": "Current Sociology and Criminology reverses stored subject order; confirm original record mapping."
+    },
+    {
+      "course_id": "C_UK015_36",
+      "classification": "title_pathway_qualification_or_level_mapping_confirmation_required",
+      "reason": "Current specific award is Primary Education (5–11 years), with recommendation for QTS. International September 2027 application deadline 2 July 2027 and interview deadline 9 July 2027; capacity can close earlier. Stored generic Primary Education needs explicit age-range/title mapping approval; no generic PG award inferred.",
+      "original_classification": "title_pathway_qualification_or_level_mapping_confirmation_required",
+      "original_reason": "Current PGCE specifies ages5–11 and recommendation for QTS; confirm age range and teacher-training route. Course-specific2027 international application deadline is2July2027, earlier than generic PG guidance; interviews have separate deadlines."
+    },
+    {
+      "course_id": "C_UK015_37",
+      "classification": "title_pathway_qualification_or_level_mapping_confirmation_required",
+      "reason": "Stored MA versus current MSc Media and Communications; qualification correction required.",
+      "original_classification": "title_pathway_qualification_or_level_mapping_confirmation_required",
+      "original_reason": "Stored MA versus current MSc Media and Communications; qualification correction required."
+    },
+    {
+      "course_id": "C_UK015_39",
+      "classification": "title_pathway_qualification_or_level_mapping_confirmation_required",
+      "reason": "Stored Civil Engineering with Sustainability MEng is not the plain Civil Engineering MEng award by assumption.",
+      "original_classification": "title_pathway_qualification_or_level_mapping_confirmation_required",
+      "original_reason": "Stored Civil Engineering with Sustainability MEng is not the plain Civil Engineering MEng award by assumption."
+    },
+    {
+      "course_id": "C_UK015_40",
+      "classification": "title_pathway_qualification_or_level_mapping_confirmation_required",
+      "reason": "Stored Mechanical Engineering with Automotive MEng cannot be equated to plain Mechanical or Automotive MEng without mapping evidence.",
+      "original_classification": "title_pathway_qualification_or_level_mapping_confirmation_required",
+      "original_reason": "Stored Mechanical Engineering with Automotive MEng cannot be equated to plain Mechanical or Automotive MEng without mapping evidence."
+    },
+    {
+      "course_id": "C_UK015_41",
+      "classification": "no_exact_current_admissions_route_established",
+      "reason": "No exact current course/award admissions route established in the reviewed catalogue and relevant subject listings. Historical programme specifications, examiner lists or nearby awards do not establish a new intake. Not a confirmed withdrawal.",
+      "original_classification": "no_exact_current_admissions_route_established",
+      "original_reason": "No exact current course/award admissions route established in the reviewed catalogue and relevant subject listings. Historical programme specifications, examiner lists or nearby awards do not establish a new intake. Not a confirmed withdrawal."
+    },
+    {
+      "course_id": "C_UK015_46",
+      "classification": "january_exact_intake_not_advertised_current_page",
+      "reason": "Current course page advertises September, not the stored January route. No automatic month/year change; September alternative needs separate approval.",
+      "original_classification": "january_exact_intake_not_advertised_current_page",
+      "original_reason": "Current course page advertises September, not the stored January route. No automatic month/year change; September alternative needs separate approval."
+    },
+    {
+      "course_id": "C_UK015_47",
+      "classification": "january_exact_intake_not_advertised_current_page",
+      "reason": "Current course page advertises September, not the stored January route. No automatic month/year change; September alternative needs separate approval.",
+      "original_classification": "january_exact_intake_not_advertised_current_page",
+      "original_reason": "Current course page advertises September, not the stored January route. No automatic month/year change; September alternative needs separate approval."
+    },
+    {
+      "course_id": "C_UK015_48",
+      "classification": "research_subject_supervision_next_intake_and_fee_scope_pending",
+      "reason": "Stored October2026 intake is past. Subject mapping, project/supervisor availability, delivery and exact next dated application/fee scope require research admissions review; do not roll the year forward. Current subject-specific Mechanical/Civil Engineering pages are alternatives only; a broad Engineering/Management or Structural Engineering label does not select a supervisor, project, terminal award or dated funded place.",
+      "original_classification": "research_subject_supervision_next_intake_and_fee_scope_pending",
+      "original_reason": "Stored October2026 intake is past. Subject mapping, project/supervisor availability, delivery and exact next dated application/fee scope require research admissions review; do not roll the year forward."
+    },
+    {
+      "course_id": "C_UK015_49",
+      "classification": "research_subject_supervision_next_intake_and_fee_scope_pending",
+      "reason": "Stored October2026 intake is past. Subject mapping, project/supervisor availability, delivery and exact next dated application/fee scope require research admissions review; do not roll the year forward. Current subject-specific Mechanical/Civil Engineering pages are alternatives only; a broad Engineering/Management or Structural Engineering label does not select a supervisor, project, terminal award or dated funded place.",
+      "original_classification": "research_subject_supervision_next_intake_and_fee_scope_pending",
+      "original_reason": "Stored October2026 intake is past. Subject mapping, project/supervisor availability, delivery and exact next dated application/fee scope require research admissions review; do not roll the year forward."
+    },
+    {
+      "course_id": "C_UK015_50",
+      "classification": "research_subject_supervision_next_intake_and_fee_scope_pending",
+      "reason": "Stored October2026 intake is past. Subject mapping, project/supervisor availability, delivery and exact next dated application/fee scope require research admissions review; do not roll the year forward.",
+      "original_classification": "research_subject_supervision_next_intake_and_fee_scope_pending",
+      "original_reason": "Stored October2026 intake is past. Subject mapping, project/supervisor availability, delivery and exact next dated application/fee scope require research admissions review; do not roll the year forward."
+    },
+    {
+      "course_id": "C_UK015_51",
+      "classification": "title_pathway_qualification_or_level_mapping_confirmation_required",
+      "reason": "Stored BA Communication and Media Studies differs from BSc Media and Communications.",
+      "original_classification": "title_pathway_qualification_or_level_mapping_confirmation_required",
+      "original_reason": "Stored BA Communication and Media Studies differs from BSc Media and Communications."
+    },
+    {
+      "course_id": "C_UK015_52",
+      "classification": "title_pathway_qualification_or_level_mapping_confirmation_required",
+      "reason": "Stored undergraduate BA Design Strategy and Innovation differs from postgraduate MA; no cross-level substitution.",
+      "original_classification": "title_pathway_qualification_or_level_mapping_confirmation_required",
+      "original_reason": "Stored undergraduate BA Design Strategy and Innovation differs from postgraduate MA; no cross-level substitution."
+    },
+    {
+      "course_id": "C_UK015_53",
+      "classification": "no_exact_current_admissions_route_established",
+      "reason": "No exact current course/award admissions route established in the reviewed catalogue and relevant subject listings. Historical programme specifications, examiner lists or nearby awards do not establish a new intake. Not a confirmed withdrawal.",
+      "original_classification": "no_exact_current_admissions_route_established",
+      "original_reason": "No exact current course/award admissions route established in the reviewed catalogue and relevant subject listings. Historical programme specifications, examiner lists or nearby awards do not establish a new intake. Not a confirmed withdrawal."
+    },
+    {
+      "course_id": "C_UK015_55",
+      "classification": "title_pathway_qualification_or_level_mapping_confirmation_required",
+      "reason": "Current Marketing BSc / Accounting and Business Management BSc is a documentary alternative, not proof that the stored historical Business and Management pathway is identical. Confirm alias, award, level and stored-record mapping before selecting a new intake or fee.",
+      "original_classification": "title_pathway_qualification_or_level_mapping_confirmation_required",
+      "original_reason": "Current Marketing BSc is nearby, not documentary proof of the stored Business and Management(Marketing) mapping."
+    },
+    {
+      "course_id": "C_UK015_56",
+      "classification": "title_pathway_qualification_or_level_mapping_confirmation_required",
+      "reason": "Current Marketing BSc / Accounting and Business Management BSc is a documentary alternative, not proof that the stored historical Business and Management pathway is identical. Confirm alias, award, level and stored-record mapping before selecting a new intake or fee.",
+      "original_classification": "title_pathway_qualification_or_level_mapping_confirmation_required",
+      "original_reason": "Current Accounting and Business Management BSc is nearby, not proof of stored Business and Management(Accounting) identity."
+    },
+    {
+      "course_id": "C_UK015_59",
+      "classification": "title_pathway_qualification_or_level_mapping_confirmation_required",
+      "reason": "Stored Coaching pathway differs from the full current Physical Education, Coaching and Social Issues pathway.",
+      "original_classification": "title_pathway_qualification_or_level_mapping_confirmation_required",
+      "original_reason": "Stored Coaching pathway differs from the full current Physical Education, Coaching and Social Issues pathway."
+    },
+    {
+      "course_id": "C_UK015_62",
+      "classification": "title_pathway_qualification_or_level_mapping_confirmation_required",
+      "reason": "Stored Civil Engineering with Sustainability MSc differs from plain Civil Engineering MSc.",
+      "original_classification": "title_pathway_qualification_or_level_mapping_confirmation_required",
+      "original_reason": "Stored Civil Engineering with Sustainability MSc differs from plain Civil Engineering MSc."
+    },
+    {
+      "course_id": "C_UK015_64",
+      "classification": "no_exact_current_admissions_route_established",
+      "reason": "No exact current course/award admissions route established in the reviewed catalogue and relevant subject listings. Historical programme specifications, examiner lists or nearby awards do not establish a new intake. Not a confirmed withdrawal.",
+      "original_classification": "no_exact_current_admissions_route_established",
+      "original_reason": "No exact current course/award admissions route established in the reviewed catalogue and relevant subject listings. Historical programme specifications, examiner lists or nearby awards do not establish a new intake. Not a confirmed withdrawal."
+    },
+    {
+      "course_id": "C_UK015_70",
+      "classification": "distance_online_delivery_and_duration_scope_unconfirmed",
+      "reason": "Stored distance/online route is not established by the current campus/full-time or part-time course page; no campus fee or scholarship substituted.",
+      "original_classification": "distance_online_delivery_and_duration_scope_unconfirmed",
+      "original_reason": "Stored distance/online route is not established by the current campus/full-time or part-time course page; no campus fee or scholarship substituted."
+    },
+    {
+      "course_id": "C_UK015_71",
+      "classification": "distance_online_delivery_and_duration_scope_unconfirmed",
+      "reason": "Stored distance/online route is not established by the current campus/full-time or part-time course page; no campus fee or scholarship substituted.",
+      "original_classification": "distance_online_delivery_and_duration_scope_unconfirmed",
+      "original_reason": "Stored distance/online route is not established by the current campus/full-time or part-time course page; no campus fee or scholarship substituted."
+    },
+    {
+      "course_id": "C_UK015_72",
+      "classification": "january_exact_intake_not_advertised_current_page",
+      "reason": "Current course page advertises September, not the stored January route. No automatic month/year change; September alternative needs separate approval.",
+      "original_classification": "january_exact_intake_not_advertised_current_page",
+      "original_reason": "Current course page advertises September, not the stored January route. No automatic month/year change; September alternative needs separate approval."
+    },
+    {
+      "course_id": "C_UK015_73",
+      "classification": "january_duration_fee_year_and_applicant_window_recheck",
+      "reason": "January named application is advertised, with a 15-month standard option (LLM named link resolves 12–15-month range); stored one-year scope needs correction. Current live page supplies 2027/28, not exact January 2027 2026/27 tuition. Indexed older 2026/27 amounts are leads only and cannot silently replace current evidence. Recommended apply-by 13 November 2026 is not a capacity guarantee; obtain exact dated course/fee/offer evidence.",
+      "original_classification": "january_duration_fee_year_and_applicant_window_recheck",
+      "original_reason": "January is advertised, but January2027 requires2026/27 fee and exact duration/applicant-window evidence. Current displayed2027/28 fee cannot substitute. Apply-by13November is a recommendation with capacity/earlier-course exceptions. Stored one-year duration is not approved: January15months is advertised; DataScience additionally has conflicting generic one-year January metadata."
+    },
+    {
+      "course_id": "C_UK015_74",
+      "classification": "january_duration_fee_year_and_applicant_window_recheck",
+      "reason": "January named application is advertised, with a 15-month standard option (LLM named link resolves 12–15-month range); stored one-year scope needs correction. Current live page supplies 2027/28, not exact January 2027 2026/27 tuition. Indexed older 2026/27 amounts are leads only and cannot silently replace current evidence. Recommended apply-by 13 November 2026 is not a capacity guarantee; obtain exact dated course/fee/offer evidence.",
+      "original_classification": "january_duration_fee_year_and_applicant_window_recheck",
+      "original_reason": "January is advertised, but January2027 requires2026/27 fee and exact duration/applicant-window evidence. Current displayed2027/28 fee cannot substitute. Apply-by13November is a recommendation with capacity/earlier-course exceptions. Stored one-year duration is not approved: January15months is advertised; DataScience additionally has conflicting generic one-year January metadata."
+    },
+    {
+      "course_id": "C_UK015_75",
+      "classification": "research_subject_supervision_next_intake_and_fee_scope_pending",
+      "reason": "Stored October2026 intake is past. Subject mapping, project/supervisor availability, delivery and exact next dated application/fee scope require research admissions review; do not roll the year forward. Current subject-specific Mechanical/Civil Engineering pages are alternatives only; a broad Engineering/Management or Structural Engineering label does not select a supervisor, project, terminal award or dated funded place.",
+      "original_classification": "research_subject_supervision_next_intake_and_fee_scope_pending",
+      "original_reason": "Stored October2026 intake is past. Subject mapping, project/supervisor availability, delivery and exact next dated application/fee scope require research admissions review; do not roll the year forward."
+    },
+    {
+      "course_id": "C_UK015_76",
+      "classification": "medicine_international_window_documented_offer_and_application_binding_review",
+      "reason": "September 2027 international UCAS/direct deadline is 30 June 2027, subject to earlier capacity closure; Home 15 October 2026 deadline cannot be applied to international applicants. GBP49,395 annual 2027/28 observed. Exact application/offer binding and Medicine-specific deposit/funding scope need guarded preparation; no general UG discount inferred.",
+      "original_classification": "medicine_specific_admissions_window_and_offer_scope_pending",
+      "original_reason": "MedicineMBBS2027/28 international annual fee observed, but dedicated admissions/application and deposit conditions need separate review; general UG deadline is not sufficient. The15October2026 course-page UCAS deadline is explicitly Home; do not apply that Home cutoff to international direct applicants."
+    },
+    {
+      "course_id": "C_UK015_77",
+      "classification": "foundation_progression_provider_and_award_mapping_unconfirmed",
+      "reason": "Confirm university integrated foundation versus Pathway College, final award/progression, duration, international application and first-year fee separately. A related degree is not the same foundation route.",
+      "original_classification": "foundation_progression_provider_and_award_mapping_unconfirmed",
+      "original_reason": "Confirm university integrated foundation versus Pathway College, final award/progression, duration, international application and first-year fee separately. A related degree is not the same foundation route."
+    },
+    {
+      "course_id": "C_UK015_78",
+      "classification": "foundation_progression_provider_and_award_mapping_unconfirmed",
+      "reason": "Confirm university integrated foundation versus Pathway College, final award/progression, duration, international application and first-year fee separately. A related degree is not the same foundation route.",
+      "original_classification": "foundation_progression_provider_and_award_mapping_unconfirmed",
+      "original_reason": "Confirm university integrated foundation versus Pathway College, final award/progression, duration, international application and first-year fee separately. A related degree is not the same foundation route."
+    },
+    {
+      "course_id": "C_UK015_79",
+      "classification": "foundation_progression_provider_and_award_mapping_unconfirmed",
+      "reason": "Confirm university integrated foundation versus Pathway College, final award/progression, duration, international application and first-year fee separately. A related degree is not the same foundation route.",
+      "original_classification": "foundation_progression_provider_and_award_mapping_unconfirmed",
+      "original_reason": "Confirm university integrated foundation versus Pathway College, final award/progression, duration, international application and first-year fee separately. A related degree is not the same foundation route."
+    },
+    {
+      "course_id": "C_UK015_80",
+      "classification": "foundation_progression_provider_and_award_mapping_unconfirmed",
+      "reason": "Confirm university integrated foundation versus Pathway College, final award/progression, duration, international application and first-year fee separately. A related degree is not the same foundation route.",
+      "original_classification": "foundation_progression_provider_and_award_mapping_unconfirmed",
+      "original_reason": "Confirm university integrated foundation versus Pathway College, final award/progression, duration, international application and first-year fee separately. A related degree is not the same foundation route."
+    },
+    {
+      "course_id": "C_UK015_81",
+      "classification": "foundation_progression_provider_and_award_mapping_unconfirmed",
+      "reason": "Confirm university integrated foundation versus Pathway College, final award/progression, duration, international application and first-year fee separately. A related degree is not the same foundation route.",
+      "original_classification": "foundation_progression_provider_and_award_mapping_unconfirmed",
+      "original_reason": "Confirm university integrated foundation versus Pathway College, final award/progression, duration, international application and first-year fee separately. A related degree is not the same foundation route."
+    },
+    {
+      "course_id": "C_UK015_82",
+      "classification": "foundation_progression_provider_and_award_mapping_unconfirmed",
+      "reason": "Confirm university integrated foundation versus Pathway College, final award/progression, duration, international application and first-year fee separately. A related degree is not the same foundation route.",
+      "original_classification": "foundation_progression_provider_and_award_mapping_unconfirmed",
+      "original_reason": "Confirm university integrated foundation versus Pathway College, final award/progression, duration, international application and first-year fee separately. A related degree is not the same foundation route."
+    },
+    {
+      "course_id": "C_UK015_83",
+      "classification": "foundation_progression_provider_and_award_mapping_unconfirmed",
+      "reason": "Confirm university integrated foundation versus Pathway College, final award/progression, duration, international application and first-year fee separately. A related degree is not the same foundation route.",
+      "original_classification": "foundation_progression_provider_and_award_mapping_unconfirmed",
+      "original_reason": "Confirm university integrated foundation versus Pathway College, final award/progression, duration, international application and first-year fee separately. A related degree is not the same foundation route."
+    },
+    {
+      "course_id": "C_UK015_87",
+      "classification": "no_exact_current_admissions_route_established",
+      "reason": "No exact current course/award admissions route established in the reviewed catalogue and relevant subject listings. Historical programme specifications, examiner lists or nearby awards do not establish a new intake. Not a confirmed withdrawal.",
+      "original_classification": "no_exact_current_admissions_route_established",
+      "original_reason": "No exact current course/award admissions route established in the reviewed catalogue and relevant subject listings. Historical programme specifications, examiner lists or nearby awards do not establish a new intake. Not a confirmed withdrawal."
+    },
+    {
+      "course_id": "C_UK015_90",
+      "classification": "research_subject_supervision_next_intake_and_fee_scope_pending",
+      "reason": "Stored October2026 intake is past. Subject mapping, project/supervisor availability, delivery and exact next dated application/fee scope require research admissions review; do not roll the year forward.",
+      "original_classification": "research_subject_supervision_next_intake_and_fee_scope_pending",
+      "original_reason": "Stored October2026 intake is past. Subject mapping, project/supervisor availability, delivery and exact next dated application/fee scope require research admissions review; do not roll the year forward."
+    },
+    {
+      "course_id": "C_UK015_91",
+      "classification": "research_subject_supervision_next_intake_and_fee_scope_pending",
+      "reason": "Stored October2026 intake is past. Subject mapping, project/supervisor availability, delivery and exact next dated application/fee scope require research admissions review; do not roll the year forward.",
+      "original_classification": "research_subject_supervision_next_intake_and_fee_scope_pending",
+      "original_reason": "Stored October2026 intake is past. Subject mapping, project/supervisor availability, delivery and exact next dated application/fee scope require research admissions review; do not roll the year forward."
+    },
+    {
+      "course_id": "C_UK015_92",
+      "classification": "research_subject_supervision_next_intake_and_fee_scope_pending",
+      "reason": "Stored October2026 intake is past. Subject mapping, project/supervisor availability, delivery and exact next dated application/fee scope require research admissions review; do not roll the year forward.",
+      "original_classification": "research_subject_supervision_next_intake_and_fee_scope_pending",
+      "original_reason": "Stored October2026 intake is past. Subject mapping, project/supervisor availability, delivery and exact next dated application/fee scope require research admissions review; do not roll the year forward."
+    },
+    {
+      "course_id": "C_UK015_93",
+      "classification": "research_subject_supervision_next_intake_and_fee_scope_pending",
+      "reason": "Stored October2026 intake is past. Subject mapping, project/supervisor availability, delivery and exact next dated application/fee scope require research admissions review; do not roll the year forward.",
+      "original_classification": "research_subject_supervision_next_intake_and_fee_scope_pending",
+      "original_reason": "Stored October2026 intake is past. Subject mapping, project/supervisor availability, delivery and exact next dated application/fee scope require research admissions review; do not roll the year forward."
+    },
+    {
+      "course_id": "C_UK015_94",
+      "classification": "research_subject_supervision_next_intake_and_fee_scope_pending",
+      "reason": "Stored October2026 intake is past. Subject mapping, project/supervisor availability, delivery and exact next dated application/fee scope require research admissions review; do not roll the year forward.",
+      "original_classification": "research_subject_supervision_next_intake_and_fee_scope_pending",
+      "original_reason": "Stored October2026 intake is past. Subject mapping, project/supervisor availability, delivery and exact next dated application/fee scope require research admissions review; do not roll the year forward."
+    },
+    {
+      "course_id": "C_UK015_95",
+      "classification": "research_subject_supervision_next_intake_and_fee_scope_pending",
+      "reason": "Stored October2026 intake is past. Subject mapping, project/supervisor availability, delivery and exact next dated application/fee scope require research admissions review; do not roll the year forward.",
+      "original_classification": "research_subject_supervision_next_intake_and_fee_scope_pending",
+      "original_reason": "Stored October2026 intake is past. Subject mapping, project/supervisor availability, delivery and exact next dated application/fee scope require research admissions review; do not roll the year forward."
+    },
+    {
+      "course_id": "C_UK015_99",
+      "classification": "january_duration_fee_year_and_applicant_window_recheck",
+      "reason": "January named application is advertised, with a 15-month standard option (LLM named link resolves 12–15-month range); stored one-year scope needs correction. Current live page supplies 2027/28, not exact January 2027 2026/27 tuition. Indexed older 2026/27 amounts are leads only and cannot silently replace current evidence. Recommended apply-by 13 November 2026 is not a capacity guarantee; obtain exact dated course/fee/offer evidence.",
+      "original_classification": "january_duration_fee_year_and_applicant_window_recheck",
+      "original_reason": "January is advertised, but January2027 requires2026/27 fee and exact duration/applicant-window evidence. Current displayed2027/28 fee cannot substitute. Apply-by13November is a recommendation with capacity/earlier-course exceptions. Stored one-year duration is not approved: January15months is advertised; DataScience additionally has conflicting generic one-year January metadata."
+    }
+  ],
+  "retained_brunel_fee_receipts": 41,
+  "outstanding_brunel_fee_reviews": 65,
+  "actionable_import_proposals": 0,
+  "confirmed_applicant_awards": 0,
+  "scholarship_deductions_inferred": 0,
+  "applicant_deposit_quotes_inferred": 0,
+  "retirements": 0,
+  "database_changes": false,
+  "api_changes": false,
+  "combined_register_changed": false,
+  "questions_destination": "Future Scholarship page; no comparison-page questions",
+  "status": "guarded_preparation_pending_source_and_database_checks"
+}

@@ -1,0 +1,593 @@
+{
+  "review_id": "bangor_identity_routes_20261029",
+  "university_id": "UK008",
+  "review_date": "2026-10-29",
+  "review_timezone": "Africa/Lagos",
+  "status": "in_progress",
+  "records_reviewed": 13,
+  "approved_current_route_mappings": 0,
+  "historical_exact_awards_confirmed": 2,
+  "outstanding_current_identity_or_recruitment_cases": 13,
+  "database_changes": false,
+  "combined_register_updated": false,
+  "course_retirements": 0,
+  "fee_approvals": 0,
+  "confirmed_current_counts": {
+    "total": 80,
+    "verified_fees": 21,
+    "outstanding_fee_reviews": 57,
+    "international_restricted": 1,
+    "retired_duplicate": 1
+  },
+  "count_basis": "User supplied terminal reconciliation 20261028T234328251239Z; no live database connection. This identity review does not change counts.",
+  "limitations": [
+    "Generic titles, blank course codes and generic stored URLs cannot establish which related official course the original importer intended.",
+    "Search absence, redirects, historical listings and module catalogues are not proof of closure or current recruitment.",
+    "An exact historical award match does not establish a current recruiting course/intake/mode or verify a fee.",
+    "No university contact was sent. Required confirmations are recorded for later handoff."
+  ],
+  "records": [
+    {
+      "course_id": "C_BAN008_01",
+      "stored_title": "BA (Hons) Business and Management (Top-up)",
+      "review_category": "identity_mapping_pending",
+      "status": "reviewed_with_outstanding_identity_or_recruitment",
+      "identity_finding": "exact_topup_award_not_established",
+      "current_route_verified": false,
+      "historical_exact_award_confirmed": false,
+      "finding": "Current Business School listing identifies Business Management BSc (N200), not a separately evidenced one-year BA Business and Management top-up. Standard advanced entry does not establish a separate award.",
+      "previous_reason": "Separate Business and Management Top-up award not established by a standard degree plus general advanced-entry guidance. Confirm exact route and international fee; original export lacked an INTL tuition row. International tuition row count: 0.",
+      "candidate_routes_not_approved": [
+        "Business Management BSc (N200): different qualification/route"
+      ],
+      "required_confirmation": "Confirm whether this exact BA top-up is awarded by Bangor, its delivery partner/campus, programme code, duration, international recruitment and next intake. If it was imported in error, provide the original source or approved removal decision.",
+      "source_evidence": [
+        {
+          "url": "https://www.bangor.ac.uk/study/undergraduate/business-management",
+          "checked_at": "2026-10-28T23:48:26.938294+00:00",
+          "status": 200,
+          "final_url": "https://www.bangor.ac.uk/study/undergraduate/business-management",
+          "file": "source-011.html",
+          "sha256": "983d2643e406aa099c7d38818c09179bf8be9099889eef130eee3d71b8e1ca34",
+          "text_file": "source-011.txt"
+        },
+        {
+          "url": "https://www.bangor.ac.uk/courses?term=business%20top%20up",
+          "checked_at": "2026-10-28T23:48:26.837184+00:00",
+          "status": 200,
+          "final_url": "https://www.bangor.ac.uk/courses?term=business%20top%20up",
+          "file": "source-010.html",
+          "sha256": "29d435d2433d71d4a8f74d70a116c04ccb9354034e10b8771cd954e3404b8cb7",
+          "text_file": "source-010.txt"
+        }
+      ],
+      "approved_course_changes": {},
+      "fee_verified": false,
+      "scholarship_rule_changes": false,
+      "deposit_policy_changes": false
+    },
+    {
+      "course_id": "C_UK008_15",
+      "stored_title": "MSc Data Science",
+      "review_category": "identity_mapping_pending",
+      "status": "reviewed_with_outstanding_identity_or_recruitment",
+      "identity_finding": "multiple_distinct_awards",
+      "current_route_verified": false,
+      "historical_exact_award_confirmed": false,
+      "finding": "Data Science is a subject area. Official taught listings distinguish Advanced Data Science, Computing for Data Science, and Artificial Intelligence and Data Science. Blank code and generic source URL do not select one.",
+      "previous_reason": "Stored MSc Data Science is not automatically the already-reviewed MSc Advanced Data Science. Confirm exact award/route and current intake.",
+      "candidate_routes_not_approved": [
+        "Advanced Data Science MSc G5BB",
+        "Computing for Data Science MSc G5BC",
+        "Artificial Intelligence and Data Science MSc G8BL"
+      ],
+      "required_confirmation": "Supply the original programme/application code or written title-change mapping for the stored MSc Data Science. Do not infer it from similar modules; the related named courses already have their own records.",
+      "source_evidence": [
+        {
+          "url": "https://www.bangor.ac.uk/courses?term=data%20science",
+          "checked_at": "2026-10-28T23:48:20.186940+00:00",
+          "status": 200,
+          "final_url": "https://www.bangor.ac.uk/courses?term=data%20science",
+          "file": "source-000.html",
+          "sha256": "87098d7cdd7002fff4aa97a65619cec048cb2d3277f0133baa325c71deed9648",
+          "text_file": "source-000.txt"
+        },
+        {
+          "url": "https://www.bangor.ac.uk/courses/postgraduate-modules/",
+          "checked_at": "2026-10-28T23:48:32.960509+00:00",
+          "status": 200,
+          "final_url": "https://www.bangor.ac.uk/courses/postgraduate-modules/",
+          "file": "source-017.html",
+          "sha256": "f08d4c66c4e30cdd51621f2af03e417cf5b50010bf000bf9e75460f7ebe8b6dd",
+          "text_file": "source-017.txt"
+        }
+      ],
+      "approved_course_changes": {},
+      "fee_verified": false,
+      "scholarship_rule_changes": false,
+      "deposit_policy_changes": false
+    },
+    {
+      "course_id": "C_UK008_19",
+      "stored_title": "Master of Public Health (MPH)",
+      "review_category": "identity_mapping_pending",
+      "status": "reviewed_with_outstanding_identity_or_recruitment",
+      "identity_finding": "qualification_mismatch",
+      "current_route_verified": false,
+      "historical_exact_award_confirmed": false,
+      "finding": "Public Health and Health Promotion is an MSc; the research page is a doctorate. Neither establishes the stored MPH qualification.",
+      "previous_reason": "Exact Master of Public Health (MPH) award not established. MSc Public Health and Health Promotion is a different award and not an automatic replacement.",
+      "candidate_routes_not_approved": [
+        "Public Health and Health Promotion MSc: different award",
+        "Doctorate in Public Health: different qualification"
+      ],
+      "required_confirmation": "Does Bangor award a Master of Public Health (MPH) for the intended intake? Supply the MPH programme code and recruiting page, or confirm this was an erroneous imported title. Keep C_UK008_40 separate.",
+      "source_evidence": [
+        {
+          "url": "https://www.bangor.ac.uk/courses/postgraduate-research/doctorate-in-public-health-dhealthcare",
+          "checked_at": "2026-10-28T23:48:38.071956+00:00",
+          "status": 200,
+          "final_url": "https://www.bangor.ac.uk/courses/postgraduate-research/doctorate-in-public-health-dhealthcare",
+          "file": "source-022.html",
+          "sha256": "2cedc8d5a43d2677b42b5e4d663eef928659f7b38f9058530c036ccca2564a76",
+          "text_file": "source-022.txt"
+        },
+        {
+          "url": "https://www.bangor.ac.uk/courses/postgraduate-taught/public-health-and-health-promotion-msc",
+          "checked_at": "2026-10-28T23:48:40.109278+00:00",
+          "status": 200,
+          "final_url": "https://www.bangor.ac.uk/courses/postgraduate-taught/public-health-and-health-promotion-msc",
+          "file": "source-023.html",
+          "sha256": "b900186444237b5f3f2d8ed75d73dc7d3829b67cc830145d529ce92902249a5f",
+          "text_file": "source-023.txt"
+        }
+      ],
+      "approved_course_changes": {},
+      "fee_verified": false,
+      "scholarship_rule_changes": false,
+      "deposit_policy_changes": false
+    },
+    {
+      "course_id": "C_UK008_33",
+      "stored_title": "BSc (Hons) Healthcare Science",
+      "review_category": "identity_mapping_pending",
+      "status": "reviewed_with_outstanding_identity_or_recruitment",
+      "identity_finding": "specialist_route_missing",
+      "current_route_verified": false,
+      "historical_exact_award_confirmed": false,
+      "finding": "The generic Healthcare Science title has no programme or speciality code. A fee-table subject label does not identify a degree; Medical Sciences and Biomedical Science are not interchangeable awards.",
+      "previous_reason": "Generic Healthcare Science record does not identify a confirmed specialist award/route. Confirm speciality and recruiting intake before assigning fees.",
+      "candidate_routes_not_approved": [
+        "Biomedical Science BSc: different named award",
+        "Medical Sciences BMedSci: different qualification"
+      ],
+      "required_confirmation": "Identify the Healthcare Science speciality, full award title, course code, campus, accrediting route and next international recruiting intake; otherwise confirm the original import was incorrect.",
+      "source_evidence": [
+        {
+          "url": "https://www.bangor.ac.uk/courses?term=healthcare%20science",
+          "checked_at": "2026-10-28T23:48:20.187774+00:00",
+          "status": 200,
+          "final_url": "https://www.bangor.ac.uk/courses?term=healthcare%20science",
+          "file": "source-001.html",
+          "sha256": "6499d7055dad9a8fc447729bd55b99b2bdc8bdca5793c48f2a6fcf8f89628af5",
+          "text_file": "source-001.txt"
+        }
+      ],
+      "approved_course_changes": {},
+      "fee_verified": false,
+      "scholarship_rule_changes": false,
+      "deposit_policy_changes": false
+    },
+    {
+      "course_id": "C_UK008_34",
+      "stored_title": "BSc (Hons) Physical Geography",
+      "review_category": "identity_mapping_pending",
+      "status": "reviewed_with_outstanding_identity_or_recruitment",
+      "identity_finding": "related_awards_not_equivalent",
+      "current_route_verified": false,
+      "historical_exact_award_confirmed": false,
+      "finding": "Official Geography listing distinguishes Geography BSc F800 and Physical Geography and Oceanography BSc F840. The stored Physical Geography title is not enough to choose either.",
+      "previous_reason": "Physical Geography and combined Physical Geography/Oceanography are different titles. No replacement accepted; exact stored award/current route remains pending.",
+      "candidate_routes_not_approved": [
+        "Geography BSc F800",
+        "Physical Geography and Oceanography BSc F840"
+      ],
+      "required_confirmation": "Is the stored Physical Geography BSc a former title of F800 or F840, or a separate/withdrawn programme? Provide an explicit code or rename record, plus the applicable future intake.",
+      "source_evidence": [
+        {
+          "url": "https://www.bangor.ac.uk/courses?term=physical%20geography",
+          "checked_at": "2026-10-28T23:48:20.188401+00:00",
+          "status": 200,
+          "final_url": "https://www.bangor.ac.uk/courses?term=physical%20geography",
+          "file": "source-002.html",
+          "sha256": "2f9af1b8bdf147e404160beddce44622f584e325b2307fac043d969b609d9f9f",
+          "text_file": "source-002.txt"
+        },
+        {
+          "url": "https://www.bangor.ac.uk/study/undergraduate/geography",
+          "checked_at": "2026-10-28T23:48:31.513277+00:00",
+          "status": 200,
+          "final_url": "https://www.bangor.ac.uk/study/undergraduate/geography",
+          "file": "source-012.html",
+          "sha256": "4d30e41fcb895956f417b4e7ed0f7de7ede2e76074854e2bd5d6d9419950e343",
+          "text_file": "source-012.txt"
+        }
+      ],
+      "approved_course_changes": {},
+      "fee_verified": false,
+      "scholarship_rule_changes": false,
+      "deposit_policy_changes": false
+    },
+    {
+      "course_id": "C_UK008_43",
+      "stored_title": "MSc Cognitive Neuroscience",
+      "review_category": "identity_mapping_pending",
+      "status": "reviewed_with_outstanding_identity_or_recruitment",
+      "identity_finding": "research_topic_not_award_proof",
+      "current_route_verified": false,
+      "historical_exact_award_confirmed": false,
+      "finding": "Cognitive neuroscience is an official research area. The course search returns Neuroimaging MSc C8CU; that is a distinct named award, not proof of the stored MSc.",
+      "previous_reason": "Exact MSc Cognitive Neuroscience route/intake not established. Do not replace automatically with related neuroscience awards.",
+      "candidate_routes_not_approved": [
+        "Neuroimaging MSc C8CU",
+        "Principles of Clinical Neuropsychology MSc C8EG"
+      ],
+      "required_confirmation": "Confirm whether MSc Cognitive Neuroscience is/was an awarded course and provide its programme code and recruiting intake, or an explicit rename/successor statement. Research institute membership is insufficient.",
+      "source_evidence": [
+        {
+          "url": "https://www.bangor.ac.uk/courses?term=cognitive%20neuroscience",
+          "checked_at": "2026-10-28T23:48:20.188876+00:00",
+          "status": 200,
+          "final_url": "https://www.bangor.ac.uk/courses?term=cognitive%20neuroscience",
+          "file": "source-003.html",
+          "sha256": "5da6347f03354d995b03363fb33bef42c3d3ee324e732006e10594332bf58bff",
+          "text_file": "source-003.txt"
+        },
+        {
+          "url": "https://www.bangor.ac.uk/study/postgraduate/neuroscience",
+          "checked_at": "2026-10-28T23:48:32.844137+00:00",
+          "status": 200,
+          "final_url": "https://www.bangor.ac.uk/study/postgraduate/neuroscience",
+          "file": "source-014.html",
+          "sha256": "8f358f4c12727efd5e861a82ed8341e864c2db880adeeabefc3ed03b50a4a59f",
+          "text_file": "source-014.txt"
+        },
+        {
+          "url": "https://www.bangor.ac.uk/courses/postgraduate-modules/",
+          "checked_at": "2026-10-28T23:48:32.960509+00:00",
+          "status": 200,
+          "final_url": "https://www.bangor.ac.uk/courses/postgraduate-modules/",
+          "file": "source-017.html",
+          "sha256": "f08d4c66c4e30cdd51621f2af03e417cf5b50010bf000bf9e75460f7ebe8b6dd",
+          "text_file": "source-017.txt"
+        }
+      ],
+      "approved_course_changes": {},
+      "fee_verified": false,
+      "scholarship_rule_changes": false,
+      "deposit_policy_changes": false
+    },
+    {
+      "course_id": "C_UK008_44",
+      "stored_title": "MSc Environmental Management",
+      "review_category": "identity_mapping_pending",
+      "status": "reviewed_with_outstanding_identity_or_recruitment",
+      "identity_finding": "multiple_distinct_awards",
+      "current_route_verified": false,
+      "historical_exact_award_confirmed": false,
+      "finding": "Current results list Environmental and Business Management MSc D4AE and Environmental Management MBA N2AU, among other environmental courses. Neither is an automatic match to MSc Environmental Management.",
+      "previous_reason": "Stored MSc Environmental Management differs from Environmental and Business Management MSc and Environmental Management MBA. Exact award/accepted replacement remains pending.",
+      "candidate_routes_not_approved": [
+        "Environmental and Business Management MSc D4AE",
+        "Environmental Management MBA N2AU"
+      ],
+      "required_confirmation": "Provide the original programme code or a documented rename for MSc Environmental Management. Confirm the degree type; do not merge it into the separately verified MBA record.",
+      "source_evidence": [
+        {
+          "url": "https://www.bangor.ac.uk/courses?term=environmental%20management",
+          "checked_at": "2026-10-28T23:48:20.189783+00:00",
+          "status": 200,
+          "final_url": "https://www.bangor.ac.uk/courses?term=environmental%20management",
+          "file": "source-004.html",
+          "sha256": "863cf39ccc172c723e8d86fdc227b6352c5e3f700acf928a396ede9a3c5385e8",
+          "text_file": "source-004.txt"
+        },
+        {
+          "url": "https://www.bangor.ac.uk/courses/postgraduate-modules/",
+          "checked_at": "2026-10-28T23:48:32.960509+00:00",
+          "status": 200,
+          "final_url": "https://www.bangor.ac.uk/courses/postgraduate-modules/",
+          "file": "source-017.html",
+          "sha256": "f08d4c66c4e30cdd51621f2af03e417cf5b50010bf000bf9e75460f7ebe8b6dd",
+          "text_file": "source-017.txt"
+        }
+      ],
+      "approved_course_changes": {},
+      "fee_verified": false,
+      "scholarship_rule_changes": false,
+      "deposit_policy_changes": false
+    },
+    {
+      "course_id": "C_UK008_47",
+      "stored_title": "LLM International Criminal Law and Human Rights",
+      "review_category": "identity_mapping_pending",
+      "status": "reviewed_with_outstanding_identity_or_recruitment",
+      "identity_finding": "historical_related_title_current_mapping_pending",
+      "current_route_verified": false,
+      "historical_exact_award_confirmed": false,
+      "finding": "The official 2020 prospectus (PDF page 65) lists International Criminal Law and International Human Rights Law LLM, a close historical title. Current course and module listings use International Law and Human Rights. No explicit rename/duplicate statement establishes whether C_UK008_47 is the same record as verified C_UK008_18.",
+      "previous_reason": "International Criminal Law and Human Rights record remains active. Shared candidate with C_UK008_18 does not prove duplicate identity; no retirement approved.",
+      "candidate_routes_not_approved": [
+        "Historical International Criminal Law and International Human Rights Law LLM",
+        "Current International Law and Human Rights LLM: M1BH / January M1BJ"
+      ],
+      "required_confirmation": "Confirm the former programme code and whether the criminal-law LLM was renamed to the current International Law and Human Rights LLM. Is C_UK008_47 a duplicate of C_UK008_18 or a distinct programme/intake? No retirement is approved from similarity alone.",
+      "source_evidence": [
+        {
+          "url": "https://www.bangor.ac.uk/courses/postgraduate-taught/international-law-and-human-rights",
+          "checked_at": "2026-10-28T23:48:36.010376+00:00",
+          "status": 200,
+          "final_url": "https://www.bangor.ac.uk/courses/postgraduate-taught/international-law-and-human-rights",
+          "file": "source-018.html",
+          "sha256": "5189ff3b95b83247d615fe0ce7eccbe41e5b38caa04ab859e9aa1a57d1264ef7",
+          "text_file": "source-018.txt"
+        },
+        {
+          "url": "https://www.bangor.ac.uk/courses/postgraduate-modules/",
+          "checked_at": "2026-10-28T23:48:32.960509+00:00",
+          "status": 200,
+          "final_url": "https://www.bangor.ac.uk/courses/postgraduate-modules/",
+          "file": "source-017.html",
+          "sha256": "f08d4c66c4e30cdd51621f2af03e417cf5b50010bf000bf9e75460f7ebe8b6dd",
+          "text_file": "source-017.txt"
+        },
+        {
+          "url": "https://www.bangor.ac.uk/sites/default/files/2021-04/prospectus-2020-english-PG.pdf",
+          "checked_at": "2026-10-28T23:48:40.200568+00:00",
+          "status": 200,
+          "final_url": "https://www.bangor.ac.uk/sites/default/files/2021-04/prospectus-2020-english-PG.pdf",
+          "file": "source-024.pdf",
+          "sha256": "9e40a63415df36aba39bd4c0be9e42228de29f7499dfb88acd0ae225341f1f07"
+        },
+        {
+          "url": "https://www.bangor.ac.uk/sites/default/files/2021-03/Bangor%20International%20October%202018.pdf",
+          "checked_at": "2026-10-28T23:48:40.209623+00:00",
+          "status": 200,
+          "final_url": "https://www.bangor.ac.uk/sites/default/files/2021-03/Bangor%20International%20October%202018.pdf",
+          "file": "source-025.pdf",
+          "sha256": "03cfac175687df30f29a68a1eefb640c1e25b941c0be445f1ecce50d3630503f"
+        }
+      ],
+      "approved_course_changes": {},
+      "fee_verified": false,
+      "scholarship_rule_changes": false,
+      "deposit_policy_changes": false
+    },
+    {
+      "course_id": "C_UK008_51",
+      "stored_title": "BA (Hons) Linguistics",
+      "review_category": "identity_mapping_pending",
+      "status": "reviewed_with_outstanding_identity_or_recruitment",
+      "identity_finding": "single_honours_not_established",
+      "current_route_verified": false,
+      "historical_exact_award_confirmed": false,
+      "finding": "The current Linguistics listing offers combined BA awards, including Linguistics and the English Language Q140. It does not by itself identify the stored single-honours Linguistics BA.",
+      "previous_reason": "Stored BA Linguistics differs from related combined awards. Exact award and forthcoming intake require confirmation.",
+      "candidate_routes_not_approved": [
+        "Linguistics and the English Language BA Q140",
+        "Linguistics and Psychology BA Q1C8",
+        "Linguistics and Modern Languages BA Q3R8",
+        "Cymraeg (Welsh) and Linguistics BA QQ15"
+      ],
+      "required_confirmation": "Was BA Linguistics a separate single-honours programme or an abbreviated title? Supply its course code and any explicit rename/withdrawal record, including the next recruiting intake.",
+      "source_evidence": [
+        {
+          "url": "https://www.bangor.ac.uk/courses?term=linguistics",
+          "checked_at": "2026-10-28T23:48:26.686020+00:00",
+          "status": 200,
+          "final_url": "https://www.bangor.ac.uk/courses?term=linguistics",
+          "file": "source-006.html",
+          "sha256": "7983608ad812a751750e3318d145b91074e426e43eb79a45887579bc1cb294fe",
+          "text_file": "source-006.txt"
+        },
+        {
+          "url": "https://www.bangor.ac.uk/study/undergraduate/linguistics",
+          "checked_at": "2026-10-28T23:48:31.584934+00:00",
+          "status": 200,
+          "final_url": "https://www.bangor.ac.uk/study/undergraduate/linguistics",
+          "file": "source-013.html",
+          "sha256": "b452b59eb34ee8982523dbdd4fd8ade1754a1bdb0d03a05b8d2ef207e023f06c",
+          "text_file": "source-013.txt"
+        }
+      ],
+      "approved_course_changes": {},
+      "fee_verified": false,
+      "scholarship_rule_changes": false,
+      "deposit_policy_changes": false
+    },
+    {
+      "course_id": "C_UK008_58",
+      "stored_title": "MSc Genomics and Precision Medicine",
+      "review_category": "identity_mapping_pending",
+      "status": "reviewed_with_outstanding_identity_or_recruitment",
+      "identity_finding": "historical_exact_award_current_recruitment_pending",
+      "current_route_verified": false,
+      "historical_exact_award_confirmed": true,
+      "finding": "Historical exact award established: 2020 official prospectus PDF page 89 lists Genomics and Precision Medicine MSc, one year full-time with part-time availability. Current Medical Sciences listing and genomics search do not establish its forthcoming recruiting route. A cached UCAS search summary and a fee row do not supply an intake-specific current offer.",
+      "previous_reason": "Former Genomics and Precision Medicine URL returned broader Medical Sciences page. Confirm exact current recruiting route, mode, duration and intake. A redirect or historical fee table proves neither closure nor availability.",
+      "candidate_routes_not_approved": [
+        "Medical Molecular Biology and Genetics MSc: different named programme",
+        "Pharmacogenomics micro-credential: different qualification"
+      ],
+      "required_confirmation": "Confirm whether Genomics and Precision Medicine MSc is accepting new international students, its application/programme code, on-campus versus distance mode, location, duration and next start date; if paused, state the affected intakes.",
+      "source_evidence": [
+        {
+          "url": "https://www.bangor.ac.uk/courses?term=genomics",
+          "checked_at": "2026-10-28T23:48:26.700857+00:00",
+          "status": 200,
+          "final_url": "https://www.bangor.ac.uk/courses?term=genomics",
+          "file": "source-007.html",
+          "sha256": "562f5c17f465762d097b0dce0d10c31a1b376718fc88c1e626aa2ec525a64a41",
+          "text_file": "source-007.txt"
+        },
+        {
+          "url": "https://www.bangor.ac.uk/study/postgraduate/medical-sciences",
+          "checked_at": "2026-10-28T23:48:32.905298+00:00",
+          "status": 200,
+          "final_url": "https://www.bangor.ac.uk/study/postgraduate/medical-sciences",
+          "file": "source-015.html",
+          "sha256": "ae44f4b5af40bdd9db5e12fc4a22a0e697609a5baa91474062e004dbcdefd7a4",
+          "text_file": "source-015.txt"
+        },
+        {
+          "url": "https://www.bangor.ac.uk/sites/default/files/2021-04/prospectus-2020-english-PG.pdf",
+          "checked_at": "2026-10-28T23:48:40.200568+00:00",
+          "status": 200,
+          "final_url": "https://www.bangor.ac.uk/sites/default/files/2021-04/prospectus-2020-english-PG.pdf",
+          "file": "source-024.pdf",
+          "sha256": "9e40a63415df36aba39bd4c0be9e42228de29f7499dfb88acd0ae225341f1f07"
+        }
+      ],
+      "approved_course_changes": {},
+      "fee_verified": false,
+      "scholarship_rule_changes": false,
+      "deposit_policy_changes": false
+    },
+    {
+      "course_id": "C_UK008_60",
+      "stored_title": "MA Translation Studies",
+      "review_category": "identity_mapping_pending",
+      "status": "reviewed_with_outstanding_identity_or_recruitment",
+      "identity_finding": "historical_exact_award_current_recruitment_pending",
+      "current_route_verified": false,
+      "historical_exact_award_confirmed": true,
+      "finding": "Historical exact award established: official 2020 prospectus PDF page 35 lists Translation Studies MA, one year full-time/two part-time. The former taught subject URL now redirects to the general postgraduate page; current search lists research Translation Studies. That proves neither closure nor a new MA intake.",
+      "previous_reason": "Translation Studies has historical course/fee evidence, but exact forthcoming taught route/intake not established. Redirect or capture failure is not closure proof; do not substitute a research award.",
+      "candidate_routes_not_approved": [
+        "Translation Studies PhD/MPhil: different award",
+        "Translation Studies by practice PhD/MPhil: different award"
+      ],
+      "required_confirmation": "Confirm whether Translation Studies MA is recruiting for the next intake and provide its current programme/application code, taught route URL, mode, language combinations, duration and start date. Historical or third-party T9AD references need current institutional confirmation.",
+      "source_evidence": [
+        {
+          "url": "https://www.bangor.ac.uk/courses?term=translation%20studies",
+          "checked_at": "2026-10-28T23:48:26.738507+00:00",
+          "status": 200,
+          "final_url": "https://www.bangor.ac.uk/courses?term=translation%20studies",
+          "file": "source-008.html",
+          "sha256": "31c52d63f6cba2d8434c903b666bfe313ddfc11d9cc21ab85eac5b4ba2816f85",
+          "text_file": "source-008.txt"
+        },
+        {
+          "url": "https://www.bangor.ac.uk/study/postgraduate/translation-studies",
+          "checked_at": "2026-10-28T23:48:32.944792+00:00",
+          "status": 200,
+          "final_url": "https://www.bangor.ac.uk/study/postgraduate",
+          "file": "source-016.html",
+          "sha256": "0d0ff95e2905b0039231ea31adcb4e0a5358b0bf438db7168ce7492fbc5cfa3c",
+          "text_file": "source-016.txt"
+        },
+        {
+          "url": "https://www.bangor.ac.uk/sites/default/files/2021-04/prospectus-2020-english-PG.pdf",
+          "checked_at": "2026-10-28T23:48:40.200568+00:00",
+          "status": 200,
+          "final_url": "https://www.bangor.ac.uk/sites/default/files/2021-04/prospectus-2020-english-PG.pdf",
+          "file": "source-024.pdf",
+          "sha256": "9e40a63415df36aba39bd4c0be9e42228de29f7499dfb88acd0ae225341f1f07"
+        }
+      ],
+      "approved_course_changes": {},
+      "fee_verified": false,
+      "scholarship_rule_changes": false,
+      "deposit_policy_changes": false
+    },
+    {
+      "course_id": "C_UK008_61",
+      "stored_title": "MA Philosophy and Religion",
+      "review_category": "identity_mapping_pending",
+      "status": "reviewed_with_outstanding_identity_or_recruitment",
+      "identity_finding": "taught_vs_research_award_mismatch",
+      "current_route_verified": false,
+      "historical_exact_award_confirmed": false,
+      "finding": "Current official route is Philosophy and Religion PhD/MPhil. Historical prospectus describes a research masters rather than establishing the stored taught MA. Changing level/mode to a research or distance award requires explicit evidence.",
+      "previous_reason": "Exact Philosophy and Religion MA recruiting route not established. Related PhD evidence does not confirm this taught award.",
+      "candidate_routes_not_approved": [
+        "Philosophy and Religion PhD/MPhil",
+        "Historical Philosophy and Religion research masters"
+      ],
+      "required_confirmation": "Confirm whether a taught MA Philosophy and Religion exists for the intended intake; if the intended award is MRes/MARes, supply the exact code, research classification, mode, location and recruiting start date. Do not inherit on-campus taught fees.",
+      "source_evidence": [
+        {
+          "url": "https://www.bangor.ac.uk/courses?term=philosophy%20and%20religion",
+          "checked_at": "2026-10-28T23:48:26.790186+00:00",
+          "status": 200,
+          "final_url": "https://www.bangor.ac.uk/courses?term=philosophy%20and%20religion",
+          "file": "source-009.html",
+          "sha256": "45a61cb5d582822bde917ac104a90bc2ca3bf3e074aadc8835a4c6c118057ee2",
+          "text_file": "source-009.txt"
+        },
+        {
+          "url": "https://www.bangor.ac.uk/courses/postgraduate-research/philosophy-and-religion-phd",
+          "checked_at": "2026-10-28T23:48:36.237215+00:00",
+          "status": 200,
+          "final_url": "https://www.bangor.ac.uk/courses/postgraduate-research/philosophy-and-religion-phd",
+          "file": "source-021.html",
+          "sha256": "5b1e38ce980f7288bb92fe17b465879d334bba2b7c9517d66e14fc7b78bc6e2d",
+          "text_file": "source-021.txt"
+        },
+        {
+          "url": "https://www.bangor.ac.uk/sites/default/files/2021-04/prospectus-2020-english-PG.pdf",
+          "checked_at": "2026-10-28T23:48:40.200568+00:00",
+          "status": 200,
+          "final_url": "https://www.bangor.ac.uk/sites/default/files/2021-04/prospectus-2020-english-PG.pdf",
+          "file": "source-024.pdf",
+          "sha256": "9e40a63415df36aba39bd4c0be9e42228de29f7499dfb88acd0ae225341f1f07"
+        }
+      ],
+      "approved_course_changes": {},
+      "fee_verified": false,
+      "scholarship_rule_changes": false,
+      "deposit_policy_changes": false
+    },
+    {
+      "course_id": "C_UK008_68",
+      "stored_title": "PGCE Primary (with QTS)",
+      "review_category": "identity_mapping_pending",
+      "status": "reviewed_with_outstanding_identity_or_recruitment",
+      "identity_finding": "language_route_ambiguous",
+      "current_route_verified": false,
+      "historical_exact_award_confirmed": false,
+      "finding": "Two official Primary PGCE routes exist: English Medium 3D8R and Welsh Medium 3D8S. The stored generic PGCE record has no code or language, so even published 2027 evidence for 3D8R cannot select its identity.",
+      "previous_reason": "PGCE Primary with QTS generic stored record: confirm English versus Welsh route, exact code and upcoming intake. Preserve saved dedicated PGCE follow-up for final handoff.",
+      "candidate_routes_not_approved": [
+        "PGCE Primary with QTS (3-11), English Medium 3D8R",
+        "PGCE Primary with QTS (3-11), Welsh Medium 3D8S"
+      ],
+      "required_confirmation": "Which language route does the generic imported PGCE record represent: 3D8R or 3D8S? Supply original application code or confirm the need for two separately identified records. Confirm the next intake and applicable international fee for that exact route.",
+      "source_evidence": [
+        {
+          "url": "https://www.bangor.ac.uk/courses/postgraduate-taught/pgce-primary-with-qts-3-11-english-medium",
+          "checked_at": "2026-10-28T23:48:36.125373+00:00",
+          "status": 200,
+          "final_url": "https://www.bangor.ac.uk/courses/postgraduate-taught/pgce-primary-with-qts-3-11-english-medium",
+          "file": "source-019.html",
+          "sha256": "ac113b420da826d0dc4e6eb720acc50fde58a574fc767b02c0de2bb051beef9c",
+          "text_file": "source-019.txt"
+        },
+        {
+          "url": "https://www.bangor.ac.uk/courses/postgraduate-taught/pgce-primary-with-qts-3-11-welsh-medium-tar",
+          "checked_at": "2026-10-28T23:48:36.145201+00:00",
+          "status": 200,
+          "final_url": "https://www.bangor.ac.uk/courses/postgraduate-taught/pgce-primary-with-qts-3-11-welsh-medium-tar",
+          "file": "source-020.html",
+          "sha256": "43603816a99e82d67aecbdac3059d2b5245edf24cf08ab56cae3030b17666660",
+          "text_file": "source-020.txt"
+        }
+      ],
+      "approved_course_changes": {},
+      "fee_verified": false,
+      "scholarship_rule_changes": false,
+      "deposit_policy_changes": false
+    }
+  ]
+}

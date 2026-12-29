@@ -1,0 +1,1896 @@
+[
+  {
+    "url": "https://www.bathspa.ac.uk/about-us/partners/educational-partners/elizabeth-school-of-london/",
+    "captured_at": "2026-10-29T12:01:16.944962+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/about-us/partners/educational-partners/elizabeth-school-of-london/",
+    "file": "remaining-000.html",
+    "sha256": "132041412de3c69cd701af6bf5ed1384959695d1ac3c881073c0c022e1bd9668",
+    "h1": [
+      "Elizabeth School of London"
+    ],
+    "facts": {},
+    "connectors": []
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/new-courses/",
+    "captured_at": "2026-10-29T12:01:16.945492+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/new-courses/",
+    "file": "remaining-001.html",
+    "sha256": "b64767f3d73d716ee3fa19bf5c4cd3c5a45c02f919ce3cd4c5f228578fa88f30",
+    "h1": [
+      "New courses"
+    ],
+    "facts": {},
+    "connectors": []
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pg-architecture/",
+    "captured_at": "2026-10-29T12:01:16.945857+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/pg-architecture/",
+    "file": "remaining-002.html",
+    "sha256": "402f57dd3c6f55f7e07bf9d3e044e64ca4ad94aeefa60570226fbc3092ef94da",
+    "h1": [
+      "Architecture"
+    ],
+    "facts": {
+      "Award": "M Arch",
+      "School/s": "School of Design",
+      "Campus or location": "Locksbrook Campus, Bath",
+      "Course length": "Two year full time, or four years part time."
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/MAARC"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pg-artificial-intelligence/",
+    "captured_at": "2026-10-29T12:01:16.946581+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/pg-artificial-intelligence/",
+    "file": "remaining-003.html",
+    "sha256": "0b8478a9d46dc2930cfe89c306c98888abbeb047dfbd0d9b8da0104cf124d162",
+    "h1": [
+      "Artificial Intelligence"
+    ],
+    "facts": {
+      "Award": "MSc Computer Science (Artificial Intelligence)",
+      "School/s": "School of Design",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "One year full-time or two years part-time."
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/MSCSAI"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pg-arts-management/",
+    "captured_at": "2026-10-29T12:01:16.947249+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/pg-arts-management/",
+    "file": "remaining-004.html",
+    "sha256": "350da556e666378e9365c7d0fc8c7dddf44f4a6e494ef43bd29a5a9d0cc9e7a5",
+    "h1": [
+      "Arts Management"
+    ],
+    "facts": {
+      "Award": "MA Arts Management",
+      "School/s": "Bath Business School",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "One year full-time or two years part-time."
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/MAAM"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pg-business-administration-london/",
+    "captured_at": "2026-10-29T12:01:16.947872+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/pg-business-administration-london/",
+    "file": "remaining-005.html",
+    "sha256": "14321d8ac6496acdba5708b238e1473732d79e3c3c33e0851610994b2aafcb0f",
+    "h1": [
+      "MBA"
+    ],
+    "facts": {
+      "Award": "MBA (Master of Business Administration)",
+      "School/s": "Bath Business School",
+      "Campus or location": "Bath Spa University London (Hackney)",
+      "Course length": "One year full-time or two years part-time (for Home students only)."
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/MBA-LDN"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pg-business-and-management/",
+    "captured_at": "2026-10-29T12:01:16.948230+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/pg-business-and-management/",
+    "file": "remaining-006.html",
+    "sha256": "7af4107592a929d1941773f3989572b3ff07fa726b8fe5eaa42ced943f1fe675",
+    "h1": [
+      "Business and Management"
+    ],
+    "facts": {
+      "Award": "MA Business and Management",
+      "School/s": "Bath Business School",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "One year full-time or two years part-time."
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/MABM"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pg-computer-science/",
+    "captured_at": "2026-10-29T12:01:16.948980+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/pg-computer-science/",
+    "file": "remaining-007.html",
+    "sha256": "8f908be5ec168ce45b66ad2d319cfab4f21cd52baa3fa138a53e73f5b2d040f8",
+    "h1": [
+      "Computer Science (Conversion)"
+    ],
+    "facts": {
+      "Award": "MSc Computer Science",
+      "School/s": "School of Design",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "One year full-time."
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/MSCSCON"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pg-counselling-and-psychotherapy-practice/",
+    "captured_at": "2026-10-29T12:01:22.616155+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/pg-counselling-and-psychotherapy-practice/",
+    "file": "remaining-008.html",
+    "sha256": "f4ebc6150ae69621ebd7b383997e1aff316d5ee0dc7b3ba0dc407981d6c09f04",
+    "h1": [
+      "Counselling and Psychotherapy Practice (Distance Learning)"
+    ],
+    "facts": {
+      "Award": "MA Counselling and Psychotherapy Practice",
+      "School/s": "School of Education and Humanities",
+      "Campus or location": "Distance learning",
+      "Course length": "One year full-time or two years part-time."
+    },
+    "connectors": [
+      "/code-partials/counselling-and-psychotherapy-apply-now-links/",
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/MACPP",
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/MACPP",
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/MACPPPT-DL"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pg-cyber-security/",
+    "captured_at": "2026-10-29T12:01:22.732229+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/pg-cyber-security/",
+    "file": "remaining-009.html",
+    "sha256": "087878dc5da5ef77b572306d3b8a1a1ffe04ad4ffa2f675072b1140356586df6",
+    "h1": [
+      "Cyber Security"
+    ],
+    "facts": {
+      "Award": "MSc Cyber Security",
+      "School/s": "School of Design",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "One year full-time or two years part-time."
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/MSCS"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pg-cybersecurity-and-emerging-technologies/",
+    "captured_at": "2026-10-29T12:01:22.803495+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/pg-cybersecurity-and-emerging-technologies/",
+    "file": "remaining-010.html",
+    "sha256": "63c9b9c4dd732b33185fffccb896a882c50122277d14539c68232da3eeb64ce0",
+    "h1": [
+      "Cybersecurity and Emerging Technologies"
+    ],
+    "facts": {
+      "Award": "LLM Cybersecurity and Emerging Technologies",
+      "School/s": "Bath Business School",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "One year full-time or two years part-time."
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/LLMCET"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pg-data-science/",
+    "captured_at": "2026-10-29T12:01:22.852236+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/pg-data-science/",
+    "file": "remaining-011.html",
+    "sha256": "0592dc9943f60f8d633407cb503fcb92b6ad9e4dfaf2e9878b9596387f22df04",
+    "h1": [
+      "Data Science"
+    ],
+    "facts": {
+      "Award": "MSc Data Science",
+      "School/s": "School of Design",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "One year full-time."
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/MSDS"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pg-design-illustration/",
+    "captured_at": "2026-10-29T12:01:22.855567+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/pg-design-illustration/",
+    "file": "remaining-012.html",
+    "sha256": "22c1b00048c7b397318741545b09079aa8b47fc7875c0332c01a3f1b2ae0eb5a",
+    "h1": [
+      "Design (Illustration)"
+    ],
+    "facts": {
+      "Award": "MA Design (Illustration)",
+      "School/s": "School of Design",
+      "Campus or location": "Locksbrook Campus, Bath",
+      "Course length": "One year full-time or two years part-time."
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/MADNI"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pg-design-visual-communication/",
+    "captured_at": "2026-10-29T12:01:27.657525+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/pg-design-visual-communication/",
+    "file": "remaining-013.html",
+    "sha256": "85ac4b15442890af6b60904b68acb04dc4072bde5a528109f9ca405ca5e9c0cf",
+    "h1": [
+      "Design (Visual Communication)"
+    ],
+    "facts": {
+      "Award": "MA Visual Communication",
+      "School/s": "School of Design",
+      "Campus or location": "Locksbrook Campus, Bath",
+      "Course length": "One year full-time or two years part-time."
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/MADNVCOM"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pg-education-leadership-and-management/",
+    "captured_at": "2026-10-29T12:01:27.755150+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/pg-education-leadership-and-management/",
+    "file": "remaining-014.html",
+    "sha256": "c98b87d954791c27120ebe63e2ddc28d026e94830c9f2e456943f565e447a281",
+    "h1": [
+      "Educational Leadership and Management (online)"
+    ],
+    "facts": {
+      "Award": "MA Educational Leadership and Management (online)",
+      "School/s": "School of Education and Humanities",
+      "Campus or location": "Distance learning",
+      "Course length": "12 months full-time, 24 months part-time."
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/MAEDLM-DL"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pg-educational-leadership-teach-first/",
+    "captured_at": "2026-10-29T12:01:27.846947+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/pg-educational-leadership-teach-first/",
+    "file": "remaining-015.html",
+    "sha256": "541976baa7909c846da1cb043765b057030f32b72f68459c36fb7d6c8e5e9b3f",
+    "h1": [
+      "Educational Leadership (Teach First)"
+    ],
+    "facts": {
+      "Award": "MA Educational Leadership (Teach First)",
+      "School/s": "School of Education and Humanities",
+      "Campus or location": "Distance learning",
+      "Course length": "Two years part-time."
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/MAELDL-TF"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pg-film-and-television-business-and-distribution/",
+    "captured_at": "2026-10-29T12:01:42.116070+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/pg-film-and-television-business-and-distribution/",
+    "file": "remaining-016.html",
+    "sha256": "3b7056ab60a7c7efb7f380f0c51053469b6909f2a725221c6d8fe21f396f7507",
+    "h1": [
+      "Film and Television (Business and Distribution)"
+    ],
+    "facts": {
+      "Award": "MA Film and Television (Business and Distribution)",
+      "School/s": "School of Creative and Cultural Arts",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "One year full time, or two years part time."
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/MAFTFBD"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pg-film-and-television-production-management/",
+    "captured_at": "2026-10-29T12:01:42.176742+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/pg-film-and-television-production-management/",
+    "file": "remaining-017.html",
+    "sha256": "da7c2443268b68fbde6724ae9b7ec2543caf94d36b180de699957004211068a1",
+    "h1": [
+      "Film and Television (Production Management)"
+    ],
+    "facts": {
+      "Award": "MA Film and Television (Production Management)",
+      "School/s": "School of Creative and Cultural Arts",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "One year full time, or two years part time."
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/MAFTPM"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pg-heritage-management/",
+    "captured_at": "2026-10-29T12:01:42.183983+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/pg-heritage-management/",
+    "file": "remaining-018.html",
+    "sha256": "3265605856c5df5416f53c3b310a49283632704cb92629c262440026babf214a",
+    "h1": [
+      "Heritage Management"
+    ],
+    "facts": {
+      "Award": "MA Heritage Management",
+      "School/s": "School of Education and Humanities",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "One year full-time or two years part-time."
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/MAHM"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pg-inclusive-education-and-send/",
+    "captured_at": "2026-10-29T12:01:42.199255+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/pg-inclusive-education-and-send/",
+    "file": "remaining-019.html",
+    "sha256": "f6208819a83d89b60a9a8bc670a5ed832da8cea4e3574bd097920e413d788bc9",
+    "h1": [
+      "Inclusive Education and SEND"
+    ],
+    "facts": {
+      "Award": "MA Inclusive Education and SEND",
+      "School/s": "School of Education and Humanities",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "One year full time, or two years part time."
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/MAINCEDSEND",
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/MAINCED-TU"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pg-international-commercial-law/",
+    "captured_at": "2026-10-29T12:01:42.208126+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/pg-international-commercial-law/",
+    "file": "remaining-020.html",
+    "sha256": "65ecef11942f3934fff20d8a3804b3758f15c77760c0fdb7a838767220362035",
+    "h1": [
+      "International Commercial Law"
+    ],
+    "facts": {
+      "Award": "LLM International Commercial Law",
+      "School/s": "Bath Business School",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "One year full-time or two years part-time."
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/LLMICL"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pg-investigative-forensic-psychology/",
+    "captured_at": "2026-10-29T12:01:42.215334+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/pg-investigative-forensic-psychology/",
+    "file": "remaining-021.html",
+    "sha256": "c8b5804d38a83302dad16e611f4054800f5038c3a777ba52d643f743ae69ebdf",
+    "h1": [
+      "Investigative Forensic Psychology"
+    ],
+    "facts": {
+      "Award": "MSc Investigative Forensic Psychology",
+      "School/s": "School of Sciences",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "One year full-time or two years part-time."
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/MSIFP"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pg-leadership/",
+    "captured_at": "2026-10-29T12:01:42.223935+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/pg-leadership/",
+    "file": "remaining-022.html",
+    "sha256": "2c90d6f28c666a6b8c73a9e8e3ae199184ba059b896b99f8a471f5fc73addb7f",
+    "h1": [
+      "Leadership"
+    ],
+    "facts": {
+      "Award": "MBA Leadership",
+      "School/s": "Bath Business School",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "One year full time; two years part time."
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/MBALD"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pg-marketing-and-brand-management/",
+    "captured_at": "2026-10-29T12:01:42.243736+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/pg-marketing-and-brand-management/",
+    "file": "remaining-023.html",
+    "sha256": "6968261cfaf8261e41dadb3150ceca076400ec29cc17af88d0897e6d76b05fdd",
+    "h1": [
+      "Marketing and Brand Management"
+    ],
+    "facts": {
+      "Award": "MA Brand Marketing and Management",
+      "School/s": "Bath Business School",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "One year full-time or two years part-time."
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/MAMBM"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pg-nature-and-travel-writing/",
+    "captured_at": "2026-10-29T12:01:47.753451+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/pg-nature-and-travel-writing/",
+    "file": "remaining-024.html",
+    "sha256": "86706da7b6c99867f49c74c3be8ab50eb15831bb22f1cf5f1606c72dffa27640",
+    "h1": [
+      "Nature and Travel Writing"
+    ],
+    "facts": {
+      "Award": "MA Nature and Travel Writing",
+      "School/s": "School of Creative and Cultural Arts",
+      "Campus or location": "Low residency",
+      "Course length": "Two years part-time."
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/matnw"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pg-professional-practice-in-education/",
+    "captured_at": "2026-10-29T12:01:47.796385+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/pg-professional-practice-in-education/",
+    "file": "remaining-025.html",
+    "sha256": "575cb243c5b0595ed5281a93c6eae2a3803f4262dcf5b365f2caec4b36903798",
+    "h1": [
+      "Professional Practice in Education"
+    ],
+    "facts": {
+      "Award": "MA Professional Practice in Education",
+      "School/s": "School of Education and Humanities",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "One year full time, or two or three years part-time."
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/MAPRPRED",
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/MAPRPR",
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/MAPRPRPT"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pg-professional-practice-in-he/",
+    "captured_at": "2026-10-29T12:01:47.812802+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/pg-professional-practice-in-he/",
+    "file": "remaining-026.html",
+    "sha256": "b5c9c79c7f368ffd889a71c3a07afff75df71a24e5e4297a56a1931b4acf80cb",
+    "h1": [
+      "Professional Practice in Higher Education"
+    ],
+    "facts": {
+      "Award": "MA Professional Practice in Higher Education",
+      "School/s": "School of Education and Humanities",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three to five years part-time."
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/MAPPHE"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pg-psychology-conversion/",
+    "captured_at": "2026-10-29T12:01:47.912294+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/schools/school-of-sciences/explore-psychology/",
+    "file": "remaining-027.html",
+    "sha256": "ba9898501c425513c249bca53c9e63d596bed24a035aa7e6b8146a642250464e",
+    "h1": [
+      "Explore Psychology"
+    ],
+    "facts": {},
+    "connectors": []
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pg-senco/",
+    "captured_at": "2026-10-29T12:01:47.953763+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/pg-senco/",
+    "file": "remaining-028.html",
+    "sha256": "16a395830931614f0fedc5c8fddac8bc54b27bded9ccf35c3ef61318dae38e78",
+    "h1": [
+      "PGCert Professional Education (SENCO)"
+    ],
+    "facts": {
+      "Award": "PGCert Professional Education (SENCO)",
+      "School/s": "School of Education and Humanities",
+      "Campus or location": "Distance learning",
+      "Course length": "16 months, part time."
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/PGCERTPESEN-DL"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pg-sound-design/",
+    "captured_at": "2026-10-29T12:01:48.043620+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/pg-sound-design/",
+    "file": "remaining-029.html",
+    "sha256": "ca81594baf46ab2256e3b7985fc1c8fc8ad2b3eca5d0b05b244bf59768e79d52",
+    "h1": [
+      "Sound Design"
+    ],
+    "facts": {
+      "Award": "MA Sound Design",
+      "School/s": "Bath School of Music and Performing Arts",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "One year full-time or two years part-time."
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/MASODE"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pg-waldorf-education-and-creative-pedagogies/",
+    "captured_at": "2026-10-29T12:01:48.048248+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/pg-waldorf-education-and-creative-pedagogies/",
+    "file": "remaining-030.html",
+    "sha256": "8c9674eeaa0914c92e9fcd9b666d8eed17cae1dd6206ab6b90434b393c95cb55",
+    "h1": [
+      "Waldorf Education and Creative Pedagogies (Low Residency)"
+    ],
+    "facts": {
+      "Award": "PGDip Waldorf Education and Creative Pedagogies",
+      "School/s": "School of Education and Humanities",
+      "Campus or location": "Distance learning",
+      "Course length": "12-16 months part time."
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/PGDIPWECPLR"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pg-writing-for-young-people-online/",
+    "captured_at": "2026-10-29T12:01:48.053903+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/pg-writing-for-young-people-online/",
+    "file": "remaining-031.html",
+    "sha256": "30910473b411e89761eac891a9bc555f3e9fb3f53110a903ca7e75079cef1acb",
+    "h1": [
+      "Writing for Young People (Online)"
+    ],
+    "facts": {
+      "Award": "MA Writing for Young People",
+      "School/s": "School of Creative and Cultural Arts",
+      "Campus or location": "Distance learning",
+      "Course length": "Two years part time."
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/MAWY-DL"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pgce-primary/",
+    "captured_at": "2026-10-29T12:02:07.300914+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/pgce-primary/",
+    "file": "remaining-032.html",
+    "sha256": "46e9de42480311e1277486955e9ba635d1915dd6ecd06140a9f24e697b5ae711",
+    "h1": [
+      "PGCE Primary"
+    ],
+    "facts": {
+      "Award": "PGCE Primary",
+      "School/s": "School of Education and Humanities",
+      "Campus or location": "Sion Hill, Bath",
+      "Course length": "One year full time."
+    },
+    "connectors": []
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pgce-secondary-drama/",
+    "captured_at": "2026-10-29T12:02:07.307317+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/pgce-secondary-drama/",
+    "file": "remaining-033.html",
+    "sha256": "5626409983f5f48bee438b14f6990333f511e7075d5dee2d6ce5123ee39b2e7c",
+    "h1": [
+      "PGCE Secondary Drama"
+    ],
+    "facts": {
+      "Award": "PGCE Secondary Drama",
+      "School/s": "School of Education and Humanities",
+      "Campus or location": "Sion Hill, Bath",
+      "Course length": "One year full-time"
+    },
+    "connectors": []
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pgce-secondary-music/",
+    "captured_at": "2026-10-29T12:02:07.318984+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/pgce-secondary-music/",
+    "file": "remaining-034.html",
+    "sha256": "73fb5c66d0528b9d6858ea3b9213ee27839badceac43e5488d4ab3588b8ba09b",
+    "h1": [
+      "PGCE Secondary Music"
+    ],
+    "facts": {
+      "Award": "PGCE Secondary Music",
+      "School/s": "School of Education and Humanities",
+      "Campus or location": "Sion Hill, Bath",
+      "Course length": "One year full-time."
+    },
+    "connectors": []
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/pgce-secondary-physical-education/",
+    "captured_at": "2026-10-29T12:02:07.360220+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/pgce-secondary-physical-education/",
+    "file": "remaining-035.html",
+    "sha256": "1182ad0c806ff7ba0852f6b82d8a35b042dd6cb91bcaa6d8ee5463a2148ed02b",
+    "h1": [
+      "PGCE Secondary Physical Education"
+    ],
+    "facts": {
+      "Award": "PGCE Secondary Physical Education",
+      "School/s": "School of Education and Humanities",
+      "Campus or location": "Sion Hill, Bath",
+      "Course length": "One year full-time."
+    },
+    "connectors": []
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/phd-creative-writing/",
+    "captured_at": "2026-10-29T12:02:07.407913+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/phd-creative-writing/",
+    "file": "remaining-036.html",
+    "sha256": "1cb0fc58a4492856666f4f07bdb55ed480040959dca95d99fe4edaf3dc917fcd",
+    "h1": [
+      "Creative Writing PhD"
+    ],
+    "facts": {
+      "Award": "PhD Creative Writing",
+      "School/s": "School of Education and Humanities",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "24 months (minimum) to 60 months (maximum)."
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/PHD",
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/PHDBP"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-animation/",
+    "captured_at": "2026-10-29T12:02:07.415681+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-animation/",
+    "file": "remaining-037.html",
+    "sha256": "a9b17780ddf5badc5687aa626e8593ff0a9e525405f1cbdab94612c4692ebd1d",
+    "h1": [
+      "Animation"
+    ],
+    "facts": {
+      "Award": "BA (Hons) Animation",
+      "School/s": "School of Creative and Cultural Arts",
+      "Campus or location": "Newton Park, Bath and Paintworks, Bristol",
+      "Course length": "Three years full time, or four years full time with professional placement year. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/BAAN_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-biology-and-education/",
+    "captured_at": "2026-10-29T12:02:07.419610+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-biology-and-education/",
+    "file": "remaining-038.html",
+    "sha256": "bb740f9648c2dd8f808d7046e18ecf6cbf2e79f5c546ff94f5ceba78c816d6ef",
+    "h1": [
+      "Biology and Education"
+    ],
+    "facts": {
+      "Award": "BA/BSc (Hons) Biology and Education",
+      "School/s": "School of Education and Humanities, School of Sciences",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full-time, or four years with Professional Placement Year.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/MOD/BIAED_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-business-analytics/",
+    "captured_at": "2026-10-29T12:02:12.871905+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-business-analytics/",
+    "file": "remaining-039.html",
+    "sha256": "21d1ddd5b8c2f8ef85c47acc1dc9ef71c54bcd2e91a449d92262e845894df319",
+    "h1": [
+      "Business Analytics"
+    ],
+    "facts": {
+      "Award": "BSc (Hons) Business Analytics",
+      "School/s": "Bath Business School",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full-time, or four years full-time with a Professional Placement Year. Part-time option available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/BSBUAN"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-business-entrepreneurship/",
+    "captured_at": "2026-10-29T12:02:12.895902+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-business-entrepreneurship/",
+    "file": "remaining-040.html",
+    "sha256": "ca132eef3a7a404b51a386359a5d6891da5b520630d63eb88a667b40d615a8b4",
+    "h1": [
+      "Business Entrepreneurship"
+    ],
+    "facts": {
+      "Award": "BA (Hons) Business Entrepreneurship",
+      "School/s": "Bath Business School",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/BABENP_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-business-management-and-criminology/",
+    "captured_at": "2026-10-29T12:02:12.919577+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-business-management-and-criminology/",
+    "file": "remaining-041.html",
+    "sha256": "556e03b574d948ea234cb81107fe3518fd18430fdbc3fe522ea1adda697bf1c1",
+    "h1": [
+      "Business Management and Criminology"
+    ],
+    "facts": {
+      "Award": "BA/BSc (Hons) Business Management and Criminology",
+      "School/s": "Bath Business School, School of Sciences",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/MOD/BUACRI_D\n"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-business-management-and-media-communications/",
+    "captured_at": "2026-10-29T12:02:12.929015+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-business-management-and-media-communications/",
+    "file": "remaining-042.html",
+    "sha256": "53cc884fce61fc4067c81678ce1ffdd6e7a2b64e530a76681ad7089f5ae6db72",
+    "h1": [
+      "Business Management and Media Communications"
+    ],
+    "facts": {
+      "Award": "BA (Hons) Business Management and Media Communications.",
+      "School/s": "Bath Business School, School of Creative and Cultural Arts",
+      "Campus or location": "Newton Park and Locksbrook Campus, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/MOD/BUAMC"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-business-management-london/",
+    "captured_at": "2026-10-29T12:02:12.976298+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-business-management-london/",
+    "file": "remaining-043.html",
+    "sha256": "7544a11475c9ea7ce5ce3cad60f898e2b3d1c725eda38accc5194b9376345679",
+    "h1": [
+      "Business Management (London)"
+    ],
+    "facts": {
+      "Award": "BA (Hons) Business Management",
+      "School/s": "Bath Business School",
+      "Campus or location": "Bath Spa University London (Hackney)",
+      "Course length": "Three years full time."
+    },
+    "connectors": []
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-business-management/",
+    "captured_at": "2026-10-29T12:02:13.020151+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-business-management/",
+    "file": "remaining-044.html",
+    "sha256": "f733286c75769d730dec4f2c9f510bd68c0d8d5a4741f9e35950cdf2267e3c7e",
+    "h1": [
+      "Business Management"
+    ],
+    "facts": {
+      "Award": "BA (Hons) Business Management",
+      "School/s": "Bath Business School",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/BABMGT_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-business-psychology/",
+    "captured_at": "2026-10-29T12:02:13.048507+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-business-psychology/",
+    "file": "remaining-045.html",
+    "sha256": "2ed058daa07628c243200a65f056bf7070f36c64d566268fc9f809178e3a3b16",
+    "h1": [
+      "Business Psychology"
+    ],
+    "facts": {
+      "Award": "BSc (Hons) Business Psychology",
+      "School/s": "Bath Business School, School of Sciences",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/BSBPS_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-certhe-business-management/",
+    "captured_at": "2026-10-29T12:02:18.609285+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-certhe-business-management/",
+    "file": "remaining-046.html",
+    "sha256": "19f09a6739e9c9a16b181cfc3968d53a992295176a97e5653487a501c44ffb2a",
+    "h1": [
+      "CertHE Business Management"
+    ],
+    "facts": {
+      "Award": "CertHE Business Management",
+      "School/s": "Bath Business School",
+      "Campus or location": "Bath Spa University London (Hackney)",
+      "Course length": "One year full time."
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/chbm-ldn"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-computer-science/",
+    "captured_at": "2026-10-29T12:02:18.664966+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-computer-science/",
+    "file": "remaining-047.html",
+    "sha256": "1b3b3ecb1c12c73c9ff1eb64debe23b1cffcdd57622b611e65f1ed3415e050ec",
+    "h1": [
+      "Computer Science"
+    ],
+    "facts": {
+      "Award": "BSc (Hons) Computer Science",
+      "School/s": "School of Design",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/BSCSI_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-construction-project-management/",
+    "captured_at": "2026-10-29T12:02:18.735990+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-construction-project-management/",
+    "file": "remaining-048.html",
+    "sha256": "a704e56a40f7a5ff906702917e0ea11611b18548b634258a704670542cc764fa",
+    "h1": [
+      "Construction Project Management"
+    ],
+    "facts": {
+      "Award": "BSc (Hons) Construction Project Management",
+      "School/s": "School of Design",
+      "Campus or location": "Newton Park and Locksbrook Campus, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year, six years part time.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/BSCOPM_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-creative-computing/",
+    "captured_at": "2026-10-29T12:02:18.769584+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-creative-computing/",
+    "file": "remaining-049.html",
+    "sha256": "c440ca4589ca7b8aa18d09dd0409f18d7b48f892d373c9fa857c1f9722ea0863",
+    "h1": [
+      "Creative Computing"
+    ],
+    "facts": {
+      "Award": "BSc (Hons) Creative Computing",
+      "School/s": "School of Design",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/BSCC_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-creative-writing-and-english-literature/",
+    "captured_at": "2026-10-29T12:02:18.771176+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-creative-writing-and-english-literature/",
+    "file": "remaining-050.html",
+    "sha256": "e0858f4b2451681b2f42ab3ad26570884ceaef930dc93fbd13741ad3494941d5",
+    "h1": [
+      "Creative Writing and English Literature"
+    ],
+    "facts": {
+      "Award": "BA (Hons) Creative Writing and English Literature",
+      "School/s": "School of Creative and Cultural Arts",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/MOD/CWAEN_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-creative-writing-and-philosophy-and-ethics/",
+    "captured_at": "2026-10-29T12:02:18.905919+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-creative-writing-and-philosophy-and-ethics/",
+    "file": "remaining-051.html",
+    "sha256": "367488e9db5af942447ca7554d84933554179c19f8d7ee0274c1c6c1f4428362",
+    "h1": [
+      "Creative Writing and Philosophy and Ethics"
+    ],
+    "facts": {
+      "Award": "BA (Hons) Creative Writing and Philosophy and Ethics",
+      "School/s": "School of Creative and Cultural Arts, School of Education and Humanities",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/MOD/CWAPE_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-creative-writing-and-publishing/",
+    "captured_at": "2026-10-29T12:02:18.910887+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-creative-writing-and-publishing/",
+    "file": "remaining-052.html",
+    "sha256": "9603acc986d26c6e1fa0249d10d22cd4c8603e7e671d1cc71f8b35de011a62a3",
+    "h1": [
+      "Creative Writing and Publishing"
+    ],
+    "facts": {
+      "Award": "BA (Hons) Creative Writing and Publishing",
+      "School/s": "School of Creative and Cultural Arts",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/MOD/CWAPU_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-creative-writing/",
+    "captured_at": "2026-10-29T12:02:18.943609+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-creative-writing/",
+    "file": "remaining-053.html",
+    "sha256": "d201a80d7205b3894880a9fee4e6285fe66eb483a30131a1b96568916e3e9d5e",
+    "h1": [
+      "Creative Writing"
+    ],
+    "facts": {
+      "Award": "BA (Hons) Creative Writing",
+      "School/s": "School of Creative and Cultural Arts",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/BACW_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-dance/",
+    "captured_at": "2026-10-29T12:02:38.119902+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-dance/",
+    "file": "remaining-054.html",
+    "sha256": "f22436c5f92fbed611cc1b8dbe20c154e23e557d5f35484b6952daf153336462",
+    "h1": [
+      "Dance"
+    ],
+    "facts": {
+      "Award": "BA (Hons) Dance",
+      "School/s": "Bath School of Music and Performing Arts",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full time. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/badan_d"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-drama-and-english-literature/",
+    "captured_at": "2026-10-29T12:02:38.143891+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-drama-and-english-literature/",
+    "file": "remaining-055.html",
+    "sha256": "681a18d1b7ab4715650599727a713e2342328c2bb41f54bd637da36826c471fc",
+    "h1": [
+      "Drama and English Literature"
+    ],
+    "facts": {
+      "Award": "BA (Hons) Drama and English Literature",
+      "School/s": "Bath School of Music and Performing Arts, School of Creative and Cultural Arts",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full time. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/MOD/DRAAEN_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-drama-and-psychology/",
+    "captured_at": "2026-10-29T12:02:38.200079+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-drama-and-psychology/",
+    "file": "remaining-056.html",
+    "sha256": "c905b9b9d4c82e34bc4f73bf07d8eba32d75c0da95fdbdac7815d1d1ec370722",
+    "h1": [
+      "Drama and Psychology"
+    ],
+    "facts": {
+      "Award": "BA/BSc (Hons) Drama and Psychology",
+      "School/s": "Bath School of Music and Performing Arts, School of Sciences",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full time. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/MOD/DRAAPS_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-early-childhood-studies/",
+    "captured_at": "2026-10-29T12:02:38.237192+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-early-childhood-studies/",
+    "file": "remaining-057.html",
+    "sha256": "756baa78ff9ce8882f6f05fabe01b611ec0fca5d91bafe7fde36ba13a035ba65",
+    "h1": [
+      "Early Childhood Studies"
+    ],
+    "facts": {
+      "Award": "BA (Hons) Early Childhood Studies",
+      "School/s": "School of Education and Humanities",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": []
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-economics/",
+    "captured_at": "2026-10-29T12:02:38.240475+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-economics/",
+    "file": "remaining-058.html",
+    "sha256": "d33b41b608434f1122a1c2c9f6b7a7b7ecb5aa575ebfcb6065bf3640d4871c42",
+    "h1": [
+      "Economics"
+    ],
+    "facts": {
+      "Award": "BA (Hons) Economics",
+      "School/s": "Bath Business School",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/BAECO_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-education-and-drama/",
+    "captured_at": "2026-10-29T12:02:38.372763+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-education-and-drama/",
+    "file": "remaining-059.html",
+    "sha256": "a4af29e798d1bd434e3157cdc8fc8b20bc35d9f7805e4660881ad2e00b3a82c0",
+    "h1": [
+      "Education and Drama"
+    ],
+    "facts": {
+      "Award": "BA (Hons) Education and Drama",
+      "School/s": "Bath School of Music and Performing Arts, School of Education and Humanities",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full-time.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/MOD/EDADR_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-education-and-english-literature/",
+    "captured_at": "2026-10-29T12:02:38.375695+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-education-and-english-literature/",
+    "file": "remaining-060.html",
+    "sha256": "eff5da709a647a4da640cb053e5a1b5c8758dbf4fa06573af9dfc47f25434ed5",
+    "h1": [
+      "Education and English Literature"
+    ],
+    "facts": {
+      "Award": "BA (Hons) Education and English Literature",
+      "School/s": "School of Creative and Cultural Arts, School of Education and Humanities",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full time, or four years full-time with Professional Placement Year.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/MOD/EDAEN_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-education-and-history/",
+    "captured_at": "2026-10-29T12:02:38.376997+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-education-and-history/",
+    "file": "remaining-061.html",
+    "sha256": "258136b4867a7d5a4fa9c580a2205cabf04c0177571c4ad02460ce92d63e9b1f",
+    "h1": [
+      "Education and History"
+    ],
+    "facts": {
+      "Award": "BA (Hons) Education and History",
+      "School/s": "School of Education and Humanities",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full-time, or four years full-time with a Professional Placement Year.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/MOD/EDAHY_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-education-top-up/",
+    "captured_at": "2026-10-29T12:02:47.026891+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-education-top-up/",
+    "file": "remaining-062.html",
+    "sha256": "203296d9ec99d206a7aabb4b657015518918d8e88370d45f7d90cfa7615a21c4",
+    "h1": [
+      "Education (top up)"
+    ],
+    "facts": {
+      "Award": "BA Education (top up) or BA (Hons) Education (top-up)",
+      "School/s": "School of Education and Humanities",
+      "Campus or location": "Distance learning",
+      "Course length": "One or two years part time."
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/BAED-TU"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-education/",
+    "captured_at": "2026-10-29T12:02:47.044452+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-education/",
+    "file": "remaining-063.html",
+    "sha256": "09e8504665fdea12268dc10d747126e864b72546ae0107a0df4a161d37dda252",
+    "h1": [
+      "Education"
+    ],
+    "facts": {
+      "Award": "BA (Hons) Education",
+      "School/s": "School of Education and Humanities",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full-time.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/BAED_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-english-literature-and-philosophy-and-ethics/",
+    "captured_at": "2026-10-29T12:02:47.139876+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-english-literature-and-philosophy-and-ethics/",
+    "file": "remaining-064.html",
+    "sha256": "b42acea85917703816d6ef8bfce30270149aa81e0a5f39b20aca0ce0d8779f8d",
+    "h1": [
+      "English Literature and Philosophy and Ethics"
+    ],
+    "facts": {
+      "Award": "BA (Hons) English Literature and Philosophy and Ethics",
+      "School/s": "School of Creative and Cultural Arts, School of Education and Humanities",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/MOD/ENAPE_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-english-literature-and-publishing/",
+    "captured_at": "2026-10-29T12:02:47.144698+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-english-literature-and-publishing/",
+    "file": "remaining-065.html",
+    "sha256": "10cae7b85d301a43166682f2dba50279f66bdea942c28af58dfc51da9c077e15",
+    "h1": [
+      "English Literature and Publishing"
+    ],
+    "facts": {
+      "Award": "BA (Hons) English Literature and Publishing",
+      "School/s": "School of Creative and Cultural Arts",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/MOD/ENAPU_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-english-literature/",
+    "captured_at": "2026-10-29T12:02:47.146852+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-english-literature/",
+    "file": "remaining-066.html",
+    "sha256": "808f35f7c65b766a459902eaac1a4fc05c2a15767addd27564623abb1176a14f",
+    "h1": [
+      "English Literature"
+    ],
+    "facts": {
+      "Award": "BA (Hons) English Literature",
+      "School/s": "School of Creative and Cultural Arts",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/BAEN_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-fashion-marketing-and-management/",
+    "captured_at": "2026-10-29T12:02:47.148172+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-fashion-marketing-and-management/",
+    "file": "remaining-067.html",
+    "sha256": "91c45d647159799d683b751b86d3a2ac34148bcd7ac2c4877afc01198e847480",
+    "h1": [
+      "Fashion Marketing and Management"
+    ],
+    "facts": {
+      "Award": "BA (Hons) Fashion Marketing and Management",
+      "School/s": "Bath Business School",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/BAFMM_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-fashion-textiles/",
+    "captured_at": "2026-10-29T12:02:47.180010+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-fashion-textiles/",
+    "file": "remaining-068.html",
+    "sha256": "9e0499b1b94c52736c39701edafa81c18bef7a69842fbc00d6449c310f7f6892",
+    "h1": [
+      "Fashion Textiles"
+    ],
+    "facts": {
+      "Award": "BA (Hons) Fashion Textiles",
+      "School/s": "School of Design",
+      "Campus or location": "Locksbrook Campus, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": []
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-food-with-nutrition/",
+    "captured_at": "2026-10-29T12:02:47.233550+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-food-with-nutrition/",
+    "file": "remaining-069.html",
+    "sha256": "eca53354c38570f70d9840c6e08f131edfbaa423b6b00cdd9c585b9f981490ef",
+    "h1": [
+      "Food with Nutrition"
+    ],
+    "facts": {
+      "Award": "BSc (Hons) Food with Nutrition",
+      "School/s": "School of Sciences",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/BSFS_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-forensic-science/",
+    "captured_at": "2026-10-29T12:03:06.565487+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-forensic-science/",
+    "file": "remaining-070.html",
+    "sha256": "9f55e797e59ab84ce470d704af9d8e0a1082a6a434061ddc08be0b0727a8c17d",
+    "h1": [
+      "Forensic Science"
+    ],
+    "facts": {
+      "Award": "BSc (Hons) Forensic Science",
+      "School/s": "School of Sciences",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/BSFSC_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-games-development/",
+    "captured_at": "2026-10-29T12:03:06.572297+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-games-development/",
+    "file": "remaining-071.html",
+    "sha256": "b8e9059b3858dadb89fec162a15342da16b091e4562751b45d882bd8a7868bf9",
+    "h1": [
+      "Games Development"
+    ],
+    "facts": {
+      "Award": "BA (Hons) Games Development",
+      "School/s": "School of Design",
+      "Campus or location": "Newton Park and Locksbrook Campus, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/BAGMD_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-graphic-design/",
+    "captured_at": "2026-10-29T12:03:06.590012+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-graphic-design/",
+    "file": "remaining-072.html",
+    "sha256": "6c12c7befeddf8a7fa1e89b424ff32d2877d127dd6c6c1674c25f0d306965525",
+    "h1": [
+      "Graphic Design"
+    ],
+    "facts": {
+      "Award": "BA (Hons) Graphic Design",
+      "School/s": "School of Design",
+      "Campus or location": "Locksbrook Campus, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/BAGD_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-health-social-care-management-london/",
+    "captured_at": "2026-10-29T12:03:06.597074+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-health-social-care-management-london/",
+    "file": "remaining-073.html",
+    "sha256": "3c012f6777025fba529633535fd4ff1155395cfab8b2047f7552aad3e65dc955",
+    "h1": [
+      "Health and Social Care Management (London)"
+    ],
+    "facts": {
+      "Award": "BSc (Hons) Health and Social Care Management",
+      "School/s": "School of Sciences",
+      "Campus or location": "Bath Spa University London (Hackney)",
+      "Course length": "Three years full time."
+    },
+    "connectors": []
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-history-and-philosophy-and-ethics/",
+    "captured_at": "2026-10-29T12:03:06.623856+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-history-and-philosophy-and-ethics/",
+    "file": "remaining-074.html",
+    "sha256": "1fab87c0515187a6afcf31ac29fe83601f87f7c334ffa73089317d8d15004b58",
+    "h1": [
+      "History and Philosophy and Ethics"
+    ],
+    "facts": {
+      "Award": "BA (Hons) History and Philosophy and Ethics",
+      "School/s": "School of Education and Humanities",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/MOD/HYAPE_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-interior-design/",
+    "captured_at": "2026-10-29T12:03:06.761397+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-interior-design/",
+    "file": "remaining-075.html",
+    "sha256": "359b47cdefa8d7003075dbdd1159798bd41800b022b82fba2b06b69a6a9c38ca",
+    "h1": [
+      "Interior Design"
+    ],
+    "facts": {
+      "Award": "BA (Hons) Interior Design",
+      "School/s": "School of Design",
+      "Campus or location": "Locksbrook Campus, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/BAINTD1_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-international-business/",
+    "captured_at": "2026-10-29T12:03:06.804349+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-international-business/",
+    "file": "remaining-076.html",
+    "sha256": "40c70bbd97c4485d48f4205c0e4e578d40108e90f77d4481036f504c2893d1a1",
+    "h1": [
+      "International Business"
+    ],
+    "facts": {
+      "Award": "BA (Hons) International Business",
+      "School/s": "Bath Business School",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/BAIB"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-journalism-and-publishing/",
+    "captured_at": "2026-10-29T12:03:06.805855+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-journalism-and-publishing/",
+    "file": "remaining-077.html",
+    "sha256": "4b145d2c960ed9ea7bb26478d7bd4211eb4edfc49a9bacb538b27070d8a8e056",
+    "h1": [
+      "Journalism and Publishing"
+    ],
+    "facts": {
+      "Award": "BA (Hons) Journalism and Publishing",
+      "School/s": "School of Creative and Cultural Arts",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/BAJP_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-law-and-politics/",
+    "captured_at": "2026-10-29T12:03:12.216634+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-law-and-politics/",
+    "file": "remaining-078.html",
+    "sha256": "fd027f82e3635cd45091a573c843d2ce78a27f8b3d84fc007ff6bef86356d644",
+    "h1": [
+      "Law and Politics"
+    ],
+    "facts": {
+      "Award": "BA (Hons) Law and Politics",
+      "School/s": "Bath Business School, School of Education and Humanities",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/MOD/LAWAPO_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-media-communications-and-publishing/",
+    "captured_at": "2026-10-29T12:03:12.232788+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-media-communications-and-publishing/",
+    "file": "remaining-079.html",
+    "sha256": "ce6aa95b079d9f779b4874daf81bf299db1307ff58465492b5240f662d001371",
+    "h1": [
+      "Media Communications and Publishing"
+    ],
+    "facts": {
+      "Award": "BA (Hons) Media Communications and Publishing",
+      "School/s": "School of Creative and Cultural Arts",
+      "Campus or location": "Newton Park and Locksbrook Campus, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/MOD/MCAPU_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-media-communications-and-sociology/",
+    "captured_at": "2026-10-29T12:03:12.268294+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-media-communications-and-sociology/",
+    "file": "remaining-080.html",
+    "sha256": "b91721e58092f17fbbfd37a575948eaf51041db25757650b927741c809f7a879",
+    "h1": [
+      "Media Communications and Sociology"
+    ],
+    "facts": {
+      "Award": "BA/BSc (Hons) Media Communications and Sociology",
+      "School/s": "School of Creative and Cultural Arts, School of Sciences",
+      "Campus or location": "Newton Park and Locksbrook Campus, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/MOD/MCASC_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-music-performance/",
+    "captured_at": "2026-10-29T12:03:12.271830+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-music-performance/",
+    "file": "remaining-081.html",
+    "sha256": "6a3104a8573d37579e20c7d21433844919ac28b8930bc06a7b4ebb67eb653b6c",
+    "h1": [
+      "Music (Performance)"
+    ],
+    "facts": {
+      "Award": "BA (Hons) Music (Performance)",
+      "School/s": "Bath School of Music and Performing Arts",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full time.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/BAMUPF_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-musical-theatre/",
+    "captured_at": "2026-10-29T12:03:12.275324+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-musical-theatre/",
+    "file": "remaining-082.html",
+    "sha256": "6961cd1fd2ec59ba8a3f08cbbce84e0df7b9a0217db5fc8e7fd1a5df6f36f226",
+    "h1": [
+      "Musical Theatre"
+    ],
+    "facts": {
+      "Award": "BA (Hons) Musical Theatre",
+      "School/s": "Bath School of Music and Performing Arts",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full time. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/BAMUTHR_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-philosophy-and-ethics/",
+    "captured_at": "2026-10-29T12:03:12.375363+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-philosophy-and-ethics/",
+    "file": "remaining-083.html",
+    "sha256": "8b1d506e590dd7ad3db19879dd1a17e8c1f8b59a70fb063e38c5243768a833e6",
+    "h1": [
+      "Philosophy and Ethics"
+    ],
+    "facts": {
+      "Award": "BA/BSc (Hons) Philosophy and Ethics - Combined Award",
+      "School/s": "School of Education and Humanities",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year. Part time available."
+    },
+    "connectors": []
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-primary-education-with-qts/",
+    "captured_at": "2026-10-29T12:03:12.377535+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-primary-education-with-qts/",
+    "file": "remaining-084.html",
+    "sha256": "91fe71d4bb024a9999e7ce7883dc49bf8105f78102553262ef9e4ec3a0e2cb9f",
+    "h1": [
+      "Primary Education (5-11) with QTS"
+    ],
+    "facts": {
+      "Award": "BA (Hons) Primary Education (5-11) with QTS",
+      "School/s": "School of Education and Humanities",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full-time.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/BAPEQ_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-product-design/",
+    "captured_at": "2026-10-29T12:03:12.378918+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-product-design/",
+    "file": "remaining-085.html",
+    "sha256": "6093f9f7c9bca29cda6d5dded241ecf6f322fa46fa8d88df5478d782ed82b04a",
+    "h1": [
+      "Product Design"
+    ],
+    "facts": {
+      "Award": "BA (Hons) Product Design",
+      "School/s": "School of Design",
+      "Campus or location": "Locksbrook Campus, Bath",
+      "Course length": "Three years full-time, or four years full-time with professional placement year. Part-time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/BAFPD_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-psychology/",
+    "captured_at": "2026-10-29T12:03:20.202810+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-psychology/",
+    "file": "remaining-086.html",
+    "sha256": "a061962bbf901d7f45297c9a6966881e631ef56a3e0e4b8a247a94e35425df4c",
+    "h1": [
+      "Psychology"
+    ],
+    "facts": {
+      "Award": "BSc (Hons) Psychology",
+      "School/s": "School of Sciences",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/BSPS_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-sociology/",
+    "captured_at": "2026-10-29T12:03:20.223940+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-sociology/",
+    "file": "remaining-087.html",
+    "sha256": "cc03818c91b7c9455c78ed5af92891d6f4bb78392799dc1a709dcaa61686f27a",
+    "h1": [
+      "Sociology"
+    ],
+    "facts": {
+      "Award": "BSc (Hons) Sociology",
+      "School/s": "School of Sciences",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/BSSC_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-sport-and-exercise-nutrition/",
+    "captured_at": "2026-10-29T12:03:20.259343+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-sport-and-exercise-nutrition/",
+    "file": "remaining-088.html",
+    "sha256": "57e13934b254949d831f91d30138c94aab50e88c449d552817808588104bbe5b",
+    "h1": [
+      "Sport and Exercise Nutrition"
+    ],
+    "facts": {
+      "Award": "BSc (Hons) Sport and Exercise Nutrition",
+      "School/s": "School of Sciences",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/BSSEN_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-sports-media-production/",
+    "captured_at": "2026-10-29T12:03:20.287857+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-sports-media-production/",
+    "file": "remaining-089.html",
+    "sha256": "0f57895abce9af402f45bbab75de2c75d3eb97c4ac967450e2a63839cb29f11e",
+    "h1": [
+      "Sports Media Production"
+    ],
+    "facts": {
+      "Award": "BA (Hons) Sports Media Production",
+      "School/s": "School of Creative and Cultural Arts",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full time, or four years full time with professional placement year. Part time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/Connectors/Paperless/BASPR_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/courses/ug-tourism-and-events-management/",
+    "captured_at": "2026-10-29T12:03:20.304079+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/courses/ug-tourism-and-events-management/",
+    "file": "remaining-090.html",
+    "sha256": "839a1c2e69d6ccd3002eed3217b945d081561b077c8f6b41dc8562e3c2cfe9a8",
+    "h1": [
+      "Tourism and Events Management"
+    ],
+    "facts": {
+      "Award": "BA (Hons) Events and Tourism Management",
+      "School/s": "Bath Business School",
+      "Campus or location": "Newton Park, Bath",
+      "Course length": "Three years full-time. Four years full time (with year placement). Part-time available.",
+      "UCAS codes": "Institution Code: B20"
+    },
+    "connectors": [
+      "https://apphub.bathspa.ac.uk/connectors/paperless/BATEM_D"
+    ]
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/how-to-apply/research-degrees/apply-now/",
+    "captured_at": "2026-10-29T12:03:20.380570+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/how-to-apply/research-degrees/apply-now/",
+    "file": "remaining-091.html",
+    "sha256": "f8f51d231cfbdda67482db49e4b0c2f94a46780377de13adabec40258a1fc2b1",
+    "h1": [
+      "Apply for a research degree"
+    ],
+    "facts": {},
+    "connectors": []
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/research-and-enterprise/research-degrees/",
+    "captured_at": "2026-10-29T12:03:20.388007+00:00",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/schools/bsu-london-canary-wharf/",
+    "captured_at": "2026-10-29T12:03:20.437221+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/schools/bsu-london-canary-wharf/",
+    "file": "remaining-093.html",
+    "sha256": "daa3a3d58ab2b43ddf4a2d6d6823e4b107effb4165a81e627a493500700d21e1",
+    "h1": [
+      "Bath Spa University London (Canary Wharf)"
+    ],
+    "facts": {},
+    "connectors": []
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/student-life/prospectus/undergraduate/",
+    "captured_at": "2026-10-29T12:03:39.918213+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/student-life/prospectus/undergraduate/",
+    "file": "remaining-094.html",
+    "sha256": "421cf090aada5af6a6e5c0919a36214f81344295853e38ee27e4a09c29510bb3",
+    "h1": [
+      "Undergraduate Guide"
+    ],
+    "facts": {},
+    "connectors": []
+  },
+  {
+    "url": "https://www.bathspa.ac.uk/students/student-finance/tuition-fees/international-fees/",
+    "captured_at": "2026-10-29T12:03:39.955301+00:00",
+    "status": 200,
+    "final_url": "https://www.bathspa.ac.uk/students/student-finance/tuition-fees/international-fees/",
+    "file": "remaining-095.html",
+    "sha256": "f1c91d671d840235ecdf1ced62028dd3f7672bcef27415980b878532b2392f23",
+    "h1": [
+      "International fees"
+    ],
+    "facts": {},
+    "connectors": []
+  }
+]

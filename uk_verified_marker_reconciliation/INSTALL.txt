@@ -1,0 +1,22 @@
+UK VERIFIED REFRESH SCOPE RECONCILIATION
+
+This patch makes the UK course refresh recognise the existing guarded provenance used by:
+- Bournemouth (39 saved TuitionSource rows: Bournemouth September35 and supported4 import receipts)
+- Buckinghamshire New University (16 saved TuitionSource rows: BNU PGT12, PGT3 and April Supply Chain import scopes)
+
+It does not create or alter verification markers in the database. It only recognises the provenance already saved on those exact imported rows. Other records remain outside refresh scope.
+
+The generic UK comparison catalogue now requires the same recognized saved verification marker. University-specific guarded routes continue to validate their own exact snapshots. Canterbury Christ Church (UK017) and Cardiff University (UK019) had zero TuitionSource rows in the provided live database audit output, so this patch does not mark or display their records as verified. They require verified source imports first.
+
+Install
+1. Back up your project files.
+2. Extract this ZIP in a temporary folder.
+3. Copy the included app/ and scraper_scheduler/ files over the matching folders in your project root.
+4. From the project root and active virtual environment, run:
+   python manage.py check
+   python manage.py update_uk_database --university-ids UK014,UK016
+5. Review the new report in logs/uk-database-refresh/. It should show recognized marker counts for UK014 and UK016. Pending field checks may remain when the official page cannot be matched safely.
+6. Run the full UK refresh after reviewing the targeted output:
+   python manage.py update_uk_database
+
+No migration is required. No scholarship values are changed by this patch. The scheduler updates a verified field only when current official source evidence matches exactly; it leaves ambiguous, unreachable, or expired facts pending.

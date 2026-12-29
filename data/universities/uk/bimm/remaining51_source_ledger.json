@@ -1,0 +1,121 @@
+{
+  "screen": {
+    "url": "https://www.metfilmschool.ac.uk/courses/undergraduate/ba-screen-acting/",
+    "source_ref": "turn138view1",
+    "checked_on": "2026-10-30",
+    "method": "official_web_retrieval_and_reviewer_paraphrase_not_original_html",
+    "finding": "London W410 is two years accelerated, starting September 2027. The pricing section simultaneously describes duration coverage and GBP23950 per year; the fee basis remains contradictory."
+  },
+  "choreo": {
+    "url": "https://performerscollege.ac.uk/courses/ma-choreography/",
+    "source_ref": "turn137view1",
+    "checked_on": "2026-10-30",
+    "method": "official_web_retrieval_and_reviewer_paraphrase_not_original_html",
+    "finding": "Choreography is a new 2027 MA, one year full-time in Essex, September to August. The reviewed course text does not establish its dated international fee."
+  },
+  "performers_fees": {
+    "url": "https://performerscollege.ac.uk/international/fees-finance/",
+    "source_ref": "turn138view0",
+    "checked_on": "2026-10-30",
+    "method": "official_web_retrieval_and_reviewer_paraphrase_not_original_html",
+    "finding": "Current international finance page retrieved as a cross-check; it is not sufficient by itself to bind every new 2027 MA route to a quoted price or applicant award."
+  },
+  "berlin_fees": {
+    "url": "https://www.bimm-university.de/fees-finance/",
+    "source_ref": "turn138view3",
+    "checked_on": "2026-10-30",
+    "method": "official_web_retrieval_and_reviewer_paraphrase_not_original_html",
+    "finding": "Prices explicitly cover 2026 only. Full-time international music fees are EUR16950 annually; part-time MA prices are EUR8475. Published deposits and discounts require exact fee-status, mode and cohort matching. Do not reuse 2026 fees for 2027."
+  },
+  "dublin_fees": {
+    "url": "https://www.bimm.ie/fees-finance/",
+    "source_ref": "turn137view2",
+    "checked_on": "2026-10-30",
+    "method": "official_web_retrieval_and_reviewer_paraphrase_not_original_html",
+    "finding": "The page quotes international Commercial Modern Music at EUR13500 annually, MA Popular Music Practice EUR16950 annually and foundation diplomas EUR10950; the listed amounts have no explicit fee-year binding. A EUR300 deposit applies to listed business/diploma routes, not universally."
+  },
+  "partnership": {
+    "url": "https://www.bimm.ac.uk/international/partnerships/",
+    "source_ref": "turn139view0",
+    "checked_on": "2026-10-30",
+    "method": "official_web_retrieval_and_reviewer_paraphrase_not_original_html",
+    "finding": "Official partnership progression routes exist, but their existence does not prove that any stored generic London top-up is an exact equivalent. Match the award and entry arrangement before assigning a fee."
+  },
+  "teaching": {
+    "url": "https://www.bimm.ac.uk/courses/ma-learning-teaching-creative-industries/",
+    "source_ref": "turn139view1",
+    "checked_on": "2026-10-30",
+    "method": "official_web_retrieval_and_reviewer_paraphrase_not_original_html",
+    "finding": "Current MA Learning and Teaching lists Brighton and Bristol, with one-year full-time and two-year part-time options. This does not select a replacement campus for the stored London record."
+  },
+  "dance": {
+    "url": "https://performerscollege.ac.uk/courses/ba-hons-musical-theatre-dance/",
+    "source_ref": "turn139view2",
+    "checked_on": "2026-10-30",
+    "method": "official_web_retrieval_and_reviewer_paraphrase_not_original_html",
+    "finding": "Musical Theatre and Dance W500 is three years full-time, listed in Birmingham and Essex. Do not silently swap it with the separately named Musical Theatre route or a stored Manchester record."
+  },
+  "filmtopup": {
+    "url": "https://www.metfilmschool.ac.uk/courses/undergraduate/ba-filmmaking-top-up/",
+    "source_ref": "turn139view3",
+    "checked_on": "2026-10-30",
+    "method": "official_web_retrieval_and_reviewer_paraphrase_not_original_html",
+    "finding": "The official named Filmmaking Top-Up page was retrieved; the previously documented campus-choice ambiguity is retained. This review does not choose an arbitrary replacement for stored London."
+  },
+  "electronic": {
+    "url": "https://www.ucas.com/explore/courses/e585231c-077d-c300-7cd9-af912a0b6b6b/course",
+    "source_ref": "turn139view4",
+    "checked_on": "2026-10-30",
+    "method": "official_web_retrieval_and_reviewer_paraphrase_not_original_html",
+    "finding": "The retrieved UCAS record is titled Music Production. It does not by title alone prove equivalence to the three stored Electronic Music Production routes."
+  },
+  "management": {
+    "url": "https://www.bimm.ac.uk/courses/ma-business-for-the-creative-industries/",
+    "source_ref": "turn139view5",
+    "checked_on": "2026-10-30",
+    "method": "official_web_retrieval_and_reviewer_paraphrase_not_original_html",
+    "finding": "Current MA Business for the Creative Industries offers industry specialisation and one-year full-time or two-year part-time routes. A common industry focus is not an exact award-equivalence decision for older named management records."
+  },
+  "theatre": {
+    "url": "https://www.ucas.com/explore/courses/7c0f3275-55d6-4175-887d-a10c7c764826/theatre-directing?studyYear=2027",
+    "source_ref": "turn141view0",
+    "checked_on": "2026-10-30",
+    "method": "official_web_retrieval_and_reviewer_paraphrase_not_original_html",
+    "finding": "The 2027 Birmingham Theatre Directing MA lists one year full-time and explicitly rejects international learner applications, despite displaying a provisional international price. Retain the admissions conflict; do not approve an international quote."
+  },
+  "acting": {
+    "url": "https://www.ucas.com/explore/courses/9dfc8a43-706b-4e44-a489-1731278f3bf8/professional-performance---acting?studyYear=2027",
+    "source_ref": "turn141view1",
+    "checked_on": "2026-10-30",
+    "method": "official_web_retrieval_and_reviewer_paraphrase_not_original_html",
+    "finding": "The 2027 Birmingham Professional Performance Acting MA explicitly rejects international learner applications. Its displayed provisional international price does not override that restriction; both stored records need duplicate review."
+  },
+  "songwriting": {
+    "url": "https://www.bimm.ie/courses/ba-hons-commercial-modern-music-songwriting/",
+    "source_ref": "turn141view2",
+    "checked_on": "2026-10-30",
+    "method": "official_web_retrieval_and_reviewer_paraphrase_not_original_html",
+    "finding": "Dublin Commercial Modern Music Songwriting TU961 is four years full-time, awarded by TU Dublin. A generic three-year duration is incorrect; its fee-year remains a separate question."
+  },
+  "production": {
+    "url": "https://www.bimm.ie/courses/ba-hons-commercial-modern-music-production/",
+    "source_ref": "turn140view3",
+    "checked_on": "2026-10-30",
+    "method": "official_web_retrieval_and_reviewer_paraphrase_not_original_html",
+    "finding": "The official Dublin production route page was retrieved. The prior reviewed four-year duration finding is retained; detailed fresh extraction was incomplete. Revalidate the specification before any correction applies."
+  },
+  "performance": {
+    "url": "https://www.bimm.ie/courses/ba-hons-commercial-modern-music/",
+    "source_ref": "turn140view4",
+    "checked_on": "2026-10-30",
+    "method": "official_web_retrieval_and_reviewer_paraphrase_not_original_html",
+    "finding": "The official Dublin performance route page was retrieved. Prior four-year duration findings remain correction candidates, with specification revalidation required before any write."
+  },
+  "diploma": {
+    "url": "https://www.bimm.ie/courses/foundation-diploma-music-audio-production/",
+    "source_ref": "turn141view3",
+    "checked_on": "2026-10-30",
+    "method": "official_web_retrieval_and_reviewer_paraphrase_not_original_html",
+    "finding": "Music and Audio Production is a one-year part-time Dublin diploma, with credit/award details distinct from a bachelor foundation year. Undated fee information still needs cohort confirmation."
+  }
+}

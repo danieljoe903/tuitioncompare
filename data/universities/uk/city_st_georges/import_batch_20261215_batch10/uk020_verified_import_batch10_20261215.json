@@ -1,0 +1,28 @@
+{
+  "university_id": "UK020",
+  "university": "City St George's, University of London",
+  "review_date": "2026-12-15",
+  "batch": "10",
+  "database_write_performed": false,
+  "included_course_ids": [
+    "C_UK020_89",
+    "C_UK020_91"
+  ],
+  "included_course_count": 2,
+  "tuition_rows_added_or_updated": 4,
+  "deadline_exclusion_window": "2026-12-15 through 2027-01-10 inclusive. C_UK020_89 has UCAS equal-consideration date 2027-01-13; C_UK020_91 has City course-page application deadline 2027-01-31. Both are outside the exclusion. Exact course-specific registration cutoff is not published.",
+  "financial_policy": "Store annual 2027/28 HOME and INTL tuition. Store scholarship deduction £0.00 because no applicant-specific tuition award is confirmed; conditional alumni discounts and NHS support grants are not deducted. Keep tuition_deposit NULL because no fixed course-specific amount is confirmed.",
+  "excluded_or_pending": [
+    "C_UK020_94 remains pending professional approval. C_UK020_95, 96, 97, 98 and 100 remain pending route/title confirmation. All other UK020 IDs are outside this fixed batch."
+  ],
+  "batch_files": {
+    "courses": "uk020_courses_import.csv",
+    "tuition": "uk020_tuition_import.csv",
+    "verification_ledger": "uk020_course_verification_ledger_batch10.csv"
+  },
+  "course_batch_sha256": "ac2a03a80ee3f2262986af10dcac95f6df89f87d95879e0c159c36d1d39dab50",
+  "tuition_batch_sha256": "ebf5cd132956dc97aeaba56c265063060e5c33cf750f553a0a41a80dadd36f97",
+  "verification_ledger_sha256": "1f881e481c3bc2243fe23f8b8632684d52ee7ecdc9029ffe87335388b0f8e9d7",
+  "database_import_command": "python manage.py import_uk020_verified_batch10 [--apply]",
+  "importer_sha256": "4ffab4df1ddf02fb83d6dbb612a702130639ac282041668608116640133aa984"
+}
